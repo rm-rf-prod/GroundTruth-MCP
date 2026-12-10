@@ -161,13 +161,14 @@ jobs:
           out=$("${prefix[@]}" "./$BIN" --version)
           first=${out%%$'\n'*}
           echo "$first"
-          case "$first" in
-            "GroundTruth v"*) ;;
-            *) echo "::error ::unexpected --version output: $first"; exit 1 ;;
-          esac
+          want="GroundTruth v$(sed -n 's/^  "version": "\(.*\)",$/\1/p' package.json)"
+          if [ "$first" != "$want" ]; then
+            echo "::error ::--version printed '$first', expected '$want'"
+            exit 1
+          fi
 
       - name: Upload binary
-        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: native-${{ matrix.platform }}-${{ matrix.arch }}
           path: dist-native/

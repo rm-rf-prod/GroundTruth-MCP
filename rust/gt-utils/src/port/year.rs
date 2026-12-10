@@ -8,7 +8,7 @@ static STALE: LazyLock<Rx> = LazyLock::new(|| fixed(r"(?<![./\w])(20[12][0-9])(?
 
 /// The calendar year of an instant in a zone.
 fn year_at(at: jiff::Timestamp, zone: jiff::tz::TimeZone) -> u32 {
-    u32::try_from(at.to_zoned(zone).year()).unwrap_or(1970)
+    u32::try_from(at.to_zoned_datetime(zone).year()).unwrap_or(1970)
 }
 
 /// getFullYear(): the year of today in the host's local time zone.

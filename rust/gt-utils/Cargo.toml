@@ -10,8 +10,8 @@ description = "Logic of `src/utils/` (ADR-014): a plain library the utils-rs bin
 gt-core = { path = "../gt-core" }
 gt-registry = { path = "../gt-registry" }
 tokio = { version = "1", features = ["rt"] }
-getrandom = "0.3"
-jiff = "0.2"
+getrandom = "0.4"
+jiff = "1"
 libc = "0.2"
 libm = "0.2.16"
 sha2 = "0.11.3"

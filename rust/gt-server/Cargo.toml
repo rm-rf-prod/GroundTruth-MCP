@@ -31,7 +31,7 @@ http-body-util = "0.1"
 bytes = "1"
 url = "2"
 sha2 = "0.11.3"
-getrandom = "0.3"
+getrandom = "0.4"
 rustix = { version = "1", features = ["fs"] }
 
 [features]

@@ -18,14 +18,14 @@ tokio-util = "0.7"
 futures = "0.3"
 url = "2"
 sha2 = "0.11.3"
-getrandom = "0.3"
+getrandom = "0.4"
 rustix = { version = "1", default-features = false, features = ["std", "process"] }
-jiff = "0.2"
+jiff = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 webpki-root-certs = "1"
 flate2 = "1"
-brotli-decompressor = "5"
+brotli-decompressor = "6"
 zstd = "0.14"
 indexmap = { version = "2", features = ["serde"] }
 
