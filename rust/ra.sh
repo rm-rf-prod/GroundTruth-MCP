@@ -9,6 +9,8 @@ set -euo pipefail
 [[ -f rust/ra.sh ]] || { echo "ra.sh: run it from the repository root" >&2; exit 2; }
 export RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.rustup}"
 export CARGO_HOME="${CARGO_HOME:-$HOME/.cargo}"
+# rust-anything builds in $HOME/.cache/rust-anything/target unless told: keep that out of the fixture HOME below.
+export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$HOME/.cache/rust-anything/target}"
 export HOME=rust/fixtures/home
 export GT_CACHE_DIR=rust/fixtures/gt-cache
 export GT_NO_UPDATE_CHECK=1

@@ -53,6 +53,8 @@ struct Tally {
 
 #[test]
 fn oracle_matches_original() {
+    #[cfg(unix)]
+    sandbox::ensure_links();
     let (inputs, expected) = (
         fixture_lines("inputs.jsonl"),
         fixture_lines("expected.jsonl"),

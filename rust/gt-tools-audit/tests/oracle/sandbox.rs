@@ -25,6 +25,23 @@ pub fn fixture_lines(name: &str) -> Vec<String> {
         .collect()
 }
 
+/// The symlink fixtures, made again where a copy of the crate kept only files and folders.
+#[cfg(unix)]
+pub fn ensure_links() {
+    let projects = crate_dir().join("tests/fixtures/projects");
+    for (link, target) in [
+        ("evil-link", "/etc"),
+        ("linked/evil", "/etc"),
+        ("linked/link-dir", "real-dir"),
+        ("linked/link-file.ts", "real.ts"),
+    ] {
+        let path = projects.join(link);
+        if std::fs::symlink_metadata(&path).is_err() {
+            std::os::unix::fs::symlink(target, &path).expect("fixture symlink");
+        }
+    }
+}
+
 fn copy_dir(from: &Path, to: &Path) {
     std::fs::create_dir_all(to).expect("create dir");
     for entry in std::fs::read_dir(from).expect("read dir") {

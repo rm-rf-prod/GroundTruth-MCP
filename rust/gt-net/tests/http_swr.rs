@@ -32,8 +32,9 @@ fn counter() -> (
     })
 }
 
+/// Waits up to 10 s: the refresh runs on another task, which a loaded machine can start late.
 async fn until(runs: &AtomicUsize, want: usize) {
-    for _ in 0..100 {
+    for _ in 0..1000 {
         if runs.load(Ordering::SeqCst) >= want {
             return;
         }

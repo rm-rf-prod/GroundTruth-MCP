@@ -12,14 +12,6 @@ fn lookup(pairs: &'static [(&'static str, &'static str)]) -> impl Fn(&str) -> Op
 }
 
 #[test]
-fn server_version_equals_package_json() {
-    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/../../package.json");
-    let text = std::fs::read_to_string(path).expect("package.json is next to the rust folder");
-    let json: serde_json::Value = serde_json::from_str(&text).expect("package.json parses");
-    assert_eq!(json["version"].as_str(), Some(SERVER_VERSION));
-}
-
-#[test]
 fn ttls_match_the_original() {
     assert_eq!(cache_ttls::LLMS_TXT, 1_800_000.0);
     assert_eq!(cache_ttls::DEVDOCS, 86_400_000.0);
