@@ -298,3 +298,15 @@ Status: accepted (2026-12-10)
 Context: the recorded outputs held the literal 8.1.1 (the `--version` line, the stdio start log, `serverInfo`, and in the HTTP harness `/health` and `gt_build_info`), so every version bump would break replay. `app record` takes its examples from README.md, which was shortened after the first recording, so recording at that README gives 398 cases (1 example instead of 9, traps renumbered).
 Decision: both recordings were made again through rust-anything with a `version` normalizer. For the app cases, README.md was temporarily the one the cases were first recorded from (fb096b1). Only the version text changed, plus the gt-fixtures crate files in the `files/` snapshot. A binary that prints 9.0.0 replays 406/406 and 26/26. In the HTTP metrics case the `le="0.01"` bucket is now recorded as `1` (both runs of the original finished under 10 ms) where it was a wildcard.
 Consequences: a later `app record` needs the fb096b1 README in place, or the case set changes. If the HTTP replay fails on input-013-get-metrics under load, that bucket is the first suspect.
+
+## ADR-049: Waive 6 obligations
+Status: accepted (2026-12-10)
+Context: no recorded case exercises 6 obligations: `error:scripts/images/data-surface.mjs#loadAudit:throw new Error("audit-scan.ts: SOURCE_EXT not found");`, `error:scripts/images/data-surface.mjs#loadAudit:throw new Error(`audit parse mismatch: ${total} rules, ${row`, `error:scripts/images/data-surface.mjs#loadSurface:throw new Error("types.ts: LibraryMatch.source not found");`, `error:scripts/images/data-surface.mjs#names:throw new Error(`${what}: nothing found in source`);`, `export:scripts/images/data-surface.mjs#loadAudit`, `export:scripts/images/data-surface.mjs#loadSurface`
+Decision: waived, because Build-time readers of this checkout: loadAudit and loadSurface take no argument and parse src/tools, src/server, the registry and the audit patterns, and their guards (SOURCE_EXT, LibraryMatch.source, the audit parse count, nothing found in source) fire only when that source layout changes; a recording would hold this checkout, not behavior. The Rust port in gt-images is checked by its fixtures and by images byte-identical to assets/.
+Consequences: `app lift` no longer stops on them, and nothing proves the lifted program reproduces them; delete the entry from the decisions file to make them block again
+
+## ADR-050: Waive 1 obligation
+Status: accepted (2026-12-10)
+Context: no recorded case exercises 1 obligation: `error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: at most 12 metrics fit the`
+Decision: waived, because loadBench reads the --bench JSON file named on the image script command line; the guard fires only for a bench file with more than 12 metrics, which no committed bench has. Replaces the ADR-037 waiver, which named the old limit of 8 metrics.
+Consequences: `app lift` no longer stops on it, and nothing proves the lifted program reproduces it; delete the entry from the decisions file to make it block again

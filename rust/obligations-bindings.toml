@@ -1608,3 +1608,38 @@ reason = "new case rm-http-public-no-token (gt-mcp ) sets GT_HTTP_PORT; V8 cover
 obligation = "export:src/server/cli.ts#handleCliFlags"
 cases = ["cli:help-flag", "cli:help-short", "cli:routing-table"]
 reason = "gt-mcp --help, -h and --routing-table: src/index.ts sends flag-first runs to the server path, which calls handleCliFlags(args) (src/index.ts:41); the flag's text is the case's stdout. Kept out of the server-rs unit check by bridge --keep (ADR-046)"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#W"
+cases = ["unit:rust/images-rs:5113", "unit:rust/images-rs:5116", "unit:rust/images-rs:5070"]
+reason = "W is the canvas width in theme.mjs; header (5113), heroSvg (5116, sources panel at W - 712 - 48) and cliSvg (5070, width 1280) lay out against it, so a wrong W changes their recorded SVG"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#M"
+cases = ["unit:rust/images-rs:5113", "unit:rust/images-rs:5073", "unit:rust/images-rs:5071"]
+reason = "M is the page margin in theme.mjs; header (5113), footer (5073, rule from x 64) and coverageSvg (5071) place their parts at M and W - 2 * M, so a wrong M changes their recorded output"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#SEV"
+cases = ["unit:rust/images-rs:5064", "unit:rust/images-rs:4903"]
+reason = "SEV maps each severity to its bar and legend colour; auditPanel (5064, 4903) fills every severity bar and legend swatch with SEV[s]"
+
+[[bind]]
+obligation = "export:scripts/images/data-surface.mjs#SEVERITIES"
+cases = ["unit:rust/images-rs:5064", "unit:rust/images-rs:4903"]
+reason = "SEVERITIES fixes the severity order; auditPanel (5064, 4903) loops over it for the stacked bars, the legend and each row title"
+
+[[bind]]
+obligation = "export:scripts/images/svg.mjs#textWidth"
+cases = ["unit:rust/images-rs:5616", "unit:rust/images-rs:5617", "unit:rust/images-rs:918"]
+reason = "direct textWidth cases: 5616 (mono command line) and 5617 (bold number) from the scripts own tests, 918 a generated edge case"
+
+[[bind]]
+obligation = "error:scripts/images/architecture.mjs#architectureSvg:throw new Error(`resolve step list lacks ${label}`);"
+cases = ["unit:rust/images-rs:4992"]
+reason = "case 4992 calls architectureSvg with a tool list that lacks a resolve step and records the throw: resolve step list lacks mystery"
+
+[[bind]]
+obligation = "error:scripts/images/parts.mjs#assertFits:throw new Error(`text too wide (${Math.round(w)} > ${Math.ro"
+cases = ["unit:rust/images-rs:4820", "unit:rust/images-rs:1834"]
+reason = "cases 4820 and 1834 call assertFits with text wider than the limit and record the throw: text too wide (16 > 5): abc, text too wide (1 > 0): x"

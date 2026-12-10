@@ -148,6 +148,18 @@ date = "2026-12-10"
 reason = "reached only inside a Promise.any race when a candidate guide page loads but is too short; no recorded case reaches it reliably (1 hit in 15 coverage runs). The Rust fetch_version_guide in gt-svc/src/migration_sources.rs returns None for missing or short pages, covered by gt-svc/tests/migration_stub.rs"
 items = ['error:src/services/migration-sources.ts#fetchVersionGuide:throw new Error("no content");']
 
+[[waive]]
+adr = "ADR-049"
+date = "2026-12-10"
+reason = "Build-time readers of this checkout: loadAudit and loadSurface take no argument and parse src/tools, src/server, the registry and the audit patterns, and their guards (SOURCE_EXT, LibraryMatch.source, the audit parse count, nothing found in source) fire only when that source layout changes; a recording would hold this checkout, not behavior. The Rust port in gt-images is checked by its fixtures and by images byte-identical to assets/."
+items = ['error:scripts/images/data-surface.mjs#loadAudit:throw new Error("audit-scan.ts: SOURCE_EXT not found");', "error:scripts/images/data-surface.mjs#loadAudit:throw new Error(`audit parse mismatch: ${total} rules, ${row", 'error:scripts/images/data-surface.mjs#loadSurface:throw new Error("types.ts: LibraryMatch.source not found");', "error:scripts/images/data-surface.mjs#names:throw new Error(`${what}: nothing found in source`);", "export:scripts/images/data-surface.mjs#loadAudit", "export:scripts/images/data-surface.mjs#loadSurface"]
+
+[[waive]]
+adr = "ADR-050"
+date = "2026-12-10"
+reason = "loadBench reads the --bench JSON file named on the image script command line; the guard fires only for a bench file with more than 12 metrics, which no committed bench has. Replaces the ADR-037 waiver, which named the old limit of 8 metrics."
+items = ["error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: at most 12 metrics fit the"]
+
 [[attest]]
 adr = "ADR-044"
 date = "2026-12-10"
