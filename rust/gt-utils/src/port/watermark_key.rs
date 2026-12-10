@@ -1,13 +1,13 @@
 //! The install key file of watermark.rs: where it lives and how it is read and written.
 
 use std::io::{Read, Write};
-use std::os::unix::fs::OpenOptionsExt;
 use std::path::{Path, PathBuf};
 
 /// The key holds 8 hex chars and a newline: nothing past this is read.
 const MAX_KEY_BYTES: u64 = 64;
 
 /// The home field of the passwd line of `user`.
+#[cfg(not(windows))]
 fn home_from_passwd(passwd: &str, user: &str) -> Option<String> {
     passwd.lines().find_map(|line| {
         let f: Vec<&str> = line.split(':').collect();
@@ -16,6 +16,7 @@ fn home_from_passwd(passwd: &str, user: &str) -> Option<String> {
 }
 
 /// os.homedir(): HOME, else the passwd entry of the USER (reading the uid needs unsafe).
+#[cfg(not(windows))]
 fn home_dir() -> Option<PathBuf> {
     if let Some(home) = std::env::var_os("HOME").filter(|h| !h.is_empty()) {
         return Some(PathBuf::from(home));
@@ -27,6 +28,14 @@ fn home_dir() -> Option<PathBuf> {
     home_from_passwd(&passwd, &user).map(PathBuf::from)
 }
 
+/// os.homedir() on Windows: libuv reads USERPROFILE.
+#[cfg(windows)]
+fn home_dir() -> Option<PathBuf> {
+    std::env::var_os("USERPROFILE")
+        .filter(|h| !h.is_empty())
+        .map(PathBuf::from)
+}
+
 pub fn key_file() -> Option<PathBuf> {
     home_dir().map(|h| h.join(".gt-mcp-install.key"))
 }
@@ -34,10 +43,14 @@ pub fn key_file() -> Option<PathBuf> {
 /// readFileSync of the key file: not through a symlink, not blocking on a FIFO, a regular
 /// file only, at most MAX_KEY_BYTES.
 pub fn read_key(path: &Path) -> std::io::Result<Vec<u8>> {
-    let file = std::fs::OpenOptions::new()
-        .read(true)
-        .custom_flags(libc::O_NOFOLLOW | libc::O_NONBLOCK)
-        .open(path)?;
+    let mut opts = std::fs::OpenOptions::new();
+    opts.read(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::OpenOptionsExt;
+        opts.custom_flags(libc::O_NOFOLLOW | libc::O_NONBLOCK);
+    }
+    let file = opts.open(path)?;
     if !file.metadata()?.is_file() {
         return Err(std::io::Error::other("not a regular file"));
     }
@@ -51,12 +64,14 @@ pub fn read_key(path: &Path) -> std::io::Result<Vec<u8>> {
 pub fn write_key(path: &Path, id: &str) {
     let tmp = path.with_extension(format!("tmp{}", std::process::id()));
     let open = || {
-        std::fs::OpenOptions::new()
-            .write(true)
-            .create_new(true)
-            .mode(0o600)
-            .custom_flags(libc::O_NOFOLLOW)
-            .open(&tmp)
+        let mut opts = std::fs::OpenOptions::new();
+        opts.write(true).create_new(true);
+        #[cfg(unix)]
+        {
+            use std::os::unix::fs::OpenOptionsExt;
+            opts.mode(0o600).custom_flags(libc::O_NOFOLLOW);
+        }
+        opts.open(&tmp)
     };
     // A crashed process with the same pid can leave the temp name behind: clear it once and retry.
     let opened = match open() {

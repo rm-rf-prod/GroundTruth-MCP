@@ -38,12 +38,14 @@ const MAX_LOCKFILE_BYTES: u64 = 128 * 1024 * 1024;
 
 fn read(dir: &str, file: &str) -> Option<String> {
     use std::io::Read;
-    use std::os::unix::fs::OpenOptionsExt;
-    let f = std::fs::OpenOptions::new()
-        .read(true)
-        .custom_flags(libc::O_NONBLOCK)
-        .open(join(dir, file))
-        .ok()?;
+    let mut opts = std::fs::OpenOptions::new();
+    opts.read(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::OpenOptionsExt;
+        opts.custom_flags(libc::O_NONBLOCK);
+    }
+    let f = opts.open(join(dir, file)).ok()?;
     if !f.metadata().ok()?.is_file() {
         return None;
     }

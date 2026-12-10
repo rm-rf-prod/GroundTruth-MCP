@@ -47,8 +47,15 @@ const SYSTEM_DIRS: [&str; 12] = [
 ];
 
 /// The cache directory without HOME: per user, so another user cannot claim the name first.
+#[cfg(unix)]
 fn tmp_cache_dir() -> String {
     format!("/tmp/.gt-mcp-cache-{}", rustix::process::geteuid().as_raw())
+}
+
+/// Windows has no uid: the original's name, which resolves on the current drive.
+#[cfg(not(unix))]
+fn tmp_cache_dir() -> String {
+    "/tmp/.gt-mcp-cache".to_owned()
 }
 
 /// The path with `.` and `..` folded away, so `/tmp/../etc` is checked as `/etc`.

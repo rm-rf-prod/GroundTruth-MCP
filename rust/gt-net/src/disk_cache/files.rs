@@ -1,6 +1,7 @@
 //! The file side of the disk cache: a directory only this user owns and can read, entry reads with a
 //! size cap, and writes that never follow a file someone else planted.
 
+#[cfg(unix)]
 use std::os::unix::fs::{MetadataExt, PermissionsExt};
 use std::path::Path;
 use tokio::io::AsyncWriteExt;
@@ -10,6 +11,7 @@ const MAX_ENTRY_BYTES: u64 = 64 * 1024 * 1024;
 
 /// Creates the directory (0700) and accepts it only when this user owns it. Another user's directory
 /// could feed planted entries to the model or read cached private content, so it is refused.
+#[cfg(unix)]
 pub(super) async fn own_dir(dir: &Path) -> bool {
     let created = tokio::fs::DirBuilder::new()
         .recursive(true)
@@ -28,6 +30,13 @@ pub(super) async fn own_dir(dir: &Path) -> bool {
             .is_ok()
 }
 
+/// Windows has no uid or mode bits to check: the directory sits in the user's own profile.
+#[cfg(not(unix))]
+pub(super) async fn own_dir(dir: &Path) -> bool {
+    tokio::fs::create_dir_all(dir).await.is_ok()
+        && tokio::fs::metadata(dir).await.is_ok_and(|m| m.is_dir())
+}
+
 /// The bytes of an entry file, `None` when it is missing, not a regular file or too large.
 pub(super) async fn read_capped(path: &Path) -> Option<Vec<u8>> {
     let meta = tokio::fs::symlink_metadata(path).await.ok()?;
@@ -39,12 +48,11 @@ pub(super) async fn read_capped(path: &Path) -> Option<Vec<u8>> {
 
 /// Writes a new file readable by this user only; fails when the name already exists.
 pub(super) async fn write_new(path: &Path, text: &str) -> std::io::Result<()> {
-    let mut file = tokio::fs::OpenOptions::new()
-        .write(true)
-        .create_new(true)
-        .mode(0o600)
-        .open(path)
-        .await?;
+    let mut opts = tokio::fs::OpenOptions::new();
+    opts.write(true).create_new(true);
+    #[cfg(unix)]
+    opts.mode(0o600);
+    let mut file = opts.open(path).await?;
     file.write_all(text.as_bytes()).await?;
     file.flush().await
 }

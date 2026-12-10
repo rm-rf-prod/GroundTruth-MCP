@@ -7,7 +7,6 @@ use gt_core::s16::{self, U, u};
 use gt_sources::audit::{Ctx, Issue, audit_patterns, split_lines};
 use std::collections::HashMap;
 use std::fs::FileType;
-use std::os::unix::ffi::OsStrExt;
 use std::path::Path;
 
 const SOURCE_EXT: [&str; 12] = [
@@ -80,7 +79,7 @@ fn entries(dir: &Path) -> Option<Vec<(String, FileType)>> {
             list.push((entry.file_name(), kind));
         }
     }
-    list.sort_by(|a, b| a.0.as_bytes().cmp(b.0.as_bytes()));
+    list.sort_by(|a, b| a.0.as_encoded_bytes().cmp(b.0.as_encoded_bytes()));
     Some(
         list.into_iter()
             .map(|(n, t)| (n.to_string_lossy().into_owned(), t))
