@@ -161,11 +161,16 @@ dependencies = [
 name = "gt-core"
 version = "0.1.0"
 dependencies = [
+ "gt-meta",
  "regress",
  "serde",
  "serde_json",
  "serde_stacker",
 ]
+
+[[package]]
+name = "gt-meta"
+version = "0.1.0"
 
 [[package]]
 name = "gt-scripts-core"

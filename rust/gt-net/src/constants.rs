@@ -4,12 +4,9 @@ use crate::config::config;
 use std::sync::OnceLock;
 
 pub use crate::constants_patterns::INJECTION_PATTERNS;
-/// The `version` in package.json, read at build time by gt-core.
-pub use gt_core::SERVER_VERSION;
+pub use gt_core::{SERVER_NAME, SERVER_VERSION, TOOL_COUNT};
 
-pub const SERVER_NAME: &str = "GroundTruth";
 pub const REGISTRY_BADGE_SIZE: u32 = 795;
-pub const TOOL_COUNT: u32 = 14;
 pub const CHARS_PER_TOKEN: f64 = 3.8;
 
 pub const JINA_BASE_URL: &str = "https://r.jina.ai";

@@ -16,6 +16,7 @@ required-features = ["dev-bin"]
 
 [dependencies]
 gt-core = { path = "../gt-core" }
+gt-meta = { path = "../gt-meta" }
 gt-net = { path = "../gt-net", default-features = false }
 gt-registry = { path = "../gt-registry" }
 gt-utils = { path = "../gt-utils", optional = true }

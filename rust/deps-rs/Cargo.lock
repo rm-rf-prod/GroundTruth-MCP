@@ -177,6 +177,7 @@ dependencies = [
 name = "gt-core"
 version = "0.1.0"
 dependencies = [
+ "gt-meta",
  "regress",
  "serde",
  "serde_json",
@@ -194,6 +195,10 @@ dependencies = [
  "serde_json",
  "tokio",
 ]
+
+[[package]]
+name = "gt-meta"
+version = "0.1.0"
 
 [[package]]
 name = "gt-registry"

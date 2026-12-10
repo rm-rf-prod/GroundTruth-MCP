@@ -527,6 +527,7 @@ dependencies = [
 name = "gt-core"
 version = "0.1.0"
 dependencies = [
+ "gt-meta",
  "regress",
  "serde",
  "serde_json",
@@ -608,6 +609,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "gt-meta"
+version = "0.1.0"
+
+[[package]]
 name = "gt-net"
 version = "0.1.0"
 dependencies = [
@@ -646,6 +651,7 @@ dependencies = [
  "futures",
  "getrandom 0.3.4",
  "gt-core",
+ "gt-meta",
  "gt-net",
  "gt-registry",
  "http-body-util",

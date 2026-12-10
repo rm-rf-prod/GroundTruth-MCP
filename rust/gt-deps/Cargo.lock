@@ -49,6 +49,7 @@ checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 name = "gt-core"
 version = "0.1.0"
 dependencies = [
+ "gt-meta",
  "regress",
  "serde",
  "serde_json",
@@ -66,6 +67,10 @@ dependencies = [
  "serde_json",
  "tokio",
 ]
+
+[[package]]
+name = "gt-meta"
+version = "0.1.0"
 
 [[package]]
 name = "gt-registry"

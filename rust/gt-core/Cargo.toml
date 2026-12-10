@@ -10,14 +10,12 @@ description = "Code the unit crates share: regex layer, JS value helpers, tokeni
 crate-type = ["rlib"]
 
 [dependencies]
+gt-meta = { path = "../gt-meta" }
 regress = { version = "0.12.0", features = ["utf16"] }
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 serde = "1"
 serde_stacker = "0.1"
-
-[build-dependencies]
-serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 [features]
 # timing guard and hostile page shapes for the unit crates' hardening tests (dev-dependencies only)

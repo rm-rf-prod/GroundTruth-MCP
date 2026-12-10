@@ -49,8 +49,7 @@ pub mod scan16_lines;
 pub mod tables;
 pub mod tokenize;
 pub mod utf16;
-pub mod version_text;
 pub mod vocab;
 
-/// `SERVER_VERSION` of `src/constants.ts`: the `version` of package.json, read by build.rs.
-pub const SERVER_VERSION: &str = env!("GT_SERVER_VERSION");
+/// The server identity lives in gt-meta, so the server unit builds without this crate.
+pub use gt_meta::{SERVER_NAME, SERVER_VERSION, TOOL_COUNT};

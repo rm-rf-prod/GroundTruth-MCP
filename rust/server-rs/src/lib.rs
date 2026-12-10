@@ -3,19 +3,11 @@
 
 use napi_derive::napi;
 
-pub mod js;
 pub mod port;
 pub mod wire;
 
 #[allow(unused_imports)]
 use serde_json::Value;
-
-/// mimalloc: faster than the system allocator per call, and batches on all cores do not
-/// serialize on it.
-#[cfg(feature = "global-allocator")]
-#[global_allocator]
-static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
-
 pub mod utf16;
 
 fn panic_message(payload: &(dyn std::any::Any + Send)) -> String {
@@ -37,43 +29,13 @@ fn run<T>(f: impl FnOnce() -> Result<T, String>) -> napi::Result<T> {
     }
 }
 
-#[allow(dead_code)]
-async fn run_async<T>(f: impl std::future::Future<Output = Result<T, String>>) -> napi::Result<T> {
-    use futures::FutureExt as _;
-    match std::panic::AssertUnwindSafe(f).catch_unwind().await {
-        Ok(result) => result.map_err(napi::Error::from_reason),
-        Err(payload) => Err(napi::Error::from_reason(format!(
-            "Rust panic: {}",
-            panic_message(&*payload)
-        ))),
-    }
-}
-
 /// `helpText`.
 #[napi(js_name = "helpText")]
 pub fn help_text() -> napi::Result<String> {
-    crate::run(move || {
+    run(move || {
         let out = port::help_text()?;
         Ok(out)
     })
-}
-
-/// `handleCliFlags`.
-#[napi(js_name = "handleCliFlags")]
-pub async fn handle_cli_flags(args: Vec<String>) -> napi::Result<String> {
-    crate::run_async(async move {
-        let mut stdout = String::new();
-        let (ret, error): (serde_json::Value, Option<String>) =
-            match port::handle_cli_flags(args, &mut stdout).await {
-                Ok(_) => (crate::js::undefined(), None),
-                Err(e) => (crate::js::undefined(), Some(e)),
-            };
-        let after = serde_json::Map::new();
-        crate::js::to_json(
-            &serde_json::json!({ "ret": ret, "after": after, "error": error, "stdout": stdout }),
-        )
-    })
-    .await
 }
 
 // ---- the binary wire ------------------------------------------------------------------------

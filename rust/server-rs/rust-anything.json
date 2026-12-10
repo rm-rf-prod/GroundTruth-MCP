@@ -16,29 +16,16 @@
       "is_generator": false,
       "type_params": [],
       "uses_instanceof": false
-    },
-    {
-      "name": "handleCliFlags",
-      "file": "src/server/cli.ts",
-      "line": 86,
-      "params": [
-        {
-          "name": "args",
-          "ts_type": "string[]",
-          "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "Promise<void>",
-      "is_async": true,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false,
-      "prints": true
     }
   ],
   "classes": [],
   "js_only": [
+    {
+      "name": "handleCliFlags",
+      "file": "src/server/cli.ts",
+      "line": 86,
+      "reason": "exits the process after every flag, and --health reports the random install id; proven by the recorded app cases for each flag and the gt-server tests"
+    },
     {
       "name": "createServer",
       "file": "src/server/factory.ts",
@@ -88,6 +75,5 @@
       "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
     }
   ],
-  "messages": true,
   "end_state": "scaffold"
 }

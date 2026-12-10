@@ -1,8 +1,6 @@
 FROM rust:1.100-alpine AS builder
 RUN apk add --no-cache build-base
 WORKDIR /src
-# gt-core's build script reads the server version from package.json, the one place a release bumps it.
-COPY package.json ./
 COPY rust ./rust
 RUN cargo build --release --locked --manifest-path rust/app/Cargo.toml
 

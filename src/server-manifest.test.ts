@@ -56,6 +56,11 @@ describe("server.json (MCP registry manifest)", () => {
   it("agrees with SERVER_VERSION in constants.ts", () => {
     expect(manifest.version).toBe(SERVER_VERSION);
   });
+
+  it("agrees with the version the native binary reports (rust/gt-meta)", () => {
+    const rust = readFileSync(join(root, "rust/gt-meta/src/lib.rs"), "utf8");
+    expect(rust).toContain(`SERVER_VERSION: &str = "${SERVER_VERSION}"`);
+  });
 });
 
 describe("package.json (published manifest)", () => {

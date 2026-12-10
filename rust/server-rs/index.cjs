@@ -1,150 +1,6 @@
 // Loads the native module built by `rust-anything build`.
 const native = require('./server_rs.node')
-
-// Structured values cross as JSON text. JSON has no `undefined`, NaN, -0, bigint, Date, Map, Set
-// or bytes, and Rust strings no lone surrogates: those travel as one-key marker objects
-// (`{"$undefined": true}`, `{"$num": "NaN"}`, `{"$map": [[k, v]]}`, `{"$bytes": [...]}`, a RegExp
-// as `{"$regexp": {"source": "a+", "flags": "g"}}`, ...),
-// the same markers recordings use. Plain marker-shaped objects are escaped under `$object`.
-const MARKERS = ['$undefined', '$utf16', '$num', '$bigint', '$date', '$regexp', '$bytes', '$buffer', '$map', '$set', '$object']
-const single = (v, key) => Object.keys(v).length === 1 && key in v
-const looksLikeMarker = v => {
-  const keys = Object.keys(v)
-  return keys.length === 1 && MARKERS.includes(keys[0])
-}
-const enc = (v, key = '', skipToJson = false) => {
-  if (v === undefined) return { $undefined: true }
-  if (typeof v === 'bigint') return { $bigint: String(v) }
-  if (typeof v === 'number') return Number.isFinite(v) && !Object.is(v, -0) ? v : { $num: Object.is(v, -0) ? '-0' : String(v) }
-  if (typeof v === 'string' && !v.isWellFormed()) return { $utf16: Array.from({ length: v.length }, (_, i) => v.charCodeAt(i)) }
-  if (v === null || typeof v !== 'object') return v
-  if (Array.isArray(v)) return v.map((x, i) => enc(x, String(i)))
-  if (v instanceof Date) return { $date: Number.isNaN(v.getTime()) ? 'Invalid' : v.toISOString() }
-  if (v instanceof RegExp) return { $regexp: { source: v.source, flags: v.flags } }
-  if (typeof Buffer !== 'undefined' && Buffer.isBuffer(v)) return { $buffer: Array.from(v) }
-  if (v instanceof Uint8Array) return { $bytes: Array.from(v) }
-  if (v instanceof Map) return { $map: [...v].map(([k, x]) => [enc(k), enc(x)]) }
-  if (v instanceof Set) return { $set: [...v].map(x => enc(x)) }
-  if (!skipToJson && typeof v.toJSON === 'function') return enc(v.toJSON(key), key, true)
-  const plain = Object.fromEntries(
-    Object.entries(v)
-      .filter(([, x]) => typeof x !== 'function')
-      .map(([k, x]) => [k, enc(x, k)])
-  )
-  return looksLikeMarker(plain) ? { $object: plain } : plain
-}
-const encode = v => JSON.stringify(enc(v))
-const revive = v => Array.isArray(v) ? v.map(revive)
-  : v !== null && typeof v === 'object'
-    ? (single(v, '$object') && v.$object !== null && typeof v.$object === 'object' && !Array.isArray(v.$object)
-        ? Object.fromEntries(Object.entries(v.$object).map(([k, x]) => [k, revive(x)]))
-      : single(v, '$undefined') ? undefined
-      : single(v, '$utf16') ? fromUnits(v.$utf16)
-      : single(v, '$num') ? Number(v.$num)
-      : single(v, '$bigint') ? BigInt(v.$bigint)
-      : single(v, '$date') ? new Date(v.$date)
-      : single(v, '$regexp') && v.$regexp !== null && typeof v.$regexp === 'object' ? new RegExp(v.$regexp.source, v.$regexp.flags)
-      : single(v, '$bytes') ? Uint8Array.from(v.$bytes)
-      : single(v, '$buffer') ? Buffer.from(v.$buffer)
-      : single(v, '$map') ? new Map(v.$map.map(([k, x]) => [revive(k), revive(x)]))
-      : single(v, '$set') ? new Set(v.$set.map(revive))
-      : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, revive(x)])))
-    : v
-// Most results carry no marker: skip the walk unless the text has one.
-const decode = text => {
-  const value = JSON.parse(text)
-  return text.includes('"$') ? revive(value) : value
-}
-const fromUnits = (units) => {
-  let out = ''
-  for (let i = 0; i < units.length; i += 8192)
-    out += String.fromCharCode.apply(null, Array.prototype.slice.call(units, i, i + 8192))
-  return out
-}
-
-module.exports = { ...native }
-const specs = {
-
-}
-const classes = {
-
-}
-const convert = result => result === 'json' ? decode : result === 'units' ? fromUnits : x => x
-// An omitted structured argument is `undefined`, not a missing value.
-const prepare = (a, structured) => Array.from({ length: Math.max(a.length, structured.length) }, (_, i) => structured[i] ? encode(a[i]) : a[i])
-// Functions: [structured arguments, result kind, async].
-for (const [name, [structured, result, isAsync]] of Object.entries(specs)) {
-  const call = native[name]
-  const out = convert(result)
-  module.exports[name] = isAsync
-    ? async (...a) => out(await call(...prepare(a, structured)))
-    : (...a) => out(call(...prepare(a, structured)))
-}
-// Classes: a JS class around the native one, converting arguments and results.
-const INNER = Symbol('native')
-for (const [name, [ctor, methods]] of Object.entries(classes)) {
-  const Native = native[name]
-  const Wrapped = { [name]: class { constructor(...a) { this[INNER] = new Native(...prepare(a, ctor)) } } }[name]
-  for (const [method, [structured, result]] of Object.entries(methods)) {
-    const out = convert(result)
-    Wrapped.prototype[method] = function (...a) { return out(this[INNER][method](...prepare(a, structured))) }
-  }
-  module.exports[name] = Wrapped
-}
-const effects = {
-  handleCliFlags: [[0], [], true],
-}
-const kindOf = v => Array.isArray(v) ? 'array' : v instanceof Map ? 'map' : v instanceof Set ? 'set'
-  : v instanceof Date ? 'date' : ArrayBuffer.isView(v) ? 'typed'
-  : v !== null && typeof v === 'object' ? 'object' : 'value'
-const merge = (old, fresh) => kindOf(old) !== 'value' && kindOf(old) === kindOf(fresh) && copyBack(old, fresh) ? old : fresh
-const copyBack = (target, source) => {
-  switch (kindOf(target)) {
-    case 'array':
-      target.length = source.length
-      for (let i = 0; i < source.length; i++) target[i] = merge(target[i], source[i])
-      return true
-    case 'object': {
-      const keys = Object.keys(source)
-      const same = Object.keys(target).length === keys.length && Object.keys(target).every((k, i) => k === keys[i])
-      const old = { ...target }
-      if (!same) for (const k of Object.keys(target)) delete target[k]
-      for (const k of keys) target[k] = merge(old[k], source[k])
-      return true
-    }
-    case 'map': {
-      const old = new Map(target)
-      target.clear()
-      for (const [k, v] of source) target.set(k, merge(old.get(k), v))
-      return true
-    }
-    case 'set':
-      target.clear()
-      for (const v of source) target.add(v)
-      return true
-    case 'date':
-      target.setTime(source.getTime())
-      return true
-    case 'typed':
-      if (target.length !== source.length) return false
-      for (let i = 0; i < source.length; i++) target[i] = source[i]
-      return true
-  }
-  return false
-}
-for (const [name, [structured, changed, isAsync]] of Object.entries(effects)) {
-  const call = native[name]
-  const finish = (a, text) => {
-    const r = decode(text)
-    for (const i of changed) if (r.after[i] !== undefined || String(i) in r.after) copyBack(a[i], r.after[i])
-    if (r.stdout) process.stdout.write(r.stdout)
-    if (r.error !== null) throw new Error(r.error)
-    return r.ret
-  }
-  module.exports[name] = isAsync
-    ? async (...a) => finish(a, await call(...prepare(a, structured)))
-    : (...a) => finish(a, call(...prepare(a, structured)))
-}
+module.exports = native
 
 // The binary wire (see rust-anything's `wire.rs`): arguments are written into `wIn`, results read
 // from `wOut`; both are registered with the native module once.
@@ -194,22 +50,12 @@ const wUnits = s => {
   for (let i = 0; i < s.length; i++) { iv.setUint16(at, s.charCodeAt(i), true); at += 2 }
 }
 const wStr = s => { wU8(4); wUnits(s) }
-// A bigint, RegExp, Map, Set or bytes has no tag of its own: it goes as the JSON text the JSON path sends
-// for it (tag 8), so the rest of the call stays binary.
-const wJson = v => { wU8(8); wUnits(JSON.stringify(enc(v))); return true }
-// A Date goes as its time value (tag 9), and Rust gives the port the marker `enc` makes of it,
-// `toISOString()` or 'Invalid'. Only while `getTime` and `toISOString` are V8's own, as they were
-// when this file loaded: a Date whose methods were replaced goes as JSON text, through `enc`.
-const ownCode = f => typeof f === 'function' && /\{\s*\[native code\]\s*\}$/.test(Function.prototype.toString.call(f))
-const DATE_TIME = ownCode(Date.prototype.getTime) ? Date.prototype.getTime : null
-const DATE_ISO = ownCode(Date.prototype.toISOString) ? Date.prototype.toISOString : null
 const wDyn = v => {
   switch (typeof v) {
     case 'undefined': wU8(0); return true
     case 'boolean': wU8(v ? 3 : 2); return true
     case 'number': wU8(4); wF64(v); return true
     case 'string': wU8(5); wUnits(v); return true
-    case 'bigint': return wJson(v)
     case 'object':
       if (v === null) { wU8(1); return true }
       if (Array.isArray(v)) {
@@ -217,13 +63,9 @@ const wDyn = v => {
         for (let i = 0; i < v.length; i++) if (!wDyn(v[i])) return false
         return true
       }
-      if (v instanceof Date && v.getTime === DATE_TIME && v.toISOString === DATE_ISO) { wU8(9); wF64(v.getTime()); return true }
-      if (v instanceof Date || v instanceof RegExp || v instanceof Map || v instanceof Set || v instanceof Uint8Array) return wJson(v)
       if (Object.getPrototypeOf(v) !== Object.prototype && Object.getPrototypeOf(v) !== null) return false
       {
         const keys = Object.keys(v)
-        // A plain object shaped like a marker goes through JSON, which escapes it.
-        if (keys.length === 1 && MARKERS.includes(keys[0])) return false
         wU8(7); wU32(keys.length)
         for (const k of keys) { wUnits(k); if (!wDyn(v[k])) return false }
         return true
@@ -259,11 +101,6 @@ const rDyn = () => {
     case 5: return rUnits(false)
     case 6: { const n = rU32(); const a = new Array(n); for (let i = 0; i < n; i++) a[i] = rDyn(); return a }
     case 7: { const n = rU32(); const o = {}; for (let i = 0; i < n; i++) { const k = rUnits(false); put(o, k, rDyn()) } return o }
-    // A bigint, Date, Map, Set, bytes or escaped object: JSON text with its markers.
-    case 8: return revive(JSON.parse(rStr()))
-    // A Date whose marker text was `toISOString()` of this time value, or 'Invalid' (NaN). Rust
-    // sends no other text this way: `revive` would have made `new Date(text)` of it, the same Date.
-    case 9: return new Date(rF64())
   }
 }
 const put = (o, k, v) => {
@@ -284,7 +121,7 @@ let t
 t = rStr()
 return t
 }
-module.exports.helpText = { ["helpText"]: function () {
+module.exports.helpText = function helpText () {
   try {
     if (arguments.length <= 0 && !busy) {
       busy = true
@@ -298,10 +135,10 @@ module.exports.helpText = { ["helpText"]: function () {
   } catch (e) {
     throw jsError(e)
   }
-} }["helpText"]
+}
 }
 const guards = {
-  handleCliFlags: [true, [0]],
+
 }
 const JS_ERRORS = /^(TypeError|RangeError|SyntaxError|ReferenceError|URIError|EvalError): ([\s\S]*)$/
 const jsError = e => {
