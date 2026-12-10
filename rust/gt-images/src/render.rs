@@ -155,14 +155,12 @@ pub fn render(o: &Options, find: impl FnOnce() -> R<Renderer>, log: &mut impl Wr
     let renderer = find()?;
     for (name, svg) in &jobs {
         let (w, h) = declared_size(svg)?;
+        let size = |v: &str| {
+            v.parse()
+                .map_err(|_| format!("{name}: svg size {w}x{h} is out of range"))
+        };
         let png = o.out.join(format!("{name}.png"));
-        rasterize::rasterize(
-            &renderer,
-            svg,
-            w.parse().unwrap_or(0),
-            h.parse().unwrap_or(0),
-            &png.to_string_lossy(),
-        )?;
+        rasterize::rasterize(&renderer, svg, size(&w)?, size(&h)?, &png.to_string_lossy())?;
         let label = &o.out_label;
         let line = format!(
             "wrote {label}/{name}.svg  {label}/{name}.png  ({w}x{h} at 2x, {})",
