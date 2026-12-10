@@ -1,0 +1,175 @@
+name: Native
+
+# Builds the Rust gt-mcp binary for every platform the npm package ships.
+# One artifact per platform: native-<platform>-<arch>, holding <platform>-<arch>/gt-mcp (gt-mcp.exe on Windows).
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build:
+    name: Build ${{ matrix.platform }}-${{ matrix.arch }}
+    runs-on: ${{ matrix.os }}
+    # Windows is optional: the launcher falls back to the Node implementation when its binary is missing.
+    continue-on-error: ${{ matrix.optional }}
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # glibc 2.17 floor via cargo-zigbuild: runs on every glibc distro from 2014 on. Not musl: its
+          # resolver retries for seconds when DNS is unreachable, where glibc fails fast like Node does.
+          # musl distros (Alpine) have no glibc loader, so the spawn fails and the launcher uses Node.
+          - platform: linux
+            arch: x64
+            os: ubuntu-24.04
+            target: x86_64-unknown-linux-gnu.2.17
+            triple: x86_64-unknown-linux-gnu
+            zig: true
+            ext: ""
+            optional: false
+            buildenv: ""
+          # Native arm64 runner (free for public repos): same build path as x64, and the smoke test runs the real binary.
+          - platform: linux
+            arch: arm64
+            os: ubuntu-24.04-arm
+            target: aarch64-unknown-linux-gnu.2.17
+            triple: aarch64-unknown-linux-gnu
+            zig: true
+            ext: ""
+            optional: false
+            buildenv: ""
+          - platform: darwin
+            arch: arm64
+            os: macos-15
+            target: aarch64-apple-darwin
+            triple: aarch64-apple-darwin
+            zig: false
+            ext: ""
+            optional: false
+            buildenv: MACOSX_DEPLOYMENT_TARGET=11.0
+          # Cross-built on the arm64 runner.
+          - platform: darwin
+            arch: x64
+            os: macos-15
+            target: x86_64-apple-darwin
+            triple: x86_64-apple-darwin
+            zig: false
+            ext: ""
+            optional: false
+            buildenv: MACOSX_DEPLOYMENT_TARGET=11.0
+          # Static CRT: no Visual C++ redistributable needed on the user's machine.
+          - platform: win32
+            arch: x64
+            os: windows-latest
+            target: x86_64-pc-windows-msvc
+            triple: x86_64-pc-windows-msvc
+            zig: false
+            ext: .exe
+            optional: true
+            buildenv: RUSTFLAGS=-C target-feature=+crt-static
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Rust toolchain
+        shell: bash
+        env:
+          TRIPLE: ${{ matrix.triple }}
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update
+          rustup default stable
+          rustup target add "$TRIPLE"
+          rustc --version
+          cargo --version
+
+      # The PyPI package ships the cargo-zigbuild executable and pulls in ziglang; no third-party action needed.
+      - name: Install cargo-zigbuild
+        if: matrix.zig
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/zig"
+          "$RUNNER_TEMP/zig/bin/pip" install --disable-pip-version-check cargo-zigbuild
+          echo "$RUNNER_TEMP/zig/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/zig/bin/cargo-zigbuild" --version
+          "$RUNNER_TEMP/zig/bin/python" -m ziglang version
+
+      - name: Set build environment
+        if: matrix.buildenv != ''
+        shell: bash
+        env:
+          BUILDENV: ${{ matrix.buildenv }}
+        run: echo "$BUILDENV" >> "$GITHUB_ENV"
+
+      - name: Build with cargo-zigbuild
+        if: matrix.zig
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: cargo zigbuild --release --locked --manifest-path rust/app/Cargo.toml --target "$TARGET"
+
+      - name: Build with cargo
+        if: ${{ !matrix.zig }}
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: cargo build --release --locked --manifest-path rust/app/Cargo.toml --target "$TARGET"
+
+      - name: Collect binary
+        shell: bash
+        env:
+          TRIPLE: ${{ matrix.triple }}
+          DEST: dist-native/${{ matrix.platform }}-${{ matrix.arch }}
+          EXT: ${{ matrix.ext }}
+        run: |
+          mkdir -p "$DEST"
+          cp "rust/app/target/$TRIPLE/release/gt-mcp$EXT" "$DEST/gt-mcp$EXT"
+          ls -l "$DEST"
+
+      - name: Check glibc floor
+        if: matrix.zig
+        shell: bash
+        env:
+          BIN: dist-native/${{ matrix.platform }}-${{ matrix.arch }}/gt-mcp
+        run: |
+          file "$BIN"
+          newest=$(objdump -T "$BIN" | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)
+          echo "newest glibc symbol: $newest"
+          [ "$(printf '%s\nGLIBC_2.17\n' "$newest" | sort -V | tail -1)" = "GLIBC_2.17" ]
+
+      - name: Smoke test
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+          BIN: dist-native/${{ matrix.platform }}-${{ matrix.arch }}/gt-mcp${{ matrix.ext }}
+        run: |
+          prefix=()
+          if [ "$TARGET" = "x86_64-apple-darwin" ]; then
+            # The runner is arm64; the x64 binary needs Rosetta.
+            if ! arch -x86_64 /usr/bin/true 2>/dev/null; then
+              echo "::notice ::Rosetta is not available on this runner, smoke test skipped for $TARGET"
+              exit 0
+            fi
+            prefix=(arch -x86_64)
+          fi
+          out=$("${prefix[@]}" "./$BIN" --version)
+          first=${out%%$'\n'*}
+          echo "$first"
+          case "$first" in
+            "GroundTruth v"*) ;;
+            *) echo "::error ::unexpected --version output: $first"; exit 1 ;;
+          esac
+
+      - name: Upload binary
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: native-${{ matrix.platform }}-${{ matrix.arch }}
+          path: dist-native/
+          retention-days: 3
+          if-no-files-found: error

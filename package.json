@@ -2,15 +2,17 @@
   "name": "@groundtruth-mcp/gt-mcp",
   "mcpName": "io.github.rm-rf-prod/groundtruth",
   "version": "8.1.1",
-  "description": "Enterprise-grade MCP server for live docs, best practices, code audit. Context7 alternative — 795+ libraries, evidence-verified answers (never generic), smart dispatch (use gt mcp), plain-text intent routing, telemetry, SSRF-hardened multi-source fetcher, atomic disk cache, IPv6 + Unicode-homoglyph defenses.",
+  "description": "MCP server and CLI for live docs, best practices and code audit. Native Rust binary with a Node.js fallback. Context7 alternative — 795+ libraries, evidence-verified answers (never generic), plain-text intent routing, telemetry, SSRF-hardened multi-source fetcher, atomic disk cache.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "@groundtruth-mcp/gt-mcp": "dist/index.js",
-    "gt-mcp": "dist/index.js"
+    "@groundtruth-mcp/gt-mcp": "bin/gt-mcp.js",
+    "gt-mcp": "bin/gt-mcp.js"
   },
   "files": [
+    "bin",
     "dist",
+    "native",
     "postinstall.mjs"
   ],
   "scripts": {
@@ -33,7 +35,7 @@
     "release:major": "npm run typecheck && npm run test && npm version major && npm publish --access public && mcp-publisher publish"
   },
   "engines": {
-    "node": ">=24"
+    "node": "26.x"
   },
   "keywords": [
     "mcp",
@@ -51,6 +53,9 @@
     "context7-alternative",
     "live-documentation",
     "self-hosted-mcp",
+    "rust",
+    "native",
+    "cli",
     "ai-coding",
     "ai-code-review"
   ],
@@ -87,5 +92,5 @@
     "vite": "^8.1.6",
     "vitest": "^5.1.0"
   },
-  "packageManager": "pnpm@12.10.1"
+  "packageManager": "pnpm@12.18.0"
 }

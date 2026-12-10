@@ -9,7 +9,7 @@ startCommand:
     required: []
   commandFunction: |-
     (config) => ({
-      command: "node",
-      args: ["dist/index.js"],
+      command: "gt-mcp",
+      args: [],
       env: config.GT_GITHUB_TOKEN ? { GT_GITHUB_TOKEN: config.GT_GITHUB_TOKEN } : {}
     })

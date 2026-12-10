@@ -15,8 +15,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  native:
+    name: Native binaries
+    permissions:
+      contents: read
+    uses: ./.github/workflows/native.yml
+
   publish-npm:
     name: Publish to npm with provenance
+    needs: native
     runs-on: ubuntu-latest
     # Optional hardening: create a "npm-publish" environment in repo settings
     # for an approval gate before publish. Uncomment next line after creation.
@@ -82,6 +89,49 @@ jobs:
           done
           echo "already_published=false" >> "$GITHUB_OUTPUT"
           echo "::notice ::${PKG_NAME}@${PKG_VERSION} not yet on npm — CI will attempt publish"
+
+      - name: Download native binaries
+        if: steps.check_version.outputs.already_published != 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: native-*
+          path: native
+          merge-multiple: true
+
+      # Linux and macOS binaries are required; Windows is optional (the launcher falls back to the Node implementation).
+      - name: Verify native binaries
+        if: steps.check_version.outputs.already_published != 'true'
+        run: |
+          set -euo pipefail
+          missing=0
+          for dir in linux-x64 linux-arm64 darwin-arm64 darwin-x64; do
+            if [ ! -f "native/$dir/gt-mcp" ]; then
+              echo "::error ::native/$dir/gt-mcp is missing"
+              missing=1
+            fi
+          done
+          [ "$missing" -eq 0 ] || exit 1
+          if [ ! -f native/win32-x64/gt-mcp.exe ]; then
+            echo "::warning ::native/win32-x64/gt-mcp.exe is missing, Windows falls back to the Node implementation"
+          fi
+          # Artifacts do not keep the executable bit.
+          find native -name gt-mcp -exec chmod +x {} +
+          PKG_VERSION=$(node -p "require('./package.json').version")
+          OUT=$(native/linux-x64/gt-mcp --version)
+          FIRST=${OUT%%$'\n'*}
+          echo "native/linux-x64/gt-mcp --version: $FIRST"
+          if [ "$FIRST" != "GroundTruth v${PKG_VERSION}" ]; then
+            echo "::error ::native binary reports '$FIRST', expected 'GroundTruth v${PKG_VERSION}'"
+            exit 1
+          fi
+          find native -type f -exec ls -l {} +
+          npm pack --dry-run 2>&1 | tee "$RUNNER_TEMP/pack.log"
+          while IFS= read -r f; do
+            if ! grep -qF "$f" "$RUNNER_TEMP/pack.log"; then
+              echo "::error ::$f is not part of the npm package"
+              exit 1
+            fi
+          done < <(find native -type f)
 
       - name: Detect available auth method
         id: detect_auth

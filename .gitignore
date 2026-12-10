@@ -57,3 +57,6 @@ CLAUDE*.md
 .wrangler/
 playwright-report/
 test-results/
+
+# Native binaries assembled by the publish workflow
+/native/
