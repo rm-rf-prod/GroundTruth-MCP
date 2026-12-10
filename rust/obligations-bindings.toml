@@ -1445,31 +1445,6 @@ cases = ["cli:tools-json"]
 reason = "gt-mcp tools --json: the --json option of the tools subcommand parseArgs in src/cli/run.ts is parsed; the case output is the JSON tool list"
 
 [[bind]]
-obligation = "export:scripts/images/architecture.mjs#ARCH"
-cases = ["unit:rust/images-rs:1", "unit:rust/images-rs:10"]
-reason = "ARCH is read by architectureSvg (scripts/images/architecture.mjs); recorded unit cases call it (unit diff N/N)"
-
-[[bind]]
-obligation = "export:scripts/images/cli.mjs#CLI"
-cases = ["unit:rust/images-rs:13", "unit:rust/images-rs:14"]
-reason = "CLI is read by cliSvg (scripts/images/cli.mjs); recorded unit cases call it (unit diff N/N)"
-
-[[bind]]
-obligation = "export:scripts/images/coverage.mjs#COVERAGE"
-cases = ["unit:rust/images-rs:1600", "unit:rust/images-rs:1618"]
-reason = "COVERAGE is read by coverageSvg (scripts/images/coverage.mjs); recorded unit cases call it (unit diff N/N)"
-
-[[bind]]
-obligation = "export:scripts/images/hero.mjs#HERO"
-cases = ["unit:rust/images-rs:1598", "unit:rust/images-rs:1616"]
-reason = "HERO is read by heroSvg (scripts/images/hero.mjs); recorded unit cases call it (unit diff N/N)"
-
-[[bind]]
-obligation = "export:scripts/images/performance.mjs#PERF"
-cases = ["unit:rust/images-rs:2026", "unit:rust/images-rs:2027"]
-reason = "PERF is read by performanceSvg (scripts/images/performance.mjs); recorded unit cases call it (unit diff N/N)"
-
-[[bind]]
 obligation = "export:scripts/images/theme.mjs#C"
 cases = ["unit:rust/images-rs:1598", "unit:rust/images-rs:1616"]
 reason = "C is read by heroSvg (scripts/images/hero.mjs); recorded unit cases call it (unit diff N/N)"
