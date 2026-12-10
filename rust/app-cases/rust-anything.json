@@ -19,6 +19,7 @@
     "nodecrash-head": "[^\\s\\S]",
     "nodecrash-tail": "[^\\s\\S]",
     "reqlog": "req=[0-9a-f]{8} [0-9]+ms",
+    "version": "GroundTruth v[0-9]+\\.[0-9]+\\.[0-9]+|\"title\":\"GroundTruth\",\"version\":\"[0-9]+\\.[0-9]+\\.[0-9]+\"",
     "watermark": "[\\x{2061}\\x{2062}]{64}"
   },
   "timeout_secs": 60,

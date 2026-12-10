@@ -16,6 +16,6 @@
 
 ## Evidence
 - [..]
-- Source: https://react.dev/llms.txt (llms-txt, fetched 2026-12-09)
+- Source: https://react.dev/llms.txt (llms-txt, [..]
 - Topic coverage: 1/1 terms, 9 occurrences, present in headings
 - Retrieval: topic-targeted deep fetch (initial page lacked sufficient topic evidence)

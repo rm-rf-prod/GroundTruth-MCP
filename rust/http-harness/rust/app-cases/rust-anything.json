@@ -9,7 +9,8 @@
     "timestamps"
   ],
   "normalizers": {
-    "expires": "\"expiresAt\":[0-9]{13}"
+    "expires": "\"expiresAt\":[0-9]{13}",
+    "version": "GroundTruth v[0-9]+\\.[0-9]+\\.[0-9]+|\"title\":\"GroundTruth\",\"version\":\"[0-9]+\\.[0-9]+\\.[0-9]+\"|\"version\":\"[0-9]+\\.[0-9]+\\.[0-9]+\",\"tools\":14|gt_build_info\\{version=\"[0-9]+\\.[0-9]+\\.[0-9]+\"\\}"
   },
   "timeout_secs": 30,
   "http": {

@@ -32,9 +32,13 @@ Offline cache, median of runs, same machine. Live calls are still bound by netwo
 - An invalid setting such as a bad `GT_LOG_FORMAT` prints `Error: <message>` and exits 1 instead of printing a Node.js stack trace.
 - The binary trusts its bundled root certificates, creates the cache directory with mode 0700, and caps decompressed response size, regex backtracking and manifest and lockfile sizes.
 
+### Dependencies
+
+- **chore: every dependency on its latest stable release**, including the MCP SDK 2.5.0, undici 8.14.1, ESLint 10.16, Vite 8.4 and Vitest 5.1, the pinned GitHub Actions, and the Rust crates (jiff 1, getrandom 0.4, brotli-decompressor 6).
+
 ### Docs
 
-- README: how the package runs, performance numbers, building the binary and upgrade notes. SECURITY.md supports 9.x. The issue and pull request templates ask for platform and runtime and name the Rust checks.
+- README: shorter, with how the package runs, performance numbers, building the binary and upgrade notes. Its images are drawn from code (`scripts/images/`) and show the tools, the coverage and the speed as they are now. SECURITY.md supports 9.x. The issue and pull request templates ask for platform and runtime and name the Rust checks.
 
 ---
 

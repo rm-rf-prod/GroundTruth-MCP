@@ -170,7 +170,7 @@
       "wild": []
     },
     "help": {
-      "digest": "6724a1f1e666c402fb6ed427c72b75466e196fd6e27c2610241050b4d9435edb",
+      "digest": "cb84d6a9fc3582c812998ece8ee9f2c68a97000d77cf283d2695bfc58927763f",
       "wild": []
     },
     "help-docs": {
@@ -178,11 +178,11 @@
       "wild": []
     },
     "help-flag": {
-      "digest": "799db0dee4339aec6988ff2b34c3256742f73c268fdea0b0d198309d347dacfa",
+      "digest": "caa7221c2b5667dbc451f61a3360836a63526e512c1c9fa9d3e9c42f10a7f0f6",
       "wild": []
     },
     "help-short": {
-      "digest": "2794da03424634450dfe4e383a0d039250e8dc2737993a06eeb4c4a64961c59c",
+      "digest": "63de794e1416756fea5e5e9c3112a7ec9ab39161e5cd3ebbe5e0c2994aeb3ff1",
       "wild": []
     },
     "help-unknown": {
@@ -274,15 +274,15 @@
       "wild": []
     },
     "rm-env-deep-fetch-max-pages": {
-      "digest": "87f8b80939574c1943fb4d25da6c06c22bdc66b717fd89b8d15082a6826ec8bb",
+      "digest": "0653000da9f692caa4f2324314e91d49ade5f91e57e38483cd5ff2b5e906f863",
       "wild": []
     },
     "rm-env-deep-fetch-threshold": {
-      "digest": "94493f826a3604eda467b07fa553771e79ddc4db06d62c5828c93b997822dfab",
+      "digest": "3d207adb50c99d118759a192f2391797351ec7ac4feeddb5b5c791521c29393d",
       "wild": []
     },
     "rm-env-deep-fetch-timeout": {
-      "digest": "8a9e8a5ee0cddf2156a43cb507db859f43249f37baf3a63ee64f15a1a6dad159",
+      "digest": "dbbe3746e7ab93ee57b054c23405c5928615548e818a1ae2dca076149c9141b2",
       "wild": []
     },
     "rm-env-fetch-timeout": {
@@ -298,11 +298,11 @@
       "wild": []
     },
     "rm-env-log-json": {
-      "digest": "be8aa9261a0d27e85efd7e8f2deb6e394d2a37f7e8f9a8c16cbe1ef5f6f4b856",
+      "digest": "5ce02f7a2c3b5119b2f988a130ed869f58d7ba1740938ec99bf8579165fc3d4c",
       "wild": []
     },
     "rm-env-max-concurrent": {
-      "digest": "8b8f3269304f4f76e3c14f93d43e89326d1dd96d78232c08972b8ead374df19d",
+      "digest": "600cd433c45bc8cabcf322f6c6a20e471e545b1857167f0a9d40404a122932a4",
       "wild": []
     },
     "rm-env-max-token-limit": {
@@ -310,11 +310,11 @@
       "wild": []
     },
     "rm-env-token-limit": {
-      "digest": "a05018ac2ceae386043d66391fec5cb7100efd70b38dc800cb9876db70785e26",
+      "digest": "f907ea0193c066afc0a95ed5e3a4e8d708d7160205e4cc137c0a3e909957af7a",
       "wild": []
     },
     "rm-env-tool-timeout": {
-      "digest": "92062893379fb72fd927f2c9cb4dd4212050035fb7829459540774022a4f5dbe",
+      "digest": "34d8bce24287de363d93b0b7475c03ac508541c90b23ff1ac4927bb1d4360150",
       "wild": []
     },
     "rm-flag-array": {
@@ -322,11 +322,11 @@
       "wild": []
     },
     "rm-flag-equals": {
-      "digest": "51a6c5c560879c789411bb54f11c918b22db62d0652dd95fe300e5780c0a6de7",
+      "digest": "d749f616b04229a70f8e1272d957173c325c36619967615d33a1a2cd6482d0ad",
       "wild": []
     },
     "rm-flag-values": {
-      "digest": "83fc0c83727cbe20c086a5add8a655fcd669c211f6de45ad16ea2a07d729a54d",
+      "digest": "9674aca5ba1fdce5ea54341098cb32297775d602a303b73f1ed1ccd461fee2e2",
       "wild": []
     },
     "rm-http-bad-port": {
@@ -338,7 +338,7 @@
       "wild": []
     },
     "rm-stdio-update-check": {
-      "digest": "375dc47fa1758a4d14be51f6a5d3970d4f5157f969324aa1c9efdfd3e3f44552",
+      "digest": "c9558f9ac5ca0e4c5d13ca54c2ed5dea521afd042175aa0bfab6a0b0eca26e43",
       "wild": []
     },
     "routing-table": {
@@ -362,27 +362,27 @@
       "wild": []
     },
     "stdio-call-invalid": {
-      "digest": "4e592b4b8ea09ea74c23351e636ca16df4cd55e327627bd9e13460e348c3a814",
+      "digest": "35a8c6ce5383083ebc067a3e8837ecdeee89f5a9463549dd642b893624cf14b8",
       "wild": []
     },
     "stdio-call-resolve": {
-      "digest": "6bd0caf0a62c52337dc2481709e48326f7ea7ea6720bbac554b401786afb251c",
+      "digest": "90562c794956dbd47f647695113cf7111a7e8dc40dbc6c0fa6c582d659b17481",
       "wild": []
     },
     "stdio-call-unknown": {
-      "digest": "ba95f74fbe0738a707c5e297b7be470f87b38e5a5f60742022743c3ef0e104bb",
+      "digest": "a85b35ae8308153370c1581e41e0f3de18106462a69b5e1322d711b185e3a533",
       "wild": []
     },
     "stdio-flag-path": {
-      "digest": "bcc859567f1da1d373ad1d9b057cfdf646019ccbda202e6b4179f17c1a933d5d",
+      "digest": "940c8d6b13c0a2e4fb6a3710a66959aa52be1846776f290a2dea9834294cb0ca",
       "wild": []
     },
     "stdio-init-list": {
-      "digest": "063850c06589e9658ab73f44fa5f0ba2e4ad9ad96a2b8bb54c1e45f6d517d1e3",
+      "digest": "ef3256eb364296b39745d8291880c5950cbb348b94629369ba0d813f899a5a9a",
       "wild": []
     },
     "stdio-malformed": {
-      "digest": "06c5597d0409c386b5777cdf90fd27b3ab37414d63aafb4423a28e74452e8067",
+      "digest": "5fa7e74f7deb0eedd381969ce7ad919111b488d17e1e282ae189fc47f1673519",
       "wild": []
     },
     "stdio-no-init": {
@@ -390,19 +390,19 @@
       "wild": []
     },
     "stdio-old-protocol": {
-      "digest": "6d304f717a4d7a16a2686c7a87e2d726266bd9e37b41b3d689bc51a7b52c237a",
+      "digest": "79b102c491ce5cc2837f96517850f0fa16d9dae69b284f1e7bc6f1b3e76c3e1e",
       "wild": []
     },
     "stdio-ping-unknown-method": {
-      "digest": "44f231897a4f1b0173d29bda49b935447d30cb7c5deda7f63cea120c8d2f6705",
+      "digest": "9dc06cc3a4fbb6f831f3b8b5b691f30e37538a23d3b0039755cc44cf610f1751",
       "wild": []
     },
     "stdio-prompts-resources": {
-      "digest": "43a0584b4fa9ecd7093311b547e4997102af2204b25a28bf257cb4d3de19eab6",
+      "digest": "01e97abc7a2c8d30b6b42aca17dadc44f12aa64a4a9cdb1ad4e2ddf912a2e966",
       "wild": []
     },
     "stdio-unknown-word": {
-      "digest": "4992a90b3c61ce1c55d6e66583edc854301ddfb97bf378ae1f235290a0e0fd6d",
+      "digest": "cc8240fb0612e63141b6cd3b7e25f5b2e8418680c75955d18bacf0e01b69c007",
       "wild": []
     },
     "tools": {
@@ -602,11 +602,11 @@
       "wild": []
     },
     "trap-047": {
-      "digest": "0b567609e697ae4e9c53ca2ab03e31fd8978fece3f656e28952d7da98f119c2a",
+      "digest": "4a817ab6f5c314796acb3f77eef3b88a75dc97e9289d031add3362fba505b6de",
       "wild": []
     },
     "trap-048": {
-      "digest": "3886f5f4db7eb57a12e63c99b224004a64f02dc21f2757deddbc1e63790c96ee",
+      "digest": "773f30f3a6d4a753684db8fb047402e47a0eeb69f098ee2f978a4498563ea10d",
       "wild": []
     },
     "trap-049": {
@@ -694,7 +694,7 @@
       "wild": []
     },
     "trap-070": {
-      "digest": "9a3754ce3535f63a8c4735bbeb088c23bc65f53272faa9b141ae88ccef97f12e",
+      "digest": "7fb85ac0f8f1df89fa06add9794372d4c237451a19d28a3436c4f3c5372735ad",
       "wild": []
     },
     "trap-071-docs": {
@@ -734,7 +734,7 @@
       "wild": []
     },
     "trap-080": {
-      "digest": "0adc0fa3109569c0c7b9573e0b6cdb8cbe8499a49d6c8068e709f4d9350c23f6",
+      "digest": "b75fb65938eda05d45c117d8cecbef957b45f22dd0f4a6c18fab3b85a6899bba",
       "wild": []
     },
     "trap-081-auto-scan": {
@@ -950,11 +950,11 @@
       "wild": []
     },
     "trap-134": {
-      "digest": "11b78b8f6952bd7bd92493946353850d3a6eeadfe0b5aadb10b31229c236c4c3",
+      "digest": "a4a938d610d541192ff315a2024f3a09a1f094f2153ecc7896309c7619ab7a82",
       "wild": []
     },
     "trap-135": {
-      "digest": "b862d53413d5089cf6d0d38d43041dab4739b3c0b0a77bc2c35a362fd1aedbb9",
+      "digest": "f3302bcea887c9863d23657032b62103f933e1241d4b53737f24f0a8926b6ba2",
       "wild": []
     },
     "trap-136-bogus": {
@@ -1018,7 +1018,7 @@
       "wild": []
     },
     "trap-151": {
-      "digest": "52ec2defe616279437a55c73a52943f3d37243ef3144efff029b9885289ec0fe",
+      "digest": "1dc2c2705473188f5e8e22f0df63fe413ce22da0009d7975665f879bfc625ab2",
       "wild": []
     },
     "trap-152-docs": {
@@ -1058,7 +1058,7 @@
       "wild": []
     },
     "trap-161": {
-      "digest": "7f46c80f83bb67537aac04986c5c1b8f59ea87289662fe2e342e6953271182ae",
+      "digest": "95a66e6d55102c5b88a7a974ee3fb516e8b24793b46b36d81682796d1f5f4a83",
       "wild": []
     },
     "trap-162-auto-scan": {
@@ -1326,7 +1326,7 @@
       "wild": []
     },
     "trap-228": {
-      "digest": "3243c1c2bbb06e07cbc79f977043f3bc104ff67c442ccf35803b0683dfb13c0f",
+      "digest": "f8b2885613b36d824822eb489bff637a31d17ff5399fc62d883683cb9c307af6",
       "wild": []
     },
     "trap-229-docs": {
@@ -1366,7 +1366,7 @@
       "wild": []
     },
     "trap-238": {
-      "digest": "6d99cf2b3c54c78ea017c21c4106e515ac1d9c2ac629089f6432de48a3d9284b",
+      "digest": "74f7f36a935bdd8ec7d58f0a79254de543f33a6a5deb8de212b73663cc0462fb",
       "wild": []
     },
     "trap-239-auto-scan": {
@@ -1618,11 +1618,11 @@
       "wild": []
     },
     "version": {
-      "digest": "30b48f779821330a00150555211f7468b350ccd4bcdc7f9dd6edaffec5a3ceb1",
+      "digest": "80190e425c6d8d5fc4e6f62a2be637c9a3f8c08690fc3e1444819de8aed1c2c5",
       "wild": []
     },
     "version-short": {
-      "digest": "718bce1e697642b3caa197fb9b129324f50dac1f5fb1ed569c7409beeedd5d04",
+      "digest": "25813ea46f121aed0319b83ccef052db98b327be9d8200eef5ba56f058253c00",
       "wild": []
     }
   }

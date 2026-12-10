@@ -9,7 +9,7 @@ gt_tool_errors_total{tool="gt_resolve_library"} 0
 gt_tool_unresolved_total{tool="gt_resolve_library"} 0
 # HELP gt_tool_duration_seconds Tool call duration in seconds
 # TYPE gt_tool_duration_seconds histogram
-gt_tool_duration_seconds_bucket{tool="gt_resolve_library",le="0.01"} [..]
+gt_tool_duration_seconds_bucket{tool="gt_resolve_library",le="0.01"} 1
 gt_tool_duration_seconds_bucket{tool="gt_resolve_library",le="0.05"} 1
 gt_tool_duration_seconds_bucket{tool="gt_resolve_library",le="0.1"} 1
 gt_tool_duration_seconds_bucket{tool="gt_resolve_library",le="0.5"} 1
@@ -35,4 +35,4 @@ gt_tool_cache_hit_rate{tool="gt_resolve_library"} 0
 gt_uptime_seconds 0
 # HELP gt_build_info Server build information
 # TYPE gt_build_info gauge
-gt_build_info{version="8.1.1"} 1
+[..] 1

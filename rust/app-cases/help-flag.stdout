@@ -1,4 +1,4 @@
-GroundTruth v8.1.1
+[..]
 
 Usage:
   gt-mcp [flags]                     Run the MCP server (stdio, or HTTP with GT_HTTP_PORT)

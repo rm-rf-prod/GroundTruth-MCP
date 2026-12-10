@@ -1,2 +1,2 @@
-{"ts":"[..]","level":"info","msg":"GroundTruth v8.1.1 running via stdio [958589e0]"}
+{"ts":"[..]","level":"info","msg":"[..] running via stdio [958589e0]"}
 {"ts":"[..]","level":"info","msg":"tool.end","tool":"gt_resolve_library",[..],[..],"cacheHit":false,"resolved":true}
