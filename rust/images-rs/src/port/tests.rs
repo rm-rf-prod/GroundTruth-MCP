@@ -2,27 +2,36 @@
 
 use super::*;
 use gt_images_core::jsv::undef;
-use serde_json::Value;
 
 fn call(name: &str, a: &[Value]) -> Option<Result<Value, String>> {
     let g = |i: usize| a.get(i).cloned().unwrap_or_else(undef);
     Some(match name {
+        "architectureSvg" => architecture_svg(g(0)),
+        "cliSvg" => cli_svg(),
+        "coverageSvg" => coverage_svg(g(0)),
+        "heroSvg" => hero_svg(g(0)),
+        "verdict" => verdict(g(0)),
+        "performanceSvg" => performance_svg(g(0)),
         "esc" => esc(g(0)),
         "text" => text(g(0), g(1), g(2), g(3)),
         "rect" => rect(g(0), g(1), g(2), g(3), g(4)),
         "line" => line(g(0), g(1), g(2), g(3), g(4), g(5), g(6)),
+        "circle" => circle(g(0), g(1), g(2), g(3)),
         "hbar" => hbar(g(0), g(1), g(2), g(3), g(4), g(5)),
-        "textWidth" => text_width(g(0), g(1), g(2)),
-        "svgDoc" => svg_doc(g(0)),
         "glowFilter" => glow_filter(g(0), g(1), g(2)),
-        "architectureSvg" => architecture_svg(g(0)),
-        // The clock is the recording's, set in the environment by the drivers; cliSvg is replayed on that date.
-        "cliSvg" => cli::cli_svg(&g(0), &cli::iso_date(1_700_000_000_000.0)).map(st),
-        "coverageSvg" => coverage_svg(g(0)),
-        "topEcosystems" => top_ecosystems(g(0), g(1)),
-        "heroSvg" => hero_svg(g(0)),
-        "verdict" => verdict(g(0)),
-        "performanceSvg" => performance_svg(g(0)),
+        "svgDoc" => svg_doc(g(0)),
+        "textWidth" => text_width(g(0), g(1), g(2)),
+        "mark" => mark(g(0), g(1), g(2)),
+        "panel" => panel(g(0), g(1), g(2), g(3), g(4)),
+        "kpi" => kpi(g(0), g(1), g(2), g(3), g(4), g(5), g(6)),
+        "header" => header(g(0)),
+        "assertFits" => assert_fits(g(0), g(1), g(2), g(3)),
+        "lockup" => lockup(g(0), g(1), g(2)),
+        "footer" => footer(g(0)),
+        "ecosystemPanel" => ecosystem_panel(g(0), g(1), g(2), g(3), g(4), g(5)),
+        "auditPanel" => audit_panel(g(0), g(1), g(2), g(3), g(4), g(5)),
+        "chips" => chips(g(0), g(1), g(2), g(3), g(4)),
+        "surfacePanel" => surface_panel(g(0), g(1), g(2), g(3)),
         _ => return None,
     })
 }

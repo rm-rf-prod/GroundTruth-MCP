@@ -1,41 +1,78 @@
 {
   "unit": "scripts/images/",
-  "files": 12,
-  "fingerprint": "731dd539287ca1fd",
+  "files": 17,
+  "fingerprint": "78a99d5bfe397bd6",
+  "file_sha256": {
+    "scripts/images/architecture.mjs": "8bab2f86408bffc596fa38493c7c95a353781ae07552c43f328beada4d5f8571",
+    "scripts/images/bench.json": "4e7e9ee46837698a03f7a4d9a4bc7ed4309068eff82595f1189e45d6aadbc663",
+    "scripts/images/cli.mjs": "c754f34e07c517ba7d22948b31fdf3d305320e2595e4b3de3747475a03d1c757",
+    "scripts/images/coverage-parts.mjs": "0ad634bb9afdcef66087282a660600ada3b97f5510f102b68b23477b6b8d6743",
+    "scripts/images/coverage.mjs": "a9cf43bb665ac1a206f43bc67f8ede494b1ab07cc275c22d9a0499573d4e2841",
+    "scripts/images/data-surface.mjs": "92c6c44ef3377a97a92d2d76448f717764b4788b91514a7e3f5df8f28c6cd7c8",
+    "scripts/images/data.mjs": "80e634ae9ac3f6a59393fe87b876b080a359e0d7cf6107bb68c0b01d6ddee7b9",
+    "scripts/images/hero.mjs": "2d2e0c9d3a13f218451382f0c453bd35a16834aae2c08a3b503ca4ba18c9a158",
+    "scripts/images/images.test.mjs": "7d097040330ebeb72dfe3568ab295b4a77d123388d89056513dca9dab4348590",
+    "scripts/images/metrics.mjs": "9826743d6e56cd616fad0fd21a1843624e00887e2f9f2df262c30da4012a1250",
+    "scripts/images/parts.mjs": "f78c6e9b3d7e046ea92f8032e5915c3d23f0468de6d7c5856d7264945cf80ea9",
+    "scripts/images/performance.mjs": "db86de65db2226fad4a64fd78a475284d39060067c623c1d99cc5cb86a7ebef9",
+    "scripts/images/rasterize.mjs": "0b830e9fa9189e5b3c10ce290531cac09938525d9310f634e78151cb2ee98d5c",
+    "scripts/images/render.mjs": "59df4b9e84e9ed8adfe751c6d364331450f126d1371b588c1575d652fc01ae2a",
+    "scripts/images/svg.mjs": "179efc87edec6b605625921743225c558de5d05258d21659e7ba815560b9ba43",
+    "scripts/images/theme.mjs": "8c9f61bdbd4403d221482b7210d83c95cd361e8f41ba9feda4ac9a0970bcf293",
+    "scripts/lib/fs-scan.mjs": "e982a69f6861bcecc1694de76bb9be5588d8f27bcb46595cd32527e887f13ae7"
+  },
+  "closure": 2,
   "loosened": {
     "float_tolerance": null,
     "ignore_key_order": false,
-    "messages": true
+    "messages": true,
+    "no_messages": false
   },
-  "cases": 2235,
-  "cases_hash": "f6fab6a90084e92c",
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 5794,
+  "cases_hash": "67ba5217472806e8",
   "coverage": {
-    "lines": 674,
-    "reached": 592,
+    "lines": 840,
+    "reached": 772,
     "files": [
       {
         "file": "scripts/images/architecture.mjs",
-        "lines": 127,
-        "reached": 127,
+        "lines": 116,
+        "reached": 116,
         "missed": ""
       },
       {
         "file": "scripts/images/cli.mjs",
-        "lines": 70,
-        "reached": 70,
+        "lines": 71,
+        "reached": 71,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/coverage-parts.mjs",
+        "lines": 100,
+        "reached": 100,
         "missed": ""
       },
       {
         "file": "scripts/images/coverage.mjs",
-        "lines": 55,
-        "reached": 55,
+        "lines": 61,
+        "reached": 61,
         "missed": ""
       },
       {
-        "file": "scripts/images/data.mjs",
-        "lines": 104,
-        "reached": 50,
-        "missed": "36-43, 45-50, 52-54, 56-60, 62-64, 67-75, 94-113"
+        "file": "scripts/images/data-surface.mjs",
+        "lines": 50,
+        "reached": 10,
+        "missed": "8-10, 15-32, 37-42, 44-47, 49-57"
       },
       {
         "file": "scripts/images/hero.mjs",
@@ -44,15 +81,33 @@
         "missed": ""
       },
       {
+        "file": "scripts/images/metrics.mjs",
+        "lines": 45,
+        "reached": 45,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/parts.mjs",
+        "lines": 67,
+        "reached": 67,
+        "missed": ""
+      },
+      {
         "file": "scripts/images/performance.mjs",
-        "lines": 95,
-        "reached": 95,
+        "lines": 93,
+        "reached": 93,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/svg.mjs",
+        "lines": 77,
+        "reached": 77,
         "missed": ""
       },
       {
         "file": "scripts/images/theme.mjs",
-        "lines": 94,
-        "reached": 94,
+        "lines": 31,
+        "reached": 31,
         "missed": ""
       },
       {
@@ -63,7 +118,48 @@
       }
     ]
   },
-  "generated": 2235,
+  "generated": 5794,
   "dropped": 0,
-  "inapplicable": 0
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "scripts/images/architecture.mjs",
+    "scripts/images/cli.mjs",
+    "scripts/images/coverage-parts.mjs",
+    "scripts/images/coverage.mjs",
+    "scripts/images/data-surface.mjs",
+    "scripts/images/hero.mjs",
+    "scripts/images/metrics.mjs",
+    "scripts/images/parts.mjs",
+    "scripts/images/performance.mjs",
+    "scripts/images/svg.mjs",
+    "scripts/images/theme.mjs",
+    "scripts/lib/fs-scan.mjs"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.15.0",
+    "v8": "14.6.202.34-node.58",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/images-rs",
+      "--messages",
+      "--inputs",
+      "rust/images-rs/extra-inputs.jsonl",
+      "--from-tests",
+      "--",
+      "node",
+      "--test",
+      "scripts/images/images.test.mjs"
+    ],
+    "cwd": "../.."
+  }
 }

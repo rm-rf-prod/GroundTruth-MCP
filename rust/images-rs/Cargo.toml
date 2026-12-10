@@ -15,6 +15,7 @@ napi = "3"
 napi-derive = "3"
 serde = "1"
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+mimalloc = { version = "0.1", features = ["local_dynamic_tls"] }
 
 [build-dependencies]
 napi-build = "2"
@@ -28,3 +29,10 @@ all = { level = "warn", priority = -1 }
 [lints.rust]
 unused_lifetimes = "warn"
 trivial_numeric_casts = "warn"
+
+[target.'cfg(target_vendor = "apple")'.dependencies]
+mimalloc = { version = "0.1.49", features = ["v2"] }
+
+[features]
+global-allocator = []
+default = ["global-allocator"]

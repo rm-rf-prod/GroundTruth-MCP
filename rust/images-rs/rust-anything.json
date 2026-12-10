@@ -9,7 +9,7 @@
     {
       "name": "architectureSvg",
       "file": "scripts/images/architecture.mjs",
-      "line": 26,
+      "line": 24,
       "params": [
         {
           "name": "stats",
@@ -27,10 +27,177 @@
     {
       "name": "cliSvg",
       "file": "scripts/images/cli.mjs",
+      "line": 11,
+      "params": [],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "ecosystemPanel",
+      "file": "scripts/images/coverage-parts.mjs",
       "line": 10,
       "params": [
         {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "w",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "h",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
           "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "pitch",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "auditPanel",
+      "file": "scripts/images/coverage-parts.mjs",
+      "line": 37,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "w",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "h",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "pitch",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "chips",
+      "file": "scripts/images/coverage-parts.mjs",
+      "line": 74,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "maxW",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "labels",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "arg4",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "surfacePanel",
+      "file": "scripts/images/coverage-parts.mjs",
+      "line": 92,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "w",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "rows",
           "ts_type": "unknown",
           "optional": false,
           "rest": false
@@ -45,36 +212,12 @@
     {
       "name": "coverageSvg",
       "file": "scripts/images/coverage.mjs",
-      "line": 8,
+      "line": 9,
       "params": [
         {
           "name": "stats",
           "ts_type": "unknown",
           "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "unknown",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
-    },
-    {
-      "name": "topEcosystems",
-      "file": "scripts/images/data.mjs",
-      "line": 81,
-      "params": [
-        {
-          "name": "stats",
-          "ts_type": "unknown",
-          "optional": false,
-          "rest": false
-        },
-        {
-          "name": "n",
-          "ts_type": "number",
-          "optional": true,
           "rest": false
         }
       ],
@@ -87,10 +230,268 @@
     {
       "name": "heroSvg",
       "file": "scripts/images/hero.mjs",
-      "line": 15,
+      "line": 53,
       "params": [
         {
           "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "textWidth",
+      "file": "scripts/images/metrics.mjs",
+      "line": 37,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "size",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "arg2",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "mark",
+      "file": "scripts/images/parts.mjs",
+      "line": 6,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "s",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "panel",
+      "file": "scripts/images/parts.mjs",
+      "line": 20,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "w",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "h",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "arg4",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "kpi",
+      "file": "scripts/images/parts.mjs",
+      "line": 32,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "w",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "h",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "value",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "label",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "note",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "header",
+      "file": "scripts/images/parts.mjs",
+      "line": 41,
+      "params": [
+        {
+          "name": "arg0",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "assertFits",
+      "file": "scripts/images/parts.mjs",
+      "line": 52,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "size",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "maxW",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "lockup",
+      "file": "scripts/images/parts.mjs",
+      "line": 59,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "y",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "anchor",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "footer",
+      "file": "scripts/images/parts.mjs",
+      "line": 68,
+      "params": [
+        {
+          "name": "h",
           "ts_type": "unknown",
           "optional": false,
           "rest": false
@@ -123,7 +524,7 @@
     {
       "name": "performanceSvg",
       "file": "scripts/images/performance.mjs",
-      "line": 37,
+      "line": 36,
       "params": [
         {
           "name": "metrics",
@@ -140,8 +541,8 @@
     },
     {
       "name": "esc",
-      "file": "scripts/images/theme.mjs",
-      "line": 26,
+      "file": "scripts/images/svg.mjs",
+      "line": 6,
       "params": [
         {
           "name": "s",
@@ -158,8 +559,8 @@
     },
     {
       "name": "text",
-      "file": "scripts/images/theme.mjs",
-      "line": 36,
+      "file": "scripts/images/svg.mjs",
+      "line": 16,
       "params": [
         {
           "name": "x",
@@ -194,8 +595,8 @@
     },
     {
       "name": "rect",
-      "file": "scripts/images/theme.mjs",
-      "line": 48,
+      "file": "scripts/images/svg.mjs",
+      "line": 30,
       "params": [
         {
           "name": "x",
@@ -236,8 +637,8 @@
     },
     {
       "name": "line",
-      "file": "scripts/images/theme.mjs",
-      "line": 55,
+      "file": "scripts/images/svg.mjs",
+      "line": 37,
       "params": [
         {
           "name": "x1",
@@ -289,9 +690,45 @@
       "uses_instanceof": false
     },
     {
+      "name": "circle",
+      "file": "scripts/images/svg.mjs",
+      "line": 40,
+      "params": [
+        {
+          "name": "cx",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cy",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "r",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "o",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
       "name": "hbar",
-      "file": "scripts/images/theme.mjs",
-      "line": 59,
+      "file": "scripts/images/svg.mjs",
+      "line": 43,
       "params": [
         {
           "name": "x",
@@ -337,57 +774,9 @@
       "uses_instanceof": false
     },
     {
-      "name": "textWidth",
-      "file": "scripts/images/theme.mjs",
-      "line": 66,
-      "params": [
-        {
-          "name": "str",
-          "ts_type": "unknown",
-          "optional": false,
-          "rest": false
-        },
-        {
-          "name": "size",
-          "ts_type": "unknown",
-          "optional": false,
-          "rest": false
-        },
-        {
-          "name": "arg2",
-          "ts_type": "unknown",
-          "optional": true,
-          "rest": false
-        }
-      ],
-      "returns": "unknown",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
-    },
-    {
-      "name": "svgDoc",
-      "file": "scripts/images/theme.mjs",
-      "line": 81,
-      "params": [
-        {
-          "name": "arg0",
-          "ts_type": "unknown",
-          "optional": false,
-          "rest": false
-        }
-      ],
-      "returns": "unknown",
-      "is_async": false,
-      "is_generator": false,
-      "type_params": [],
-      "uses_instanceof": false
-    },
-    {
       "name": "glowFilter",
-      "file": "scripts/images/theme.mjs",
-      "line": 100,
+      "file": "scripts/images/svg.mjs",
+      "line": 50,
       "params": [
         {
           "name": "id",
@@ -413,20 +802,50 @@
       "is_generator": false,
       "type_params": [],
       "uses_instanceof": false
+    },
+    {
+      "name": "svgDoc",
+      "file": "scripts/images/svg.mjs",
+      "line": 60,
+      "params": [
+        {
+          "name": "arg0",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
     }
   ],
   "classes": [],
   "js_only": [
     {
+      "name": "loadAudit",
+      "file": "scripts/images/data-surface.mjs",
+      "line": 14,
+      "reason": "takes no argument and reads the repo's source files (src/tools, the registry, the audit patterns), so a recording would hold this checkout's contents and not the function's behavior; proven through its callers' cases and Rust fixtures"
+    },
+    {
+      "name": "loadSurface",
+      "file": "scripts/images/data-surface.mjs",
+      "line": 36,
+      "reason": "takes no argument and reads the repo's source files (src/tools, src/server, the topic map), so a recording would hold this checkout's contents and not the function's behavior; proven through its callers' cases and Rust fixtures"
+    },
+    {
       "name": "loadStats",
       "file": "scripts/images/data.mjs",
-      "line": 35,
+      "line": 36,
       "reason": "returns a Set per library inside the stats object, which the napi wire cannot carry, and reads the repo's source files, so it is proven through its callers' cases and Rust fixtures"
     },
     {
       "name": "loadBench",
       "file": "scripts/images/data.mjs",
-      "line": 93,
+      "line": 86,
       "reason": "checks `instanceof`: class identity does not survive the bridge"
     },
     {
@@ -438,7 +857,7 @@
     {
       "name": "rasterize",
       "file": "scripts/images/rasterize.mjs",
-      "line": 39,
+      "line": 37,
       "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
     }
   ],

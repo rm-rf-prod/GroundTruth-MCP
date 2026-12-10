@@ -9,6 +9,13 @@ pub mod wire;
 
 #[allow(unused_imports)]
 use serde_json::Value;
+
+/// mimalloc: faster than the system allocator per call, and batches on all cores do not
+/// serialize on it.
+#[cfg(feature = "global-allocator")]
+#[global_allocator]
+static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
+
 pub mod utf16;
 
 fn panic_message(payload: &(dyn std::any::Any + Send)) -> String {
@@ -30,10 +37,69 @@ fn run<T>(f: impl FnOnce() -> Result<T, String>) -> napi::Result<T> {
     }
 }
 
+/// `architectureSvg`.
+#[napi(js_name = "architectureSvg")]
+pub fn architecture_svg(stats: String) -> napi::Result<String> {
+    crate::run(move || {
+        let stats = crate::js::from_json(&stats)?;
+        let out = port::architecture_svg(stats)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `cliSvg`.
+#[napi(js_name = "cliSvg")]
+pub fn cli_svg() -> napi::Result<String> {
+    crate::run(move || {
+        let out = port::cli_svg()?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `coverageSvg`.
+#[napi(js_name = "coverageSvg")]
+pub fn coverage_svg(stats: String) -> napi::Result<String> {
+    crate::run(move || {
+        let stats = crate::js::from_json(&stats)?;
+        let out = port::coverage_svg(stats)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `heroSvg`.
+#[napi(js_name = "heroSvg")]
+pub fn hero_svg(stats: String) -> napi::Result<String> {
+    crate::run(move || {
+        let stats = crate::js::from_json(&stats)?;
+        let out = port::hero_svg(stats)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `verdict`.
+#[napi(js_name = "verdict")]
+pub fn verdict(m: String) -> napi::Result<String> {
+    crate::run(move || {
+        let m = crate::js::from_json(&m)?;
+        let out = port::verdict(m)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `performanceSvg`.
+#[napi(js_name = "performanceSvg")]
+pub fn performance_svg(metrics: String) -> napi::Result<String> {
+    crate::run(move || {
+        let metrics = crate::js::from_json(&metrics)?;
+        let out = port::performance_svg(metrics)?;
+        crate::js::to_json(&out)
+    })
+}
+
 /// `esc`.
 #[napi(js_name = "esc")]
 pub fn esc(s: String) -> napi::Result<String> {
-    run(move || {
+    crate::run(move || {
         let s = crate::js::from_json(&s)?;
         let out = port::esc(s)?;
         crate::js::to_json(&out)
@@ -43,7 +109,7 @@ pub fn esc(s: String) -> napi::Result<String> {
 /// `text`.
 #[napi(js_name = "text")]
 pub fn text(x: String, y: String, content: String, o: String) -> napi::Result<String> {
-    run(move || {
+    crate::run(move || {
         let x = crate::js::from_json(&x)?;
         let y = crate::js::from_json(&y)?;
         let content = crate::js::from_json(&content)?;
@@ -55,20 +121,14 @@ pub fn text(x: String, y: String, content: String, o: String) -> napi::Result<St
 
 /// `rect`.
 #[napi(js_name = "rect")]
-pub fn rect(
-    x: String,
-    y: String,
-    width: String,
-    height: String,
-    o: String,
-) -> napi::Result<String> {
-    run(move || {
+pub fn rect(x: String, y: String, w: String, h: String, o: String) -> napi::Result<String> {
+    crate::run(move || {
         let x = crate::js::from_json(&x)?;
         let y = crate::js::from_json(&y)?;
-        let width = crate::js::from_json(&width)?;
-        let height = crate::js::from_json(&height)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
         let o = crate::js::from_json(&o)?;
-        let out = port::rect(x, y, width, height, o)?;
+        let out = port::rect(x, y, w, h, o)?;
         crate::js::to_json(&out)
     })
 }
@@ -84,7 +144,7 @@ pub fn line(
     sw: String,
     extra: String,
 ) -> napi::Result<String> {
-    run(move || {
+    crate::run(move || {
         let x1 = crate::js::from_json(&x1)?;
         let y1 = crate::js::from_json(&y1)?;
         let x2 = crate::js::from_json(&x2)?;
@@ -97,46 +157,37 @@ pub fn line(
     })
 }
 
+/// `circle`.
+#[napi(js_name = "circle")]
+pub fn circle(cx: String, cy: String, r: String, o: String) -> napi::Result<String> {
+    crate::run(move || {
+        let cx = crate::js::from_json(&cx)?;
+        let cy = crate::js::from_json(&cy)?;
+        let r = crate::js::from_json(&r)?;
+        let o = crate::js::from_json(&o)?;
+        let out = port::circle(cx, cy, r, o)?;
+        crate::js::to_json(&out)
+    })
+}
+
 /// `hbar`.
 #[napi(js_name = "hbar")]
 pub fn hbar(
     x: String,
     y: String,
-    width: String,
-    height: String,
+    w: String,
+    h: String,
     fill: String,
-    radius: String,
+    r: String,
 ) -> napi::Result<String> {
-    run(move || {
+    crate::run(move || {
         let x = crate::js::from_json(&x)?;
         let y = crate::js::from_json(&y)?;
-        let width = crate::js::from_json(&width)?;
-        let height = crate::js::from_json(&height)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
         let fill = crate::js::from_json(&fill)?;
-        let radius = crate::js::from_json(&radius)?;
-        let out = port::hbar(x, y, width, height, fill, radius)?;
-        crate::js::to_json(&out)
-    })
-}
-
-/// `textWidth`.
-#[napi(js_name = "textWidth")]
-pub fn text_width(str: String, size: String, arg2: String) -> napi::Result<String> {
-    run(move || {
-        let str = crate::js::from_json(&str)?;
-        let size = crate::js::from_json(&size)?;
-        let arg2 = crate::js::from_json(&arg2)?;
-        let out = port::text_width(str, size, arg2)?;
-        crate::js::to_json(&out)
-    })
-}
-
-/// `svgDoc`.
-#[napi(js_name = "svgDoc")]
-pub fn svg_doc(arg0: String) -> napi::Result<String> {
-    run(move || {
-        let arg0 = crate::js::from_json(&arg0)?;
-        let out = port::svg_doc(arg0)?;
+        let r = crate::js::from_json(&r)?;
+        let out = port::hbar(x, y, w, h, fill, r)?;
         crate::js::to_json(&out)
     })
 }
@@ -144,7 +195,7 @@ pub fn svg_doc(arg0: String) -> napi::Result<String> {
 /// `glowFilter`.
 #[napi(js_name = "glowFilter")]
 pub fn glow_filter(id: String, blur: String, opacity: String) -> napi::Result<String> {
-    run(move || {
+    crate::run(move || {
         let id = crate::js::from_json(&id)?;
         let blur = crate::js::from_json(&blur)?;
         let opacity = crate::js::from_json(&opacity)?;
@@ -153,73 +204,196 @@ pub fn glow_filter(id: String, blur: String, opacity: String) -> napi::Result<St
     })
 }
 
-/// `architectureSvg`.
-#[napi(js_name = "architectureSvg")]
-pub fn architecture_svg(stats: String) -> napi::Result<String> {
-    run(move || {
+/// `svgDoc`.
+#[napi(js_name = "svgDoc")]
+pub fn svg_doc(arg0: String) -> napi::Result<String> {
+    crate::run(move || {
+        let arg0 = crate::js::from_json(&arg0)?;
+        let out = port::svg_doc(arg0)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `textWidth`.
+#[napi(js_name = "textWidth")]
+pub fn text_width(str: String, size: String, arg2: String) -> napi::Result<String> {
+    crate::run(move || {
+        let str = crate::js::from_json(&str)?;
+        let size = crate::js::from_json(&size)?;
+        let arg2 = crate::js::from_json(&arg2)?;
+        let out = port::text_width(str, size, arg2)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `mark`.
+#[napi(js_name = "mark")]
+pub fn mark(x: String, y: String, s: String) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let s = crate::js::from_json(&s)?;
+        let out = port::mark(x, y, s)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `panel`.
+#[napi(js_name = "panel")]
+pub fn panel(x: String, y: String, w: String, h: String, arg4: String) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
+        let arg4 = crate::js::from_json(&arg4)?;
+        let out = port::panel(x, y, w, h, arg4)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `kpi`.
+#[napi(js_name = "kpi")]
+pub fn kpi(
+    x: String,
+    y: String,
+    w: String,
+    h: String,
+    value: String,
+    label: String,
+    note: String,
+) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
+        let value = crate::js::from_json(&value)?;
+        let label = crate::js::from_json(&label)?;
+        let note = crate::js::from_json(&note)?;
+        let out = port::kpi(x, y, w, h, value, label, note)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `header`.
+#[napi(js_name = "header")]
+pub fn header(arg0: String) -> napi::Result<String> {
+    crate::run(move || {
+        let arg0 = crate::js::from_json(&arg0)?;
+        let out = port::header(arg0)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `assertFits`.
+#[napi(js_name = "assertFits")]
+pub fn assert_fits(str: String, size: String, max_w: String, opts: String) -> napi::Result<String> {
+    crate::run(move || {
+        let str = crate::js::from_json(&str)?;
+        let size = crate::js::from_json(&size)?;
+        let max_w = crate::js::from_json(&max_w)?;
+        let opts = crate::js::from_json(&opts)?;
+        let out = port::assert_fits(str, size, max_w, opts)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `lockup`.
+#[napi(js_name = "lockup")]
+pub fn lockup(x: String, y: String, anchor: String) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let anchor = crate::js::from_json(&anchor)?;
+        let out = port::lockup(x, y, anchor)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `footer`.
+#[napi(js_name = "footer")]
+pub fn footer(h: String) -> napi::Result<String> {
+    crate::run(move || {
+        let h = crate::js::from_json(&h)?;
+        let out = port::footer(h)?;
+        crate::js::to_json(&out)
+    })
+}
+
+/// `ecosystemPanel`.
+#[napi(js_name = "ecosystemPanel")]
+pub fn ecosystem_panel(
+    x: String,
+    y: String,
+    w: String,
+    h: String,
+    stats: String,
+    pitch: String,
+) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
         let stats = crate::js::from_json(&stats)?;
-        let out = port::architecture_svg(stats)?;
+        let pitch = crate::js::from_json(&pitch)?;
+        let out = port::ecosystem_panel(x, y, w, h, stats, pitch)?;
         crate::js::to_json(&out)
     })
 }
 
-/// `cliSvg`.
-#[napi(js_name = "cliSvg")]
-pub fn cli_svg(stats: String) -> napi::Result<String> {
-    run(move || {
+/// `auditPanel`.
+#[napi(js_name = "auditPanel")]
+pub fn audit_panel(
+    x: String,
+    y: String,
+    w: String,
+    h: String,
+    stats: String,
+    pitch: String,
+) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let w = crate::js::from_json(&w)?;
+        let h = crate::js::from_json(&h)?;
         let stats = crate::js::from_json(&stats)?;
-        let out = port::cli_svg(stats)?;
+        let pitch = crate::js::from_json(&pitch)?;
+        let out = port::audit_panel(x, y, w, h, stats, pitch)?;
         crate::js::to_json(&out)
     })
 }
 
-/// `coverageSvg`.
-#[napi(js_name = "coverageSvg")]
-pub fn coverage_svg(stats: String) -> napi::Result<String> {
-    run(move || {
-        let stats = crate::js::from_json(&stats)?;
-        let out = port::coverage_svg(stats)?;
+/// `chips`.
+#[napi(js_name = "chips")]
+pub fn chips(
+    x: String,
+    y: String,
+    max_w: String,
+    labels: String,
+    arg4: String,
+) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let max_w = crate::js::from_json(&max_w)?;
+        let labels = crate::js::from_json(&labels)?;
+        let arg4 = crate::js::from_json(&arg4)?;
+        let out = port::chips(x, y, max_w, labels, arg4)?;
         crate::js::to_json(&out)
     })
 }
 
-/// `topEcosystems`.
-#[napi(js_name = "topEcosystems")]
-pub fn top_ecosystems(stats: String, n: String) -> napi::Result<String> {
-    run(move || {
-        let stats = crate::js::from_json(&stats)?;
-        let n = crate::js::from_json(&n)?;
-        let out = port::top_ecosystems(stats, n)?;
-        crate::js::to_json(&out)
-    })
-}
-
-/// `heroSvg`.
-#[napi(js_name = "heroSvg")]
-pub fn hero_svg(stats: String) -> napi::Result<String> {
-    run(move || {
-        let stats = crate::js::from_json(&stats)?;
-        let out = port::hero_svg(stats)?;
-        crate::js::to_json(&out)
-    })
-}
-
-/// `verdict`.
-#[napi(js_name = "verdict")]
-pub fn verdict(m: String) -> napi::Result<String> {
-    run(move || {
-        let m = crate::js::from_json(&m)?;
-        let out = port::verdict(m)?;
-        crate::js::to_json(&out)
-    })
-}
-
-/// `performanceSvg`.
-#[napi(js_name = "performanceSvg")]
-pub fn performance_svg(metrics: String) -> napi::Result<String> {
-    run(move || {
-        let metrics = crate::js::from_json(&metrics)?;
-        let out = port::performance_svg(metrics)?;
+/// `surfacePanel`.
+#[napi(js_name = "surfacePanel")]
+pub fn surface_panel(x: String, y: String, w: String, rows: String) -> napi::Result<String> {
+    crate::run(move || {
+        let x = crate::js::from_json(&x)?;
+        let y = crate::js::from_json(&y)?;
+        let w = crate::js::from_json(&w)?;
+        let rows = crate::js::from_json(&rows)?;
+        let out = port::surface_panel(x, y, w, rows)?;
         crate::js::to_json(&out)
     })
 }
@@ -329,6 +503,88 @@ fn wire_io(
     })
 }
 
+static S_ARCHITECTURE_SVG_0: wire::Schema = wire::Schema::Dyn;
+static S_ARCHITECTURE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `architectureSvg` over the binary wire.
+#[napi(js_name = "architectureSvgWire")]
+pub fn architecture_svg_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let stats: serde_json::Value = wire::read_value(r, &S_ARCHITECTURE_SVG_0)?;
+        let out = &port::architecture_svg(stats)?;
+        wire::write_value(w, out, &S_ARCHITECTURE_SVG_OUT)?;
+        Ok(())
+    })
+}
+
+static S_CLI_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `cliSvg` over the binary wire.
+#[napi(js_name = "cliSvgWire")]
+pub fn cli_svg_wire() -> napi::Result<f64> {
+    wire_io(|_r, w| {
+        let out = &port::cli_svg()?;
+        wire::write_value(w, out, &S_CLI_SVG_OUT)?;
+        Ok(())
+    })
+}
+
+static S_COVERAGE_SVG_0: wire::Schema = wire::Schema::Dyn;
+static S_COVERAGE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `coverageSvg` over the binary wire.
+#[napi(js_name = "coverageSvgWire")]
+pub fn coverage_svg_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let stats: serde_json::Value = wire::read_value(r, &S_COVERAGE_SVG_0)?;
+        let out = &port::coverage_svg(stats)?;
+        wire::write_value(w, out, &S_COVERAGE_SVG_OUT)?;
+        Ok(())
+    })
+}
+
+static S_HERO_SVG_0: wire::Schema = wire::Schema::Dyn;
+static S_HERO_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `heroSvg` over the binary wire.
+#[napi(js_name = "heroSvgWire")]
+pub fn hero_svg_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let stats: serde_json::Value = wire::read_value(r, &S_HERO_SVG_0)?;
+        let out = &port::hero_svg(stats)?;
+        wire::write_value(w, out, &S_HERO_SVG_OUT)?;
+        Ok(())
+    })
+}
+
+static S_VERDICT_0: wire::Schema = wire::Schema::Dyn;
+static S_VERDICT_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `verdict` over the binary wire.
+#[napi(js_name = "verdictWire")]
+pub fn verdict_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let m: serde_json::Value = wire::read_value(r, &S_VERDICT_0)?;
+        let out = &port::verdict(m)?;
+        wire::write_value(w, out, &S_VERDICT_OUT)?;
+        Ok(())
+    })
+}
+
+static S_PERFORMANCE_SVG_0: wire::Schema = wire::Schema::Dyn;
+static S_PERFORMANCE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `performanceSvg` over the binary wire.
+#[napi(js_name = "performanceSvgWire")]
+pub fn performance_svg_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let metrics: serde_json::Value = wire::read_value(r, &S_PERFORMANCE_SVG_0)?;
+        let out = &port::performance_svg(metrics)?;
+        wire::write_value(w, out, &S_PERFORMANCE_SVG_OUT)?;
+        Ok(())
+    })
+}
+
 static S_ESC_0: wire::Schema = wire::Schema::Dyn;
 static S_ESC_OUT: wire::Schema = wire::Schema::Dyn;
 
@@ -376,10 +632,10 @@ pub fn rect_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
         let x: serde_json::Value = wire::read_value(r, &S_RECT_0)?;
         let y: serde_json::Value = wire::read_value(r, &S_RECT_1)?;
-        let width: serde_json::Value = wire::read_value(r, &S_RECT_2)?;
-        let height: serde_json::Value = wire::read_value(r, &S_RECT_3)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_RECT_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_RECT_3)?;
         let o: serde_json::Value = wire::read_value(r, &S_RECT_4)?;
-        let out = &port::rect(x, y, width, height, o)?;
+        let out = &port::rect(x, y, w_, h, o)?;
         wire::write_value(w, out, &S_RECT_OUT)?;
         Ok(())
     })
@@ -411,6 +667,26 @@ pub fn line_wire() -> napi::Result<f64> {
     })
 }
 
+static S_CIRCLE_0: wire::Schema = wire::Schema::Dyn;
+static S_CIRCLE_1: wire::Schema = wire::Schema::Dyn;
+static S_CIRCLE_2: wire::Schema = wire::Schema::Dyn;
+static S_CIRCLE_3: wire::Schema = wire::Schema::Dyn;
+static S_CIRCLE_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `circle` over the binary wire.
+#[napi(js_name = "circleWire")]
+pub fn circle_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let cx: serde_json::Value = wire::read_value(r, &S_CIRCLE_0)?;
+        let cy: serde_json::Value = wire::read_value(r, &S_CIRCLE_1)?;
+        let r_: serde_json::Value = wire::read_value(r, &S_CIRCLE_2)?;
+        let o: serde_json::Value = wire::read_value(r, &S_CIRCLE_3)?;
+        let out = &port::circle(cx, cy, r_, o)?;
+        wire::write_value(w, out, &S_CIRCLE_OUT)?;
+        Ok(())
+    })
+}
+
 static S_HBAR_0: wire::Schema = wire::Schema::Dyn;
 static S_HBAR_1: wire::Schema = wire::Schema::Dyn;
 static S_HBAR_2: wire::Schema = wire::Schema::Dyn;
@@ -425,44 +701,12 @@ pub fn hbar_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
         let x: serde_json::Value = wire::read_value(r, &S_HBAR_0)?;
         let y: serde_json::Value = wire::read_value(r, &S_HBAR_1)?;
-        let width: serde_json::Value = wire::read_value(r, &S_HBAR_2)?;
-        let height: serde_json::Value = wire::read_value(r, &S_HBAR_3)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_HBAR_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_HBAR_3)?;
         let fill: serde_json::Value = wire::read_value(r, &S_HBAR_4)?;
-        let radius: serde_json::Value = wire::read_value(r, &S_HBAR_5)?;
-        let out = &port::hbar(x, y, width, height, fill, radius)?;
+        let r_: serde_json::Value = wire::read_value(r, &S_HBAR_5)?;
+        let out = &port::hbar(x, y, w_, h, fill, r_)?;
         wire::write_value(w, out, &S_HBAR_OUT)?;
-        Ok(())
-    })
-}
-
-static S_TEXT_WIDTH_0: wire::Schema = wire::Schema::Dyn;
-static S_TEXT_WIDTH_1: wire::Schema = wire::Schema::Dyn;
-static S_TEXT_WIDTH_2: wire::Schema = wire::Schema::Dyn;
-static S_TEXT_WIDTH_OUT: wire::Schema = wire::Schema::Dyn;
-
-/// `textWidth` over the binary wire.
-#[napi(js_name = "textWidthWire")]
-pub fn text_width_wire() -> napi::Result<f64> {
-    wire_io(|r, w| {
-        let str: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_0)?;
-        let size: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_1)?;
-        let arg2: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_2)?;
-        let out = &port::text_width(str, size, arg2)?;
-        wire::write_value(w, out, &S_TEXT_WIDTH_OUT)?;
-        Ok(())
-    })
-}
-
-static S_SVG_DOC_0: wire::Schema = wire::Schema::Dyn;
-static S_SVG_DOC_OUT: wire::Schema = wire::Schema::Dyn;
-
-/// `svgDoc` over the binary wire.
-#[napi(js_name = "svgDocWire")]
-pub fn svg_doc_wire() -> napi::Result<f64> {
-    wire_io(|r, w| {
-        let arg0: serde_json::Value = wire::read_value(r, &S_SVG_DOC_0)?;
-        let out = &port::svg_doc(arg0)?;
-        wire::write_value(w, out, &S_SVG_DOC_OUT)?;
         Ok(())
     })
 }
@@ -485,102 +729,256 @@ pub fn glow_filter_wire() -> napi::Result<f64> {
     })
 }
 
-static S_ARCHITECTURE_SVG_0: wire::Schema = wire::Schema::Dyn;
-static S_ARCHITECTURE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+static S_SVG_DOC_0: wire::Schema = wire::Schema::Dyn;
+static S_SVG_DOC_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `architectureSvg` over the binary wire.
-#[napi(js_name = "architectureSvgWire")]
-pub fn architecture_svg_wire() -> napi::Result<f64> {
+/// `svgDoc` over the binary wire.
+#[napi(js_name = "svgDocWire")]
+pub fn svg_doc_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let stats: serde_json::Value = wire::read_value(r, &S_ARCHITECTURE_SVG_0)?;
-        let out = &port::architecture_svg(stats)?;
-        wire::write_value(w, out, &S_ARCHITECTURE_SVG_OUT)?;
+        let arg0: serde_json::Value = wire::read_value(r, &S_SVG_DOC_0)?;
+        let out = &port::svg_doc(arg0)?;
+        wire::write_value(w, out, &S_SVG_DOC_OUT)?;
         Ok(())
     })
 }
 
-static S_CLI_SVG_0: wire::Schema = wire::Schema::Dyn;
-static S_CLI_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+static S_TEXT_WIDTH_0: wire::Schema = wire::Schema::Dyn;
+static S_TEXT_WIDTH_1: wire::Schema = wire::Schema::Dyn;
+static S_TEXT_WIDTH_2: wire::Schema = wire::Schema::Dyn;
+static S_TEXT_WIDTH_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `cliSvg` over the binary wire.
-#[napi(js_name = "cliSvgWire")]
-pub fn cli_svg_wire() -> napi::Result<f64> {
+/// `textWidth` over the binary wire.
+#[napi(js_name = "textWidthWire")]
+pub fn text_width_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let stats: serde_json::Value = wire::read_value(r, &S_CLI_SVG_0)?;
-        let out = &port::cli_svg(stats)?;
-        wire::write_value(w, out, &S_CLI_SVG_OUT)?;
+        let str: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_0)?;
+        let size: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_1)?;
+        let arg2: serde_json::Value = wire::read_value(r, &S_TEXT_WIDTH_2)?;
+        let out = &port::text_width(str, size, arg2)?;
+        wire::write_value(w, out, &S_TEXT_WIDTH_OUT)?;
         Ok(())
     })
 }
 
-static S_COVERAGE_SVG_0: wire::Schema = wire::Schema::Dyn;
-static S_COVERAGE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+static S_MARK_0: wire::Schema = wire::Schema::Dyn;
+static S_MARK_1: wire::Schema = wire::Schema::Dyn;
+static S_MARK_2: wire::Schema = wire::Schema::Dyn;
+static S_MARK_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `coverageSvg` over the binary wire.
-#[napi(js_name = "coverageSvgWire")]
-pub fn coverage_svg_wire() -> napi::Result<f64> {
+/// `mark` over the binary wire.
+#[napi(js_name = "markWire")]
+pub fn mark_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let stats: serde_json::Value = wire::read_value(r, &S_COVERAGE_SVG_0)?;
-        let out = &port::coverage_svg(stats)?;
-        wire::write_value(w, out, &S_COVERAGE_SVG_OUT)?;
+        let x: serde_json::Value = wire::read_value(r, &S_MARK_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_MARK_1)?;
+        let s: serde_json::Value = wire::read_value(r, &S_MARK_2)?;
+        let out = &port::mark(x, y, s)?;
+        wire::write_value(w, out, &S_MARK_OUT)?;
         Ok(())
     })
 }
 
-static S_TOP_ECOSYSTEMS_0: wire::Schema = wire::Schema::Dyn;
-static S_TOP_ECOSYSTEMS_1: wire::Schema = wire::Schema::Dyn;
-static S_TOP_ECOSYSTEMS_OUT: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_0: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_1: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_2: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_3: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_4: wire::Schema = wire::Schema::Dyn;
+static S_PANEL_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `topEcosystems` over the binary wire.
-#[napi(js_name = "topEcosystemsWire")]
-pub fn top_ecosystems_wire() -> napi::Result<f64> {
+/// `panel` over the binary wire.
+#[napi(js_name = "panelWire")]
+pub fn panel_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let stats: serde_json::Value = wire::read_value(r, &S_TOP_ECOSYSTEMS_0)?;
-        let n: serde_json::Value = wire::read_value(r, &S_TOP_ECOSYSTEMS_1)?;
-        let out = &port::top_ecosystems(stats, n)?;
-        wire::write_value(w, out, &S_TOP_ECOSYSTEMS_OUT)?;
+        let x: serde_json::Value = wire::read_value(r, &S_PANEL_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_PANEL_1)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_PANEL_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_PANEL_3)?;
+        let arg4: serde_json::Value = wire::read_value(r, &S_PANEL_4)?;
+        let out = &port::panel(x, y, w_, h, arg4)?;
+        wire::write_value(w, out, &S_PANEL_OUT)?;
         Ok(())
     })
 }
 
-static S_HERO_SVG_0: wire::Schema = wire::Schema::Dyn;
-static S_HERO_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+static S_KPI_0: wire::Schema = wire::Schema::Dyn;
+static S_KPI_1: wire::Schema = wire::Schema::Dyn;
+static S_KPI_2: wire::Schema = wire::Schema::Dyn;
+static S_KPI_3: wire::Schema = wire::Schema::Dyn;
+static S_KPI_4: wire::Schema = wire::Schema::Dyn;
+static S_KPI_5: wire::Schema = wire::Schema::Dyn;
+static S_KPI_6: wire::Schema = wire::Schema::Dyn;
+static S_KPI_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `heroSvg` over the binary wire.
-#[napi(js_name = "heroSvgWire")]
-pub fn hero_svg_wire() -> napi::Result<f64> {
+/// `kpi` over the binary wire.
+#[napi(js_name = "kpiWire")]
+pub fn kpi_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let stats: serde_json::Value = wire::read_value(r, &S_HERO_SVG_0)?;
-        let out = &port::hero_svg(stats)?;
-        wire::write_value(w, out, &S_HERO_SVG_OUT)?;
+        let x: serde_json::Value = wire::read_value(r, &S_KPI_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_KPI_1)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_KPI_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_KPI_3)?;
+        let value: serde_json::Value = wire::read_value(r, &S_KPI_4)?;
+        let label: serde_json::Value = wire::read_value(r, &S_KPI_5)?;
+        let note: serde_json::Value = wire::read_value(r, &S_KPI_6)?;
+        let out = &port::kpi(x, y, w_, h, value, label, note)?;
+        wire::write_value(w, out, &S_KPI_OUT)?;
         Ok(())
     })
 }
 
-static S_VERDICT_0: wire::Schema = wire::Schema::Dyn;
-static S_VERDICT_OUT: wire::Schema = wire::Schema::Dyn;
+static S_HEADER_0: wire::Schema = wire::Schema::Dyn;
+static S_HEADER_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `verdict` over the binary wire.
-#[napi(js_name = "verdictWire")]
-pub fn verdict_wire() -> napi::Result<f64> {
+/// `header` over the binary wire.
+#[napi(js_name = "headerWire")]
+pub fn header_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let m: serde_json::Value = wire::read_value(r, &S_VERDICT_0)?;
-        let out = &port::verdict(m)?;
-        wire::write_value(w, out, &S_VERDICT_OUT)?;
+        let arg0: serde_json::Value = wire::read_value(r, &S_HEADER_0)?;
+        let out = &port::header(arg0)?;
+        wire::write_value(w, out, &S_HEADER_OUT)?;
         Ok(())
     })
 }
 
-static S_PERFORMANCE_SVG_0: wire::Schema = wire::Schema::Dyn;
-static S_PERFORMANCE_SVG_OUT: wire::Schema = wire::Schema::Dyn;
+static S_ASSERT_FITS_0: wire::Schema = wire::Schema::Dyn;
+static S_ASSERT_FITS_1: wire::Schema = wire::Schema::Dyn;
+static S_ASSERT_FITS_2: wire::Schema = wire::Schema::Dyn;
+static S_ASSERT_FITS_3: wire::Schema = wire::Schema::Dyn;
+static S_ASSERT_FITS_OUT: wire::Schema = wire::Schema::Dyn;
 
-/// `performanceSvg` over the binary wire.
-#[napi(js_name = "performanceSvgWire")]
-pub fn performance_svg_wire() -> napi::Result<f64> {
+/// `assertFits` over the binary wire.
+#[napi(js_name = "assertFitsWire")]
+pub fn assert_fits_wire() -> napi::Result<f64> {
     wire_io(|r, w| {
-        let metrics: serde_json::Value = wire::read_value(r, &S_PERFORMANCE_SVG_0)?;
-        let out = &port::performance_svg(metrics)?;
-        wire::write_value(w, out, &S_PERFORMANCE_SVG_OUT)?;
+        let str: serde_json::Value = wire::read_value(r, &S_ASSERT_FITS_0)?;
+        let size: serde_json::Value = wire::read_value(r, &S_ASSERT_FITS_1)?;
+        let max_w: serde_json::Value = wire::read_value(r, &S_ASSERT_FITS_2)?;
+        let opts: serde_json::Value = wire::read_value(r, &S_ASSERT_FITS_3)?;
+        let out = &port::assert_fits(str, size, max_w, opts)?;
+        wire::write_value(w, out, &S_ASSERT_FITS_OUT)?;
+        Ok(())
+    })
+}
+
+static S_LOCKUP_0: wire::Schema = wire::Schema::Dyn;
+static S_LOCKUP_1: wire::Schema = wire::Schema::Dyn;
+static S_LOCKUP_2: wire::Schema = wire::Schema::Dyn;
+static S_LOCKUP_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `lockup` over the binary wire.
+#[napi(js_name = "lockupWire")]
+pub fn lockup_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let x: serde_json::Value = wire::read_value(r, &S_LOCKUP_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_LOCKUP_1)?;
+        let anchor: serde_json::Value = wire::read_value(r, &S_LOCKUP_2)?;
+        let out = &port::lockup(x, y, anchor)?;
+        wire::write_value(w, out, &S_LOCKUP_OUT)?;
+        Ok(())
+    })
+}
+
+static S_FOOTER_0: wire::Schema = wire::Schema::Dyn;
+static S_FOOTER_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `footer` over the binary wire.
+#[napi(js_name = "footerWire")]
+pub fn footer_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let h: serde_json::Value = wire::read_value(r, &S_FOOTER_0)?;
+        let out = &port::footer(h)?;
+        wire::write_value(w, out, &S_FOOTER_OUT)?;
+        Ok(())
+    })
+}
+
+static S_ECOSYSTEM_PANEL_0: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_1: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_2: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_3: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_4: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_5: wire::Schema = wire::Schema::Dyn;
+static S_ECOSYSTEM_PANEL_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `ecosystemPanel` over the binary wire.
+#[napi(js_name = "ecosystemPanelWire")]
+pub fn ecosystem_panel_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let x: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_1)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_3)?;
+        let stats: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_4)?;
+        let pitch: serde_json::Value = wire::read_value(r, &S_ECOSYSTEM_PANEL_5)?;
+        let out = &port::ecosystem_panel(x, y, w_, h, stats, pitch)?;
+        wire::write_value(w, out, &S_ECOSYSTEM_PANEL_OUT)?;
+        Ok(())
+    })
+}
+
+static S_AUDIT_PANEL_0: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_1: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_2: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_3: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_4: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_5: wire::Schema = wire::Schema::Dyn;
+static S_AUDIT_PANEL_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `auditPanel` over the binary wire.
+#[napi(js_name = "auditPanelWire")]
+pub fn audit_panel_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let x: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_1)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_2)?;
+        let h: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_3)?;
+        let stats: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_4)?;
+        let pitch: serde_json::Value = wire::read_value(r, &S_AUDIT_PANEL_5)?;
+        let out = &port::audit_panel(x, y, w_, h, stats, pitch)?;
+        wire::write_value(w, out, &S_AUDIT_PANEL_OUT)?;
+        Ok(())
+    })
+}
+
+static S_CHIPS_0: wire::Schema = wire::Schema::Dyn;
+static S_CHIPS_1: wire::Schema = wire::Schema::Dyn;
+static S_CHIPS_2: wire::Schema = wire::Schema::Dyn;
+static S_CHIPS_3: wire::Schema = wire::Schema::Dyn;
+static S_CHIPS_4: wire::Schema = wire::Schema::Dyn;
+static S_CHIPS_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `chips` over the binary wire.
+#[napi(js_name = "chipsWire")]
+pub fn chips_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let x: serde_json::Value = wire::read_value(r, &S_CHIPS_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_CHIPS_1)?;
+        let max_w: serde_json::Value = wire::read_value(r, &S_CHIPS_2)?;
+        let labels: serde_json::Value = wire::read_value(r, &S_CHIPS_3)?;
+        let arg4: serde_json::Value = wire::read_value(r, &S_CHIPS_4)?;
+        let out = &port::chips(x, y, max_w, labels, arg4)?;
+        wire::write_value(w, out, &S_CHIPS_OUT)?;
+        Ok(())
+    })
+}
+
+static S_SURFACE_PANEL_0: wire::Schema = wire::Schema::Dyn;
+static S_SURFACE_PANEL_1: wire::Schema = wire::Schema::Dyn;
+static S_SURFACE_PANEL_2: wire::Schema = wire::Schema::Dyn;
+static S_SURFACE_PANEL_3: wire::Schema = wire::Schema::Dyn;
+static S_SURFACE_PANEL_OUT: wire::Schema = wire::Schema::Dyn;
+
+/// `surfacePanel` over the binary wire.
+#[napi(js_name = "surfacePanelWire")]
+pub fn surface_panel_wire() -> napi::Result<f64> {
+    wire_io(|r, w| {
+        let x: serde_json::Value = wire::read_value(r, &S_SURFACE_PANEL_0)?;
+        let y: serde_json::Value = wire::read_value(r, &S_SURFACE_PANEL_1)?;
+        let w_: serde_json::Value = wire::read_value(r, &S_SURFACE_PANEL_2)?;
+        let rows: serde_json::Value = wire::read_value(r, &S_SURFACE_PANEL_3)?;
+        let out = &port::surface_panel(x, y, w_, rows)?;
+        wire::write_value(w, out, &S_SURFACE_PANEL_OUT)?;
         Ok(())
     })
 }

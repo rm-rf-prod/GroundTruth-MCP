@@ -3,9 +3,10 @@ const native = require('./images_rs.node')
 
 // Structured values cross as JSON text. JSON has no `undefined`, NaN, -0, bigint, Date, Map, Set
 // or bytes, and Rust strings no lone surrogates: those travel as one-key marker objects
-// (`{"$undefined": true}`, `{"$num": "NaN"}`, `{"$map": [[k, v]]}`, `{"$bytes": [...]}`, ...),
+// (`{"$undefined": true}`, `{"$num": "NaN"}`, `{"$map": [[k, v]]}`, `{"$bytes": [...]}`, a RegExp
+// as `{"$regexp": {"source": "a+", "flags": "g"}}`, ...),
 // the same markers recordings use. Plain marker-shaped objects are escaped under `$object`.
-const MARKERS = ['$undefined', '$utf16', '$num', '$bigint', '$date', '$bytes', '$buffer', '$map', '$set', '$object']
+const MARKERS = ['$undefined', '$utf16', '$num', '$bigint', '$date', '$regexp', '$bytes', '$buffer', '$map', '$set', '$object']
 const single = (v, key) => Object.keys(v).length === 1 && key in v
 const looksLikeMarker = v => {
   const keys = Object.keys(v)
@@ -19,6 +20,7 @@ const enc = (v, key = '', skipToJson = false) => {
   if (v === null || typeof v !== 'object') return v
   if (Array.isArray(v)) return v.map((x, i) => enc(x, String(i)))
   if (v instanceof Date) return { $date: Number.isNaN(v.getTime()) ? 'Invalid' : v.toISOString() }
+  if (v instanceof RegExp) return { $regexp: { source: v.source, flags: v.flags } }
   if (typeof Buffer !== 'undefined' && Buffer.isBuffer(v)) return { $buffer: Array.from(v) }
   if (v instanceof Uint8Array) return { $bytes: Array.from(v) }
   if (v instanceof Map) return { $map: [...v].map(([k, x]) => [enc(k), enc(x)]) }
@@ -41,6 +43,7 @@ const revive = v => Array.isArray(v) ? v.map(revive)
       : single(v, '$num') ? Number(v.$num)
       : single(v, '$bigint') ? BigInt(v.$bigint)
       : single(v, '$date') ? new Date(v.$date)
+      : single(v, '$regexp') && v.$regexp !== null && typeof v.$regexp === 'object' ? new RegExp(v.$regexp.source, v.$regexp.flags)
       : single(v, '$bytes') ? Uint8Array.from(v.$bytes)
       : single(v, '$buffer') ? Buffer.from(v.$buffer)
       : single(v, '$map') ? new Map(v.$map.map(([k, x]) => [revive(k), revive(x)]))
@@ -61,21 +64,32 @@ const fromUnits = (units) => {
 
 module.exports = { ...native }
 const specs = {
+  architectureSvg: [[1], 'json', false],
+  cliSvg: [[], 'json', false],
+  coverageSvg: [[1], 'json', false],
+  heroSvg: [[1], 'json', false],
+  verdict: [[1], 'json', false],
+  performanceSvg: [[1], 'json', false],
   esc: [[1], 'json', false],
   text: [[1, 1, 1, 1], 'json', false],
   rect: [[1, 1, 1, 1, 1], 'json', false],
   line: [[1, 1, 1, 1, 1, 1, 1], 'json', false],
+  circle: [[1, 1, 1, 1], 'json', false],
   hbar: [[1, 1, 1, 1, 1, 1], 'json', false],
-  textWidth: [[1, 1, 1], 'json', false],
-  svgDoc: [[1], 'json', false],
   glowFilter: [[1, 1, 1], 'json', false],
-  architectureSvg: [[1], 'json', false],
-  cliSvg: [[1], 'json', false],
-  coverageSvg: [[1], 'json', false],
-  topEcosystems: [[1, 1], 'json', false],
-  heroSvg: [[1], 'json', false],
-  verdict: [[1], 'json', false],
-  performanceSvg: [[1], 'json', false],
+  svgDoc: [[1], 'json', false],
+  textWidth: [[1, 1, 1], 'json', false],
+  mark: [[1, 1, 1], 'json', false],
+  panel: [[1, 1, 1, 1, 1], 'json', false],
+  kpi: [[1, 1, 1, 1, 1, 1, 1], 'json', false],
+  header: [[1], 'json', false],
+  assertFits: [[1, 1, 1, 1], 'json', false],
+  lockup: [[1, 1, 1], 'json', false],
+  footer: [[1], 'json', false],
+  ecosystemPanel: [[1, 1, 1, 1, 1, 1], 'json', false],
+  auditPanel: [[1, 1, 1, 1, 1, 1], 'json', false],
+  chips: [[1, 1, 1, 1, 1], 'json', false],
+  surfacePanel: [[1, 1, 1, 1], 'json', false],
 }
 const classes = {
 
@@ -205,12 +219,22 @@ const wUnits = s => {
   for (let i = 0; i < s.length; i++) { iv.setUint16(at, s.charCodeAt(i), true); at += 2 }
 }
 const wStr = s => { wU8(4); wUnits(s) }
+// A bigint, RegExp, Map, Set or bytes has no tag of its own: it goes as the JSON text the JSON path sends
+// for it (tag 8), so the rest of the call stays binary.
+const wJson = v => { wU8(8); wUnits(JSON.stringify(enc(v))); return true }
+// A Date goes as its time value (tag 9), and Rust gives the port the marker `enc` makes of it,
+// `toISOString()` or 'Invalid'. Only while `getTime` and `toISOString` are V8's own, as they were
+// when this file loaded: a Date whose methods were replaced goes as JSON text, through `enc`.
+const ownCode = f => typeof f === 'function' && /\{\s*\[native code\]\s*\}$/.test(Function.prototype.toString.call(f))
+const DATE_TIME = ownCode(Date.prototype.getTime) ? Date.prototype.getTime : null
+const DATE_ISO = ownCode(Date.prototype.toISOString) ? Date.prototype.toISOString : null
 const wDyn = v => {
   switch (typeof v) {
     case 'undefined': wU8(0); return true
     case 'boolean': wU8(v ? 3 : 2); return true
     case 'number': wU8(4); wF64(v); return true
     case 'string': wU8(5); wUnits(v); return true
+    case 'bigint': return wJson(v)
     case 'object':
       if (v === null) { wU8(1); return true }
       if (Array.isArray(v)) {
@@ -218,9 +242,13 @@ const wDyn = v => {
         for (let i = 0; i < v.length; i++) if (!wDyn(v[i])) return false
         return true
       }
+      if (v instanceof Date && v.getTime === DATE_TIME && v.toISOString === DATE_ISO) { wU8(9); wF64(v.getTime()); return true }
+      if (v instanceof Date || v instanceof RegExp || v instanceof Map || v instanceof Set || v instanceof Uint8Array) return wJson(v)
       if (Object.getPrototypeOf(v) !== Object.prototype && Object.getPrototypeOf(v) !== null) return false
       {
         const keys = Object.keys(v)
+        // A plain object shaped like a marker goes through JSON, which escapes it.
+        if (keys.length === 1 && MARKERS.includes(keys[0])) return false
         wU8(7); wU32(keys.length)
         for (const k of keys) { wUnits(k); if (!wDyn(v[k])) return false }
         return true
@@ -256,11 +284,201 @@ const rDyn = () => {
     case 5: return rUnits(false)
     case 6: { const n = rU32(); const a = new Array(n); for (let i = 0; i < n; i++) a[i] = rDyn(); return a }
     case 7: { const n = rU32(); const o = {}; for (let i = 0; i < n; i++) { const k = rUnits(false); put(o, k, rDyn()) } return o }
+    // A bigint, Date, Map, Set, bytes or escaped object: JSON text with its markers.
+    case 8: return revive(JSON.parse(rStr()))
+    // A Date whose marker text was `toISOString()` of this time value, or 'Invalid' (NaN). Rust
+    // sends no other text this way: `revive` would have made `new Date(text)` of it, the same Date.
+    case 9: return new Date(rF64())
   }
 }
 const put = (o, k, v) => {
   if (k === '__proto__') Object.defineProperty(o, k, { value: v, writable: true, enumerable: true, configurable: true })
   else o[k] = v
+}
+
+// `architectureSvg`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.architectureSvg
+const call = native.architectureSvgWire
+const encode = (a0) => {
+at = 0
+if (!wDyn(a0)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.architectureSvg = { ["architectureSvg"]: function (a0) {
+  try {
+    if (arguments.length <= 1 && !busy) {
+      busy = true
+      try {
+        if (encode(a0) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["architectureSvg"]
+}
+
+// `cliSvg`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.cliSvg
+const call = native.cliSvgWire
+const encode = () => {
+at = 0
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.cliSvg = { ["cliSvg"]: function () {
+  try {
+    if (arguments.length <= 0 && !busy) {
+      busy = true
+      try {
+        if (encode() && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["cliSvg"]
+}
+
+// `coverageSvg`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.coverageSvg
+const call = native.coverageSvgWire
+const encode = (a0) => {
+at = 0
+if (!wDyn(a0)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.coverageSvg = { ["coverageSvg"]: function (a0) {
+  try {
+    if (arguments.length <= 1 && !busy) {
+      busy = true
+      try {
+        if (encode(a0) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["coverageSvg"]
+}
+
+// `heroSvg`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.heroSvg
+const call = native.heroSvgWire
+const encode = (a0) => {
+at = 0
+if (!wDyn(a0)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.heroSvg = { ["heroSvg"]: function (a0) {
+  try {
+    if (arguments.length <= 1 && !busy) {
+      busy = true
+      try {
+        if (encode(a0) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["heroSvg"]
+}
+
+// `verdict`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.verdict
+const call = native.verdictWire
+const encode = (a0) => {
+at = 0
+if (!wDyn(a0)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.verdict = { ["verdict"]: function (a0) {
+  try {
+    if (arguments.length <= 1 && !busy) {
+      busy = true
+      try {
+        if (encode(a0) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["verdict"]
+}
+
+// `performanceSvg`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.performanceSvg
+const call = native.performanceSvgWire
+const encode = (a0) => {
+at = 0
+if (!wDyn(a0)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.performanceSvg = { ["performanceSvg"]: function (a0) {
+  try {
+    if (arguments.length <= 1 && !busy) {
+      busy = true
+      try {
+        if (encode(a0) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["performanceSvg"]
 }
 
 // `esc`: binary wire; the JSON version handles inputs of other shapes.
@@ -277,7 +495,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.esc = function esc (a0) {
+module.exports.esc = { ["esc"]: function (a0) {
   try {
     if (arguments.length <= 1 && !busy) {
       busy = true
@@ -291,7 +509,7 @@ module.exports.esc = function esc (a0) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["esc"]
 }
 
 // `text`: binary wire; the JSON version handles inputs of other shapes.
@@ -311,7 +529,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.text = function text (a0, a1, a2, a3) {
+module.exports.text = { ["text"]: function (a0, a1, a2, a3) {
   try {
     if (arguments.length <= 4 && !busy) {
       busy = true
@@ -325,7 +543,7 @@ module.exports.text = function text (a0, a1, a2, a3) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["text"]
 }
 
 // `rect`: binary wire; the JSON version handles inputs of other shapes.
@@ -346,7 +564,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.rect = function rect (a0, a1, a2, a3, a4) {
+module.exports.rect = { ["rect"]: function (a0, a1, a2, a3, a4) {
   try {
     if (arguments.length <= 5 && !busy) {
       busy = true
@@ -360,7 +578,7 @@ module.exports.rect = function rect (a0, a1, a2, a3, a4) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["rect"]
 }
 
 // `line`: binary wire; the JSON version handles inputs of other shapes.
@@ -383,7 +601,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.line = function line (a0, a1, a2, a3, a4, a5, a6) {
+module.exports.line = { ["line"]: function (a0, a1, a2, a3, a4, a5, a6) {
   try {
     if (arguments.length <= 7 && !busy) {
       busy = true
@@ -397,7 +615,41 @@ module.exports.line = function line (a0, a1, a2, a3, a4, a5, a6) {
   } catch (e) {
     throw jsError(e)
   }
+} }["line"]
 }
+
+// `circle`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.circle
+const call = native.circleWire
+const encode = (a0, a1, a2, a3) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.circle = { ["circle"]: function (a0, a1, a2, a3) {
+  try {
+    if (arguments.length <= 4 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["circle"]
 }
 
 // `hbar`: binary wire; the JSON version handles inputs of other shapes.
@@ -419,7 +671,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.hbar = function hbar (a0, a1, a2, a3, a4, a5) {
+module.exports.hbar = { ["hbar"]: function (a0, a1, a2, a3, a4, a5) {
   try {
     if (arguments.length <= 6 && !busy) {
       busy = true
@@ -433,71 +685,7 @@ module.exports.hbar = function hbar (a0, a1, a2, a3, a4, a5) {
   } catch (e) {
     throw jsError(e)
   }
-}
-}
-
-// `textWidth`: binary wire; the JSON version handles inputs of other shapes.
-{
-const json = module.exports.textWidth
-const call = native.textWidthWire
-const encode = (a0, a1, a2) => {
-at = 0
-if (!wDyn(a0)) return false
-if (!wDyn(a1)) return false
-if (!wDyn(a2)) return false
-return true
-}
-const decode = () => {
-let t
-t = rDyn()
-return t
-}
-module.exports.textWidth = function textWidth (a0, a1, a2) {
-  try {
-    if (arguments.length <= 3 && !busy) {
-      busy = true
-      try {
-        if (encode(a0, a1, a2) && wireCall(call)) return decode()
-      } finally {
-        busy = false
-      }
-    }
-    return json(...arguments)
-  } catch (e) {
-    throw jsError(e)
-  }
-}
-}
-
-// `svgDoc`: binary wire; the JSON version handles inputs of other shapes.
-{
-const json = module.exports.svgDoc
-const call = native.svgDocWire
-const encode = (a0) => {
-at = 0
-if (!wDyn(a0)) return false
-return true
-}
-const decode = () => {
-let t
-t = rDyn()
-return t
-}
-module.exports.svgDoc = function svgDoc (a0) {
-  try {
-    if (arguments.length <= 1 && !busy) {
-      busy = true
-      try {
-        if (encode(a0) && wireCall(call)) return decode()
-      } finally {
-        busy = false
-      }
-    }
-    return json(...arguments)
-  } catch (e) {
-    throw jsError(e)
-  }
-}
+} }["hbar"]
 }
 
 // `glowFilter`: binary wire; the JSON version handles inputs of other shapes.
@@ -516,7 +704,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.glowFilter = function glowFilter (a0, a1, a2) {
+module.exports.glowFilter = { ["glowFilter"]: function (a0, a1, a2) {
   try {
     if (arguments.length <= 3 && !busy) {
       busy = true
@@ -530,13 +718,13 @@ module.exports.glowFilter = function glowFilter (a0, a1, a2) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["glowFilter"]
 }
 
-// `architectureSvg`: binary wire; the JSON version handles inputs of other shapes.
+// `svgDoc`: binary wire; the JSON version handles inputs of other shapes.
 {
-const json = module.exports.architectureSvg
-const call = native.architectureSvgWire
+const json = module.exports.svgDoc
+const call = native.svgDocWire
 const encode = (a0) => {
 at = 0
 if (!wDyn(a0)) return false
@@ -547,7 +735,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.architectureSvg = function architectureSvg (a0) {
+module.exports.svgDoc = { ["svgDoc"]: function (a0) {
   try {
     if (arguments.length <= 1 && !busy) {
       busy = true
@@ -561,79 +749,18 @@ module.exports.architectureSvg = function architectureSvg (a0) {
   } catch (e) {
     throw jsError(e)
   }
-}
-}
-
-// `cliSvg`: binary wire; the JSON version handles inputs of other shapes.
-{
-const json = module.exports.cliSvg
-const call = native.cliSvgWire
-const encode = (a0) => {
-at = 0
-if (!wDyn(a0)) return false
-return true
-}
-const decode = () => {
-let t
-t = rDyn()
-return t
-}
-module.exports.cliSvg = function cliSvg (a0) {
-  try {
-    if (arguments.length <= 1 && !busy) {
-      busy = true
-      try {
-        if (encode(a0) && wireCall(call)) return decode()
-      } finally {
-        busy = false
-      }
-    }
-    return json(...arguments)
-  } catch (e) {
-    throw jsError(e)
-  }
-}
+} }["svgDoc"]
 }
 
-// `coverageSvg`: binary wire; the JSON version handles inputs of other shapes.
+// `textWidth`: binary wire; the JSON version handles inputs of other shapes.
 {
-const json = module.exports.coverageSvg
-const call = native.coverageSvgWire
-const encode = (a0) => {
-at = 0
-if (!wDyn(a0)) return false
-return true
-}
-const decode = () => {
-let t
-t = rDyn()
-return t
-}
-module.exports.coverageSvg = function coverageSvg (a0) {
-  try {
-    if (arguments.length <= 1 && !busy) {
-      busy = true
-      try {
-        if (encode(a0) && wireCall(call)) return decode()
-      } finally {
-        busy = false
-      }
-    }
-    return json(...arguments)
-  } catch (e) {
-    throw jsError(e)
-  }
-}
-}
-
-// `topEcosystems`: binary wire; the JSON version handles inputs of other shapes.
-{
-const json = module.exports.topEcosystems
-const call = native.topEcosystemsWire
-const encode = (a0, a1) => {
+const json = module.exports.textWidth
+const call = native.textWidthWire
+const encode = (a0, a1, a2) => {
 at = 0
 if (!wDyn(a0)) return false
 if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
 return true
 }
 const decode = () => {
@@ -641,12 +768,12 @@ let t
 t = rDyn()
 return t
 }
-module.exports.topEcosystems = function topEcosystems (a0, a1) {
+module.exports.textWidth = { ["textWidth"]: function (a0, a1, a2) {
   try {
-    if (arguments.length <= 2 && !busy) {
+    if (arguments.length <= 3 && !busy) {
       busy = true
       try {
-        if (encode(a0, a1) && wireCall(call)) return decode()
+        if (encode(a0, a1, a2) && wireCall(call)) return decode()
       } finally {
         busy = false
       }
@@ -655,13 +782,118 @@ module.exports.topEcosystems = function topEcosystems (a0, a1) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["textWidth"]
 }
 
-// `heroSvg`: binary wire; the JSON version handles inputs of other shapes.
+// `mark`: binary wire; the JSON version handles inputs of other shapes.
 {
-const json = module.exports.heroSvg
-const call = native.heroSvgWire
+const json = module.exports.mark
+const call = native.markWire
+const encode = (a0, a1, a2) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.mark = { ["mark"]: function (a0, a1, a2) {
+  try {
+    if (arguments.length <= 3 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["mark"]
+}
+
+// `panel`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.panel
+const call = native.panelWire
+const encode = (a0, a1, a2, a3, a4) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+if (!wDyn(a4)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.panel = { ["panel"]: function (a0, a1, a2, a3, a4) {
+  try {
+    if (arguments.length <= 5 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3, a4) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["panel"]
+}
+
+// `kpi`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.kpi
+const call = native.kpiWire
+const encode = (a0, a1, a2, a3, a4, a5, a6) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+if (!wDyn(a4)) return false
+if (!wDyn(a5)) return false
+if (!wDyn(a6)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.kpi = { ["kpi"]: function (a0, a1, a2, a3, a4, a5, a6) {
+  try {
+    if (arguments.length <= 7 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3, a4, a5, a6) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["kpi"]
+}
+
+// `header`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.header
+const call = native.headerWire
 const encode = (a0) => {
 at = 0
 if (!wDyn(a0)) return false
@@ -672,7 +904,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.heroSvg = function heroSvg (a0) {
+module.exports.header = { ["header"]: function (a0) {
   try {
     if (arguments.length <= 1 && !busy) {
       busy = true
@@ -686,13 +918,80 @@ module.exports.heroSvg = function heroSvg (a0) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["header"]
 }
 
-// `verdict`: binary wire; the JSON version handles inputs of other shapes.
+// `assertFits`: binary wire; the JSON version handles inputs of other shapes.
 {
-const json = module.exports.verdict
-const call = native.verdictWire
+const json = module.exports.assertFits
+const call = native.assertFitsWire
+const encode = (a0, a1, a2, a3) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.assertFits = { ["assertFits"]: function (a0, a1, a2, a3) {
+  try {
+    if (arguments.length <= 4 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["assertFits"]
+}
+
+// `lockup`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.lockup
+const call = native.lockupWire
+const encode = (a0, a1, a2) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.lockup = { ["lockup"]: function (a0, a1, a2) {
+  try {
+    if (arguments.length <= 3 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["lockup"]
+}
+
+// `footer`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.footer
+const call = native.footerWire
 const encode = (a0) => {
 at = 0
 if (!wDyn(a0)) return false
@@ -703,7 +1002,7 @@ let t
 t = rDyn()
 return t
 }
-module.exports.verdict = function verdict (a0) {
+module.exports.footer = { ["footer"]: function (a0) {
   try {
     if (arguments.length <= 1 && !busy) {
       busy = true
@@ -717,16 +1016,21 @@ module.exports.verdict = function verdict (a0) {
   } catch (e) {
     throw jsError(e)
   }
-}
+} }["footer"]
 }
 
-// `performanceSvg`: binary wire; the JSON version handles inputs of other shapes.
+// `ecosystemPanel`: binary wire; the JSON version handles inputs of other shapes.
 {
-const json = module.exports.performanceSvg
-const call = native.performanceSvgWire
-const encode = (a0) => {
+const json = module.exports.ecosystemPanel
+const call = native.ecosystemPanelWire
+const encode = (a0, a1, a2, a3, a4, a5) => {
 at = 0
 if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+if (!wDyn(a4)) return false
+if (!wDyn(a5)) return false
 return true
 }
 const decode = () => {
@@ -734,12 +1038,12 @@ let t
 t = rDyn()
 return t
 }
-module.exports.performanceSvg = function performanceSvg (a0) {
+module.exports.ecosystemPanel = { ["ecosystemPanel"]: function (a0, a1, a2, a3, a4, a5) {
   try {
-    if (arguments.length <= 1 && !busy) {
+    if (arguments.length <= 6 && !busy) {
       busy = true
       try {
-        if (encode(a0) && wireCall(call)) return decode()
+        if (encode(a0, a1, a2, a3, a4, a5) && wireCall(call)) return decode()
       } finally {
         busy = false
       }
@@ -748,30 +1052,162 @@ module.exports.performanceSvg = function performanceSvg (a0) {
   } catch (e) {
     throw jsError(e)
   }
+} }["ecosystemPanel"]
 }
+
+// `auditPanel`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.auditPanel
+const call = native.auditPanelWire
+const encode = (a0, a1, a2, a3, a4, a5) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+if (!wDyn(a4)) return false
+if (!wDyn(a5)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.auditPanel = { ["auditPanel"]: function (a0, a1, a2, a3, a4, a5) {
+  try {
+    if (arguments.length <= 6 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3, a4, a5) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["auditPanel"]
+}
+
+// `chips`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.chips
+const call = native.chipsWire
+const encode = (a0, a1, a2, a3, a4) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+if (!wDyn(a4)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.chips = { ["chips"]: function (a0, a1, a2, a3, a4) {
+  try {
+    if (arguments.length <= 5 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3, a4) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["chips"]
+}
+
+// `surfacePanel`: binary wire; the JSON version handles inputs of other shapes.
+{
+const json = module.exports.surfacePanel
+const call = native.surfacePanelWire
+const encode = (a0, a1, a2, a3) => {
+at = 0
+if (!wDyn(a0)) return false
+if (!wDyn(a1)) return false
+if (!wDyn(a2)) return false
+if (!wDyn(a3)) return false
+return true
+}
+const decode = () => {
+let t
+t = rDyn()
+return t
+}
+module.exports.surfacePanel = { ["surfacePanel"]: function (a0, a1, a2, a3) {
+  try {
+    if (arguments.length <= 4 && !busy) {
+      busy = true
+      try {
+        if (encode(a0, a1, a2, a3) && wireCall(call)) return decode()
+      } finally {
+        busy = false
+      }
+    }
+    return json(...arguments)
+  } catch (e) {
+    throw jsError(e)
+  }
+} }["surfacePanel"]
 }
 const guards = {
 
 }
-const JS_ERRORS = /^(TypeError|RangeError|SyntaxError|ReferenceError|URIError|EvalError): ([\s\S]*)$/
+const guardedClasses = {
+
+}
+const JS_ERRORS = /^(Error|TypeError|RangeError|SyntaxError|ReferenceError|URIError|EvalError|AggregateError): ([\s\S]*)$/
 const jsError = e => {
   const message = typeof e?.message === 'string' ? e.message : ''
   const typed = JS_ERRORS.exec(message)
-  if (typed) return new globalThis[typed[1]](typed[2])
+  if (typed) return typed[1] === 'AggregateError' ? new AggregateError([], typed[2]) : new globalThis[typed[1]](typed[2])
   if (/Expected$/.test(e?.code)) return Object.assign(new TypeError(message), { code: e.code })
   if (message.startsWith('Rust panic:')) e.code = 'RUST_PANIC'
   return e
 }
 const illFormed = v => typeof v === 'string' ? !v.isWellFormed() : Array.isArray(v) && v.some(illFormed)
+const checkLone = (label, strings, a) => {
+  for (const i of strings) {
+    if (illFormed(a[i])) throw new TypeError(`argument ${i + 1} of ${label} has a lone surrogate, which a Rust String cannot hold`)
+  }
+}
 for (const [name, [isAsync, strings]] of Object.entries(guards)) {
   const f = module.exports[name]
   if (typeof f !== 'function') continue
-  const check = a => {
-    for (const i of strings) {
-      if (illFormed(a[i])) throw new TypeError(`argument ${i + 1} of ${name} has a lone surrogate, which a Rust String cannot hold`)
-    }
-  }
+  const check = a => checkLone(name, strings, a)
   module.exports[name] = isAsync
     ? { [name]: async function (...a) { check(a); try { return await f(...a) } catch (e) { throw jsError(e) } } }[name]
     : { [name]: function (...a) { check(a); try { return f(...a) } catch (e) { throw jsError(e) } } }[name]
+}
+// Classes: [constructor string arguments, { method: [async, string arguments] }]. The methods are
+// guarded on the prototype and `new` through a proxy, so `instanceof` and subclasses still work.
+for (const [name, [ctorStrings, methods]] of Object.entries(guardedClasses)) {
+  const Native = module.exports[name]
+  if (typeof Native !== 'function') continue
+  for (const [method, [isAsync, strings]] of Object.entries(methods)) {
+    const d = Object.getOwnPropertyDescriptor(Native.prototype, method)
+    const f = d?.value
+    if (typeof f !== 'function' || !(d.writable || d.configurable)) continue
+    const label = `${name}.${method}`
+    const value = isAsync
+      ? { [method]: async function (...a) { checkLone(label, strings, a); try { return await f.apply(this, a) } catch (e) { throw jsError(e) } } }[method]
+      : { [method]: function (...a) { checkLone(label, strings, a); try { return f.apply(this, a) } catch (e) { throw jsError(e) } } }[method]
+    Object.defineProperty(Native.prototype, method, { ...d, value })
+  }
+  const guarded = new Proxy(Native, {
+    construct(target, a, newTarget) {
+      checkLone(`new ${name}`, ctorStrings, a)
+      try { return Reflect.construct(target, a, newTarget === guarded ? target : newTarget) } catch (e) { throw jsError(e) }
+    },
+  })
+  module.exports[name] = guarded
 }

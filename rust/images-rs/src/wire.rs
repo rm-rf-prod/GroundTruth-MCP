@@ -395,8 +395,25 @@ fn js_string(units: Vec<u16>) -> Value {
     }
 }
 
-/// Any JS value, tagged: 0 undefined, 1 null, 2 false, 3 true, 4 number, 5 string, 6 array,
-/// 7 object.
+/// A JS number for a scalar float port: tag 4's bits as they are, so NaN, the infinities and
+/// -0 reach the port. Any other value goes through a `Value`, for serde's own message.
+pub fn read_dyn_f64(r: &mut Reader) -> Result<f64, String> {
+    if matches!(r.bytes.get(r.at), Some(4)) {
+        r.at += 1;
+        return r.f64();
+    }
+    serde_json::from_value(read_dyn(r)?).map_err(|e| format!("TypeError: {e}"))
+}
+
+/// The same for an `f32` port: tag 4's bits are cast, so its message still names `f32`.
+pub fn read_dyn_f32(r: &mut Reader) -> Result<f32, String> {
+    if matches!(r.bytes.get(r.at), Some(4)) {
+        r.at += 1;
+        return Ok(r.f64()? as f32);
+    }
+    serde_json::from_value(read_dyn(r)?).map_err(|e| format!("TypeError: {e}"))
+}
+
 /// An optional JS value: `undefined` and `null` are `None`, as JSON gives for an `Option`.
 pub fn read_dyn_opt(r: &mut Reader) -> Result<Option<Value>, String> {
     if matches!(r.bytes.get(r.at), Some(0 | 1)) {
@@ -406,6 +423,8 @@ pub fn read_dyn_opt(r: &mut Reader) -> Result<Option<Value>, String> {
     read_dyn(r).map(Some)
 }
 
+/// Any JS value, tagged: 0 undefined, 1 null, 2 false, 3 true, 4 number, 5 string, 6 array,
+/// 7 object, and from JS only 8 JSON text with markers and 9 a `Date`'s time value.
 pub fn read_dyn(r: &mut Reader) -> Result<Value, String> {
     let units = |r: &mut Reader| -> Result<Vec<u16>, String> {
         let n = r.count()?;
@@ -441,9 +460,20 @@ pub fn read_dyn(r: &mut Reader) -> Result<Value, String> {
             }
             Value::Object(out)
         }
+        // A bigint, Date, Map, Set or bytes: the JSON text, markers included, that the JSON path
+        // would have sent for it (JS only; see `JSON_TEXT`).
+        8 => json_text(&units(r)?)?,
+        // A `Date` as its time value (JS only): the marker the JSON path gives the port for it.
+        9 => date_value(r)?,
         t => return Err(format!("TypeError: unknown value tag {t}")),
     })
 }
+
+/// The markers `write_dyn` sends as JSON text (tag 8) for the JS codec's `revive`, where the
+/// language's side of the wire reads that tag (`JSON_TEXT`).
+const REVIVED: [&str; 8] = [
+    "$bigint", "$date", "$regexp", "$bytes", "$buffer", "$map", "$set", "$object",
+];
 
 fn marker<'v>(v: &'v Value, key: &str) -> Option<&'v Value> {
     v.as_object()
@@ -505,6 +535,14 @@ pub fn write_dyn(w: &mut Writer, v: &Value) {
                             .to_le_bytes(),
                     );
                 }
+            } else if let Some(t) = date_time(v) {
+                w.tag(9);
+                w.f64(t);
+            } else if JSON_TEXT && o.len() == 1 && o.keys().any(|k| REVIVED.contains(&k.as_str())) {
+                // A bigint, a Date, a Map, a Set, bytes or an escaped plain object has no tag of
+                // its own: it goes as JSON text, which JS revives as the JSON path does.
+                w.tag(8);
+                w.string16(&serde_json::to_string(v).unwrap_or_default());
             } else {
                 w.tag(7);
                 w.count(o.len());
@@ -518,6 +556,34 @@ pub fn write_dyn(w: &mut Writer, v: &Value) {
                 }
             }
         }
+    }
+}
+
+/// Writes a typed result's JSON value as a tagged JS value, as `to_plain_json` sends it on the JSON
+/// path: a typed value holds no markers, so an object shaped like one (`{"$date": "x"}` from a
+/// map) stays a plain object instead of becoming what the marker stands for.
+pub fn write_dyn_plain(w: &mut Writer, v: &Value) {
+    match v {
+        Value::Array(items) => {
+            w.tag(6);
+            w.count(items.len());
+            for x in items {
+                write_dyn_plain(w, x);
+            }
+        }
+        Value::Object(o) => {
+            w.tag(7);
+            w.count(o.len());
+            for (k, x) in o {
+                let units: Vec<u16> = k.encode_utf16().collect();
+                w.count(units.len());
+                for u in units {
+                    w.0.extend_from_slice(&u.to_le_bytes());
+                }
+                write_dyn_plain(w, x);
+            }
+        }
+        _ => write_dyn(w, v),
     }
 }
 
@@ -646,4 +712,110 @@ pub fn write_value(w: &mut Writer, v: &Value, schema: &Schema) -> Result<(), Str
         Schema::Dyn => write_dyn(w, v),
     }
     Ok(())
+}
+
+/// What the wire has no tag for goes as JSON text with its markers (tag 8).
+const JSON_TEXT: bool = true;
+
+fn json_text(units: &[u16]) -> Result<Value, String> {
+    let text = String::from_utf16(units)
+        .map_err(|_| "TypeError: a value sent as JSON is not well-formed".to_string())?;
+    let mut de = serde_json::Deserializer::from_str(&text);
+    de.disable_recursion_limit();
+    de.into_iter::<Value>()
+        .next()
+        .ok_or(SHORT)?
+        .map_err(|e| format!("TypeError: {e}"))
+}
+
+/// A `Date` crosses as its time value (tag 9), not as JSON text: JS sends `getTime()` and makes
+/// `new Date(t)` of what it reads. The port sees what the JSON path gives it, the marker
+/// `{"$date": <toISOString>}`, or `{"$date": "Invalid"}` for an invalid date.
+fn date_value(r: &mut Reader) -> Result<Value, String> {
+    let text = iso_date(r.f64()?).unwrap_or_else(|| "Invalid".to_string());
+    Ok(json!({ "$date": text }))
+}
+
+/// The time value of a `$date` marker that goes as tag 9: NaN for `"Invalid"`, or the time value
+/// whose `toISOString` is exactly the marker's text. JS makes the same `Date` of that number as
+/// `new Date(text)` does. Any other text (`"2020-01-01"`, a day that does not exist, a year written
+/// with six digits that needs four) goes as JSON text, which JS parses as the JSON path does.
+fn date_time(v: &Value) -> Option<f64> {
+    let text = marker(v, "$date")?.as_str()?;
+    if text == "Invalid" {
+        return Some(f64::NAN);
+    }
+    let b = text.as_bytes();
+    let (year, rest) = match b.first()? {
+        b'+' => (digits(b.get(1..7)?)?, b.get(7..)?),
+        b'-' => (-digits(b.get(1..7)?)?, b.get(7..)?),
+        _ => (digits(b.get(..4)?)?, b.get(4..)?),
+    };
+    let field = |at: usize, n: usize| rest.get(at..at + n).and_then(digits);
+    let days = days_from_civil(year, field(1, 2)?, field(4, 2)?);
+    let ms = days * 86_400_000
+        + field(7, 2)? * 3_600_000
+        + field(10, 2)? * 60_000
+        + field(13, 2)? * 1000
+        + field(16, 3)?;
+    // Whatever the text holds besides those digits (the separators, its length, a month 13, a
+    // February 30, `-000000`) shows in the text `toISOString` writes for the time value.
+    let t = ms as f64;
+    (iso_date(t).as_deref() == Some(text)).then_some(t)
+}
+
+fn digits(b: &[u8]) -> Option<i64> {
+    b.iter().try_fold(0i64, |n, &c| {
+        c.is_ascii_digit().then(|| n * 10 + i64::from(c - b'0'))
+    })
+}
+
+/// `Date.prototype.toISOString` of a time value; `None` where it throws (an invalid date). The
+/// time value is clipped as `new Date(t)` clips it.
+fn iso_date(t: f64) -> Option<String> {
+    if t.is_nan() || t.abs() > 8.64e15 {
+        return None;
+    }
+    let ms = t.trunc() as i64;
+    let (days, in_day) = (ms.div_euclid(86_400_000), ms.rem_euclid(86_400_000));
+    let (year, month, day) = civil_from_days(days);
+    let year = if (0..=9999).contains(&year) {
+        format!("{year:04}")
+    } else if year < 0 {
+        format!("-{:06}", -year)
+    } else {
+        format!("+{year:06}")
+    };
+    Some(format!(
+        "{year}-{month:02}-{day:02}T{:02}:{:02}:{:02}.{:03}Z",
+        in_day / 3_600_000,
+        in_day / 60_000 % 60,
+        in_day / 1000 % 60,
+        in_day % 1000
+    ))
+}
+
+/// Days since 1970-01-01 of a proleptic Gregorian date (month 1 to 12).
+fn days_from_civil(year: i64, month: i64, day: i64) -> i64 {
+    let year = if month <= 2 { year - 1 } else { year };
+    let era = year.div_euclid(400);
+    let year_of_era = year.rem_euclid(400);
+    let day_of_year = (153 * (month + if month > 2 { -3 } else { 9 }) + 2) / 5 + day - 1;
+    let day_of_era = year_of_era * 365 + year_of_era / 4 - year_of_era / 100 + day_of_year;
+    era * 146_097 + day_of_era - 719_468
+}
+
+/// The proleptic Gregorian date of a day since 1970-01-01.
+fn civil_from_days(days: i64) -> (i64, i64, i64) {
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let day_of_era = z.rem_euclid(146_097);
+    let year_of_era =
+        (day_of_era - day_of_era / 1460 + day_of_era / 36_524 - day_of_era / 146_096) / 365;
+    let day_of_year = day_of_era - (365 * year_of_era + year_of_era / 4 - year_of_era / 100);
+    let mp = (5 * day_of_year + 2) / 153;
+    let day = day_of_year - (153 * mp + 2) / 5 + 1;
+    let month = if mp < 10 { mp + 3 } else { mp - 9 };
+    let year = year_of_era + era * 400 + i64::from(month <= 2);
+    (year, month, day)
 }
