@@ -1,78 +1,78 @@
-// CLI, 1600x700: a terminal window showing one docs lookup, excerpted from the real output.
-// Columns are placed by x, not by padding spaces, so they align in any monospace font.
-import { C, svgDoc, text, rect } from "./theme.mjs";
+// CLI, 1280 wide: a terminal window showing one docs lookup, excerpted from real output
+// (captured with: gt-mcp docs react useEffect). Columns sit at fixed x, so they align in any monospace font.
+import { C, W } from "./theme.mjs";
+import { svgDoc, text, rect, line, circle } from "./svg.mjs";
+import { assertFits } from "./parts.mjs";
 
-export const CLI = { w: 1600, h: 700 };
-
-const SIZE = 22;
-const LH = 33;
+const SIZE = 18;
+const LH = 28;
+const FETCHED = "2026-12-10";
 
 export function cliSvg() {
-  const { w, h } = CLI;
-  const win = { x: 72, y: 36, w: w - 144, h: h - 72 };
+  const win = { x: 48, y: 44, w: W - 96 };
   const left = win.x + 40;
   const p = [];
+  const rows = [];
+  const row = (o) => rows.push(o);
 
-  p.push(rect(win.x, win.y, win.w, win.h, { r: 14, fill: "#0d1210", stroke: C.line2 }));
-  p.push(`<line x1="${win.x + 1}" y1="${win.y + 48.5}" x2="${win.x + win.w - 1}" y2="${win.y + 48.5}" stroke="${C.line}"/>`);
-  [0, 1, 2].forEach((i) => p.push(`<circle cx="${win.x + 26 + i * 22}" cy="${win.y + 24}" r="6" fill="${C.line2}"/>`));
-  p.push(text(win.x + win.w / 2, win.y + 30, "~/my-app", { size: 15, mono: true, fill: C.muted, anchor: "middle" }));
+  row({ spans: [["$ ", { fill: C.teal, weight: 700 }], ["gt-mcp docs react useEffect", { fill: C.text }]] });
+  row({ spans: [["# React Documentation", { fill: C.text, weight: 700 }]], gap: 10, tag: "answer header" });
+  row({ spans: [["> Source: deep-fetch \u2014 ", { fill: C.text2 }], ["https://react.dev/reference/react/useEffect.md", { fill: C.tealSoft }]] });
+  row({ spans: [["> Topic: useEffect", { fill: C.text2 }]], gap: 16 });
+  row({ spans: [["## ", { fill: C.muted }], ["Source: https://react.dev/reference/react/useEffect.md", { fill: C.text, weight: 700 }]], tag: "ranked sections" });
+  row({ spans: [["...", { fill: C.muted }]], gap: 4 });
+  row({ spans: [["## ", { fill: C.muted }], ["`useEffect(setup, dependencies?)`", { fill: C.text }]], band: true });
+  row({ spans: [["Call `useEffect` at the top level of your component to declare an Effect:", { fill: C.text2 }]] });
+  row({ spans: [["...", { fill: C.muted }]], gap: 16 });
+  row({ spans: [["## ", { fill: C.muted }], ["Evidence", { fill: C.text, weight: 700 }]], tag: "evidence footer" });
+  row({ spans: [[`- Fetched live ${FETCHED}`, { fill: C.text2 }]] });
+  row({ spans: [["- Source: https://react.dev/reference/react/useEffect.md (deep-fetch)", { fill: C.text2 }]] });
+  row({ spans: [["- Topic coverage: 1/1 terms, 50 occurrences, present in headings + code blocks", { fill: C.text2 }]], gap: 14 });
+  row({ spans: [["$ ", { fill: C.teal, weight: 700 }]], cursor: true });
 
-  const date = new Date().toISOString().slice(0, 10);
-  let y = win.y + 48 + 46;
-  const t = (x, str, o = {}) => p.push(text(left + x, y, str, { size: SIZE, mono: true, fill: C.text2, ...o }));
-  const next = (extra = 0) => (y += LH + extra);
+  const barH = 52;
+  let y = win.y + barH + 44;
+  const placed = rows.map((r) => {
+    const at = y;
+    y += LH + (r.gap ?? 0);
+    return { ...r, y: at };
+  });
+  const winH = y - win.y + 8;
 
-  t(0, "$", { fill: C.teal });
-  t(28, "gt-mcp docs react useEffect", { fill: C.text });
-  next();
-  t(0, "[info] tool.end tool=gt_get_docs req=ea92f5ea 529ms cache=miss resolved=true", { fill: C.muted });
-  next();
+  p.push(rect(win.x, win.y, win.w, winH, { r: 16, fill: "#0a100e", stroke: C.line3, filter: "url(#lift)" }));
+  p.push(rect(win.x + 1, win.y + 1, win.w - 2, barH - 1, { r: 15, fill: C.card2, stroke: null }));
+  p.push(rect(win.x + 1, win.y + 30, win.w - 2, barH - 30, { r: 0, fill: C.card2, stroke: null }));
+  p.push(line(win.x + 1, win.y + barH + 0.5, win.x + win.w - 1, win.y + barH + 0.5, C.line2));
+  [C.line3, C.line3, C.line3].forEach((c, i) => p.push(circle(win.x + 28 + i * 22, win.y + barH / 2, 6.5, { fill: c })));
+  p.push(text(win.x + win.w / 2, win.y + barH / 2 + 5, "~/my-app", { size: 14, mono: true, fill: C.muted, anchor: "middle" }));
 
-  t(0, "# React Documentation", { fill: C.text, weight: 700 });
-  next();
-  t(0, "> Source: deep-fetch \u2014 https://react.dev/reference/react/useEffect.md");
-  next();
-  t(0, "> Topic: useEffect");
-  next(14);
-
-  t(0, "##", { fill: C.muted });
-  t(40, "Source: https://react.dev/reference/react/useEffect.md", { fill: C.text, weight: 700 });
-  next();
-  t(0, "...", { fill: C.muted });
-  next(8);
-  p.push(rect(left - 14, y - 27, 560, 42, { r: 8, fill: C.card2, stroke: null }));
-  t(0, [["## ", { fill: C.muted }], ["`useEffect(setup, dependencies?)`", { fill: C.text }]]);
-  next();
-  t(0, "Call `useEffect` at the top level of your component to declare an Effect:");
-  next();
-  t(0, "...", { fill: C.muted });
-  next(12);
-
-  t(0, "##", { fill: C.muted });
-  t(40, "Evidence", { fill: C.text, weight: 700 });
-  next();
-  for (const l of [
-    `- Fetched live ${date}`,
-    "- Source: https://react.dev/reference/react/useEffect.md (deep-fetch)",
-    "- Topic coverage: 1/1 terms, 50 occurrences, present in headings + code blocks",
-  ]) {
-    t(0, l);
-    next();
+  for (const r of placed) {
+    if (r.band) p.push(rect(win.x + 18, r.y - 21, win.w - 36, 32, { r: 8, fill: C.card2, stroke: null }));
+    const plain = r.spans.map((s) => s[0]).join("");
+    assertFits(plain, SIZE, win.w - 80 - 200, { mono: true });
+    if (r.cursor) {
+      p.push(text(left, r.y, r.spans, { size: SIZE, mono: true }));
+      p.push(rect(left + 2 * SIZE * 0.56, r.y - 16, 10, 21, { r: 1, fill: C.teal, stroke: null, opacity: 0.85 }));
+    } else {
+      p.push(text(left, r.y, r.spans, { size: SIZE, mono: true }));
+    }
+    if (r.tag) {
+      const tw = Math.ceil(r.tag.length * 13 * 0.56) + 24;
+      const tx = win.x + win.w - 36 - tw;
+      p.push(rect(tx, r.y - 19, tw, 26, { r: 13, fill: C.tealDeep, stroke: C.teal, opacity: 0.9 }));
+      p.push(text(tx + tw / 2, r.y - 1.5, r.tag, { size: 13, mono: true, fill: C.tealSoft, anchor: "middle" }));
+    }
   }
-  next(4);
-  t(0, "$", { fill: C.teal });
-  p.push(`<rect x="${left + 28}" y="${y - 20}" width="13" height="26" fill="${C.teal}" opacity="0.85"/>`);
 
+  const h = win.y + winH + 44;
   return svgDoc({
-    w,
+    w: W,
     h,
     id: "cli",
     title: "gt-mcp docs react useEffect in a terminal",
     desc:
-      "Terminal output, shortened, of gt-mcp docs react useEffect: a log line with the tool name, duration and cache status, " +
-      "the Markdown header with its source and topic, the start of the useEffect reference, " +
-      "and an Evidence block listing the fetch date, the source URL and topic coverage.",
+      "Terminal output, shortened, of gt-mcp docs react useEffect: the Markdown header with its source and topic, " +
+      "the start of the useEffect reference, and an Evidence block listing the fetch date, the source URL and topic coverage.",
     body: p.join("\n"),
   });
 }

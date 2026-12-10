@@ -1,62 +1,68 @@
-// Coverage, 1600x900: libraries per language ecosystem as one ranked bar series.
-// Every bar carries its value at the tip, so no value axis is drawn.
-import { C, svgDoc, text, line, hbar, textWidth, esc } from "./theme.mjs";
-import { topEcosystems } from "./data.mjs";
+// Coverage: everything the server covers, counted from src/ at render time.
+import { W, M } from "./theme.mjs";
+import { svgDoc } from "./svg.mjs";
+import { header, kpi, footer } from "./parts.mjs";
+import { ecosystemPanel, auditPanel, surfacePanel } from "./coverage-parts.mjs";
 
-export const COVERAGE = { w: 1600, h: 900 };
+const GAP = 16;
 
 export function coverageSvg(stats) {
-  const { w, h } = COVERAGE;
-  const rows = topEcosystems(stats);
-  const p = [];
-
-  p.push(text(72, 104, `${stats.libraries} libraries across ${stats.ecosystems.length} ecosystems`, { size: 36, weight: 600 }));
-  p.push(
-    text(72, 144, "Registry entries per language ecosystem. A library that supports several ecosystems counts in each.", {
-      size: 21,
-      fill: C.text2,
-    }),
-  );
-
-  const top = 206;
-  const bottom = h - 72;
-  const pitch = Math.min(44, (bottom - top) / rows.length);
-  const barH = Math.min(24, Math.round(pitch * 0.58));
-  const labelRight = 72 + Math.ceil(Math.max(...rows.map((r) => textWidth(r.label, 20))) + 8);
-  const x0 = labelRight + 24;
-  const max = Math.max(...rows.map((r) => r.count));
-  const valueRoom = 80;
-  const scale = (w - 72 - valueRoom - x0) / max;
-
-  rows.forEach((r, i) => {
-    const cy = Math.round(top + pitch * i + pitch / 2);
-    const len = Math.max(2, Math.round(r.count * scale));
-    const fill = r.other ? C.barMuted : C.bar;
-    p.push(`<g><title>${esc(r.label)}: ${r.count}</title>`);
-    p.push(text(labelRight, cy + 7, r.label, { size: 20, fill: r.other ? C.text2 : C.text, anchor: "end" }));
-    p.push(hbar(x0, cy - barH / 2, len, barH, fill));
-    p.push(text(x0 + len + 12, cy + 7, String(r.count), { size: 19, weight: 600, fill: C.text }));
-    if (r.other) {
-      const detail = r.members.map((m) => `${m.label} ${m.count}`).join(", ");
-      const dx = x0 + len + 12 + textWidth(String(r.count), 19, { weight: 600 }) + 22;
-      p.push(text(dx, cy + 6, detail, { size: 16, mono: true, fill: C.muted }));
-    }
-    p.push("</g>");
+  const { audit, surface } = stats;
+  const head = header({
+    eyebrow: "Coverage",
+    title: "What GroundTruth covers",
+    subtitle: "Libraries, audit rules, search topics and the MCP surface, as counted in the repository.",
   });
+  const p = [...head.parts];
 
-  // Baseline the bars grow from.
-  p.push(line(x0 + 0.5, top - 8, x0 + 0.5, top + pitch * rows.length + 8, C.line2));
+  const tiles = [
+    [stats.libraries, "Libraries", "registry"],
+    [stats.ecosystems.length, "Ecosystems", "by language"],
+    [audit.total, "Audit rules", `${audit.categories.length} categories`],
+    [surface.topics, "Search topics", `${surface.topicHosts} hosts`],
+    [stats.toolCount, "Tools", "MCP and CLI"],
+    [surface.prompts.length, "Prompts", "templates"],
+    [surface.resources.length, "Resources", "gt:// URIs"],
+  ];
+  const tw = (W - 2 * M - GAP * (tiles.length - 1)) / tiles.length;
+  let y = head.bottom + 14;
+  tiles.forEach(([v, label, note], i) => p.push(...kpi(Math.round(M + i * (tw + GAP)), y, Math.round(tw), 108, v, label, note)));
+  y += 108 + 20;
 
-  const listed = rows.map((r) => `${r.label} ${r.count}`).join(", ");
-  const other = rows.find((r) => r.other);
+  const pw = (W - 2 * M - GAP) / 2;
+  const ecoPitch = 22;
+  const auditPitch = Math.round((ecoPitch * stats.ecosystems.length) / audit.categories.length);
+  const ph = 74 + ecoPitch * stats.ecosystems.length + 62;
+  p.push(...ecosystemPanel(M, y, pw, ph, stats, ecoPitch));
+  p.push(...auditPanel(M + pw + GAP, y, pw, ph, stats, auditPitch));
+  y += ph + GAP;
+
+  const rows = [
+    { label: "Dependency manifests", note: "read by gt_auto_scan", items: [...surface.manifests, "*.ipynb"] },
+    { label: "Audited file types", note: "scanned by gt_audit", items: audit.extensions },
+    { label: "Prompts", note: "MCP workflow templates", items: surface.prompts },
+    { label: "Resources", note: "browsable over MCP", items: surface.resources },
+    { label: "Name resolution", note: "when the registry has no match", items: surface.fallbacks },
+  ];
+  const sp = surfacePanel(M, y, W - 2 * M, rows);
+  p.push(...sp.parts);
+  y += sp.height + 24;
+
+  const h = y + 56;
+  p.push(...footer(h));
+
+  const eco = stats.ecosystems.map((e) => `${e.label} ${e.count}`).join(", ");
+  const cats = audit.categories.map((c) => `${c.name} ${c.total}`).join(", ");
   return svgDoc({
-    w,
+    w: W,
     h,
     id: "coverage",
-    title: `GroundTruth coverage: ${stats.libraries} libraries across ${stats.ecosystems.length} ecosystems`,
+    title: `GroundTruth coverage: ${stats.libraries} libraries, ${audit.total} audit rules, ${stats.toolCount} tools`,
     desc:
-      `Horizontal bar chart of registry libraries per language ecosystem; a library that supports several ecosystems counts in each. ${listed}.` +
-      (other ? ` Other combines ${other.members.map((m) => `${m.label} ${m.count}`).join(", ")}.` : ""),
+      `${stats.libraries} registry libraries across ${stats.ecosystems.length} language ecosystems (${eco}); a library for several languages counts in each. ` +
+      `${audit.total} audit rules in ${audit.categories.length} categories (${cats}); severity: ${Object.entries(audit.severity).map(([k, v]) => `${v} ${k}`).join(", ")}. ` +
+      `${surface.topics} curated search topics from ${surface.topicHosts} hosts, ${stats.toolCount} tools, ${surface.prompts.length} prompts (${surface.prompts.join(", ")}), ${surface.resources.length} resources (${surface.resources.join(", ")}). ` +
+      `Dependency manifests: ${surface.manifests.join(", ")} and notebooks. Audited file types: ${audit.extensions.join(", ")}. Name resolution falls back to ${surface.fallbacks.join(", ")}.`,
     body: p.join("\n"),
   });
 }

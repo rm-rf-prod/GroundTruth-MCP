@@ -1,132 +1,124 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="hero-title hero-desc">
-<title id="hero-title">GroundTruth: live, official documentation and code audits for AI coding agents</title>
-<desc id="hero-desc">GroundTruth MCP server (@groundtruth-mcp/gt-mcp). 795 libraries, 14 MCP tools, 107 audit rules, 21 ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI and OWASP converge on one verified answer.</desc>
+<title id="hero-title">GroundTruth: MCP server for live library documentation, best practices and code audits</title>
+<desc id="hero-desc">GroundTruth MCP server (@groundtruth-mcp/gt-mcp), installed with npx. 795 libraries, 14 MCP tools, 107 audit rules, 21 ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI, MDN and OWASP converge on one verified answer with an evidence footer.</desc>
 <defs>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
 .m { font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Ubuntu Sans Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace; }
 .t { font-variant-numeric: tabular-nums; }
 </style>
+<linearGradient id="bgfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1513"/><stop offset="1" stop-color="#070b0a"/></linearGradient>
+<linearGradient id="aura" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d9ae" stop-opacity="0.11"/><stop offset="0.35" stop-color="#00d9ae" stop-opacity="0.035"/><stop offset="0.7" stop-color="#00d9ae" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.055"/></pattern>
+<linearGradient id="panelfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16211e"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<linearGradient id="markfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2d28"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.38"/></filter>
+<clipPath id="frame"><rect width="1280" height="640" rx="20"/></clipPath>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
 <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/>
 <feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="0.9"/></feComponentTransfer>
 <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
 </filter>
-<linearGradient id="strand" gradientUnits="userSpaceOnUse" x1="0" y1="128" x2="0" y2="434">
-<stop offset="0" stop-color="#2b3833"/><stop offset="0.6" stop-color="#00d4aa" stop-opacity="0.28"/><stop offset="1" stop-color="#00d4aa" stop-opacity="0.85"/>
-</linearGradient>
-<radialGradient id="halo" cx="990" cy="434" r="320" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#00d4aa" stop-opacity="0.07"/><stop offset="1" stop-color="#00d4aa" stop-opacity="0"/>
-</radialGradient>
+<linearGradient id="strand" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="378"><stop offset="0" stop-color="#3d514a"/><stop offset="0.6" stop-color="#00d9ae" stop-opacity="0.35"/><stop offset="1" stop-color="#00d9ae" stop-opacity="0.9"/></linearGradient>
 </defs>
-<rect width="1280" height="640" fill="#0a0d0c"/>
-<rect width="1280" height="640" fill="url(#halo)"/>
-<line x1="88" y1="434.5" x2="1192" y2="434.5" stroke="#2b3833" stroke-width="1"/>
-<line x1="88.5" y1="435" x2="88.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="104.5" y1="435" x2="104.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="120.5" y1="435" x2="120.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="136.5" y1="435" x2="136.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="152.5" y1="435" x2="152.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="168.5" y1="435" x2="168.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="184.5" y1="435" x2="184.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="200.5" y1="435" x2="200.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="216.5" y1="435" x2="216.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="232.5" y1="435" x2="232.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="248.5" y1="435" x2="248.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="264.5" y1="435" x2="264.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="280.5" y1="435" x2="280.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="296.5" y1="435" x2="296.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="312.5" y1="435" x2="312.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="328.5" y1="435" x2="328.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="344.5" y1="435" x2="344.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="360.5" y1="435" x2="360.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="376.5" y1="435" x2="376.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="392.5" y1="435" x2="392.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="408.5" y1="435" x2="408.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="424.5" y1="435" x2="424.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="440.5" y1="435" x2="440.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="456.5" y1="435" x2="456.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="472.5" y1="435" x2="472.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="488.5" y1="435" x2="488.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="504.5" y1="435" x2="504.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="520.5" y1="435" x2="520.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="536.5" y1="435" x2="536.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="552.5" y1="435" x2="552.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="568.5" y1="435" x2="568.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="584.5" y1="435" x2="584.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="600.5" y1="435" x2="600.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="616.5" y1="435" x2="616.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="632.5" y1="435" x2="632.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="648.5" y1="435" x2="648.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="664.5" y1="435" x2="664.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="680.5" y1="435" x2="680.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="696.5" y1="435" x2="696.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="712.5" y1="435" x2="712.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="728.5" y1="435" x2="728.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="744.5" y1="435" x2="744.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="760.5" y1="435" x2="760.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="776.5" y1="435" x2="776.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="792.5" y1="435" x2="792.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="808.5" y1="435" x2="808.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="824.5" y1="435" x2="824.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="840.5" y1="435" x2="840.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="856.5" y1="435" x2="856.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="872.5" y1="435" x2="872.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="888.5" y1="435" x2="888.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="904.5" y1="435" x2="904.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="920.5" y1="435" x2="920.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="936.5" y1="435" x2="936.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="952.5" y1="435" x2="952.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="968.5" y1="435" x2="968.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="984.5" y1="435" x2="984.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1000.5" y1="435" x2="1000.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1016.5" y1="435" x2="1016.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1032.5" y1="435" x2="1032.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1048.5" y1="435" x2="1048.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="1064.5" y1="435" x2="1064.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1080.5" y1="435" x2="1080.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1096.5" y1="435" x2="1096.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1112.5" y1="435" x2="1112.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1128.5" y1="435" x2="1128.5" y2="445" stroke="#2b3833" stroke-width="1"/>
-<line x1="1144.5" y1="435" x2="1144.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1160.5" y1="435" x2="1160.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1176.5" y1="435" x2="1176.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<line x1="1192.5" y1="435" x2="1192.5" y2="439" stroke="#1f2925" stroke-width="1"/>
-<path d="M886,130 C886,297.20000000000005 990,282 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M990,130 C990,297.20000000000005 990,282 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M1094,130 C1094,297.20000000000005 990,282 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M834,188 C834,323.3 990,311 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M938,188 C938,323.3 990,311 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M1042,188 C1042,323.3 990,311 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<path d="M1146,188 C1146,323.3 990,311 990,425" fill="none" stroke="url(#strand)" stroke-width="1.25"/>
-<rect x="844.5" y="98.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="886" y="119" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">llms.txt</text>
-<rect x="948.5" y="98.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="990" y="119" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">docs</text>
-<rect x="1052.5" y="98.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1094" y="119" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">GitHub</text>
-<rect x="792.5" y="156.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="834" y="177" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">npm</text>
-<rect x="896.5" y="156.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="938" y="177" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">PyPI</text>
-<rect x="1000.5" y="156.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1042" y="177" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">MDN</text>
-<rect x="1104.5" y="156.5" width="83" height="31" rx="16" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1146" y="177" font-size="14" fill="#a9b5b0" text-anchor="middle" class="m">OWASP</text>
-<circle cx="990" cy="434" r="15" fill="none" stroke="#00d4aa" stroke-opacity="0.3"/>
-<circle cx="990" cy="434" r="6" fill="#00d4aa" filter="url(#glow)"/>
-<text x="990" y="474" font-size="15" fill="#00d4aa" text-anchor="middle" class="m">verified answer</text>
-<circle cx="92" cy="143" r="4" fill="#00d4aa"/>
-<text x="106" y="149" font-size="16" fill="#a9b5b0" class="m">MCP server  /  @groundtruth-mcp/gt-mcp</text>
-<text x="83" y="258" font-size="108" font-weight="700" fill="#f1f5f3" letter-spacing="-3">GroundTruth</text>
-<text x="88" y="318" font-size="30" font-weight="500" fill="#f1f5f3">Live, official documentation and code audits</text>
-<text x="88" y="358" font-size="30" font-weight="500" fill="#a9b5b0">for AI coding agents.</text>
-<rect x="88.5" y="490.5" width="161" height="51" rx="12" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="169" y="523" font-size="16" fill="#f1f5f3" text-anchor="middle"><tspan fill="#f1f5f3" font-weight="700" font-size="21">795</tspan><tspan fill="#a9b5b0" font-size="18">  libraries</tspan></text>
-<rect x="262.5" y="490.5" width="163" height="51" rx="12" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="344" y="523" font-size="16" fill="#f1f5f3" text-anchor="middle"><tspan fill="#f1f5f3" font-weight="700" font-size="21">14</tspan><tspan fill="#a9b5b0" font-size="18">  MCP tools</tspan></text>
-<rect x="438.5" y="490.5" width="180" height="51" rx="12" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="528.5" y="523" font-size="16" fill="#f1f5f3" text-anchor="middle"><tspan fill="#f1f5f3" font-weight="700" font-size="21">107</tspan><tspan fill="#a9b5b0" font-size="18">  audit rules</tspan></text>
-<rect x="631.5" y="490.5" width="177" height="51" rx="12" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="720" y="523" font-size="16" fill="#f1f5f3" text-anchor="middle"><tspan fill="#f1f5f3" font-weight="700" font-size="21">21</tspan><tspan fill="#a9b5b0" font-size="18">  ecosystems</tspan></text>
+<g clip-path="url(#frame)">
+<rect width="1280" height="640" fill="url(#bgfill)"/>
+<rect width="1280" height="640" fill="url(#dots)"/>
+<rect width="1280" height="640" fill="url(#aura)"/>
+<rect x="80.5" y="62.5" width="39" height="39" rx="10.4" fill="url(#markfill)" stroke="#3d514a" stroke-width="1"/>
+<path d="M88.8,70 L100,85.2" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M100,70 L100,85.2" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M111.2,70 L100,85.2" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round" fill="none"/>
+<line x1="88" y1="92.4" x2="112" y2="92.4" stroke="#b0bdb8" stroke-width="2" stroke-linecap="round"/>
+<circle cx="100" cy="85.2" r="3.6" fill="#00d9ae"/>
+<text x="136" y="88" font-size="14" font-weight="600" fill="#00d9ae" letter-spacing="1.6" class="m">MCP SERVER  /  LIVE DOCUMENTATION  /  CODE AUDITS</text>
+<text x="76" y="206" font-size="96" font-weight="700" fill="#f3f7f5" letter-spacing="-3">GroundTruth</text>
+<text x="80" y="262" font-size="28" font-weight="500" fill="#f3f7f5">Live library documentation, best practices</text>
+<text x="80" y="300" font-size="28" font-weight="500" fill="#b0bdb8">and code audits for every MCP client.</text>
+<rect x="80.5" y="340.5" width="440" height="51" rx="12" fill="#16211e" stroke="#3d514a" stroke-width="1"/>
+<text x="102" y="373" font-size="18" font-weight="700" fill="#00d9ae" class="m">$</text>
+<text x="126" y="373" font-size="18" fill="#f3f7f5" class="m">npx -y @groundtruth-mcp/gt-mcp@latest</text>
+<text x="80" y="480" font-size="40" font-weight="700" fill="#f3f7f5" class="t">795</text>
+<text x="80" y="506" font-size="16" fill="#b0bdb8">libraries</text>
+<line x1="163.18" y1="440" x2="163.18" y2="506" stroke="#2b3b36" stroke-width="1"/>
+<text x="179.68" y="480" font-size="40" font-weight="700" fill="#f3f7f5" class="t">14</text>
+<text x="179.68" y="506" font-size="16" fill="#b0bdb8">tools</text>
+<line x1="240.3" y1="440" x2="240.3" y2="506" stroke="#2b3b36" stroke-width="1"/>
+<text x="256.8" y="480" font-size="40" font-weight="700" fill="#f3f7f5" class="t">107</text>
+<text x="256.8" y="506" font-size="16" fill="#b0bdb8">audit rules</text>
+<line x1="348.028" y1="440" x2="348.028" y2="506" stroke="#2b3b36" stroke-width="1"/>
+<text x="364.528" y="480" font-size="40" font-weight="700" fill="#f3f7f5" class="t">21</text>
+<text x="364.528" y="506" font-size="16" fill="#b0bdb8">ecosystems</text>
+<text x="80" y="572" font-size="15" fill="#8a9892" class="m">Native Rust binary  /  Node.js fallback  /  Linux, macOS, Windows</text>
+<rect x="712.5" y="48.5" width="519" height="543" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="728" y1="49.5" x2="1216" y2="49.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="736" y="86" font-size="20" font-weight="600" fill="#f3f7f5">Sources</text>
+<line x1="713" y1="106.5" x2="1231" y2="106.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="1208" y="85" font-size="14" fill="#8a9892" text-anchor="end" class="m">at request time</text>
+<path d="M868,176 C868,286 972,276 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M972,176 C972,286 972,276 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M1076,176 C1076,286 972,276 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M816,228 C816,309.4 972,302 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M920,228 C920,309.4 972,302 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M1024,228 C1024,309.4 972,302 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<path d="M1128,228 C1128,309.4 972,302 972,376" fill="none" stroke="url(#strand)" stroke-width="1.5"/>
+<rect x="823" y="144.5" width="90" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="868" y="165" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">llms.txt</text>
+<rect x="943" y="144.5" width="58" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="972" y="165" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">docs</text>
+<rect x="1039" y="144.5" width="74" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="1076" y="165" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">GitHub</text>
+<rect x="790.5" y="196.5" width="51" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="816" y="217" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">npm</text>
+<rect x="891" y="196.5" width="58" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="920" y="217" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">PyPI</text>
+<rect x="998.5" y="196.5" width="51" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="1024" y="217" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">MDN</text>
+<rect x="1095" y="196.5" width="66" height="31" rx="16" fill="#101816" stroke="#3d514a" stroke-width="1"/>
+<text x="1128" y="217" font-size="14" fill="#b0bdb8" text-anchor="middle" class="m">OWASP</text>
+<line x1="740" y1="386.5" x2="1204" y2="386.5" stroke="#3d514a" stroke-width="1"/>
+<line x1="740.5" y1="387" x2="740.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="754.5" y1="387" x2="754.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="768.5" y1="387" x2="768.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="782.5" y1="387" x2="782.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="796.5" y1="387" x2="796.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="810.5" y1="387" x2="810.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="824.5" y1="387" x2="824.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="838.5" y1="387" x2="838.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="852.5" y1="387" x2="852.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="866.5" y1="387" x2="866.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="880.5" y1="387" x2="880.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="894.5" y1="387" x2="894.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="908.5" y1="387" x2="908.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="922.5" y1="387" x2="922.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="936.5" y1="387" x2="936.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="950.5" y1="387" x2="950.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="964.5" y1="387" x2="964.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="978.5" y1="387" x2="978.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="992.5" y1="387" x2="992.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1006.5" y1="387" x2="1006.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1020.5" y1="387" x2="1020.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="1034.5" y1="387" x2="1034.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1048.5" y1="387" x2="1048.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1062.5" y1="387" x2="1062.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1076.5" y1="387" x2="1076.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1090.5" y1="387" x2="1090.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="1104.5" y1="387" x2="1104.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1118.5" y1="387" x2="1118.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1132.5" y1="387" x2="1132.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1146.5" y1="387" x2="1146.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1160.5" y1="387" x2="1160.5" y2="396" stroke="#3d514a" stroke-width="1"/>
+<line x1="1174.5" y1="387" x2="1174.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1188.5" y1="387" x2="1188.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<line x1="1202.5" y1="387" x2="1202.5" y2="391" stroke="#2b3b36" stroke-width="1"/>
+<circle cx="972" cy="386" r="26" fill="#00d9ae" fill-opacity="0.08"/>
+<circle cx="972" cy="386" r="15" fill="none" stroke="#00d9ae" stroke-opacity="0.4"/>
+<circle cx="972" cy="386" r="6.5" fill="#00d9ae" filter="url(#glow)"/>
+<text x="972" y="432" font-size="16" font-weight="600" fill="#00d9ae" text-anchor="middle" class="m">verified answer</text>
+<rect x="752.5" y="456.5" width="439" height="77" rx="10" fill="#070b0a" stroke="#2b3b36" stroke-width="1"/>
+<text x="770" y="481" font-size="14" font-weight="700" fill="#f3f7f5" class="m">## Evidence</text>
+<text x="770" y="502" font-size="14" fill="#b0bdb8" class="m">- Fetched live, sources listed</text>
+<text x="770" y="523" font-size="14" fill="#b0bdb8" class="m">- Topic coverage: 1/1 terms</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="639" rx="19.5" fill="none" stroke="#3d514a"/>
 </svg>

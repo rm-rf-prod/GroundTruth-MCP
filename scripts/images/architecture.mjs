@@ -1,151 +1,128 @@
-// Request flow, 1600x900. Row 1 runs left to right out to the sources, row 2
-// runs back right to left, and the answer returns to the client it came from.
-import { C, svgDoc, text, rect, glowFilter } from "./theme.mjs";
+// Request flow, 1280 wide. Row 1 runs left to right out to the sources, row 2 runs back
+// right to left, and the answer returns to the client it came from.
+import { C, W, M } from "./theme.mjs";
+import { svgDoc, text, rect, line, circle, glowFilter } from "./svg.mjs";
+import { header, panel, footer, assertFits } from "./parts.mjs";
 
-export const ARCH = { w: 1600, h: 900 };
+const COLS = [216, 304, 224, 288];
+const GAP = 40;
+const PAD = 24;
+const BODY = 58 + 34;
+// Fallback order of src/services/resolve.ts: each step tries its sources in parallel.
+const RESOLVE_STEPS = ["npm, PyPI", "crates.io, Go modules", "npm, GitHub search"];
 
-const ROW1 = 214;
-const ROW2 = 610;
-const LH = 33;
-const HEAD = 52; // y offset of a card title baseline, also where the flow arrows attach
-
-function card({ x, y, w, h, num, title, accent = false }) {
-  const out = [rect(x, y, w, h, { r: 14, fill: C.card, stroke: accent ? C.teal : C.line2 })];
-  if (num) out.push(text(x + 24, y + 30, num, { size: 16, mono: true, fill: C.muted }));
-  out.push(text(x + 24, y + HEAD + 8, title, { size: 25, weight: 600 }));
-  return out;
-}
-
-const body = (x, y, lines, o = {}) =>
-  lines.map((l, i) => text(x, y + i * (o.lh ?? LH), l, { size: o.size ?? 21, fill: o.fill ?? C.text2, mono: o.mono }));
-
-function arrow(x1, y1, x2, y2, color = C.gray, marker = "ah") {
+function arrow(x1, y1, x2, y2, color = C.line3, marker = "ah") {
   return `<path d="M${x1},${y1} L${x2},${y2}" stroke="${color}" stroke-width="1.5" fill="none" marker-end="url(#${marker})"/>`;
 }
 
+/** Plain text lines inside a card; throws when one would leave the card. */
+function lines(card, rows, o = {}) {
+  const { size = 17, pitch = 28, mono = false, fill = C.text2, start = BODY } = o;
+  return rows.map((r, i) => text(card.x + PAD, card.y + start + i * pitch, assertFits(r, size, card.w - 2 * PAD, { mono }), { size, mono, fill }));
+}
+
 export function architectureSvg(stats) {
-  const { w, h } = ARCH;
-  const p = [];
-  const gap = 36;
-  const cols = [];
-  let cx = 72;
-  for (const cw of [216, 348, 232, 340, 172]) {
-    cols.push({ x: cx, w: cw });
-    cx += cw + gap;
-  }
-  const [cClient, cTools, cResolve, cFetch, cCache] = cols;
+  const { surface } = stats;
+  for (const label of surface.fallbacks) if (!RESOLVE_STEPS.join(" ").includes(label)) throw new Error(`resolve step list lacks ${label}`);
+  const head = header({
+    eyebrow: "How it works",
+    title: "How a request flows",
+    subtitle: "Every answer is fetched from the official source at request time, then cleaned, ranked and checked.",
+  });
+  const p = [...head.parts];
+  const y1 = head.bottom + 22;
+  const h1 = 318;
+  let cx = M;
+  const c = COLS.map((w) => {
+    const col = { x: cx, w };
+    cx += w + GAP;
+    return col;
+  });
+  const row1 = c.map((col) => ({ ...col, y: y1, h: h1 }));
+  const [client, tools, resolve, fetch] = row1;
 
-  p.push(text(72, 104, "How a request flows", { size: 36, weight: 600 }));
-  p.push(
-    text(72, 144, "Every answer is fetched from the official source at request time, then cleaned, ranked and checked.", {
-      size: 21,
-      fill: C.text2,
-    }),
-  );
+  p.push(...panel(client.x, y1, client.w, h1, { title: "Client", tag: "01" }));
+  p.push(...lines(client, ["Any MCP client", "stdio or HTTP", "gt-mcp CLI"]));
+  p.push(rect(client.x + PAD, y1 + h1 - 62, client.w - 2 * PAD, 38, { r: 9, fill: C.bg0, stroke: C.line2 }));
+  p.push(text(client.x + PAD + 14, y1 + h1 - 38, assertFits("use gt for react", 14, client.w - 2 * PAD - 28, { mono: true }), { size: 14, mono: true, fill: C.text2 }));
 
-  // Row 1: out to the sources.
-  const clientH = 104 + 2 * LH + 30;
-  p.push(...card({ ...cClient, y: ROW1, h: clientH, num: "01", title: "Client" }));
-  p.push(...body(cClient.x + 24, ROW1 + 104, ["Any MCP agent", "stdio or HTTP", "gt-mcp CLI"]));
-
-  const half = Math.ceil(stats.toolNames.length / 2);
-  const toolsH = 104 + (half - 1) * LH + 30;
-  p.push(...card({ ...cTools, y: ROW1, h: toolsH, num: "02", title: `${stats.toolCount} tools` }));
-  p.push(text(cTools.x + cTools.w - 24, ROW1 + 30, "gt_*", { size: 16, mono: true, fill: C.muted, anchor: "end" }));
+  p.push(...panel(tools.x, y1, tools.w, h1, { title: `${stats.toolCount} tools`, tag: "02" }));
   const names = stats.toolNames.map((n) => n.replace(/^gt_/, ""));
-  p.push(...body(cTools.x + 24, ROW1 + 104, names.slice(0, half), { mono: true, size: 17 }));
-  p.push(...body(cTools.x + 24 + 166, ROW1 + 104, names.slice(half), { mono: true, size: 17 }));
+  const half = Math.ceil(names.length / 2);
+  const colW = Math.ceil(Math.max(...names.map((n) => n.length)) * 14 * 0.56) + 18;
+  [names.slice(0, half), names.slice(half)].forEach((col, i) =>
+    p.push(...lines({ ...tools, x: tools.x + i * colW, w: tools.w - i * colW }, col, { mono: true, size: 14, pitch: 28 })),
+  );
 
-  const resolveRows = [["Registry", String(stats.libraries)], ["npm"], ["PyPI"], ["crates.io"], ["Go modules"]];
-  const resolveH = 104 + (resolveRows.length - 1) * 35 + 30;
-  p.push(...card({ ...cResolve, y: ROW1, h: resolveH, num: "03", title: "Resolve" }));
-  resolveRows.forEach(([label, value], i) => {
-    const y = ROW1 + 104 + i * 35;
-    p.push(text(cResolve.x + 24, y, label, { size: 21, fill: i === 0 ? C.text : C.text2 }));
-    if (value) p.push(text(cResolve.x + cResolve.w - 24, y, value, { size: 18, mono: true, fill: C.teal, anchor: "end" }));
-  });
+  p.push(...panel(resolve.x, y1, resolve.w, h1, { title: "Resolve", tag: "03" }));
+  p.push(text(resolve.x + PAD, y1 + BODY, "Registry", { size: 17, weight: 600 }));
+  p.push(text(resolve.x + resolve.w - PAD, y1 + BODY, String(stats.libraries), { size: 16, mono: true, fill: C.teal, anchor: "end" }));
+  p.push(...lines(resolve, ["no match, tries in turn", ...RESOLVE_STEPS], { start: BODY + 32, pitch: 28, size: 17 }).map((t, i) => (i === 0 ? t.replace(C.text2, C.muted).replace('font-size="17"', 'font-size="15"') : t)));
 
+  p.push(...panel(fetch.x, y1, fetch.w, h1, { title: "Cache and fetch", tag: "04" }));
+  p.push(text(fetch.x + PAD, y1 + BODY, "Cache", { size: 17, weight: 600 }));
+  p.push(text(fetch.x + fetch.w - PAD, y1 + BODY, "memory LRU, disk", { size: 15, mono: true, fill: C.muted, anchor: "end" }));
+  p.push(line(fetch.x + PAD, y1 + BODY + 16.5, fetch.x + fetch.w - PAD, y1 + BODY + 16.5, C.line2));
   const steps = ["llms.txt", "Markdown negotiation", "HTML to Markdown", "GitHub docs", "Reader fallback"];
-  const fetchH = 104 + (steps.length - 1) * 42 + 30;
-  p.push(...card({ ...cFetch, y: ROW1, h: fetchH, num: "04", title: "Fetch chain" }));
-  p.push(text(cFetch.x + cFetch.w - 24, ROW1 + 30, "first good hit wins", { size: 16, mono: true, fill: C.muted, anchor: "end" }));
-  const railX = cFetch.x + 36;
-  p.push(`<line x1="${railX}" y1="${ROW1 + 98}" x2="${railX}" y2="${ROW1 + 98 + (steps.length - 1) * 42}" stroke="${C.line2}"/>`);
+  const sy = y1 + BODY + 54;
+  const rail = fetch.x + PAD + 11;
+  p.push(line(rail + 0.5, sy - 6, rail + 0.5, sy - 6 + (steps.length - 1) * 31, C.line3));
   steps.forEach((s, i) => {
-    const y = ROW1 + 104 + i * 42;
-    p.push(`<circle cx="${railX}" cy="${y - 6}" r="11" fill="${C.card2}" stroke="${C.line2}"/>`);
-    p.push(text(railX, y - 1, String(i + 1), { size: 13, mono: true, fill: C.text2, anchor: "middle" }));
-    p.push(text(railX + 26, y, s, { size: 21, fill: C.text2 }));
+    const ty = sy + i * 31;
+    p.push(circle(rail, ty - 6, 11, { fill: C.card2, stroke: C.line3 }));
+    p.push(text(rail, ty - 1.5, String(i + 1), { size: 12, mono: true, fill: C.text2, anchor: "middle" }));
+    p.push(text(rail + 26, ty, assertFits(s, 17, fetch.w - 2 * PAD - 26), { size: 17, fill: C.text2 }));
   });
+  p.push(text(fetch.x + PAD, y1 + h1 - 20, "first good hit wins", { size: 14, mono: true, fill: C.muted }));
 
-  // Cache sits beside the fetch chain: read before, written after.
-  const cacheH = 104 + LH + 62;
-  const cacheY = ROW1 + Math.round((fetchH - cacheH) / 2);
-  p.push(...card({ ...cCache, y: cacheY, h: cacheH, title: "Cache" }));
-  p.push(text(cCache.x + 24, cacheY + 30, "checked first", { size: 16, mono: true, fill: C.muted }));
-  p.push(...body(cCache.x + 24, cacheY + 104, ["Memory LRU", "Disk"]));
-  p.push(text(cCache.x + 24, cacheY + 104 + LH + 30, "~/.gt-mcp-cache", { size: 15, mono: true, fill: C.muted }));
-  const cmY = cacheY + cacheH / 2;
-  p.push(
-    `<path d="M${cFetch.x + cFetch.w + 4},${cmY} H${cCache.x - 4}" stroke="${C.gray}" stroke-width="1.5" marker-start="url(#ahs)" marker-end="url(#ah)"/>`,
-  );
+  const a1 = y1 + 29;
+  for (let i = 0; i < 3; i++) p.push(arrow(row1[i].x + row1[i].w + 6, a1, row1[i + 1].x - 8, a1));
 
-  const a1 = ROW1 + HEAD;
-  p.push(arrow(cClient.x + cClient.w + 4, a1, cTools.x - 6, a1));
-  p.push(arrow(cTools.x + cTools.w + 4, a1, cResolve.x - 6, a1));
-  p.push(arrow(cResolve.x + cResolve.w + 4, a1, cFetch.x - 6, a1));
-
-  // Row 2: back toward the client.
-  const fx = cFetch.x + cFetch.w / 2;
-  p.push(arrow(fx, ROW1 + fetchH + 4, fx, ROW2 - 6));
-  const row2H = clientH;
+  const y2 = y1 + h1 + 72;
+  const h2 = 172;
   const row2 = [
-    [cFetch, "05", "Sanitize", ["Prompt-injection filter", "SSRF guard", "Boilerplate stripped"]],
-    [cResolve, "06", "BM25 ranking", ["Scores sections", "for the topic", "Fits a token budget"]],
-    [cTools, "07", "Evidence gate", ["Topic terms must appear", "in the source text,", "or it reports a miss"]],
+    [fetch, "05", "Sanitize", ["Prompt-injection filter", "SSRF guard", "Boilerplate stripped"]],
+    [resolve, "06", "BM25 ranking", ["Scores sections", "for the topic", "Fits a token budget"]],
+    [tools, "07", "Evidence gate", ["Topic terms must appear", "in the source text, or", "the answer is a miss"]],
   ];
-  for (const [col, num, title, lines] of row2) {
-    p.push(...card({ ...col, y: ROW2, h: row2H, num, title }));
-    p.push(...body(col.x + 24, ROW2 + 104, lines));
+  p.push(arrow(fetch.x + fetch.w / 2, y1 + h1 + 6, fetch.x + fetch.w / 2, y2 - 8));
+  for (const [col, num, title, rows] of row2) {
+    p.push(...panel(col.x, y2, col.w, h2, { title, tag: num }));
+    p.push(...lines({ ...col, y: y2 }, rows));
   }
-  p.push(rect(cClient.x, ROW2, cClient.w, row2H, { r: 14, fill: "none", stroke: C.teal, opacity: 0.6 }).replace("/>", ' filter="url(#glow)"/>'));
-  p.push(...card({ ...cClient, y: ROW2, h: row2H, num: "08", title: "Answer", accent: true }));
-  p.push(...body(cClient.x + 24, ROW2 + 104, ["Ranked excerpts", "Sources + date", "Topic coverage"]));
+  const ans = { x: client.x, y: y2, w: client.w };
+  p.push(...panel(ans.x, y2, ans.w, h2, { title: "Answer", tag: "08" }));
+  p.push(rect(ans.x, y2, ans.w, h2, { r: 16, fill: "none", stroke: C.teal, sw: 1.5, filter: "url(#glow)" }));
+  p.push(...lines({ ...ans }, ["Ranked excerpts", "Sources and date", "Topic coverage"]));
 
-  const a2 = ROW2 + HEAD;
-  p.push(arrow(cFetch.x - 4, a2, cResolve.x + cResolve.w + 6, a2));
-  p.push(arrow(cResolve.x - 4, a2, cTools.x + cTools.w + 6, a2));
-  p.push(arrow(cTools.x - 4, a2, cClient.x + cClient.w + 6, a2, C.teal, "aht"));
+  const a2 = y2 + 29;
+  p.push(arrow(fetch.x - 6, a2, resolve.x + resolve.w + 8, a2));
+  p.push(arrow(resolve.x - 6, a2, tools.x + tools.w + 8, a2));
+  p.push(arrow(tools.x - 6, a2, client.x + client.w + 8, a2, C.teal, "aht"));
+  const ax = client.x + 44;
+  p.push(arrow(ax, y2 - 6, ax, y1 + h1 + 8, C.teal, "aht"));
+  p.push(text(ax + 16, (y2 + y1 + h1) / 2 + 5, "returned with sources", { size: 14, mono: true, fill: C.teal }));
 
-  // The verified answer goes back to the client: the one accent path and the one glow.
-  const ax = cClient.x + 40;
-  p.push(arrow(ax, ROW2 - 6, ax, ROW1 + clientH + 8, C.teal, "aht"));
-  const midY = (ROW2 + ROW1 + clientH) / 2;
-  p.push(text(ax + 18, midY - 4, "returned", { size: 17, mono: true, fill: C.teal }));
-  p.push(text(ax + 18, midY + 20, "with sources", { size: 17, mono: true, fill: C.teal }));
+  const noteY = y2 + h2 + 40;
+  p.push(text(M, noteY, "Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js", { size: 16, fill: C.text2 }));
+  p.push(text(M, noteY + 24, "implementation: same flow, same output.", { size: 16, fill: C.text2 }));
+  const h = noteY + 24 + 84;
+  p.push(...footer(h));
 
-  p.push(
-    text(72, 862, "Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation: same flow, same output.", {
-      size: 19,
-      fill: C.text2,
-    }),
-  );
-
-  const mk = (id, color, start = false) =>
-    `<marker id="${id}" viewBox="0 0 10 10" refX="${start ? 1 : 9}" refY="5" markerWidth="9" markerHeight="9" orient="auto${start ? "-start-reverse" : ""}"><path d="M0,1 L9,5 L0,9 Z" fill="${color}"/></marker>`;
-  const defs = [mk("ah", C.gray), mk("ahs", C.gray, true), mk("aht", C.teal), glowFilter("glow", 6, 0.9)].join("\n");
+  const mk = (id, color) => `<marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="${color}"/></marker>`;
+  const defs = [mk("ah", C.line3), mk("aht", C.teal), glowFilter("glow", 6, 0.8)].join("\n");
 
   return svgDoc({
-    w,
+    w: W,
     h,
     id: "architecture",
     title: "GroundTruth request flow",
     desc:
-      `01 Client (any MCP agent over stdio or HTTP, or the gt-mcp CLI) calls one of ${stats.toolCount} tools. ` +
-      `03 Resolve maps the name through the registry of ${stats.libraries} libraries, npm, PyPI, crates.io or Go modules. ` +
-      `04 Fetch chain tries ${steps.join(", ")}; the first good hit wins, with a memory LRU and disk cache beside it. ` +
+      `01 Client (any MCP client over stdio or HTTP, or the gt-mcp CLI) calls one of ${stats.toolCount} tools. ` +
+      `03 Resolve maps the name through the registry of ${stats.libraries} libraries, then ${RESOLVE_STEPS.join(", then ")}. ` +
+      `04 Cache and fetch checks the memory LRU and disk cache, then tries ${steps.join(", ")}; the first good hit wins. ` +
       "05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. " +
-      "07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. " +
+      "07 The evidence gate requires the topic terms in the source text or reports a miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. " +
       "The server runs as a native Rust binary; platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation with the same flow and output.",
     defs,
     body: p.join("\n"),

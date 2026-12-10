@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="performance-title performance-desc">
-<title id="performance-title">GroundTruth performance, Node.js and native binary</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="970" viewBox="0 0 1280 970" role="img" aria-labelledby="performance-title performance-desc">
+<title id="performance-title">GroundTruth performance, Node.js implementation and native binary</title>
 <desc id="performance-desc">Paired horizontal bars per command, Node.js implementation and native binary, each row on its own scale. tools: Node.js 200 ms, native 7.4 ms, 27x faster. search: Node.js 189 ms, native 6.9 ms, 27x faster. resolve: Node.js 183 ms, native 14.7 ms, 12x faster. scan, TypeScript project: Node.js 185 ms, native 30.6 ms, 6.0x faster. audit: Node.js 255 ms, native 50 ms, 5.1x faster. docs: Node.js 201 ms, native 46.8 ms, 4.3x faster. migrate: Node.js 728 ms, native 467 ms, 1.6x faster. compat: Node.js 2,264 ms, native 2,013 ms, 1.1x faster.</desc>
 <defs>
 <style>
@@ -7,101 +7,128 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubunt
 .m { font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Ubuntu Sans Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace; }
 .t { font-variant-numeric: tabular-nums; }
 </style>
+<linearGradient id="bgfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1513"/><stop offset="1" stop-color="#070b0a"/></linearGradient>
+<linearGradient id="aura" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d9ae" stop-opacity="0.11"/><stop offset="0.35" stop-color="#00d9ae" stop-opacity="0.035"/><stop offset="0.7" stop-color="#00d9ae" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.055"/></pattern>
+<linearGradient id="panelfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16211e"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<linearGradient id="markfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2d28"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.38"/></filter>
+<clipPath id="frame"><rect width="1280" height="970" rx="20"/></clipPath>
 
 </defs>
-<rect width="1600" height="900" fill="#0a0d0c"/>
-<text x="72" y="104" font-size="36" font-weight="600" fill="#f1f5f3">Node.js and native binary</text>
-<text x="72" y="144" font-size="21" fill="#a9b5b0">One CLI call per row, offline cache, median of runs, same machine. Bars are scaled per row; shorter is faster.</text>
-<text x="1401.44" y="104" font-size="19" fill="#a9b5b0">Native binary</text>
-<rect x="1375.44" y="89" width="16" height="16" rx="4" fill="#00ae8b"/>
-<text x="1276.3600000000001" y="104" font-size="19" fill="#a9b5b0">Node.js</text>
-<rect x="1250.3600000000001" y="89" width="16" height="16" rx="4" fill="#5d6b66"/>
-<text x="72" y="243" font-size="21" fill="#f1f5f3">tools</text>
+<g clip-path="url(#frame)">
+<rect width="1280" height="970" fill="url(#bgfill)"/>
+<rect width="1280" height="970" fill="url(#dots)"/>
+<rect width="1280" height="970" fill="url(#aura)"/>
+<text x="64" y="82" font-size="14" font-weight="600" fill="#00d9ae" letter-spacing="2.2" class="m">PERFORMANCE</text>
+<text x="64" y="130" font-size="40" font-weight="700" fill="#f3f7f5" letter-spacing="-0.8">Node.js implementation vs native binary</text>
+<text x="64" y="166" font-size="20" fill="#b0bdb8">One CLI call per row, offline cache, median of repeated runs, one machine. Each row has its own scale.</text>
+<rect x="1066.5" y="60.5" width="29" height="29" rx="7.800000000000001" fill="url(#markfill)" stroke="#3d514a" stroke-width="1"/>
+<path d="M1072.6,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1081,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1089.4,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<line x1="1072" y1="82.8" x2="1090" y2="82.8" stroke="#b0bdb8" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1081" cy="77.4" r="2.7" fill="#00d9ae"/>
+<text x="1106" y="82" font-size="18" font-weight="700" fill="#f3f7f5" letter-spacing="-0.2">GroundTruth</text>
+<rect x="64.5" y="212.5" width="1151" height="673" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="213.5" x2="1200" y2="213.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="88" y="250" font-size="20" font-weight="600" fill="#f3f7f5">One-shot commands, shorter bar is faster</text>
+<line x1="65" y1="270.5" x2="1215" y2="270.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="1097.488" y="249" font-size="16" fill="#b0bdb8">Native binary</text>
+<rect x="1073.488" y="236" width="14" height="14" rx="3" fill="#00b894"/>
+<text x="995.744" y="249" font-size="16" fill="#b0bdb8">Node.js</text>
+<rect x="971.744" y="236" width="14" height="14" rx="3" fill="#62716b"/>
+<text x="92" y="325" font-size="18" fill="#f3f7f5">tools</text>
 <g><title>tools, Node.js: 200 ms</title>
-<path d="M374,211H1224Q1228,211 1228,215V229Q1228,233 1224,233H374Z" fill="#5d6b66"/>
-<text x="1240" y="228" font-size="18" fill="#a9b5b0">200 ms</text>
+<path d="M316,300H925Q928,300 928,303V314Q928,317 925,317H316Z" fill="#62716b"/>
+<text x="938" y="313.5" font-size="15" fill="#b0bdb8" class="t">200 ms</text>
 </g>
 <g><title>tools, native: 7.4 ms</title>
-<path d="M374,239H402Q406,239 406,243V257Q406,261 402,261H374Z" fill="#00ae8b"/>
-<text x="418" y="256" font-size="18" font-weight="600" fill="#f1f5f3">7.4 ms</text>
+<path d="M316,321H336Q339,321 339,324V335Q339,338 336,338H316Z" fill="#00b894"/>
+<text x="349" y="334.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7.4 ms</text>
 </g>
-<text x="1528" y="246" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">27x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="276.5" x2="1528" y2="276.5" stroke="#1f2925"/>
-<text x="72" y="323" font-size="21" fill="#f1f5f3">search</text>
+<text x="1188" y="328" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">27x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="356.5" x2="1188" y2="356.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="399" font-size="18" fill="#f3f7f5">search</text>
 <g><title>search, Node.js: 189 ms</title>
-<path d="M374,291H1224Q1228,291 1228,295V309Q1228,313 1224,313H374Z" fill="#5d6b66"/>
-<text x="1240" y="308" font-size="18" fill="#a9b5b0">189 ms</text>
+<path d="M316,374H925Q928,374 928,377V388Q928,391 925,391H316Z" fill="#62716b"/>
+<text x="938" y="387.5" font-size="15" fill="#b0bdb8" class="t">189 ms</text>
 </g>
 <g><title>search, native: 6.9 ms</title>
-<path d="M374,319H401Q405,319 405,323V337Q405,341 401,341H374Z" fill="#00ae8b"/>
-<text x="417" y="336" font-size="18" font-weight="600" fill="#f1f5f3">6.9 ms</text>
+<path d="M316,395H335Q338,395 338,398V409Q338,412 335,412H316Z" fill="#00b894"/>
+<text x="348" y="408.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">6.9 ms</text>
 </g>
-<text x="1528" y="326" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">27x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="356.5" x2="1528" y2="356.5" stroke="#1f2925"/>
-<text x="72" y="403" font-size="21" fill="#f1f5f3">resolve</text>
+<text x="1188" y="402" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">27x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="430.5" x2="1188" y2="430.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="473" font-size="18" fill="#f3f7f5">resolve</text>
 <g><title>resolve, Node.js: 183 ms</title>
-<path d="M374,371H1224Q1228,371 1228,375V389Q1228,393 1224,393H374Z" fill="#5d6b66"/>
-<text x="1240" y="388" font-size="18" fill="#a9b5b0">183 ms</text>
+<path d="M316,448H925Q928,448 928,451V462Q928,465 925,465H316Z" fill="#62716b"/>
+<text x="938" y="461.5" font-size="15" fill="#b0bdb8" class="t">183 ms</text>
 </g>
 <g><title>resolve, native: 14.7 ms</title>
-<path d="M374,399H439Q443,399 443,403V417Q443,421 439,421H374Z" fill="#00ae8b"/>
-<text x="455" y="416" font-size="18" font-weight="600" fill="#f1f5f3">14.7 ms</text>
+<path d="M316,469H362Q365,469 365,472V483Q365,486 362,486H316Z" fill="#00b894"/>
+<text x="375" y="482.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">14.7 ms</text>
 </g>
-<text x="1528" y="406" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">12x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="436.5" x2="1528" y2="436.5" stroke="#1f2925"/>
-<text x="72" y="483" font-size="21" fill="#f1f5f3">scan, TypeScript project</text>
+<text x="1188" y="476" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">12x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="504.5" x2="1188" y2="504.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="547" font-size="18" fill="#f3f7f5">scan, TypeScript project</text>
 <g><title>scan, TypeScript project, Node.js: 185 ms</title>
-<path d="M374,451H1224Q1228,451 1228,455V469Q1228,473 1224,473H374Z" fill="#5d6b66"/>
-<text x="1240" y="468" font-size="18" fill="#a9b5b0">185 ms</text>
+<path d="M316,522H925Q928,522 928,525V536Q928,539 925,539H316Z" fill="#62716b"/>
+<text x="938" y="535.5" font-size="15" fill="#b0bdb8" class="t">185 ms</text>
 </g>
 <g><title>scan, TypeScript project, native: 30.6 ms</title>
-<path d="M374,479H511Q515,479 515,483V497Q515,501 511,501H374Z" fill="#00ae8b"/>
-<text x="527" y="496" font-size="18" font-weight="600" fill="#f1f5f3">30.6 ms</text>
+<path d="M316,543H414Q417,543 417,546V557Q417,560 414,560H316Z" fill="#00b894"/>
+<text x="427" y="556.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">30.6 ms</text>
 </g>
-<text x="1528" y="486" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">6.0x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="516.5" x2="1528" y2="516.5" stroke="#1f2925"/>
-<text x="72" y="563" font-size="21" fill="#f1f5f3">audit</text>
+<text x="1188" y="550" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">6.0x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="578.5" x2="1188" y2="578.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="621" font-size="18" fill="#f3f7f5">audit</text>
 <g><title>audit, Node.js: 255 ms</title>
-<path d="M374,531H1224Q1228,531 1228,535V549Q1228,553 1224,553H374Z" fill="#5d6b66"/>
-<text x="1240" y="548" font-size="18" fill="#a9b5b0">255 ms</text>
+<path d="M316,596H925Q928,596 928,599V610Q928,613 925,613H316Z" fill="#62716b"/>
+<text x="938" y="609.5" font-size="15" fill="#b0bdb8" class="t">255 ms</text>
 </g>
 <g><title>audit, native: 50 ms</title>
-<path d="M374,559H538Q542,559 542,563V577Q542,581 538,581H374Z" fill="#00ae8b"/>
-<text x="554" y="576" font-size="18" font-weight="600" fill="#f1f5f3">50 ms</text>
+<path d="M316,617H433Q436,617 436,620V631Q436,634 433,634H316Z" fill="#00b894"/>
+<text x="446" y="630.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">50 ms</text>
 </g>
-<text x="1528" y="566" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">5.1x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="596.5" x2="1528" y2="596.5" stroke="#1f2925"/>
-<text x="72" y="643" font-size="21" fill="#f1f5f3">docs</text>
+<text x="1188" y="624" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">5.1x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="652.5" x2="1188" y2="652.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="695" font-size="18" fill="#f3f7f5">docs</text>
 <g><title>docs, Node.js: 201 ms</title>
-<path d="M374,611H1224Q1228,611 1228,615V629Q1228,633 1224,633H374Z" fill="#5d6b66"/>
-<text x="1240" y="628" font-size="18" fill="#a9b5b0">201 ms</text>
+<path d="M316,670H925Q928,670 928,673V684Q928,687 925,687H316Z" fill="#62716b"/>
+<text x="938" y="683.5" font-size="15" fill="#b0bdb8" class="t">201 ms</text>
 </g>
 <g><title>docs, native: 46.8 ms</title>
-<path d="M374,639H569Q573,639 573,643V657Q573,661 569,661H374Z" fill="#00ae8b"/>
-<text x="585" y="656" font-size="18" font-weight="600" fill="#f1f5f3">46.8 ms</text>
+<path d="M316,691H455Q458,691 458,694V705Q458,708 455,708H316Z" fill="#00b894"/>
+<text x="468" y="704.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">46.8 ms</text>
 </g>
-<text x="1528" y="646" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">4.3x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="676.5" x2="1528" y2="676.5" stroke="#1f2925"/>
-<text x="72" y="723" font-size="21" fill="#f1f5f3">migrate</text>
+<text x="1188" y="698" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">4.3x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="726.5" x2="1188" y2="726.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="769" font-size="18" fill="#f3f7f5">migrate</text>
 <g><title>migrate, Node.js: 728 ms</title>
-<path d="M374,691H1224Q1228,691 1228,695V709Q1228,713 1224,713H374Z" fill="#5d6b66"/>
-<text x="1240" y="708" font-size="18" fill="#a9b5b0">728 ms</text>
+<path d="M316,744H925Q928,744 928,747V758Q928,761 925,761H316Z" fill="#62716b"/>
+<text x="938" y="757.5" font-size="15" fill="#b0bdb8" class="t">728 ms</text>
 </g>
 <g><title>migrate, native: 467 ms</title>
-<path d="M374,719H918Q922,719 922,723V737Q922,741 918,741H374Z" fill="#00ae8b"/>
-<text x="934" y="736" font-size="18" font-weight="600" fill="#f1f5f3">467 ms</text>
+<path d="M316,765H706Q709,765 709,768V779Q709,782 706,782H316Z" fill="#00b894"/>
+<text x="719" y="778.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">467 ms</text>
 </g>
-<text x="1528" y="726" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">1.6x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="72" y1="756.5" x2="1528" y2="756.5" stroke="#1f2925"/>
-<text x="72" y="803" font-size="21" fill="#f1f5f3">compat</text>
+<text x="1188" y="772" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">1.6x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="92" y1="800.5" x2="1188" y2="800.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="92" y="843" font-size="18" fill="#f3f7f5">compat</text>
 <g><title>compat, Node.js: 2,264 ms</title>
-<path d="M374,771H1224Q1228,771 1228,775V789Q1228,793 1224,793H374Z" fill="#5d6b66"/>
-<text x="1240" y="788" font-size="18" fill="#a9b5b0">2,264 ms</text>
+<path d="M316,818H925Q928,818 928,821V832Q928,835 925,835H316Z" fill="#62716b"/>
+<text x="938" y="831.5" font-size="15" fill="#b0bdb8" class="t">2,264 ms</text>
 </g>
 <g><title>compat, native: 2,013 ms</title>
-<path d="M374,799H1129Q1133,799 1133,803V817Q1133,821 1129,821H374Z" fill="#00ae8b"/>
-<text x="1145" y="816" font-size="18" font-weight="600" fill="#f1f5f3">2,013 ms</text>
+<path d="M316,839H857Q860,839 860,842V853Q860,856 857,856H316Z" fill="#00b894"/>
+<text x="870" y="852.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">2,013 ms</text>
 </g>
-<text x="1528" y="806" font-size="16" fill="#f1f5f3" text-anchor="end"><tspan fill="#f1f5f3" font-weight="700" font-size="30">1.1x</tspan><tspan fill="#a9b5b0" font-size="20"> faster</tspan></text>
-<line x1="374.5" y1="208" x2="374.5" y2="824" stroke="#2b3833"/>
+<text x="1188" y="846" font-size="16" fill="#f3f7f5" text-anchor="end" class="t"><tspan fill="#00d9ae" font-weight="700" font-size="28">1.1x</tspan><tspan fill="#b0bdb8" font-size="17"> faster</tspan></text>
+<line x1="316.5" y1="292" x2="316.5" y2="864" stroke="#3d514a" stroke-width="1"/>
+<line x1="64" y1="913.5" x2="1216" y2="913.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="64" y="944" font-size="14" fill="#8a9892" class="m">@groundtruth-mcp/gt-mcp</text>
+<text x="1216" y="944" font-size="14" fill="#8a9892" text-anchor="end" class="m">github.com/rm-rf-prod/GroundTruth-MCP</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="969" rx="19.5" fill="none" stroke="#3d514a"/>
 </svg>

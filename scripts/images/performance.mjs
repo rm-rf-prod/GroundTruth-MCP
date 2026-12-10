@@ -1,8 +1,8 @@
-// Performance, 1600x900: Node.js and native binary timings per command, drawn as small multiples.
+// Performance, 1280 wide: Node.js and native binary timings per command, drawn as small multiples.
 // Metrics carry different units, so every row has its own scale (never one shared axis).
-import { C, svgDoc, text, rect, hbar, textWidth, esc } from "./theme.mjs";
-
-export const PERF = { w: 1600, h: 900 };
+import { C, W, M } from "./theme.mjs";
+import { svgDoc, text, rect, hbar, line, textWidth, esc } from "./svg.mjs";
+import { header, panel, footer } from "./parts.mjs";
 
 const TIME_UNITS = new Set(["ns", "us", "µs", "ms", "s", "sec", "min"]);
 
@@ -23,10 +23,9 @@ export function verdict(m) {
   return { factor, word, improved };
 }
 
-function wrap(label, max = 28) {
-  const words = label.split(/\s+/);
+function wrap(label, max = 24) {
   const lines = [""];
-  for (const wd of words) {
+  for (const wd of label.split(/\s+/)) {
     const cur = lines[lines.length - 1];
     if (cur && (cur + " " + wd).length > max) lines.push(wd);
     else lines[lines.length - 1] = cur ? `${cur} ${wd}` : wd;
@@ -35,75 +34,71 @@ function wrap(label, max = 28) {
 }
 
 export function performanceSvg(metrics) {
-  const { w, h } = PERF;
-  const p = [];
+  const head = header({
+    eyebrow: "Performance",
+    title: "Node.js implementation vs native binary",
+    subtitle: "One CLI call per row, offline cache, median of repeated runs, one machine. Each row has its own scale.",
+  });
+  const p = [...head.parts];
+  const PAD = 28;
+  const pitch = 74;
+  const y = head.bottom + 22;
+  const h = 58 + 12 + pitch * metrics.length + 12;
+  const w = W - 2 * M;
+  p.push(...panel(M, y, w, h, { title: "One-shot commands, shorter bar is faster" }));
 
-  p.push(text(72, 104, "Node.js and native binary", { size: 36, weight: 600 }));
-  p.push(text(72, 144, "One CLI call per row, offline cache, median of runs, same machine. Bars are scaled per row; shorter is faster.", { size: 21, fill: C.text2 }));
-
-  // Legend: two series, so it is always present.
-  const lg = [["Node.js", C.barMuted], ["Native binary", C.bar]];
-  let lx = w - 72;
-  for (const [label, color] of [...lg].reverse()) {
-    lx -= textWidth(label, 19) + 8;
-    p.push(text(lx, 104, label, { size: 19, fill: C.text2 }));
-    p.push(rect(lx - 26, 89, 16, 16, { r: 4, fill: color, stroke: null }));
-    lx -= 26 + 28;
+  // Legend in the panel header.
+  let lx = M + w - 24;
+  for (const [label, color] of [["Native binary", C.bar], ["Node.js", C.barMuted]]) {
+    lx -= textWidth(label, 16);
+    p.push(text(lx, y + 37, label, { size: 16, fill: C.text2 }));
+    lx -= 24;
+    p.push(rect(lx, y + 24, 14, 14, { r: 3, fill: color, stroke: null }));
+    lx -= 24;
   }
 
-  const top = 196;
-  const bottom = h - 64;
-  const pitch = Math.min(150, (bottom - top) / metrics.length);
-  const barH = 22;
-  const pairGap = 6;
-  const x0 = 72 + Math.ceil(Math.max(...metrics.flatMap((m) => wrap(m.label).map((l) => textWidth(l, 21))))) + 56;
-  const verdictRight = w - 72;
-  const barMax = verdictRight - 300 - x0;
+  const labelW = Math.ceil(Math.max(...metrics.flatMap((m) => wrap(m.label).map((l) => textWidth(l, 18))))) + 32;
+  const x0 = M + PAD + labelW;
+  const verdictRight = M + w - PAD;
+  const valueRoom = 92;
+  const barMax = verdictRight - 168 - valueRoom - x0;
+  const top = y + 58 + 12;
+  const barH = 17;
 
   metrics.forEach((m, i) => {
-    const y = top + pitch * i;
-    const mid = y + pitch / 2;
-    if (i > 0) p.push(`<line x1="72" y1="${y + 0.5}" x2="${w - 72}" y2="${y + 0.5}" stroke="${C.line}"/>`);
-
+    const ry = top + pitch * i;
+    const mid = ry + pitch / 2;
+    if (i > 0) p.push(line(M + PAD, ry + 0.5, M + w - PAD, ry + 0.5, C.line));
     const lines = wrap(m.label);
-    lines.forEach((l, j) => p.push(text(72, mid + 7 + (j - (lines.length - 1) / 2) * 28, l, { size: 21, fill: C.text })));
-    if (m.better === "higher") p.push(text(72, mid + 7 + ((lines.length + 1) / 2) * 28 - 2, "higher is better", { size: 15, mono: true, fill: C.muted }));
+    lines.forEach((l, j) => p.push(text(M + PAD, mid + 6 + (j - (lines.length - 1) / 2) * 22, l, { size: 18 })));
+    if (m.better === "higher") p.push(text(M + PAD, mid + 6 + ((lines.length + 1) / 2) * 22 - 2, "higher is better", { size: 14, mono: true, fill: C.muted }));
 
     const max = Math.max(m.before, m.after);
-    const bars = [
-      [m.before, C.barMuted, C.text2, "Node.js"],
-      [m.after, C.bar, C.text, "native"],
-    ];
-    bars.forEach(([v, fill, ink, name], j) => {
-      const by = Math.round(mid - barH - pairGap / 2 + j * (barH + pairGap));
+    [[m.before, C.barMuted, C.text2, "Node.js"], [m.after, C.bar, C.text, "native"]].forEach(([v, fill, ink, name], j) => {
+      const by = Math.round(mid - barH - 2 + j * (barH + 4));
       const len = Math.max(2, Math.round((v / max) * barMax));
       p.push(`<g><title>${esc(m.label)}, ${name}: ${esc(withUnit(v, m.unit))}</title>`);
-      p.push(hbar(x0, by, len, barH, fill));
-      p.push(text(x0 + len + 12, by + 17, withUnit(v, m.unit), { size: 18, fill: ink, weight: j ? 600 : 400 }));
+      p.push(hbar(x0, by, len, barH, fill, 3));
+      p.push(text(x0 + len + 10, by + 13.5, withUnit(v, m.unit), { size: 15, fill: ink, weight: j ? 600 : 400, cls: "t" }));
       p.push("</g>");
     });
 
     const v = verdict(m);
-    p.push(
-      text(verdictRight, mid + 10, [[v.factor, { weight: 700, fill: C.text, size: 30 }], [` ${v.word}`, { fill: C.text2, size: 20 }]], {
-        anchor: "end",
-      }),
-    );
+    p.push(text(verdictRight, mid + 9, [[v.factor, { weight: 700, fill: v.improved ? C.teal : C.text, size: 28 }], [` ${v.word}`, { fill: C.text2, size: 17 }]], { anchor: "end", cls: "t" }));
   });
+  p.push(line(x0 + 0.5, top + 10, x0 + 0.5, top + pitch * metrics.length - 10, C.line3));
 
-  p.push(`<line x1="${x0 + 0.5}" y1="${top + 12}" x2="${x0 + 0.5}" y2="${top + pitch * metrics.length - 12}" stroke="${C.line2}"/>`);
+  const total = y + h + 28 + 56;
+  p.push(...footer(total));
 
   const desc = metrics
-    .map((m) => {
-      const v = verdict(m);
-      return `${m.label}: Node.js ${withUnit(m.before, m.unit)}, native ${withUnit(m.after, m.unit)}, ${v.factor} ${v.word}`;
-    })
+    .map((m) => `${m.label}: Node.js ${withUnit(m.before, m.unit)}, native ${withUnit(m.after, m.unit)}, ${verdict(m).factor} ${verdict(m).word}`)
     .join(". ");
   return svgDoc({
-    w,
-    h,
+    w: W,
+    h: total,
     id: "performance",
-    title: "GroundTruth performance, Node.js and native binary",
+    title: "GroundTruth performance, Node.js implementation and native binary",
     desc: `Paired horizontal bars per command, Node.js implementation and native binary, each row on its own scale. ${desc}.`,
     body: p.join("\n"),
   });

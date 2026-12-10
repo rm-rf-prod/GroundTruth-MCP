@@ -1,97 +1,96 @@
-// Hero / social preview, 1280x640: wordmark, claim, live stat chips, and a
-// motif of several sources converging onto one point on a measured baseline.
-import { C, svgDoc, text, rect, line, textWidth, glowFilter } from "./theme.mjs";
+// Hero / social preview, 1280x640: wordmark, claim, install command, live counts,
+// and sources converging on one verified answer that rests on a measured baseline.
+import { C, W } from "./theme.mjs";
+import { svgDoc, text, rect, line, circle, textWidth, glowFilter } from "./svg.mjs";
+import { mark, panel } from "./parts.mjs";
 
-export const HERO = { w: 1280, h: 640 };
-
-// Row B sits in the gaps of row A, so every strand runs clear of the other pills.
+const H = 640;
+const LEFT = 80;
 const SOURCES = [
   ["llms.txt", "docs", "GitHub"],
   ["npm", "PyPI", "MDN", "OWASP"],
 ];
-const PILL_W = 84;
-const PITCH = 104;
 
-export function heroSvg(stats) {
-  const { w, h } = HERO;
-  const mx = 88;
-  const dy = 22;
-  const top = 76 + dy;
-  const groundY = 412 + dy;
-  const P = { x: 990, y: groundY };
-  const parts = [];
-
-  // Measured baseline: the "ground" every answer is checked against.
-  parts.push(line(mx, groundY + 0.5, w - mx, groundY + 0.5, C.line2));
-  for (let x = mx, i = 0; x <= w - mx; x += 16, i++) {
-    const major = i % 5 === 0;
-    parts.push(line(x + 0.5, groundY + 1, x + 0.5, groundY + (major ? 11 : 5), major ? C.line2 : C.line));
-  }
-
-  // Sources fan in from above and meet at P.
+function sourcesPanel(x, y, w, h) {
+  const out = panel(x, y, w, h, { title: "Sources", tag: "at request time" });
+  const cx = x + w / 2;
+  const ground = y + 338;
   const pills = [];
   const strands = [];
   SOURCES.forEach((row, r) => {
-    const y = top + r * 58;
+    const py = y + 96 + r * 52;
     row.forEach((label, i) => {
-      const cx = P.x + (i - (row.length - 1) / 2) * PITCH;
-      pills.push(rect(cx - PILL_W / 2, y, PILL_W, 32, { r: 16, fill: C.card, stroke: C.line2 }));
-      pills.push(text(cx, y + 21, label, { size: 14, mono: true, fill: C.text2, anchor: "middle" }));
-      const y0 = y + 32;
-      strands.push(
-        `<path d="M${cx},${y0} C${cx},${y0 + (P.y - y0) * 0.55} ${P.x},${P.y - (P.y - y0) * 0.5} ${P.x},${P.y - 9}" fill="none" stroke="url(#strand)" stroke-width="1.25"/>`,
-      );
+      const px = cx + (i - (row.length - 1) / 2) * 104;
+      const pw = Math.round(textWidth(label, 14, { mono: true })) + 28;
+      pills.push(rect(px - pw / 2, py, pw, 32, { r: 16, fill: C.card, stroke: C.line3 }));
+      pills.push(text(px, py + 21, label, { size: 14, mono: true, fill: C.text2, anchor: "middle" }));
+      const y0 = py + 32;
+      const span = ground - 10 - y0;
+      strands.push(`<path d="M${px},${y0} C${px},${y0 + span * 0.55} ${cx},${ground - 10 - span * 0.5} ${cx},${ground - 10}" fill="none" stroke="url(#strand)" stroke-width="1.5"/>`);
     });
   });
-  parts.push(...strands, ...pills);
+  out.push(...strands, ...pills);
 
-  // The one glow: the verified answer on the baseline.
-  parts.push(`<circle cx="${P.x}" cy="${P.y}" r="15" fill="none" stroke="${C.teal}" stroke-opacity="0.3"/>`);
-  parts.push(`<circle cx="${P.x}" cy="${P.y}" r="6" fill="${C.teal}" filter="url(#glow)"/>`);
-  parts.push(text(P.x, P.y + 40, "verified answer", { size: 15, mono: true, fill: C.teal, anchor: "middle" }));
-
-  // Copy.
-  parts.push(`<circle cx="${mx + 4}" cy="${121 + dy}" r="4" fill="${C.teal}"/>`);
-  parts.push(text(mx + 18, 127 + dy, "MCP server  /  @groundtruth-mcp/gt-mcp", { size: 16, mono: true, fill: C.text2 }));
-  parts.push(text(mx - 5, 236 + dy, "GroundTruth", { size: 108, weight: 700, ls: -3 }));
-  parts.push(text(mx, 296 + dy, "Live, official documentation and code audits", { size: 30, weight: 500, fill: C.text }));
-  parts.push(text(mx, 336 + dy, "for AI coding agents.", { size: 30, weight: 500, fill: C.text2 }));
-
-  // Stat chips, every number read from source.
-  const chips = [
-    [String(stats.libraries), "libraries"],
-    [String(stats.toolCount), "MCP tools"],
-    [String(stats.auditPatterns), "audit rules"],
-    [String(stats.ecosystems.length), "ecosystems"],
-  ];
-  let cx = mx;
-  const chipY = 468 + dy;
-  for (const [num, label] of chips) {
-    const cw = Math.round(textWidth(num, 21, { weight: 700 }) + 8 + textWidth(label, 18) + 44);
-    parts.push(rect(cx, chipY, cw, 52, { r: 12, fill: C.card, stroke: C.line2 }));
-    parts.push(
-      text(cx + cw / 2, chipY + 33, [[num, { weight: 700, fill: C.text, size: 21 }], ["  " + label, { fill: C.text2, size: 18 }]], {
-        anchor: "middle",
-      }),
-    );
-    cx += cw + 12;
+  out.push(line(x + 28, ground + 0.5, x + w - 28, ground + 0.5, C.line3));
+  for (let tx = x + 28, i = 0; tx <= x + w - 28; tx += 14, i++) {
+    out.push(line(tx + 0.5, ground + 1, tx + 0.5, ground + (i % 5 === 0 ? 10 : 5), i % 5 === 0 ? C.line3 : C.line2));
   }
+  out.push(circle(cx, ground, 26, { fill: C.teal, "fill-opacity": 0.08 }));
+  out.push(circle(cx, ground, 15, { fill: "none", stroke: C.teal, "stroke-opacity": 0.4 }));
+  out.push(circle(cx, ground, 6.5, { fill: C.teal, filter: "url(#glow)" }));
+  out.push(text(cx, ground + 46, "verified answer", { size: 16, weight: 600, mono: true, fill: C.teal, anchor: "middle" }));
+
+  const bx = x + 40;
+  const bw = w - 80;
+  const by = ground + 70;
+  out.push(rect(bx, by, bw, 78, { r: 10, fill: C.bg0, stroke: C.line2 }));
+  [["## Evidence", C.text, 700], ["- Fetched live, sources listed", C.text2, 400], ["- Topic coverage: 1/1 terms", C.text2, 400]].forEach(([s, fill, weight], i) =>
+    out.push(text(bx + 18, by + 25 + i * 21, s, { size: 14, mono: true, fill, weight })),
+  );
+  return out;
+}
+
+export function heroSvg(stats) {
+  const p = [];
+  p.push(mark(LEFT, 62, 40));
+  p.push(text(LEFT + 56, 88, "MCP SERVER  /  LIVE DOCUMENTATION  /  CODE AUDITS", { size: 14, weight: 600, mono: true, fill: C.teal, ls: 1.6 }));
+  p.push(text(LEFT - 4, 206, "GroundTruth", { size: 96, weight: 700, ls: -3 }));
+  p.push(text(LEFT, 262, "Live library documentation, best practices", { size: 28, weight: 500 }));
+  p.push(text(LEFT, 300, "and code audits for every MCP client.", { size: 28, weight: 500, fill: C.text2 }));
+
+  const cmd = "npx -y @groundtruth-mcp/gt-mcp@latest";
+  const cw = Math.round(textWidth(cmd, 18, { mono: true })) + 68;
+  p.push(rect(LEFT, 340, cw, 52, { r: 12, fill: C.card2, stroke: C.line3 }));
+  p.push(text(LEFT + 22, 373, "$", { size: 18, mono: true, fill: C.teal, weight: 700 }));
+  p.push(text(LEFT + 46, 373, cmd, { size: 18, mono: true }));
+
+  const stats4 = [
+    [stats.libraries, "libraries"],
+    [stats.toolCount, "tools"],
+    [stats.auditPatterns, "audit rules"],
+    [stats.ecosystems.length, "ecosystems"],
+  ];
+  let sx = LEFT;
+  stats4.forEach(([n, label], i) => {
+    const colW = Math.max(textWidth(String(n), 40, { weight: 700 }), textWidth(label, 16)) + 32;
+    if (i > 0) p.push(line(sx - 16.5, 440, sx - 16.5, 506, C.line2));
+    p.push(text(sx, 480, String(n), { size: 40, weight: 700, cls: "t" }));
+    p.push(text(sx, 506, label, { size: 16, fill: C.text2 }));
+    sx += colW;
+  });
+  p.push(text(LEFT, 572, "Native Rust binary  /  Node.js fallback  /  Linux, macOS, Windows", { size: 15, mono: true, fill: C.muted }));
+
+  p.push(...sourcesPanel(712, 48, W - 712 - 48, H - 96));
 
   const defs = `${glowFilter("glow", 7, 0.9)}
-<linearGradient id="strand" gradientUnits="userSpaceOnUse" x1="0" y1="${top + 30}" x2="0" y2="${P.y}">
-<stop offset="0" stop-color="${C.line2}"/><stop offset="0.6" stop-color="${C.teal}" stop-opacity="0.28"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0.85"/>
-</linearGradient>
-<radialGradient id="halo" cx="${P.x}" cy="${P.y}" r="320" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="${C.teal}" stop-opacity="0.07"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0"/>
-</radialGradient>`;
-
+<linearGradient id="strand" gradientUnits="userSpaceOnUse" x1="0" y1="140" x2="0" y2="378"><stop offset="0" stop-color="${C.line3}"/><stop offset="0.6" stop-color="${C.teal}" stop-opacity="0.35"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0.9"/></linearGradient>`;
   return svgDoc({
-    w,
-    h,
+    w: W,
+    h: H,
     id: "hero",
-    title: "GroundTruth: live, official documentation and code audits for AI coding agents",
-    desc: `GroundTruth MCP server (@groundtruth-mcp/gt-mcp). ${stats.libraries} libraries, ${stats.toolCount} MCP tools, ${stats.auditPatterns} audit rules, ${stats.ecosystems.length} ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI and OWASP converge on one verified answer.`,
+    title: "GroundTruth: MCP server for live library documentation, best practices and code audits",
+    desc: `GroundTruth MCP server (@groundtruth-mcp/gt-mcp), installed with npx. ${stats.libraries} libraries, ${stats.toolCount} MCP tools, ${stats.auditPatterns} audit rules, ${stats.ecosystems.length} ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI, MDN and OWASP converge on one verified answer with an evidence footer.`,
     defs,
-    body: `<rect width="${w}" height="${h}" fill="url(#halo)"/>\n${parts.join("\n")}`,
+    body: p.join("\n"),
   });
 }

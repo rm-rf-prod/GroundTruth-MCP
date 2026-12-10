@@ -1,118 +1,153 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="architecture-title architecture-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="922" viewBox="0 0 1280 922" role="img" aria-labelledby="architecture-title architecture-desc">
 <title id="architecture-title">GroundTruth request flow</title>
-<desc id="architecture-desc">01 Client (any MCP agent over stdio or HTTP, or the gt-mcp CLI) calls one of 14 tools. 03 Resolve maps the name through the registry of 795 libraries, npm, PyPI, crates.io or Go modules. 04 Fetch chain tries llms.txt, Markdown negotiation, HTML to Markdown, GitHub docs, Reader fallback; the first good hit wins, with a memory LRU and disk cache beside it. 05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. 07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. The server runs as a native Rust binary; platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation with the same flow and output.</desc>
+<desc id="architecture-desc">01 Client (any MCP client over stdio or HTTP, or the gt-mcp CLI) calls one of 14 tools. 03 Resolve maps the name through the registry of 795 libraries, then npm, PyPI, then crates.io, Go modules, then npm, GitHub search. 04 Cache and fetch checks the memory LRU and disk cache, then tries llms.txt, Markdown negotiation, HTML to Markdown, GitHub docs, Reader fallback; the first good hit wins. 05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. 07 The evidence gate requires the topic terms in the source text or reports a miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. The server runs as a native Rust binary; platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation with the same flow and output.</desc>
 <defs>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
 .m { font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Ubuntu Sans Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace; }
 .t { font-variant-numeric: tabular-nums; }
 </style>
-<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#66736e"/></marker>
-<marker id="ahs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 Z" fill="#66736e"/></marker>
-<marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#00d4aa"/></marker>
+<linearGradient id="bgfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1513"/><stop offset="1" stop-color="#070b0a"/></linearGradient>
+<linearGradient id="aura" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d9ae" stop-opacity="0.11"/><stop offset="0.35" stop-color="#00d9ae" stop-opacity="0.035"/><stop offset="0.7" stop-color="#00d9ae" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.055"/></pattern>
+<linearGradient id="panelfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16211e"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<linearGradient id="markfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2d28"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.38"/></filter>
+<clipPath id="frame"><rect width="1280" height="922" rx="20"/></clipPath>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#3d514a"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#00d9ae"/></marker>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
 <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/>
-<feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="0.9"/></feComponentTransfer>
+<feComponentTransfer in="b" result="g"><feFuncA type="linear" slope="0.8"/></feComponentTransfer>
 <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
 </filter>
 </defs>
-<rect width="1600" height="900" fill="#0a0d0c"/>
-<text x="72" y="104" font-size="36" font-weight="600" fill="#f1f5f3">How a request flows</text>
-<text x="72" y="144" font-size="21" fill="#a9b5b0">Every answer is fetched from the official source at request time, then cleaned, ranked and checked.</text>
-<rect x="72.5" y="214.5" width="215" height="199" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="96" y="244" font-size="16" fill="#808d88" class="m">01</text>
-<text x="96" y="274" font-size="25" font-weight="600" fill="#f1f5f3">Client</text>
-<text x="96" y="318" font-size="21" fill="#a9b5b0">Any MCP agent</text>
-<text x="96" y="351" font-size="21" fill="#a9b5b0">stdio or HTTP</text>
-<text x="96" y="384" font-size="21" fill="#a9b5b0">gt-mcp CLI</text>
-<rect x="324.5" y="214.5" width="347" height="331" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="348" y="244" font-size="16" fill="#808d88" class="m">02</text>
-<text x="348" y="274" font-size="25" font-weight="600" fill="#f1f5f3">14 tools</text>
-<text x="648" y="244" font-size="16" fill="#808d88" text-anchor="end" class="m">gt_*</text>
-<text x="348" y="318" font-size="17" fill="#a9b5b0" class="m">audit</text>
-<text x="348" y="351" font-size="17" fill="#a9b5b0" class="m">auto_scan</text>
-<text x="348" y="384" font-size="17" fill="#a9b5b0" class="m">batch_resolve</text>
-<text x="348" y="417" font-size="17" fill="#a9b5b0" class="m">best_practices</text>
-<text x="348" y="450" font-size="17" fill="#a9b5b0" class="m">changelog</text>
-<text x="348" y="483" font-size="17" fill="#a9b5b0" class="m">compare</text>
-<text x="348" y="516" font-size="17" fill="#a9b5b0" class="m">compat</text>
-<text x="514" y="318" font-size="17" fill="#a9b5b0" class="m">dispatch</text>
-<text x="514" y="351" font-size="17" fill="#a9b5b0" class="m">examples</text>
-<text x="514" y="384" font-size="17" fill="#a9b5b0" class="m">get_docs</text>
-<text x="514" y="417" font-size="17" fill="#a9b5b0" class="m">migration</text>
-<text x="514" y="450" font-size="17" fill="#a9b5b0" class="m">resolve_library</text>
-<text x="514" y="483" font-size="17" fill="#a9b5b0" class="m">search</text>
-<text x="514" y="516" font-size="17" fill="#a9b5b0" class="m">snippets</text>
-<rect x="708.5" y="214.5" width="231" height="273" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="732" y="244" font-size="16" fill="#808d88" class="m">03</text>
-<text x="732" y="274" font-size="25" font-weight="600" fill="#f1f5f3">Resolve</text>
-<text x="732" y="318" font-size="21" fill="#f1f5f3">Registry</text>
-<text x="916" y="318" font-size="18" fill="#00d4aa" text-anchor="end" class="m">795</text>
-<text x="732" y="353" font-size="21" fill="#a9b5b0">npm</text>
-<text x="732" y="388" font-size="21" fill="#a9b5b0">PyPI</text>
-<text x="732" y="423" font-size="21" fill="#a9b5b0">crates.io</text>
-<text x="732" y="458" font-size="21" fill="#a9b5b0">Go modules</text>
-<rect x="976.5" y="214.5" width="339" height="301" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1000" y="244" font-size="16" fill="#808d88" class="m">04</text>
-<text x="1000" y="274" font-size="25" font-weight="600" fill="#f1f5f3">Fetch chain</text>
-<text x="1292" y="244" font-size="16" fill="#808d88" text-anchor="end" class="m">first good hit wins</text>
-<line x1="1012" y1="312" x2="1012" y2="480" stroke="#2b3833"/>
-<circle cx="1012" cy="312" r="11" fill="#161e1b" stroke="#2b3833"/>
-<text x="1012" y="317" font-size="13" fill="#a9b5b0" text-anchor="middle" class="m">1</text>
-<text x="1038" y="318" font-size="21" fill="#a9b5b0">llms.txt</text>
-<circle cx="1012" cy="354" r="11" fill="#161e1b" stroke="#2b3833"/>
-<text x="1012" y="359" font-size="13" fill="#a9b5b0" text-anchor="middle" class="m">2</text>
-<text x="1038" y="360" font-size="21" fill="#a9b5b0">Markdown negotiation</text>
-<circle cx="1012" cy="396" r="11" fill="#161e1b" stroke="#2b3833"/>
-<text x="1012" y="401" font-size="13" fill="#a9b5b0" text-anchor="middle" class="m">3</text>
-<text x="1038" y="402" font-size="21" fill="#a9b5b0">HTML to Markdown</text>
-<circle cx="1012" cy="438" r="11" fill="#161e1b" stroke="#2b3833"/>
-<text x="1012" y="443" font-size="13" fill="#a9b5b0" text-anchor="middle" class="m">4</text>
-<text x="1038" y="444" font-size="21" fill="#a9b5b0">GitHub docs</text>
-<circle cx="1012" cy="480" r="11" fill="#161e1b" stroke="#2b3833"/>
-<text x="1012" y="485" font-size="13" fill="#a9b5b0" text-anchor="middle" class="m">5</text>
-<text x="1038" y="486" font-size="21" fill="#a9b5b0">Reader fallback</text>
-<rect x="1352.5" y="266.5" width="171" height="198" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1376" y="326" font-size="25" font-weight="600" fill="#f1f5f3">Cache</text>
-<text x="1376" y="296" font-size="16" fill="#808d88" class="m">checked first</text>
-<text x="1376" y="370" font-size="21" fill="#a9b5b0">Memory LRU</text>
-<text x="1376" y="403" font-size="21" fill="#a9b5b0">Disk</text>
-<text x="1376" y="433" font-size="15" fill="#808d88" class="m">~/.gt-mcp-cache</text>
-<path d="M1320,365.5 H1348" stroke="#66736e" stroke-width="1.5" marker-start="url(#ahs)" marker-end="url(#ah)"/>
-<path d="M292,266 L318,266" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M676,266 L702,266" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M944,266 L970,266" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M1146,520 L1146,604" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<rect x="976.5" y="610.5" width="339" height="199" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="1000" y="640" font-size="16" fill="#808d88" class="m">05</text>
-<text x="1000" y="670" font-size="25" font-weight="600" fill="#f1f5f3">Sanitize</text>
-<text x="1000" y="714" font-size="21" fill="#a9b5b0">Prompt-injection filter</text>
-<text x="1000" y="747" font-size="21" fill="#a9b5b0">SSRF guard</text>
-<text x="1000" y="780" font-size="21" fill="#a9b5b0">Boilerplate stripped</text>
-<rect x="708.5" y="610.5" width="231" height="199" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="732" y="640" font-size="16" fill="#808d88" class="m">06</text>
-<text x="732" y="670" font-size="25" font-weight="600" fill="#f1f5f3">BM25 ranking</text>
-<text x="732" y="714" font-size="21" fill="#a9b5b0">Scores sections</text>
-<text x="732" y="747" font-size="21" fill="#a9b5b0">for the topic</text>
-<text x="732" y="780" font-size="21" fill="#a9b5b0">Fits a token budget</text>
-<rect x="324.5" y="610.5" width="347" height="199" rx="14" fill="#111715" stroke="#2b3833" stroke-width="1"/>
-<text x="348" y="640" font-size="16" fill="#808d88" class="m">07</text>
-<text x="348" y="670" font-size="25" font-weight="600" fill="#f1f5f3">Evidence gate</text>
-<text x="348" y="714" font-size="21" fill="#a9b5b0">Topic terms must appear</text>
-<text x="348" y="747" font-size="21" fill="#a9b5b0">in the source text,</text>
-<text x="348" y="780" font-size="21" fill="#a9b5b0">or it reports a miss</text>
-<rect x="72.5" y="610.5" width="215" height="199" rx="14" fill="none" stroke="#00d4aa" stroke-width="1" opacity="0.6" filter="url(#glow)"/>
-<rect x="72.5" y="610.5" width="215" height="199" rx="14" fill="#111715" stroke="#00d4aa" stroke-width="1"/>
-<text x="96" y="640" font-size="16" fill="#808d88" class="m">08</text>
-<text x="96" y="670" font-size="25" font-weight="600" fill="#f1f5f3">Answer</text>
-<text x="96" y="714" font-size="21" fill="#a9b5b0">Ranked excerpts</text>
-<text x="96" y="747" font-size="21" fill="#a9b5b0">Sources + date</text>
-<text x="96" y="780" font-size="21" fill="#a9b5b0">Topic coverage</text>
-<path d="M972,662 L946,662" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M704,662 L678,662" stroke="#66736e" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M320,662 L294,662" stroke="#00d4aa" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
-<path d="M112,604 L112,422" stroke="#00d4aa" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
-<text x="130" y="508" font-size="17" fill="#00d4aa" class="m">returned</text>
-<text x="130" y="532" font-size="17" fill="#00d4aa" class="m">with sources</text>
-<text x="72" y="862" font-size="19" fill="#a9b5b0">Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation: same flow, same output.</text>
+<g clip-path="url(#frame)">
+<rect width="1280" height="922" fill="url(#bgfill)"/>
+<rect width="1280" height="922" fill="url(#dots)"/>
+<rect width="1280" height="922" fill="url(#aura)"/>
+<text x="64" y="82" font-size="14" font-weight="600" fill="#00d9ae" letter-spacing="2.2" class="m">HOW IT WORKS</text>
+<text x="64" y="130" font-size="40" font-weight="700" fill="#f3f7f5" letter-spacing="-0.8">How a request flows</text>
+<text x="64" y="166" font-size="20" fill="#b0bdb8">Every answer is fetched from the official source at request time, then cleaned, ranked and checked.</text>
+<rect x="1066.5" y="60.5" width="29" height="29" rx="7.800000000000001" fill="url(#markfill)" stroke="#3d514a" stroke-width="1"/>
+<path d="M1072.6,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1081,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1089.4,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<line x1="1072" y1="82.8" x2="1090" y2="82.8" stroke="#b0bdb8" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1081" cy="77.4" r="2.7" fill="#00d9ae"/>
+<text x="1106" y="82" font-size="18" font-weight="700" fill="#f3f7f5" letter-spacing="-0.2">GroundTruth</text>
+<rect x="64.5" y="212.5" width="215" height="317" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="213.5" x2="264" y2="213.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="88" y="250" font-size="20" font-weight="600" fill="#f3f7f5">Client</text>
+<line x1="65" y1="270.5" x2="279" y2="270.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="256" y="249" font-size="14" fill="#8a9892" text-anchor="end" class="m">01</text>
+<text x="88" y="304" font-size="17" fill="#b0bdb8">Any MCP client</text>
+<text x="88" y="332" font-size="17" fill="#b0bdb8">stdio or HTTP</text>
+<text x="88" y="360" font-size="17" fill="#b0bdb8">gt-mcp CLI</text>
+<rect x="88.5" y="468.5" width="167" height="37" rx="9" fill="#070b0a" stroke="#2b3b36" stroke-width="1"/>
+<text x="102" y="492" font-size="14" fill="#b0bdb8" class="m">use gt for react</text>
+<rect x="320.5" y="212.5" width="303" height="317" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="336" y1="213.5" x2="608" y2="213.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="344" y="250" font-size="20" font-weight="600" fill="#f3f7f5">14 tools</text>
+<line x1="321" y1="270.5" x2="623" y2="270.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="600" y="249" font-size="14" fill="#8a9892" text-anchor="end" class="m">02</text>
+<text x="344" y="304" font-size="14" fill="#b0bdb8" class="m">audit</text>
+<text x="344" y="332" font-size="14" fill="#b0bdb8" class="m">auto_scan</text>
+<text x="344" y="360" font-size="14" fill="#b0bdb8" class="m">batch_resolve</text>
+<text x="344" y="388" font-size="14" fill="#b0bdb8" class="m">best_practices</text>
+<text x="344" y="416" font-size="14" fill="#b0bdb8" class="m">changelog</text>
+<text x="344" y="444" font-size="14" fill="#b0bdb8" class="m">compare</text>
+<text x="344" y="472" font-size="14" fill="#b0bdb8" class="m">compat</text>
+<text x="480" y="304" font-size="14" fill="#b0bdb8" class="m">dispatch</text>
+<text x="480" y="332" font-size="14" fill="#b0bdb8" class="m">examples</text>
+<text x="480" y="360" font-size="14" fill="#b0bdb8" class="m">get_docs</text>
+<text x="480" y="388" font-size="14" fill="#b0bdb8" class="m">migration</text>
+<text x="480" y="416" font-size="14" fill="#b0bdb8" class="m">resolve_library</text>
+<text x="480" y="444" font-size="14" fill="#b0bdb8" class="m">search</text>
+<text x="480" y="472" font-size="14" fill="#b0bdb8" class="m">snippets</text>
+<rect x="664.5" y="212.5" width="223" height="317" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="680" y1="213.5" x2="872" y2="213.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="688" y="250" font-size="20" font-weight="600" fill="#f3f7f5">Resolve</text>
+<line x1="665" y1="270.5" x2="887" y2="270.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="864" y="249" font-size="14" fill="#8a9892" text-anchor="end" class="m">03</text>
+<text x="688" y="304" font-size="17" font-weight="600" fill="#f3f7f5">Registry</text>
+<text x="864" y="304" font-size="16" fill="#00d9ae" text-anchor="end" class="m">795</text>
+<text x="688" y="336" font-size="15" fill="#8a9892">no match, tries in turn</text>
+<text x="688" y="364" font-size="17" fill="#b0bdb8">npm, PyPI</text>
+<text x="688" y="392" font-size="17" fill="#b0bdb8">crates.io, Go modules</text>
+<text x="688" y="420" font-size="17" fill="#b0bdb8">npm, GitHub search</text>
+<rect x="928.5" y="212.5" width="287" height="317" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="944" y1="213.5" x2="1200" y2="213.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="952" y="250" font-size="20" font-weight="600" fill="#f3f7f5">Cache and fetch</text>
+<line x1="929" y1="270.5" x2="1215" y2="270.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="1192" y="249" font-size="14" fill="#8a9892" text-anchor="end" class="m">04</text>
+<text x="952" y="304" font-size="17" font-weight="600" fill="#f3f7f5">Cache</text>
+<text x="1192" y="304" font-size="15" fill="#8a9892" text-anchor="end" class="m">memory LRU, disk</text>
+<line x1="952" y1="320.5" x2="1192" y2="320.5" stroke="#2b3b36" stroke-width="1"/>
+<line x1="963.5" y1="352" x2="963.5" y2="476" stroke="#3d514a" stroke-width="1"/>
+<circle cx="963" cy="352" r="11" fill="#16211e" stroke="#3d514a"/>
+<text x="963" y="356.5" font-size="12" fill="#b0bdb8" text-anchor="middle" class="m">1</text>
+<text x="989" y="358" font-size="17" fill="#b0bdb8">llms.txt</text>
+<circle cx="963" cy="383" r="11" fill="#16211e" stroke="#3d514a"/>
+<text x="963" y="387.5" font-size="12" fill="#b0bdb8" text-anchor="middle" class="m">2</text>
+<text x="989" y="389" font-size="17" fill="#b0bdb8">Markdown negotiation</text>
+<circle cx="963" cy="414" r="11" fill="#16211e" stroke="#3d514a"/>
+<text x="963" y="418.5" font-size="12" fill="#b0bdb8" text-anchor="middle" class="m">3</text>
+<text x="989" y="420" font-size="17" fill="#b0bdb8">HTML to Markdown</text>
+<circle cx="963" cy="445" r="11" fill="#16211e" stroke="#3d514a"/>
+<text x="963" y="449.5" font-size="12" fill="#b0bdb8" text-anchor="middle" class="m">4</text>
+<text x="989" y="451" font-size="17" fill="#b0bdb8">GitHub docs</text>
+<circle cx="963" cy="476" r="11" fill="#16211e" stroke="#3d514a"/>
+<text x="963" y="480.5" font-size="12" fill="#b0bdb8" text-anchor="middle" class="m">5</text>
+<text x="989" y="482" font-size="17" fill="#b0bdb8">Reader fallback</text>
+<text x="952" y="510" font-size="14" fill="#8a9892" class="m">first good hit wins</text>
+<path d="M286,241 L312,241" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M630,241 L656,241" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M894,241 L920,241" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M1072,536 L1072,594" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<rect x="928.5" y="602.5" width="287" height="171" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="944" y1="603.5" x2="1200" y2="603.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="952" y="640" font-size="20" font-weight="600" fill="#f3f7f5">Sanitize</text>
+<line x1="929" y1="660.5" x2="1215" y2="660.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="1192" y="639" font-size="14" fill="#8a9892" text-anchor="end" class="m">05</text>
+<text x="952" y="694" font-size="17" fill="#b0bdb8">Prompt-injection filter</text>
+<text x="952" y="722" font-size="17" fill="#b0bdb8">SSRF guard</text>
+<text x="952" y="750" font-size="17" fill="#b0bdb8">Boilerplate stripped</text>
+<rect x="664.5" y="602.5" width="223" height="171" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="680" y1="603.5" x2="872" y2="603.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="688" y="640" font-size="20" font-weight="600" fill="#f3f7f5">BM25 ranking</text>
+<line x1="665" y1="660.5" x2="887" y2="660.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="864" y="639" font-size="14" fill="#8a9892" text-anchor="end" class="m">06</text>
+<text x="688" y="694" font-size="17" fill="#b0bdb8">Scores sections</text>
+<text x="688" y="722" font-size="17" fill="#b0bdb8">for the topic</text>
+<text x="688" y="750" font-size="17" fill="#b0bdb8">Fits a token budget</text>
+<rect x="320.5" y="602.5" width="303" height="171" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="336" y1="603.5" x2="608" y2="603.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="344" y="640" font-size="20" font-weight="600" fill="#f3f7f5">Evidence gate</text>
+<line x1="321" y1="660.5" x2="623" y2="660.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="600" y="639" font-size="14" fill="#8a9892" text-anchor="end" class="m">07</text>
+<text x="344" y="694" font-size="17" fill="#b0bdb8">Topic terms must appear</text>
+<text x="344" y="722" font-size="17" fill="#b0bdb8">in the source text, or</text>
+<text x="344" y="750" font-size="17" fill="#b0bdb8">the answer is a miss</text>
+<rect x="64.5" y="602.5" width="215" height="171" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="603.5" x2="264" y2="603.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="88" y="640" font-size="20" font-weight="600" fill="#f3f7f5">Answer</text>
+<line x1="65" y1="660.5" x2="279" y2="660.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="256" y="639" font-size="14" fill="#8a9892" text-anchor="end" class="m">08</text>
+<rect x="64" y="602" width="216" height="172" rx="16" fill="none" stroke="#00d9ae" stroke-width="1.5" filter="url(#glow)"/>
+<text x="88" y="694" font-size="17" fill="#b0bdb8">Ranked excerpts</text>
+<text x="88" y="722" font-size="17" fill="#b0bdb8">Sources and date</text>
+<text x="88" y="750" font-size="17" fill="#b0bdb8">Topic coverage</text>
+<path d="M922,631 L896,631" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M658,631 L632,631" stroke="#3d514a" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M314,631 L288,631" stroke="#00d9ae" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
+<path d="M108,596 L108,538" stroke="#00d9ae" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
+<text x="124" y="571" font-size="14" fill="#00d9ae" class="m">returned with sources</text>
+<text x="64" y="814" font-size="16" fill="#b0bdb8">Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js</text>
+<text x="64" y="838" font-size="16" fill="#b0bdb8">implementation: same flow, same output.</text>
+<line x1="64" y1="865.5" x2="1216" y2="865.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="64" y="896" font-size="14" fill="#8a9892" class="m">@groundtruth-mcp/gt-mcp</text>
+<text x="1216" y="896" font-size="14" fill="#8a9892" text-anchor="end" class="m">github.com/rm-rf-prod/GroundTruth-MCP</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="921" rx="19.5" fill="none" stroke="#3d514a"/>
 </svg>

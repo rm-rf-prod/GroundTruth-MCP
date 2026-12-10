@@ -64,6 +64,7 @@ For Cursor, VS Code, or Claude Desktop, add to your MCP config:
 - Process start for one CLI call: 4-7 ms for the binary, about 35 ms through the launcher, 155-200 ms for the Node.js implementation (offline cache, median of runs).
 - 795+ curated libraries, plus unlimited ecosystem fallbacks.
 - 107 code audit patterns across 18 categories.
+- Coverage also includes 21 language ecosystems, 8 MCP prompts, 2 MCP resources and 146 curated search topics.
 - 2139 tests across 283 files.
 - Evidence gate on every topic-targeted response: token coverage, occurrence depth, heading and code presence. An unverifiable answer is reported as a miss, never substituted.
 - Self-hosted. No cloud dependency. No rate limits.

@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync } from "fs";
 import { join } from "path";
 import { root, read, countMatches } from "../lib/fs-scan.mjs";
+import { loadAudit, loadSurface } from "./data-surface.mjs";
 
 // Raw `language:` values -> one ecosystem label. TS and JS share npm, so they are one ecosystem.
 const ECOSYSTEM = {
@@ -49,9 +50,12 @@ export function loadStats() {
     .map(([label, count]) => ({ label, count }))
     .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 
-  const auditSource = read("src/sources/audit-patterns.ts");
-  const auditPatterns = countMatches(auditSource, /^\s+category:\s+"/gm);
-  const auditCategories = new Set([...auditSource.matchAll(/category:\s+"([^"]+)"/g)].map((m) => m[1])).size;
+  const audit = loadAudit();
+  const surface = loadSurface();
+  const registryFacts = {
+    llmsTxt: countMatches(registry, /^\s+llmsTxtUrl:\s+"/gm),
+    bestPractices: countMatches(registry, /^\s+bestPracticesPaths:\s*\[\s*"/gm),
+  };
 
   const toolCount = countMatches(read("src/server/register-tools.ts"), /register\w+Tool\s*\(/g);
   const toolNames = toolNamesFromSource();
@@ -60,7 +64,11 @@ export function loadStats() {
   }
 
   const version = JSON.parse(read("package.json")).version;
-  return { libraries, ecosystems, perLibrary, auditPatterns, auditCategories, toolCount, toolNames, version };
+  return {
+    libraries, ecosystems, perLibrary, registryFacts, audit, surface, toolCount, toolNames, version,
+    auditPatterns: audit.total,
+    auditCategories: audit.categories.length,
+  };
 }
 
 /** Tool names as declared by `server.registerTool("gt_...")` in src/tools, alphabetical. */
@@ -74,21 +82,6 @@ function toolNamesFromSource() {
   return [...names].sort();
 }
 
-/**
- * Top `n` ecosystems (extended to keep ties together) plus one "Other" row
- * counting libraries that belong to any remaining ecosystem.
- */
-export function topEcosystems(stats, n = 14) {
-  let cut = Math.min(n, stats.ecosystems.length);
-  while (cut < stats.ecosystems.length && stats.ecosystems[cut].count === stats.ecosystems[cut - 1].count) cut++;
-  const top = stats.ecosystems.slice(0, cut);
-  const rest = stats.ecosystems.slice(cut);
-  if (rest.length === 0) return top;
-  const restLabels = new Set(rest.map((e) => e.label));
-  const otherCount = stats.perLibrary.filter((set) => [...set].some((e) => restLabels.has(e))).length;
-  return [...top, { label: `Other (${rest.length})`, count: otherCount, other: true, members: rest }];
-}
-
 /** Validates the --bench file so a typo fails loudly instead of drawing a wrong chart. */
 export function loadBench(file) {
   let json;
@@ -99,7 +92,7 @@ export function loadBench(file) {
   }
   const metrics = json?.metrics;
   if (!Array.isArray(metrics) || metrics.length === 0) throw new Error(`--bench ${file}: "metrics" must be a non-empty array`);
-  if (metrics.length > 8) throw new Error(`--bench ${file}: at most 8 metrics fit the 1600x900 layout, got ${metrics.length}`);
+  if (metrics.length > 12) throw new Error(`--bench ${file}: at most 12 metrics fit the layout, got ${metrics.length}`);
   metrics.forEach((m, i) => {
     const where = `--bench ${file}: metrics[${i}]`;
     if (typeof m?.label !== "string" || !m.label.trim()) throw new Error(`${where}.label must be a non-empty string`);
