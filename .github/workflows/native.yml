@@ -44,19 +44,21 @@ jobs:
             ext: ""
             optional: false
             buildenv: ""
+          # Both macOS targets build on the Intel runner: the arm64 pool (macos-15) left the 9.0.0 publish job
+          # unassigned three times in a row. arm64 is cross-built, so its smoke test checks the architecture instead of running it.
+          # shortcut: macos-15-intel is the last Intel image; move back to arm64 labels before it retires.
           - platform: darwin
             arch: arm64
-            os: macos-15
+            os: macos-15-intel
             target: aarch64-apple-darwin
             triple: aarch64-apple-darwin
             zig: false
             ext: ""
             optional: false
             buildenv: MACOSX_DEPLOYMENT_TARGET=11.0
-          # Cross-built on the arm64 runner.
           - platform: darwin
             arch: x64
-            os: macos-15
+            os: macos-15-intel
             target: x86_64-apple-darwin
             triple: x86_64-apple-darwin
             zig: false
@@ -150,8 +152,15 @@ jobs:
           BIN: dist-native/${{ matrix.platform }}-${{ matrix.arch }}/gt-mcp${{ matrix.ext }}
         run: |
           prefix=()
+          if [ "$TARGET" = "aarch64-apple-darwin" ] && [ "$(uname -m)" != "arm64" ]; then
+            archs=$(lipo -archs "$BIN")
+            echo "$BIN: $archs"
+            [ "$archs" = "arm64" ] || { echo "::error ::expected an arm64 binary, got '$archs'"; exit 1; }
+            echo "::notice ::cross-built on $(uname -m), run skipped for $TARGET"
+            exit 0
+          fi
           if [ "$TARGET" = "x86_64-apple-darwin" ]; then
-            # The runner is arm64; the x64 binary needs Rosetta.
+            # On an arm64 runner the x64 binary needs Rosetta.
             if ! arch -x86_64 /usr/bin/true 2>/dev/null; then
               echo "::notice ::Rosetta is not available on this runner, smoke test skipped for $TARGET"
               exit 0
