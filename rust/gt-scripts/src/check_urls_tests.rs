@@ -103,18 +103,18 @@ fn failures_become_a_status_zero_with_a_message() {
         Some("fetch failed")
     );
     assert_eq!(
-        check("http://127.0.0.2:1/x").error.as_deref(),
+        check("https://127.0.0.2:1/x").error.as_deref(),
         Some("fetch failed")
     );
     assert_eq!(
-        check("http://u:p@127.0.0.2:1/x").error.as_deref(),
+        check("https://u:p@127.0.0.2:1/x").error.as_deref(),
         Some(
-            "Request cannot be constructed from a URL that includes credentials: http://u:p@127.0.0.2:1/x"
+            "Request cannot be constructed from a URL that includes credentials: https://u:p@127.0.0.2:1/x"
         )
     );
     assert_eq!(
-        check("http://[bad/").error.as_deref(),
-        Some("Failed to parse URL from http://[bad/")
+        check("https://[bad/").error.as_deref(),
+        Some("Failed to parse URL from https://[bad/")
     );
 }
 
