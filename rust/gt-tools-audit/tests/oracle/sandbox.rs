@@ -41,7 +41,7 @@ fn copy_dir(from: &Path, to: &Path) {
 /// The handler's answer for one input, in a child process of this test binary.
 pub fn run_in_child(input: &str, scratch: &Path) -> Result<(String, String), String> {
     let home = scratch.join("fixtures");
-    copy_dir(&crate_dir().join("../fixtures"), &home);
+    copy_dir(Path::new(gt_fixtures::DIR), &home);
     let case: Value = serde_json::from_str(input).map_err(|e| e.to_string())?;
     let cwd = case["cwd"]
         .as_str()

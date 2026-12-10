@@ -446,6 +446,7 @@ dependencies = [
  "futures",
  "gt-core",
  "gt-docs",
+ "gt-fixtures",
  "gt-net",
  "gt-sources",
  "gt-utils",
@@ -455,6 +456,10 @@ dependencies = [
  "tokio",
  "url",
 ]
+
+[[package]]
+name = "gt-fixtures"
+version = "0.1.0"
 
 [[package]]
 name = "gt-meta"

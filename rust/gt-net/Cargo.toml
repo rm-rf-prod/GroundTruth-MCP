@@ -38,6 +38,7 @@ utils = ["dep:gt-utils"]
 test-support = []
 
 [dev-dependencies]
+gt-fixtures = { path = "../fixtures" }
 tempfile = "3"
 gt-net = { path = ".", features = ["test-support"] }
 gt-core = { path = "../gt-core", features = ["test-support"] }

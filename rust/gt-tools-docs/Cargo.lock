@@ -475,6 +475,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "gt-fixtures"
+version = "0.1.0"
+
+[[package]]
 name = "gt-meta"
 version = "0.1.0"
 
@@ -553,6 +557,7 @@ dependencies = [
  "gt-core",
  "gt-docs",
  "gt-evidence",
+ "gt-fixtures",
  "gt-net",
  "gt-snippets",
  "gt-sources",

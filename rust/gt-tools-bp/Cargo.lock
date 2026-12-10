@@ -475,6 +475,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "gt-fixtures"
+version = "0.1.0"
+
+[[package]]
 name = "gt-intent"
 version = "0.1.0"
 dependencies = [
@@ -579,6 +583,7 @@ name = "gt-tools-bp"
 version = "0.1.0"
 dependencies = [
  "gt-core",
+ "gt-fixtures",
  "gt-net",
  "gt-svc",
  "gt-tools-audit",

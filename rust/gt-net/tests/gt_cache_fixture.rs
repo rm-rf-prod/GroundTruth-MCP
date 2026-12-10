@@ -8,7 +8,7 @@ use std::path::Path;
 const MAX_STALE_MS: f64 = 1000.0;
 
 fn copy_fixture(into: &Path) -> usize {
-    let from = Path::new(env!("CARGO_MANIFEST_DIR")).join("../fixtures/gt-cache");
+    let from = Path::new(gt_fixtures::DIR).join("gt-cache");
     let mut copied = 0;
     for entry in std::fs::read_dir(from).expect("fixture dir") {
         let entry = entry.expect("dir entry");

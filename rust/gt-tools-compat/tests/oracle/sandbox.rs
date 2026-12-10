@@ -34,7 +34,7 @@ fn copy_dir(from: &Path, to: &Path) {
 /// seed files (file name, body) in its cache, the hermetic environment, and `GT_ORACLE_CASE` set to `case`.
 pub fn run_child(case: &str, seed: &[(String, String)], scratch: &Path) -> Result<String, String> {
     let home = scratch.join("fixtures");
-    copy_dir(&crate_dir().join("../fixtures"), &home);
+    copy_dir(Path::new(gt_fixtures::DIR), &home);
     for (file, body) in seed {
         std::fs::write(home.join("gt-cache").join(file), body).map_err(|e| e.to_string())?;
     }

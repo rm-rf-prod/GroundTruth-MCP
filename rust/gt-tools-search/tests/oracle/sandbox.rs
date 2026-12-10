@@ -52,7 +52,7 @@ pub fn run_child(
     scratch: &Path,
 ) -> Result<String, String> {
     let home = scratch.join("fixtures");
-    copy_dir(&crate_dir().join("../fixtures"), &home);
+    copy_dir(Path::new(gt_fixtures::DIR), &home);
     let exe = std::env::current_exe().map_err(|e| e.to_string())?;
     let mut cmd = if std::env::var_os("GT_TOOLS_SEARCH_NO_SANDBOX").is_some() {
         Command::new(&exe)

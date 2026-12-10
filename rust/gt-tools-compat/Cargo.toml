@@ -20,6 +20,7 @@ gt-tools-docs = { path = "../gt-tools-docs" }
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 [dev-dependencies]
+gt-fixtures = { path = "../fixtures" }
 gt-core = { path = "../gt-core", features = ["test-support"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
 serde = "1"

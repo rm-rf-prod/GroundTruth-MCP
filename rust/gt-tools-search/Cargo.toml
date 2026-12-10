@@ -24,6 +24,7 @@ tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 [dev-dependencies]
+gt-fixtures = { path = "../fixtures" }
 gt-core = { path = "../gt-core", features = ["test-support"] }
 gt-net = { path = "../gt-net", features = ["test-support"] }
 gt-docs = { path = "../gt-docs", features = ["test-support"] }

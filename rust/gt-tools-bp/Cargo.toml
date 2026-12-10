@@ -19,6 +19,7 @@ gt-tools-audit = { path = "../gt-tools-audit" }
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 [dev-dependencies]
+gt-fixtures = { path = "../fixtures" }
 gt-core = { path = "../gt-core", features = ["test-support"] }
 gt-net = { path = "../gt-net" }
 tempfile = "3"

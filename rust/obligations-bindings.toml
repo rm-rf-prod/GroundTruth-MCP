@@ -1628,3 +1628,8 @@ reason = "new case rm-http-public-no-token (gt-mcp ) sets GT_HTTP_HOST; V8 cover
 obligation = "env:GT_HTTP_PORT"
 cases = ["cli:rm-http-public-no-token"]
 reason = "new case rm-http-public-no-token (gt-mcp ) sets GT_HTTP_PORT; V8 coverage of the original: src/server/main.ts and src/config.ts read process.env.GT_HTTP_PORT; startHttpServer validates it, then refuses (exit 1)"
+
+[[bind]]
+obligation = "export:src/server/cli.ts#handleCliFlags"
+cases = ["cli:help-flag", "cli:help-short", "cli:routing-table"]
+reason = "gt-mcp --help, -h and --routing-table: src/index.ts sends flag-first runs to the server path, which calls handleCliFlags(args) (src/index.ts:41); the flag's text is the case's stdout. Kept out of the server-rs unit check by bridge --keep (ADR-046)"

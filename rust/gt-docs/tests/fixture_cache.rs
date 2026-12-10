@@ -35,7 +35,7 @@ fn expected() -> &'static Value {
     EXPECTED.get_or_init(|| {
         let root = Path::new(env!("CARGO_MANIFEST_DIR"));
         let dir = CACHE.get_or_init(|| tempfile::tempdir().expect("temp dir"));
-        copy_dir(&root.join("../fixtures/gt-cache"), dir.path());
+        copy_dir(&Path::new(gt_fixtures::DIR).join("gt-cache"), dir.path());
         gt_net::constants::set_disk_cache_dir_for_tests(dir.path().to_str().expect("utf-8 path"));
         let text = std::fs::read_to_string(root.join("tests/data/fixture-expected.json"))
             .expect("expected data");
