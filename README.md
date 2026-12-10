@@ -10,7 +10,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-ELv2-orange" alt="Elastic License 2.0" /></a>
   <img src="https://img.shields.io/badge/libraries-795%2B-teal" alt="795+ curated libraries" />
   <img src="https://img.shields.io/badge/audit_patterns-107%2B-red" alt="107+ audit patterns" />
-  <img src="https://img.shields.io/badge/tests-2139-brightgreen" alt="2139 tests" />
+  <img src="https://img.shields.io/badge/tests-2145-brightgreen" alt="2145 tests" />
   <img src="https://img.shields.io/badge/tools-14-blue" alt="14 tools" />
   <img src="https://img.shields.io/badge/node-26.x-green" alt="Node 26" />
 </p>
@@ -207,7 +207,7 @@ Release 9.0.0 runs the server as a native binary. Your MCP config, the `npx` com
 ```bash
 pnpm install
 pnpm typecheck
-pnpm test        # 2139 tests across 283 files
+pnpm test        # 2145 tests across 284 files
 pnpm build
 ```
 

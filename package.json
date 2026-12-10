@@ -1,7 +1,7 @@
 {
   "name": "@groundtruth-mcp/gt-mcp",
   "mcpName": "io.github.rm-rf-prod/groundtruth",
-  "version": "8.1.1",
+  "version": "9.0.0",
   "description": "MCP server and CLI for live library documentation, best practices and code audits. A Context7 alternative with 795+ libraries, evidence-checked answers and a native Rust binary with a Node.js fallback.",
   "type": "module",
   "main": "dist/index.js",
