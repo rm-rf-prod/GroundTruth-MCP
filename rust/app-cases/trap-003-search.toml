@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["search", "héllo wörld"]
+status.code = 0
+fs.sandbox = true

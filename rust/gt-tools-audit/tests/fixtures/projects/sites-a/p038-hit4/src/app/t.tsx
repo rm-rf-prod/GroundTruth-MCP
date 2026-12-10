@@ -1,0 +1,3 @@
+useEffect(() => {
+  src$.subscribe(f);
+}, []);

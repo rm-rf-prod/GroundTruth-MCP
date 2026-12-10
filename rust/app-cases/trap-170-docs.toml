@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["docs", "👍🏽 thumbs", "useEffect"]
+status.code = 0
+fs.sandbox = true

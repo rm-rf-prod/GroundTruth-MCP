@@ -1,0 +1,5 @@
+dependencies {
+  implementation("org.jetbrains.kotlin:kotlin-stdlib:1.9")
+  api 'com.squareup.okhttp3:okhttp:4.12'
+  testImplementation "junit:junit:4.13"
+}

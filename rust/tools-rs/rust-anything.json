@@ -1,0 +1,642 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/tools/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "tools-rs",
+  "exports": [
+    {
+      "name": "fetchBestPractice",
+      "file": "src/tools/audit-fixes.ts",
+      "line": 100,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokens",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<string>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "issueLocation",
+      "file": "src/tools/audit-report.ts",
+      "line": 28,
+      "params": [
+        {
+          "name": "issue",
+          "ts_type": "Pick<Issue, \"file\" | \"line\" | \"cell\">",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderAuditReport",
+      "file": "src/tools/audit-report.ts",
+      "line": 70,
+      "params": [
+        {
+          "name": "params",
+          "ts_type": "{\n  projectPath: string;\n  filesScanned: number;\n  issues: Issue[];\n  grouped: Map<string, Issue[]>;\n  bpMap: Map<string, string>;\n  categories: string[];\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "AuditReport",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "readProjectFiles",
+      "file": "src/tools/audit-scan.ts",
+      "line": 14,
+      "params": [
+        {
+          "name": "projectPath",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "maxFiles",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<SourceFile[]>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "runPatterns",
+      "file": "src/tools/audit-scan.ts",
+      "line": 94,
+      "params": [
+        {
+          "name": "files",
+          "ts_type": "SourceFile[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "categories",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Issue[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "groupIssues",
+      "file": "src/tools/audit-scan.ts",
+      "line": 147,
+      "params": [
+        {
+          "name": "issues",
+          "ts_type": "Issue[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Map<string, Issue[]>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "matchDepToRegistry",
+      "file": "src/tools/auto-scan-fetch.ts",
+      "line": 20,
+      "params": [
+        {
+          "name": "depName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "LibraryEntry | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fetchLibraryBatches",
+      "file": "src/tools/auto-scan-fetch.ts",
+      "line": 71,
+      "params": [
+        {
+          "name": "matched",
+          "ts_type": "Array<{ dep: string; entry: LibraryEntry }>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "versions",
+          "ts_type": "Map<string, string>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokensPerLib",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "results",
+          "ts_type": "LibraryResult[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<void>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "mutates": [
+        "results"
+      ]
+    },
+    {
+      "name": "renderScanReport",
+      "file": "src/tools/auto-scan-report.ts",
+      "line": 23,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "ScanReportInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ScanReport",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderBestPractices",
+      "file": "src/tools/best-practices-report.ts",
+      "line": 68,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "ReportInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ToolResponse",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fetchDocsContent",
+      "file": "src/tools/docs-fetch.ts",
+      "line": 57,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "DocsTarget",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "entry",
+          "ts_type": "LibraryEntry | null",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "version",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<FetchResult | string>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "applyTopic",
+      "file": "src/tools/docs-fetch.ts",
+      "line": 103,
+      "params": [
+        {
+          "name": "fetchResult",
+          "ts_type": "FetchResult",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "urlPatterns",
+          "ts_type": "string[] | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<FetchResult>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderDocs",
+      "file": "src/tools/docs-report.ts",
+      "line": 102,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "DocsReportInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "DocsResponse",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveLibraryFromId",
+      "file": "src/tools/docs-resolve.ts",
+      "line": 13,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "LibraryEntry | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidPackageName",
+      "file": "src/tools/docs-resolve.ts",
+      "line": 24,
+      "params": [
+        {
+          "name": "pkg",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveDocsTarget",
+      "file": "src/tools/docs-resolve.ts",
+      "line": 35,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "entry",
+          "ts_type": "LibraryEntry | null",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<DocsTarget | string>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "docsFallbackResponse",
+      "file": "src/tools/examples-fallback.ts",
+      "line": 53,
+      "params": [
+        {
+          "name": "params",
+          "ts_type": "{\n  library: string;\n  pattern: string | undefined;\n  language: string | undefined;\n  maxResults: number;\n  reason: string;\n  /** Message when the docs fallback also came up empty. Defaults to the generic hint. */\n  emptyText?: string;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<ExamplesResponse>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderCodeSearch",
+      "file": "src/tools/examples-render.ts",
+      "line": 21,
+      "params": [
+        {
+          "name": "params",
+          "ts_type": "{\n  library: string;\n  pattern: string | undefined;\n  language: string | undefined;\n  totalCount: number;\n  items: CodeSearchItem[];\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{ text: string; response: ExamplesResponse }",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatResults",
+      "file": "src/tools/resolve-format.ts",
+      "line": 5,
+      "params": [
+        {
+          "name": "matches",
+          "ts_type": "LibraryMatch[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "safeMatch",
+      "file": "src/tools/resolve-format.ts",
+      "line": 45,
+      "params": [
+        {
+          "name": "m",
+          "ts_type": "LibraryMatch",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "LibraryMatch",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderNoIndex",
+      "file": "src/tools/snippets-report.ts",
+      "line": 11,
+      "params": [
+        {
+          "name": "displayName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "SnippetResponse",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderNoTopicMatch",
+      "file": "src/tools/snippets-report.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "params",
+          "ts_type": "{\n  index: SnippetIndex;\n  displayName: string;\n  library: string;\n  topic: string;\n  version: string | undefined;\n  language: string | undefined;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "SnippetResponse",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderSnippetResult",
+      "file": "src/tools/snippets-report.ts",
+      "line": 76,
+      "params": [
+        {
+          "name": "params",
+          "ts_type": "{\n  snippets: Snippet[];\n  library: string;\n  displayName: string;\n  topic: string;\n  version: string | undefined;\n  language: string | undefined;\n  sourceUrl: string;\n  builtAt: string;\n  fromCache: boolean;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "SnippetResponse",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveLibraryEntry",
+      "file": "src/tools/snippets-resolve.ts",
+      "line": 14,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveSnippetTarget",
+      "file": "src/tools/snippets-resolve.ts",
+      "line": 22,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "SnippetTarget | string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "registerAuditTool",
+      "file": "src/tools/audit.ts",
+      "line": 58,
+      "reason": "reads the environment (`process.cwd`): the recording would hold this machine's value"
+    },
+    {
+      "name": "registerAutoScanTool",
+      "file": "src/tools/auto-scan.ts",
+      "line": 38,
+      "reason": "reads the environment (`process.cwd`): the recording would hold this machine's value"
+    },
+    {
+      "name": "registerBatchResolveTool",
+      "file": "src/tools/batch-resolve.ts",
+      "line": 21,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerBestPracticesTool",
+      "file": "src/tools/best-practices.ts",
+      "line": 47,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerChangelogTool",
+      "file": "src/tools/changelog.ts",
+      "line": 40,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerCompareTool",
+      "file": "src/tools/compare.ts",
+      "line": 41,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerCompatTool",
+      "file": "src/tools/compat.ts",
+      "line": 42,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerDispatchTool",
+      "file": "src/tools/dispatch.ts",
+      "line": 44,
+      "reason": "reads the environment (`process.cwd`): the recording would hold this machine's value"
+    },
+    {
+      "name": "registerDocsTool",
+      "file": "src/tools/docs.ts",
+      "line": 49,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerExamplesTool",
+      "file": "src/tools/examples.ts",
+      "line": 96,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerMigrationTool",
+      "file": "src/tools/migration.ts",
+      "line": 53,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerResolveTool",
+      "file": "src/tools/resolve.ts",
+      "line": 31,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerSearchTool",
+      "file": "src/tools/search.ts",
+      "line": 72,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerSnippetsTool",
+      "file": "src/tools/snippets.ts",
+      "line": 60,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

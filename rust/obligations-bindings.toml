@@ -1,0 +1,1630 @@
+# Draft only. Copy to rust/obligations-bindings.toml on the owner's yes (rules: bindings are the owner's decision).
+# Each case was run against the original (rust/original, tsc build of src/) with V8 block coverage, hermetic env, network off;
+# a binding is listed only where that run executed the function, constant use, throw or exit named by the obligation.
+# unit: refs are lines of rust/<crate>/cases.jsonl (recorded unit cases, diff N/N); cli: refs are rust/app-cases/<name>.toml.
+# Case references refreshed against the current recording (rust/app-cases, 406 cases) by the same coverage method: each case run against rust/original with V8 block coverage, network off.
+
+[[bind]]
+obligation = "export:src/cli/args.ts#UsageError"
+cases = ["cli:call-array", "cli:call-bad-json"]
+reason = "gt-mcp call gt_resolve_library []: runCli (cli/run.ts) -> UsageError (src/cli/args.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/args.ts#buildInput"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: dispatch (cli/run.ts) -> buildInput (src/cli/args.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/args.ts#schemaProps"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: renderToolHelp (cli/render.ts) -> schemaProps (src/cli/args.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/commands.ts#COMMANDS"
+cases = ["cli:stdio-unknown-word", "cli:docs-help-flag"]
+reason = "gt-mcp nope: COMMANDS (src/cli/commands.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/commands.ts#META"
+cases = ["cli:stdio-unknown-word", "cli:docs-help-flag"]
+reason = "gt-mcp nope: META (src/cli/commands.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/commands.ts#findCommand"
+cases = ["cli:stdio-unknown-word", "cli:docs-help-flag"]
+reason = "gt-mcp nope: findCommand (src/cli/commands.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/flush.ts#flushDiskWrites"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: flushDiskWrites (src/cli/flush.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/flush.ts#pruneInBackground"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: pruneInBackground (src/cli/flush.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/render.ts#exitCode"
+cases = ["cli:audit-missing-dir", "cli:batch"]
+reason = "gt-mcp audit rust/fixtures/projects/none: invoke (cli/run.ts) -> exitCode (src/cli/render.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/render.ts#renderResult"
+cases = ["cli:audit-missing-dir", "cli:batch"]
+reason = "gt-mcp audit rust/fixtures/projects/none: invoke (cli/run.ts) -> renderResult (src/cli/render.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/render.ts#renderToolHelp"
+cases = ["cli:docs-help-flag", "cli:help-docs"]
+reason = "gt-mcp docs --help: dispatch (cli/run.ts) -> renderToolHelp (src/cli/render.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/render.ts#renderTools"
+cases = ["cli:tools"]
+reason = "gt-mcp tools: dispatch (cli/run.ts) -> renderTools (src/cli/render.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/run.ts#runCli"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: runCli (src/cli/run.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/cli/session.ts#RpcError.code"
+cases = ["cli:call-unknown-tool", "cli:trap-039-call"]
+reason = "gt-mcp call nope {}: <instance_members_initializer> (cli/session.ts) -> RpcError.code (src/cli/session.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/session.ts#RpcError.constructor"
+cases = ["cli:call-unknown-tool", "cli:trap-039-call"]
+reason = "gt-mcp call nope {}: FetchSemaphore (services/http/semaphore.ts) -> RpcError.constructor (src/cli/session.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/cli/session.ts#openSession"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: openSession (src/cli/session.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/config.ts#config"
+cases = ["cli:routing-table", "cli:stdio-call-invalid"]
+reason = "gt-mcp --routing-table: config (src/config.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#CACHE_TTLS"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : CACHE_TTLS (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#CACHE_TTL_MS"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: set (services/lru-cache.ts) -> CACHE_TTL_MS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#CHARS_PER_TOKEN"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: extractRelevantContent (utils/extract.ts) -> CHARS_PER_TOKEN (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#CIRCUIT_BREAKER_RESET_MS"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: isCircuitOpen (services/circuit-breaker.ts) -> CIRCUIT_BREAKER_RESET_MS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#CIRCUIT_BREAKER_THRESHOLD"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: recordFailure (services/circuit-breaker.ts) -> CIRCUIT_BREAKER_THRESHOLD (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#DEEP_FETCH_MAX_PAGES"
+cases = ["cli:docs-json", "cli:docs"]
+reason = "gt-mcp docs react useEffect --json: deepFetchForTopic (services/deep-fetch.ts) -> DEEP_FETCH_MAX_PAGES (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#DEEP_FETCH_RELEVANCE_THRESHOLD"
+cases = ["cli:docs-json", "cli:docs"]
+reason = "gt-mcp docs react useEffect --json: deepFetchForTopic (services/deep-fetch.ts) -> DEEP_FETCH_RELEVANCE_THRESHOLD (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#DEEP_FETCH_TIMEOUT_MS"
+cases = ["cli:docs-json", "cli:docs"]
+reason = "gt-mcp docs react useEffect --json: deepFetchForTopic (services/deep-fetch.ts) -> DEEP_FETCH_TIMEOUT_MS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#DEFAULT_TOKEN_LIMIT"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : DEFAULT_TOKEN_LIMIT (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#DISK_CACHE_DIR"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : DISK_CACHE_DIR (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#FETCH_TIMEOUT_MS"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchWithTimeout (services/http/request.ts) -> FETCH_TIMEOUT_MS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#INJECTION_PATTERNS"
+cases = ["cli:stdio-call-resolve", "cli:call-json-flag"]
+reason = "gt-mcp : redactInjections (utils/injection-scan.ts) -> INJECTION_PATTERNS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#JINA_BASE_URL"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchViaJina (services/http/jina.ts) -> JINA_BASE_URL (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#MAX_CONCURRENT_FETCHES"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : MAX_CONCURRENT_FETCHES (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#MAX_TOKEN_LIMIT"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : MAX_TOKEN_LIMIT (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#SERVER_NAME"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : SERVER_NAME (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#SERVER_VERSION"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : SERVER_VERSION (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#STALE_REVALIDATE_MAX_MS"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: readCached (services/http/swr.ts) -> STALE_REVALIDATE_MAX_MS (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/constants.ts#SWR_STALE_TTL_MS"
+cases = ["cli:routing-table", "cli:stdio-call-invalid"]
+reason = "gt-mcp --routing-table: SWR_STALE_TTL_MS (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#TOOL_COUNT"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : TOOL_COUNT (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/constants.ts#TOOL_TIMEOUT_MS"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : TOOL_TIMEOUT_MS (src/constants.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/server/factory.ts#createServer"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : createServer (src/server/factory.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/server/prompts.ts#registerPrompts"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : registerPrompts (src/server/prompts.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/server/register-tools.ts#guardToolHandler"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : guardToolHandler (src/server/register-tools.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/server/register-tools.ts#registerAllTools"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : registerAllTools (src/server/register-tools.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/server/resources.ts#registerResources"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : registerResources (src/server/resources.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#DiskCache"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : DiskCache (src/services/cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#LRUCache"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : LRUCache (src/services/cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#diskDocCache"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : diskDocCache (src/services/cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#docCache"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: sourcesFor (tools/search.ts) -> docCache (src/services/cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#resolveCache"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromGo (services/resolve/registries.ts) -> resolveCache (src/services/cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/changelog-sources.ts#fetchChangelog"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: fetchChangelog (src/services/changelog-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/changelog-sources.ts#resolveChangelogTarget"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: resolveChangelogTarget (src/services/changelog-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/circuit-breaker.ts#isCircuitOpen"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchViaJina (services/http/jina.ts) -> isCircuitOpen (src/services/circuit-breaker.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/circuit-breaker.ts#recordFailure"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchViaJina (services/http/jina.ts) -> recordFailure (src/services/circuit-breaker.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/compat-sources.ts#fetchBcdSection"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: fetchBcdSection (src/services/compat-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/compat-sources.ts#fetchCaniuse"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: fetchCaniuse (src/services/compat-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/compat-sources.ts#fetchMdnSearchPage"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: fetchMdnSearchPage (src/services/compat-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/compat-sources.ts#fetchRenderedMdn"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: fetchRenderedMdn (src/services/compat-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/compat-sources.ts#resolveMdnCandidates"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: resolveMdnCandidates (src/services/compat-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch-pages.ts#PAGE_GRACE_MS"
+cases = ["cli:best-practices", "cli:examples"]
+reason = "gt-mcp best-practices nextjs caching: raceUrls (services/best-practices/race.ts) -> PAGE_GRACE_MS (src/services/deep-fetch-pages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch-pages.ts#fetchFirstSuccessful"
+cases = ["cli:rm-env-token-limit", "cli:rm-env-deep-fetch-max-pages"]
+reason = "gt-mcp docs react hooks: pipeline (services/deep-fetch.ts) -> fetchFirstSuccessful (src/services/deep-fetch-pages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch-pages.ts#fetchMultiplePages"
+cases = ["cli:examples", "cli:docs-json"]
+reason = "gt-mcp examples zod refine: buildIndex (services/snippets/build-index.ts) -> fetchMultiplePages (src/services/deep-fetch-pages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch-pages.ts#pageNavLinks"
+cases = ["cli:trap-102-bp", "cli:trap-103-best-practices"]
+reason = "gt-mcp bp nextjs héllo wörld: pipeline (services/deep-fetch.ts) -> pageNavLinks (src/services/deep-fetch-pages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch-pages.ts#settleWithGrace"
+cases = ["cli:best-practices", "cli:examples"]
+reason = "gt-mcp best-practices nextjs caching: raceUrls (services/best-practices/race.ts) -> settleWithGrace (src/services/deep-fetch-pages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#buildTopicUrls"
+cases = ["unit:rust/services-rs:4281", "unit:rust/services-rs:4282"]
+reason = "re-export of src/services/links.ts#buildTopicUrls; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#deepFetchForTopic"
+cases = ["cli:docs-json", "cli:docs"]
+reason = "gt-mcp docs react useEffect --json: applyTopic (tools/docs-fetch.ts) -> deepFetchForTopic (src/services/deep-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#extractInternalLinks"
+cases = ["unit:rust/services-rs:3802", "unit:rust/services-rs:3803"]
+reason = "re-export of src/services/links.ts#extractInternalLinks; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#fetchMultiplePages"
+cases = ["cli:examples", "cli:docs-json"]
+reason = "gt-mcp examples zod refine: buildIndex (services/snippets/build-index.ts) -> fetchMultiplePages (src/services/deep-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#rankLinksForTopic"
+cases = ["unit:rust/services-rs:4057", "unit:rust/services-rs:4058"]
+reason = "re-export of src/services/links.ts#rankLinksForTopic; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/deep-fetch.ts#scoreTopicRelevance"
+cases = ["unit:rust/services-rs:3288", "unit:rust/services-rs:3289"]
+reason = "re-export of src/services/links.ts#scoreTopicRelevance; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/disk-cache.ts#DiskCache.constructor"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : DiskCache.constructor (src/services/disk-cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/disk-cache.ts#DiskCache.flush"
+cases = ["cli:docs-help-flag", "cli:audit-missing-dir"]
+reason = "gt-mcp docs --help: DiskCache.flush (src/services/disk-cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/disk-cache.ts#DiskCache.get"
+cases = ["cli:snippets", "cli:search"]
+reason = "gt-mcp snippets hono middleware: DiskCache.get (src/services/disk-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/disk-cache.ts#DiskCache.prune"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : DiskCache.prune (src/services/disk-cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/disk-cache.ts#DiskCache.set"
+cases = ["cli:rm-env-github-token", "cli:rm-env-token-limit"]
+reason = "gt-mcp examples drizzle: DiskCache.set (src/services/disk-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/doc-fetch-cache.ts#readDocs"
+cases = ["cli:call-compare", "cli:compare"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: fetchDocs (services/doc-fetch.ts) -> readDocs (src/services/doc-fetch-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/doc-fetch-cache.ts#stamp"
+cases = ["cli:call-compare", "cli:compare"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: readDocs (services/doc-fetch-cache.ts) -> stamp (src/services/doc-fetch-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/doc-fetch.ts#fetchDocs"
+cases = ["cli:call-compare", "cli:compare"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: fetchDocs (src/services/doc-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#docsifyToRaw"
+cases = ["unit:rust/http-rs:1", "unit:rust/http-rs:10"]
+reason = "re-export of src/services/http/markdown.ts#docsifyToRaw; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchAsMarkdownRace"
+cases = ["cli:call-compare", "cli:resolve-unknown"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: fetchAsMarkdownRace (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchDevDocs"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: fetchDevDocs (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchDocs"
+cases = ["cli:call-compare", "cli:compare"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: fetchDocs (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchGitHubContent"
+cases = ["cli:examples", "cli:migrate"]
+reason = "gt-mcp examples zod refine: buildIndex (services/snippets/build-index.ts) -> fetchGitHubContent (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchGitHubReleases"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: fetchChangelog (services/changelog-sources.ts) -> fetchGitHubReleases (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchNpmPackage"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromNpm (services/resolve/registries.ts) -> fetchNpmPackage (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchPypiPackage"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromPypi (services/resolve/registries.ts) -> fetchPypiPackage (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchSemaphore"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchWithTimeout (services/http/request.ts) -> fetchSemaphore (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchSitemapUrls"
+cases = ["cli:rm-env-github-token", "cli:trap-112-examples"]
+reason = "gt-mcp examples drizzle: buildIndex (services/snippets/build-index.ts) -> fetchSitemapUrls (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchViaJina"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchJina (services/http/markdown.ts) -> fetchViaJina (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#fetchWithTimeout"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromCrates (services/resolve/registries.ts) -> fetchWithTimeout (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#githubAuthHeaders"
+cases = ["cli:resolve-unknown", "cli:examples"]
+reason = "gt-mcp resolve zzzznotalib: githubAuthHeaders (src/services/fetcher.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#hashContent"
+cases = ["unit:rust/http-rs:1226", "unit:rust/http-rs:1227"]
+reason = "re-export of src/services/http/request.ts#hashContent; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isBlockedIP"
+cases = ["unit:rust/http-rs:1000", "unit:rust/http-rs:1001"]
+reason = "re-export of src/services/http/ssrf.ts#isBlockedIP; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isCloudflareChallenge"
+cases = ["unit:rust/services-rs:1000", "unit:rust/services-rs:1001"]
+reason = "re-export of src/services/content-guards.ts#isCloudflareChallenge; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isEmptySPAShell"
+cases = ["unit:rust/services-rs:1550", "unit:rust/services-rs:1551"]
+reason = "re-export of src/services/content-guards.ts#isEmptySPAShell; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isErrorPage"
+cases = ["unit:rust/services-rs:435", "unit:rust/services-rs:436"]
+reason = "re-export of src/services/content-guards.ts#isErrorPage; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isGarbageContent"
+cases = ["unit:rust/services-rs:1773", "unit:rust/services-rs:1774"]
+reason = "re-export of src/services/content-guards.ts#isGarbageContent; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isHtmlBlob"
+cases = ["unit:rust/services-rs:212", "unit:rust/services-rs:213"]
+reason = "re-export of src/services/content-guards.ts#isHtmlBlob; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isIndexContent"
+cases = ["unit:rust/services-rs:4541", "unit:rust/services-rs:4542"]
+reason = "re-export of src/services/llms-index.ts#isIndexContent; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isLoginWall"
+cases = ["unit:rust/services-rs:5069", "unit:rust/services-rs:5077"]
+reason = "re-export of src/services/content-guards.ts#isLoginWall; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isMarketingPage"
+cases = ["unit:rust/services-rs:1327", "unit:rust/services-rs:1328"]
+reason = "re-export of src/services/content-guards.ts#isMarketingPage; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#isRateLimitPage"
+cases = ["unit:rust/services-rs:1104", "unit:rust/services-rs:1105"]
+reason = "re-export of src/services/content-guards.ts#isRateLimitPage; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/fetcher.ts#rankIndexLinks"
+cases = ["unit:rust/services-rs:4764", "unit:rust/services-rs:4765"]
+reason = "re-export of src/services/llms-index.ts#rankIndexLinks; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/github.ts#fetchGitHubContent"
+cases = ["cli:examples", "cli:migrate"]
+reason = "gt-mcp examples zod refine: buildIndex (services/snippets/build-index.ts) -> fetchGitHubContent (src/services/github.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/github.ts#fetchGitHubReleases"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: fetchChangelog (services/changelog-sources.ts) -> fetchGitHubReleases (src/services/github.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/github.ts#isGitHubHost"
+cases = ["unit:rust/services-rs:2419", "unit:rust/services-rs:2420"]
+reason = "re-export of src/services/github-url.ts#isGitHubHost; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/http/jina.ts#fetchViaJina"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchJina (services/http/markdown.ts) -> fetchViaJina (src/services/http/jina.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/markdown.ts#JINA_HEDGE_MS"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchAsMarkdownRace (services/http/markdown.ts) -> JINA_HEDGE_MS (src/services/http/markdown.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/markdown.ts#fetchAsMarkdownRace"
+cases = ["cli:call-compare", "cli:resolve-unknown"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: fetchAsMarkdownRace (src/services/http/markdown.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/markdown.ts#fetchDirect"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchAsMarkdownRace (services/http/markdown.ts) -> fetchDirect (src/services/http/markdown.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/markdown.ts#hedge"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchAsMarkdownRace (services/http/markdown.ts) -> hedge (src/services/http/markdown.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/negative-cache.ts#backoffDelayMs"
+cases = ["cli:resolve-unknown", "cli:migrate"]
+reason = "gt-mcp resolve zzzznotalib: log.level (services/http/try-fetch.ts) -> backoffDelayMs (src/services/http/negative-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/negative-cache.ts#breaksNegotiation"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: pageAccept (services/http/request.ts) -> breaksNegotiation (src/services/http/negative-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/negative-cache.ts#isKnownMissing"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchViaJina (services/http/jina.ts) -> isKnownMissing (src/services/http/negative-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/negative-cache.ts#isOversize"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: tryFetchText (services/http/try-fetch.ts) -> isOversize (src/services/http/negative-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#HTML_ACCEPT"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: pageAccept (services/http/request.ts) -> HTML_ACCEPT (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#MARKDOWN_ACCEPT"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: pageAccept (services/http/request.ts) -> MARKDOWN_ACCEPT (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#fetchWithTimeout"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromCrates (services/resolve/registries.ts) -> fetchWithTimeout (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#githubAuthHeaders"
+cases = ["cli:resolve-unknown", "cli:examples"]
+reason = "gt-mcp resolve zzzznotalib: githubAuthHeaders (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#inFlightRequests"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: run (services/http/swr.ts) -> inFlightRequests (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/request.ts#pageAccept"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: tryFetchPage (services/http/try-fetch.ts) -> pageAccept (src/services/http/request.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/semaphore.ts#fetchSemaphore"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchWithTimeout (services/http/request.ts) -> fetchSemaphore (src/services/http/semaphore.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/semaphore.ts#hostSemaphore"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchWithTimeout (services/http/request.ts) -> hostSemaphore (src/services/http/semaphore.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/single-flight.ts#detached"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: singleFlight (services/http/single-flight.ts) -> detached (src/services/http/single-flight.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/single-flight.ts#singleFlight"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: run (services/http/swr.ts) -> singleFlight (src/services/http/single-flight.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/swr.ts#readCached"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: readThrough (services/http/swr.ts) -> readCached (src/services/http/swr.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/swr.ts#readThrough"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: fetchGitHubReleases (services/github.ts) -> readThrough (src/services/http/swr.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/try-fetch.ts#tryFetch"
+cases = ["cli:resolve-unknown", "cli:migrate"]
+reason = "gt-mcp resolve zzzznotalib: fetchDirect (services/http/markdown.ts) -> tryFetch (src/services/http/try-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/try-fetch.ts#tryFetchPage"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchDirect (services/http/markdown.ts) -> tryFetchPage (src/services/http/try-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/http/try-fetch.ts#tryFetchText"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: tryFetchPage (services/http/try-fetch.ts) -> tryFetchText (src/services/http/try-fetch.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/intent-router.ts#renderRoutingTable"
+cases = ["unit:rust/intent-rs:1786", "unit:rust/intent-rs:5174"]
+reason = "re-export of src/services/intent/routing-table.ts#renderRoutingTable; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/intent/corroborate.ts#corroborator"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: detectLibrary (services/intent/library-detect.ts) -> corroborator (src/services/intent/corroborate.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/intent/detect.ts#detectLibrary"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: detectIntent (services/intent-router.ts) -> detectLibrary (src/services/intent/detect.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/intent/library-detect.ts#detectLibrary"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: detectIntent (services/intent-router.ts) -> detectLibrary (src/services/intent/library-detect.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/intent/verb-routes.ts#routeVerb"
+cases = ["cli:ask-migrate"]
+reason = "gt-mcp ask migrate next from 15 to 16: detectIntent (services/intent-router.ts) -> routeVerb (src/services/intent/verb-routes.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/links.ts#topicLinkScorer"
+cases = ["cli:call-compare", "cli:compare"]
+reason = "gt-mcp call gt_compare {\"libraries\":[\"prisma\",\"drizzle-orm\"]}: rankIndexLinks (services/llms-index.ts) -> topicLinkScorer (src/services/links.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/lru-cache.ts#LRUCache.constructor"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : LRUCache.constructor (src/services/lru-cache.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/lru-cache.ts#LRUCache.get"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: LRUCache.get (src/services/lru-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/lru-cache.ts#LRUCache.set"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: LRUCache.set (src/services/lru-cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/mdn-bcd.ts#fetchMdnDocMeta"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: fetchBcdSection (services/compat-sources.ts) -> fetchMdnDocMeta (src/services/mdn-bcd.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/metrics.ts#recordToolCall"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : finish (services/telemetry.ts) -> recordToolCall (src/services/metrics.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/migration-sources.ts#fetchGitHubMigrationDocs"
+cases = ["cli:migrate"]
+reason = "gt-mcp migrate next 15 16: fetchGitHubMigrationDocs (src/services/migration-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/migration-sources.ts#fetchVersionGuide"
+cases = ["cli:migrate"]
+reason = "gt-mcp migrate next 15 16: fetchVersionGuide (src/services/migration-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/packages.ts#fetchDevDocs"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: fetchDevDocs (src/services/packages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/packages.ts#fetchNpmPackage"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromNpm (services/resolve/registries.ts) -> fetchNpmPackage (src/services/packages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/packages.ts#fetchPypiPackage"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromPypi (services/resolve/registries.ts) -> fetchPypiPackage (src/services/packages.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#extractGithubUrl"
+cases = ["unit:rust/resolve-rs:1", "unit:rust/resolve-rs:10"]
+reason = "re-export of src/services/resolve/registries.ts#extractGithubUrl; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#resolveDynamic"
+cases = ["cli:trap-001-bp", "cli:trap-015-bp"]
+reason = "gt-mcp bp héllo wörld caching: resolveBestPracticesTarget (services/best-practices/target.ts) -> resolveDynamic (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#resolveFromCrates"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromCrates (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#resolveFromGo"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromGo (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#resolveFromNpm"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromNpm (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#resolveFromPypi"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromPypi (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#searchGitHub"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: searchGitHub (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#searchNpm"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: searchNpm (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/registries.ts#resolveFromCrates"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromCrates (src/services/resolve/registries.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/registries.ts#resolveFromGo"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromGo (src/services/resolve/registries.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/registries.ts#resolveFromNpm"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromNpm (src/services/resolve/registries.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/registries.ts#resolveFromPypi"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: resolveFromPypi (src/services/resolve/registries.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/search.ts#searchGitHub"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: searchGitHub (src/services/resolve/search.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/search.ts#searchNpm"
+cases = ["cli:resolve-unknown", "cli:trap-001-bp"]
+reason = "gt-mcp resolve zzzznotalib: searchNpm (src/services/resolve/search.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/collect.ts#collectSearchSources"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: sourcesFor (tools/search.ts) -> collectSearchSources (src/services/search/collect.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/engines.ts#searchDDGInstant"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: searchDDGInstant (src/services/search/engines.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/engines.ts#searchMDN"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: resolveMdnCandidates (services/compat-sources.ts) -> searchMDN (src/services/search/engines.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/engines.ts#webSearch"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: addWebSearchSources (services/search/fetch-topic.ts) -> webSearch (src/services/search/engines.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/fetch-topic.ts#addWebSearchSources"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: sourcesFor (tools/search.ts) -> addWebSearchSources (src/services/search/fetch-topic.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/fetch-topic.ts#fetchTopicContent"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: addWebSearchSources (services/search/fetch-topic.ts) -> fetchTopicContent (src/services/search/fetch-topic.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/registry-match.ts#registryMatches"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: registryMatches (src/services/search/registry-match.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/search/remember.ts#remembered"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: searchMDN (services/search/engines.ts) -> remembered (src/services/search/remember.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/server-instructions.ts#buildServerInstructions"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : buildServerInstructions (src/services/server-instructions.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/sitemap.ts#fetchSitemapUrls"
+cases = ["cli:rm-env-github-token", "cli:trap-112-examples"]
+reason = "gt-mcp examples drizzle: buildIndex (services/snippets/build-index.ts) -> fetchSitemapUrls (src/services/sitemap.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/snippet-store.ts#SnippetStore.constructor"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : SnippetStore.constructor (src/services/snippet-store.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/services/snippet-store.ts#SnippetStore.load"
+cases = ["cli:snippets"]
+reason = "gt-mcp snippets hono middleware: SnippetStore.load (src/services/snippet-store.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/snippet-store.ts#SnippetStore.query"
+cases = ["cli:snippets"]
+reason = "gt-mcp snippets hono middleware: isExtractionAttempt (utils/guard.ts) -> SnippetStore.query (src/services/snippet-store.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/snippet-store.ts#SnippetStore.save"
+cases = ["cli:trap-273-snippets"]
+reason = "gt-mcp snippets hono 👍🏽 thumbs: SnippetStore.save (src/services/snippet-store.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/snippet-store.ts#snippetStore"
+cases = ["cli:snippets"]
+reason = "gt-mcp snippets hono middleware: snippetStore (src/services/snippet-store.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/snippets/build-index.ts#buildIndex"
+cases = ["cli:examples"]
+reason = "gt-mcp examples zod refine: docsExamples (tools/examples-fallback.ts) -> buildIndex (src/services/snippets/build-index.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/telemetry-outcomes.ts#pushOutcome"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : finish (services/telemetry.ts) -> pushOutcome (src/services/telemetry-outcomes.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/telemetry.ts#endCallSuccess"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : withTelemetry (services/telemetry.ts) -> endCallSuccess (src/services/telemetry.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/telemetry.ts#generateRequestId"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : startCall (services/telemetry.ts) -> generateRequestId (src/services/telemetry.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/telemetry.ts#startCall"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : withTelemetry (services/telemetry.ts) -> startCall (src/services/telemetry.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/telemetry.ts#withTelemetry"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : withTelemetry (src/services/telemetry.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-fix-urls.ts#FIX_TARGET_GROUPS"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: fetchFromCuratedDocs (tools/audit-fixes.ts) -> FIX_TARGET_GROUPS (src/sources/audit-fix-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-fix-urls.ts#KEYWORD_TO_LIB"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: fetchFromRegistry (tools/audit-fixes.ts) -> KEYWORD_TO_LIB (src/sources/audit-fix-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-fix-urls.ts#PYTHON_FIX_URLS"
+cases = ["cli:audit-py"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: fetchPythonGuidance (tools/audit-fixes.ts) -> PYTHON_FIX_URLS (src/sources/audit-fix-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-patterns.ts#AUDIT_PATTERNS"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: runPatterns (tools/audit-scan.ts) -> AUDIT_PATTERNS (src/sources/audit-patterns.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-patterns.ts#CMD_INJECT_RE"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: test (sources/audit-patterns.ts) -> CMD_INJECT_RE (src/sources/audit-patterns.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-patterns.ts#DSIN_RE"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: test (sources/audit-patterns.ts) -> DSIN_RE (src/sources/audit-patterns.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-patterns.ts#DYNAMIC_CODE_RE"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: test (sources/audit-patterns.ts) -> DYNAMIC_CODE_RE (src/sources/audit-patterns.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/audit-patterns.ts#S"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : S (src/sources/audit-patterns.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/sources/best-practice-urls.ts#BEST_PRACTICES_URLS"
+cases = ["cli:best-practices", "cli:bp"]
+reason = "gt-mcp best-practices nextjs caching: fetchBestPracticesContent (services/best-practices/fetch.ts) -> BEST_PRACTICES_URLS (src/sources/best-practice-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/best-practice-urls.ts#GENERIC_BP_SUFFIXES"
+cases = ["cli:bp", "cli:best-practices"]
+reason = "gt-mcp bp nextjs caching: fetchBestPracticesContent (services/best-practices/fetch.ts) -> GENERIC_BP_SUFFIXES (src/sources/best-practice-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#ECOSYSTEM_WORDS"
+cases = ["cli:ask", "cli:ask-migrate"]
+reason = "gt-mcp ask how do I paginate with drizzle: residualTopic (services/intent/detect.ts) -> ECOSYSTEM_WORDS (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#FUNCTION_WORDS"
+cases = ["cli:ask", "cli:ask-migrate"]
+reason = "gt-mcp ask how do I paginate with drizzle: isWeak (services/intent/library-detect.ts) -> FUNCTION_WORDS (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#GENERIC_WORDS"
+cases = ["cli:ask", "cli:ask-migrate"]
+reason = "gt-mcp ask how do I paginate with drizzle: isWeak (services/intent/library-detect.ts) -> GENERIC_WORDS (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#LIBRARY_ANCHORS"
+cases = ["cli:ask-migrate"]
+reason = "gt-mcp ask migrate next from 15 to 16: corroborator (services/intent/corroborate.ts) -> LIBRARY_ANCHORS (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#NOISE_PHRASES"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: removeNoise (services/intent/detect.ts) -> NOISE_PHRASES (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#URL_RE"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: detectIntent (services/intent-router.ts) -> URL_RE (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/intent-hints.ts#VERB_HINTS"
+cases = ["cli:routing-table", "cli:stdio-call-invalid"]
+reason = "gt-mcp --routing-table: VERB_HINTS (src/sources/intent-hints.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/sources/migration-paths.ts#MIGRATION_PATHS"
+cases = ["cli:migrate"]
+reason = "gt-mcp migrate next 15 16: fetchGitHubMigrationDocs (services/migration-sources.ts) -> MIGRATION_PATHS (src/sources/migration-paths.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/nav-patterns.ts#NAV_FOOTER_PATTERNS"
+cases = ["cli:stdio-call-resolve", "cli:call-json-flag"]
+reason = "gt-mcp : sanitizeContent (utils/sanitize.ts) -> NAV_FOOTER_PATTERNS (src/sources/nav-patterns.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/registry.ts#LIBRARY_REGISTRY"
+cases = ["cli:routing-table", "cli:stdio-call-invalid"]
+reason = "gt-mcp --routing-table: LIBRARY_REGISTRY (src/sources/registry.ts) executes; V8 block coverage of the original counts it; runs at startup of every case"
+
+[[bind]]
+obligation = "export:src/sources/routing-rationale.ts#ROUTING_RATIONALE"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: ROUTING_RATIONALE (src/sources/routing-rationale.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/skip-deps.ts#SKIP_DEPS"
+cases = ["cli:scan-ts", "cli:scan-py"]
+reason = "gt-mcp scan rust/fixtures/projects/ts-app: SKIP_DEPS (src/sources/skip-deps.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/topic-synonyms.ts#META_TOKENS"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: substantiveTokens (utils/tokenize.ts) -> META_TOKENS (src/sources/topic-synonyms.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/topic-synonyms.ts#STOP_WORDS"
+cases = ["cli:snippets", "cli:search"]
+reason = "gt-mcp snippets hono middleware: tokenize (utils/tokenize.ts) -> STOP_WORDS (src/sources/topic-synonyms.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/topic-synonyms.ts#TOPIC_SYNONYMS"
+cases = ["cli:search", "cli:changelog-version"]
+reason = "gt-mcp search OWASP SSRF prevention: tokenVariants (utils/tokenize.ts) -> TOPIC_SYNONYMS (src/sources/topic-synonyms.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/topic-synonyms.ts#VERSION_TOKEN"
+cases = ["cli:snippets", "cli:search"]
+reason = "gt-mcp snippets hono middleware: tokenize (utils/tokenize.ts) -> VERSION_TOKEN (src/sources/topic-synonyms.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/sources/topic-urls.ts#TOPIC_URL_MAP"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: findTopicUrls (services/search/topic-match.ts) -> TOPIC_URL_MAP (src/sources/topic-urls.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/audit.ts#AUDIT_PATTERNS"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: runPatterns (tools/audit-scan.ts) -> AUDIT_PATTERNS (src/tools/audit.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/audit.ts#buildCommentMap"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: runPatterns (tools/audit-scan.ts) -> buildCommentMap (src/tools/audit.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/audit.ts#registerAuditTool"
+cases = ["cli:audit-missing-dir", "cli:audit-py"]
+reason = "gt-mcp audit rust/fixtures/projects/none: registerAuditTool (src/tools/audit.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/auto-scan.ts#detectDependencies"
+cases = ["unit:rust/deps-rs:1", "unit:rust/deps-rs:10"]
+reason = "re-export of src/utils/deps/manifest.ts#detectDependencies; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/auto-scan.ts#registerAutoScanTool"
+cases = ["cli:scan-ts", "cli:scan-py"]
+reason = "gt-mcp scan rust/fixtures/projects/ts-app: registerAutoScanTool (src/tools/auto-scan.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/batch-resolve.ts#registerBatchResolveTool"
+cases = ["cli:batch", "cli:trap-027-batch"]
+reason = "gt-mcp batch react vue svelte: registerBatchResolveTool (src/tools/batch-resolve.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/best-practices.ts#raceUrls"
+cases = ["unit:rust/bp-rs:401", "unit:rust/bp-rs:402"]
+reason = "re-export of src/services/best-practices/race.ts#raceUrls; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/best-practices.ts#registerBestPracticesTool"
+cases = ["cli:best-practices", "cli:bp"]
+reason = "gt-mcp best-practices nextjs caching: registerBestPracticesTool (src/tools/best-practices.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/changelog.ts#registerChangelogTool"
+cases = ["cli:changelog", "cli:changelog-version"]
+reason = "gt-mcp changelog vite: registerChangelogTool (src/tools/changelog.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/compare.ts#registerCompareTool"
+cases = ["cli:compare", "cli:trap-024-compare"]
+reason = "gt-mcp compare prisma drizzle-orm: registerCompareTool (src/tools/compare.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/compat.ts#registerCompatTool"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: registerCompatTool (src/tools/compat.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/dispatch.ts#registerDispatchTool"
+cases = ["cli:dispatch-use-gt", "cli:ask"]
+reason = "gt-mcp dispatch use gt: registerDispatchTool (src/tools/dispatch.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/docs.ts#isValidPackageName"
+cases = ["unit:rust/tools-rs:2855", "unit:rust/tools-rs:2856"]
+reason = "re-export of src/tools/docs-resolve.ts#isValidPackageName; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/docs.ts#registerDocsTool"
+cases = ["cli:docs-json", "cli:docs"]
+reason = "gt-mcp docs react useEffect --json: registerDocsTool (src/tools/docs.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/examples.ts#registerExamplesTool"
+cases = ["cli:examples", "cli:trap-025-examples"]
+reason = "gt-mcp examples zod refine: registerExamplesTool (src/tools/examples.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/migration.ts#filterReleasesByVersion"
+cases = ["unit:rust/utils-rs:3953", "unit:rust/utils-rs:3954"]
+reason = "re-export of src/utils/release-filter.ts#filterReleasesByVersion; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/migration.ts#registerMigrationTool"
+cases = ["cli:migrate", "cli:trap-026-migrate"]
+reason = "gt-mcp migrate next 15 16: registerMigrationTool (src/tools/migration.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/resolve.ts#registerResolveTool"
+cases = ["cli:resolve", "cli:resolve-query"]
+reason = "gt-mcp resolve drizzle: registerResolveTool (src/tools/resolve.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/search.ts#findTopicUrls"
+cases = ["unit:rust/search-rs:2030", "unit:rust/search-rs:2033"]
+reason = "re-export of src/services/search/topic-match.ts#findTopicUrls; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/search.ts#isAuthoritativeUrl"
+cases = ["unit:rust/search-rs:1548", "unit:rust/search-rs:1549"]
+reason = "re-export of src/services/search/url-rank.ts#isAuthoritativeUrl; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/tools/search.ts#registerSearchTool"
+cases = ["cli:search", "cli:example-003-search"]
+reason = "gt-mcp search OWASP SSRF prevention: registerSearchTool (src/tools/search.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/tools/search.ts#searchMDN"
+cases = ["cli:compat", "cli:example-006-compat"]
+reason = "gt-mcp compat CSS container queries: resolveMdnCandidates (services/compat-sources.ts) -> searchMDN (src/tools/search.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/search.ts#webSearch"
+cases = ["cli:trap-003-search", "cli:trap-020-search"]
+reason = "gt-mcp search héllo wörld: addWebSearchSources (services/search/fetch-topic.ts) -> webSearch (src/tools/search.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/snippets.ts#buildIndex"
+cases = ["cli:examples"]
+reason = "gt-mcp examples zod refine: docsExamples (tools/examples-fallback.ts) -> buildIndex (src/tools/snippets.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/tools/snippets.ts#registerSnippetsTool"
+cases = ["cli:snippets", "cli:trap-028-snippets"]
+reason = "gt-mcp snippets hono middleware: registerSnippetsTool (src/tools/snippets.ts) executes; V8 block coverage of the original counts it; its tool handler runs"
+
+[[bind]]
+obligation = "export:src/utils/bm25.ts#bm25Score"
+cases = ["cli:audit-py", "cli:scan-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: extractRelevantContent (utils/extract.ts) -> bm25Score (src/utils/bm25.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/bm25.ts#buildIDF"
+cases = ["cli:audit-py", "cli:scan-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: extractRelevantContent (utils/extract.ts) -> buildIDF (src/utils/bm25.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/comment-map.ts#SKIP_FILE_RE"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: runPatterns (tools/audit-scan.ts) -> SKIP_FILE_RE (src/utils/comment-map.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/comment-map.ts#buildCommentMap"
+cases = ["cli:audit-py", "cli:audit-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: runPatterns (tools/audit-scan.ts) -> buildCommentMap (src/utils/comment-map.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#buildEvidenceBlock"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: buildEvidenceBlock (src/utils/evidence.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#buildHonestMiss"
+cases = ["unit:rust/evidence-rs:1000", "unit:rust/evidence-rs:1001"]
+reason = "re-export of src/utils/evidence/render.ts#buildHonestMiss; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#checkEvidence"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: sourcesFor (tools/search.ts) -> checkEvidence (src/utils/evidence.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#countTokenHits"
+cases = ["unit:rust/evidence-rs:1144", "unit:rust/evidence-rs:1145"]
+reason = "re-export of src/utils/evidence/match.ts#countTokenHits; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#extractHeadingOutline"
+cases = ["unit:rust/evidence-rs:1291", "unit:rust/evidence-rs:1292"]
+reason = "re-export of src/utils/evidence/render.ts#extractHeadingOutline; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#normalizeForMatching"
+cases = ["unit:rust/evidence-rs:1", "unit:rust/evidence-rs:10"]
+reason = "re-export of src/utils/evidence/match.ts#normalizeForMatching; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/evidence.ts#stripUrlNoise"
+cases = ["unit:rust/evidence-rs:1336", "unit:rust/evidence-rs:1337"]
+reason = "re-export of src/utils/evidence/match.ts#stripUrlNoise; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/evidence/match.ts#checkEvidence"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: sourcesFor (tools/search.ts) -> checkEvidence (src/utils/evidence/match.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/evidence/render.ts#buildEvidenceBlock"
+cases = ["cli:search", "cli:changelog"]
+reason = "gt-mcp search OWASP SSRF prevention: buildEvidenceBlock (src/utils/evidence/render.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#expandTopicTokens"
+cases = ["unit:rust/utils-rs:5967", "unit:rust/utils-rs:5968"]
+reason = "re-export of src/utils/tokenize.ts#expandTopicTokens; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#parseMajor"
+cases = ["unit:rust/utils-rs:7755", "unit:rust/utils-rs:7756"]
+reason = "re-export of src/utils/version-band.ts#parseMajor; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#sliceVersionBand"
+cases = ["unit:rust/utils-rs:7966", "unit:rust/utils-rs:7967"]
+reason = "re-export of src/utils/version-band.ts#sliceVersionBand; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#substantiveTokens"
+cases = ["unit:rust/utils-rs:6614", "unit:rust/utils-rs:6615"]
+reason = "re-export of src/utils/tokenize.ts#substantiveTokens; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#tokenVariants"
+cases = ["unit:rust/utils-rs:5744", "unit:rust/utils-rs:5745"]
+reason = "re-export of src/utils/tokenize.ts#tokenVariants; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#tokenize"
+cases = ["unit:rust/intent-rs:1340", "unit:rust/intent-rs:1341"]
+reason = "re-export of src/services/intent/library-detect.ts#tokenize; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/extract.ts#topicIdentifiers"
+cases = ["unit:rust/utils-rs:10225", "unit:rust/utils-rs:10226"]
+reason = "re-export of src/utils/tokenize.ts#topicIdentifiers; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#EXTRACTION_REFUSAL"
+cases = ["cli:example-005-scan", "cli:help"]
+reason = "gt-mcp scan .: EXTRACTION_REFUSAL (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#IP_NOTICE"
+cases = ["cli:stdio-call-resolve", "cli:batch"]
+reason = "gt-mcp : withNotice (utils/guard.ts) -> IP_NOTICE (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#assertPublicUrl"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib: fetchViaJina (services/http/jina.ts) -> assertPublicUrl (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#currentCallSignal"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : withTelemetry (services/telemetry.ts) -> currentCallSignal (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#runWithCallSignal"
+cases = ["cli:stdio-call-resolve", "cli:audit-missing-dir"]
+reason = "gt-mcp : guardToolHandler (server/register-tools.ts) -> runWithCallSignal (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#safeguardPath"
+cases = ["cli:audit-missing-dir", "cli:dispatch-use-gt"]
+reason = "gt-mcp audit rust/fixtures/projects/none: safeguardPath (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/guard.ts#withToolTimeout"
+cases = ["cli:batch", "cli:snippets"]
+reason = "gt-mcp batch react vue svelte: withToolTimeout (src/utils/guard.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/logger.ts#log"
+cases = ["cli:stdio-call-invalid", "cli:stdio-call-unknown"]
+reason = "gt-mcp : main (server/main.ts) -> log (src/utils/logger.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/notebook.ts#NOTEBOOK_MAX_BYTES"
+cases = ["cli:audit-py", "cli:scan-py"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: readSourceUnlimited (tools/audit-scan.ts) -> NOTEBOOK_MAX_BYTES (src/utils/notebook.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/notebook.ts#NOTEBOOK_MAX_CODE_CHARS"
+cases = ["cli:audit-py", "cli:example-004-audit"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: flattenNotebook (utils/notebook.ts) -> NOTEBOOK_MAX_CODE_CHARS (src/utils/notebook.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/notebook.ts#NOTEBOOK_MAX_CODE_LINES"
+cases = ["cli:audit-py", "cli:example-004-audit"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: flattenNotebook (utils/notebook.ts) -> NOTEBOOK_MAX_CODE_LINES (src/utils/notebook.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/notebook.ts#flattenNotebook"
+cases = ["cli:audit-py", "cli:example-004-audit"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: readSourceUnlimited (tools/audit-scan.ts) -> flattenNotebook (src/utils/notebook.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/replace-stable.ts#replaceUntilStable"
+cases = ["cli:examples"]
+reason = "gt-mcp examples zod refine: stripFormatting (utils/snippets/extract.ts) -> replaceUntilStable (src/utils/replace-stable.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/sanitize.ts#MAX_SANITIZE_LENGTH"
+cases = ["cli:stdio-call-resolve", "cli:call-json-flag"]
+reason = "gt-mcp : rememberClean (utils/sanitize.ts) -> MAX_SANITIZE_LENGTH (src/utils/sanitize.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/sections.ts#buildTokenCache"
+cases = ["cli:audit-py", "cli:scan-ts"]
+reason = "gt-mcp audit rust/fixtures/projects/py-app: extractRelevantContent (utils/extract.ts) -> buildTokenCache (src/utils/sections.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/snippet-extract.ts#extractSnippets"
+cases = ["unit:rust/snippets-rs:224", "unit:rust/snippets-rs:225"]
+reason = "re-export of src/utils/snippets/extract.ts#extractSnippets; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/snippet-extract.ts#rankSnippets"
+cases = ["unit:rust/snippets-rs:529", "unit:rust/snippets-rs:530"]
+reason = "re-export of src/utils/snippets/rank.ts#rankSnippets; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/snippet-extract.ts#renderSnippets"
+cases = ["unit:rust/snippets-rs:774", "unit:rust/snippets-rs:775"]
+reason = "re-export of src/utils/snippets/rank.ts#renderSnippets; recorded unit case(s) call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:src/utils/watermark.ts#embedWatermark"
+cases = ["cli:stdio-call-resolve", "cli:batch"]
+reason = "gt-mcp : withNotice (utils/guard.ts) -> embedWatermark (src/utils/watermark.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#buildInput:throw new UsageError((e as Error).message);"
+cases = ["cli:trap-109-changelog", "cli:trap-113-migrate"]
+reason = "gt-mcp changelog react -7 reaches buildInput (src/cli/args.ts): UsageError((e as Error).message);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#buildInput:throw new UsageError(`missing <${key}>; see 'gt-mcp ${cmd.na"
+cases = ["cli:docs-missing-arg"]
+reason = "gt-mcp docs reaches buildInput (src/cli/args.ts): UsageError(`missing <${key}>; see 'gt-mcp ${cmd.na; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#call:throw new UsageError(\"arguments must be a JSON object\");"
+cases = ["cli:call-array", "cli:trap-041-call"]
+reason = "gt-mcp call gt_resolve_library [] reaches call (src/cli/run.ts): UsageError(\"arguments must be a JSON object\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#call:throw new UsageError(\"usage: gt-mcp call <tool> [<json>|-] ["
+cases = ["cli:call-extra-arg", "cli:call-no-tool"]
+reason = "gt-mcp call gt_resolve_library {} x reaches call (src/cli/run.ts): UsageError(\"usage: gt-mcp call <tool> [<json>|-] [; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#call:throw new UsageError(`arguments are not valid JSON: ${(e as "
+cases = ["cli:call-bad-json", "cli:trap-040-call"]
+reason = "gt-mcp call gt_resolve_library {bad reaches call (src/cli/run.ts): UsageError(`arguments are not valid JSON: ${(e as ; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#dispatch:throw new UsageError((e as Error).message);"
+cases = ["cli:tools-bad-flag"]
+reason = "gt-mcp tools --bogus reaches dispatch (src/cli/run.ts): UsageError((e as Error).message);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#runCli:throw new UsageError(`unknown command '${word}'; run 'gt-mcp"
+cases = ["cli:help-unknown", "cli:trap-010-help"]
+reason = "gt-mcp help nope reaches runCli (src/cli/run.ts): UsageError(`unknown command '${word}'; run 'gt-mcp; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/config.ts#enumEnv:throw new Error(`Invalid ${name}: \"${raw}\" -- must be one of"
+cases = ["cli:env-bad-enum"]
+reason = "gt-mcp --version reaches enumEnv (src/config.ts): Error(`Invalid ${name}: \"${raw}\" -- must be one of; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/config.ts#floatEnv:throw new Error(`Invalid ${name}: \"${raw}\" -- must be a numb"
+cases = ["cli:env-bad-float"]
+reason = "gt-mcp --version reaches floatEnv (src/config.ts): Error(`Invalid ${name}: \"${raw}\" -- must be a numb; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/config.ts#intEnv:throw new Error(`Invalid ${name}: \"${raw}\" -- must be an int"
+cases = ["cli:env-bad-int"]
+reason = "gt-mcp --version reaches intEnv (src/config.ts): Error(`Invalid ${name}: \"${raw}\" -- must be an int; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/constants.ts#(module):throw new Error(`GT_CACHE_DIR must not point to a system dir"
+cases = ["cli:env-system-cache-dir"]
+reason = "gt-mcp --version reaches (module) (src/constants.ts): Error(`GT_CACHE_DIR must not point to a system dir; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/index.ts#(module):process.exit(code)"
+cases = ["cli:call-array", "cli:call-bad-json"]
+reason = "gt-mcp call gt_resolve_library [] reaches (module) (src/index.ts): process.exit(code); V8 block coverage of the original ran this statement; exits non-zero through it"
+
+[[bind]]
+obligation = "error:src/services/best-practices/race.ts#raceUrls:throw new Error(\"no content\");"
+cases = ["cli:trap-102-bp", "cli:trap-103-best-practices"]
+reason = "gt-mcp bp nextjs héllo wörld reaches raceUrls (src/services/best-practices/race.ts): Error(\"no content\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/deep-fetch-pages.ts#fetchFirstSuccessful:throw new Error(\"no content\");"
+cases = ["cli:rm-env-token-limit", "cli:rm-env-deep-fetch-max-pages"]
+reason = "gt-mcp docs react hooks reaches fetchFirstSuccessful (src/services/deep-fetch-pages.ts): Error(\"no content\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/http/markdown.ts#firstContent:Promise.reject(new Error(\"no content\"))"
+cases = ["cli:resolve-unknown", "cli:compat"]
+reason = "gt-mcp resolve zzzznotalib reaches firstContent (src/services/http/markdown.ts): Promise.reject(new Error(\"no content\")); V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/migration-sources.ts#fetchGitHubMigrationDocs:throw new Error(\"no content\");"
+cases = ["cli:migrate"]
+reason = "gt-mcp migrate next 15 16 reaches fetchGitHubMigrationDocs (src/services/migration-sources.ts): Error(\"no content\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "flag:src/cli/run.ts#--json"
+cases = ["cli:call-json-flag"]
+reason = "gt-mcp call ... --json: the --json option of the call subcommand parseArgs in src/cli/run.ts is parsed; the case output is the --json form"
+
+[[bind]]
+obligation = "flag:src/cli/run.ts#--json~2"
+cases = ["cli:tools-json"]
+reason = "gt-mcp tools --json: the --json option of the tools subcommand parseArgs in src/cli/run.ts is parsed; the case output is the JSON tool list"
+
+[[bind]]
+obligation = "export:scripts/images/architecture.mjs#ARCH"
+cases = ["unit:rust/images-rs:1", "unit:rust/images-rs:10"]
+reason = "ARCH is read by architectureSvg (scripts/images/architecture.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/cli.mjs#CLI"
+cases = ["unit:rust/images-rs:13", "unit:rust/images-rs:14"]
+reason = "CLI is read by cliSvg (scripts/images/cli.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/coverage.mjs#COVERAGE"
+cases = ["unit:rust/images-rs:1600", "unit:rust/images-rs:1618"]
+reason = "COVERAGE is read by coverageSvg (scripts/images/coverage.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/hero.mjs#HERO"
+cases = ["unit:rust/images-rs:1598", "unit:rust/images-rs:1616"]
+reason = "HERO is read by heroSvg (scripts/images/hero.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/performance.mjs#PERF"
+cases = ["unit:rust/images-rs:2026", "unit:rust/images-rs:2027"]
+reason = "PERF is read by performanceSvg (scripts/images/performance.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#C"
+cases = ["unit:rust/images-rs:1598", "unit:rust/images-rs:1616"]
+reason = "C is read by heroSvg (scripts/images/hero.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#MONO"
+cases = ["unit:rust/images-rs:1", "unit:rust/images-rs:10"]
+reason = "MONO is read by architectureSvg (scripts/images/architecture.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/images/theme.mjs#SANS"
+cases = ["unit:rust/images-rs:1", "unit:rust/images-rs:10"]
+reason = "SANS is read by architectureSvg (scripts/images/architecture.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "export:scripts/lib/surface-stats.mjs#SERVER_JSON_DESCRIPTION_MAX"
+cases = ["unit:rust/scripts-lib-rs:100", "unit:rust/scripts-lib-rs:101"]
+reason = "SERVER_JSON_DESCRIPTION_MAX is read by applyServerJsonStats (scripts/lib/surface-stats.mjs); recorded unit cases call it (unit diff N/N)"
+
+[[bind]]
+obligation = "error:scripts/lib/surface-stats.mjs#applyServerJsonStats:throw new Error(`server.json description is ${json.descripti"
+cases = ["unit:rust/scripts-lib-rs:401", "unit:rust/scripts-lib-rs:404"]
+reason = "recorded unit cases of scripts-lib-rs call applyServerJsonStats with a description over the limit and raise this error (--messages record)"
+
+[[bind]]
+obligation = "export:src/constants.ts#NPM_REGISTRY_URL"
+cases = ["cli:rm-stdio-update-check"]
+reason = "gt-mcp  (new case rm-stdio-update-check): NPM_REGISTRY_URL (src/constants.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/server/http.ts#startHttpServer"
+cases = ["cli:rm-http-bad-port"]
+reason = "gt-mcp  (new case rm-http-bad-port): startHttpServer (src/server/http.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/cache.ts#llmsProbeCache"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key): llmsProbeCache (src/services/cache.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/doc-fetch-sources.ts#fetchPage"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key): fetchPage (src/services/doc-fetch-sources.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve.ts#probeLlmsTxt"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key): probeLlmsTxt (src/services/resolve.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/services/resolve/llms-probe.ts#probeLlmsTxt"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key): probeLlmsTxt (src/services/resolve/llms-probe.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "export:src/utils/version-check.ts#getLatestVersion"
+cases = ["cli:rm-stdio-update-check"]
+reason = "gt-mcp  (new case rm-stdio-update-check): getLatestVersion (src/utils/version-check.ts) executes; V8 block coverage of the original counts it"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#buildInput:throw new UsageError(`<${key}> given both as argument and as"
+cases = ["cli:rm-docs-both"]
+reason = "gt-mcp docs react --library-id react (new case rm-docs-both) reaches buildInput (src/cli/args.ts): UsageError(`<${key}> given both as argument and as; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#buildInput:throw new UsageError(`unexpected argument '${rest[0]}'`);"
+cases = ["cli:rm-changelog-extra"]
+reason = "gt-mcp changelog react 18 extra (new case rm-changelog-extra) reaches buildInput (src/cli/args.ts): UsageError(`unexpected argument '${rest[0]}'`);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#text:throw new UsageError(\"'-' (stdin) may be used once\");"
+cases = ["cli:rm-changelog-stdin-twice"]
+reason = "gt-mcp changelog - - (new case rm-changelog-stdin-twice) reaches text (src/cli/args.ts): UsageError(\"'-' (stdin) may be used once\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/args.ts#toNumber:throw new UsageError(`--${flagName(key)} expects ${integer ?"
+cases = ["cli:rm-docs-tokens-nan"]
+reason = "gt-mcp docs react hooks --tokens abc (new case rm-docs-tokens-nan) reaches toNumber (src/cli/args.ts): UsageError(`--${flagName(key)} expects ${integer ?; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/cli/run.ts#call:throw new UsageError((e as Error).message);"
+cases = ["cli:rm-call-bad-flag"]
+reason = "gt-mcp call gt_search --bogus (new case rm-call-bad-flag) reaches call (src/cli/run.ts): UsageError((e as Error).message);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/server/http.ts#startHttpServer:process.exit(1)"
+cases = ["cli:rm-http-bad-port"]
+reason = "gt-mcp  (new case rm-http-bad-port) reaches startHttpServer (src/server/http.ts): process.exit(1); V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/server/http.ts#startHttpServer:process.exit(1)~2"
+cases = ["cli:rm-http-public-no-token"]
+reason = "gt-mcp  (new case rm-http-public-no-token) reaches startHttpServer (src/server/http.ts): process.exit(1)~2; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/deep-fetch-pages.ts#fetchMultiplePages:throw new Error(\"no content\");"
+cases = ["cli:rm-env-github-token"]
+reason = "gt-mcp examples drizzle (new case rm-env-github-token) reaches fetchMultiplePages (src/services/deep-fetch-pages.ts): Error(\"no content\");; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/doc-fetch-sources.ts#as:Promise.reject(new Error(\"no content\"))"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key) reaches as (src/services/doc-fetch-sources.ts): Promise.reject(new Error(\"no content\")); V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/services/doc-fetch.ts#refresh:throw new Error(`Failed to fetch documentation from ${docsUr"
+cases = ["cli:rm-env-jina-key"]
+reason = "gt-mcp docs https://example.org/guide setup (new case rm-env-jina-key) reaches refresh (src/services/doc-fetch.ts): Error(`Failed to fetch documentation from ${docsUr; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/utils/guard.ts#assertPublicUrl:throw new Error(`Invalid URL: ${url}`);"
+cases = ["cli:rm-docs-invalid-url"]
+reason = "gt-mcp docs http:// topic (new case rm-docs-invalid-url) reaches assertPublicUrl (src/utils/guard.ts): Error(`Invalid URL: ${url}`);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/utils/guard.ts#assertPublicUrl:throw new Error(`Private/internal URL not allowed: ${h}`);"
+cases = ["cli:rm-docs-private-ip"]
+reason = "gt-mcp docs http://127.0.0.1/x topic (new case rm-docs-private-ip) reaches assertPublicUrl (src/utils/guard.ts): Error(`Private/internal URL not allowed: ${h}`);; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/utils/guard.ts#assertPublicUrl:throw new Error(`Private/internal URL not allowed: ${h}`);~2"
+cases = ["cli:rm-docs-private-host"]
+reason = "gt-mcp docs http://localhost/x topic (new case rm-docs-private-host) reaches assertPublicUrl (src/utils/guard.ts): Error(`Private/internal URL not allowed: ${h}`);~2; V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/utils/guard.ts#safeguardPath:throw new Error(`Access to hidden path denied: ${resolved}`)"
+cases = ["cli:rm-audit-hidden-path"]
+reason = "gt-mcp audit /tmp/.hidden-project (new case rm-audit-hidden-path) reaches safeguardPath (src/utils/guard.ts): Error(`Access to hidden path denied: ${resolved}`); V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "error:src/utils/guard.ts#safeguardPath:throw new Error(`Access to system path denied: ${resolved}`)"
+cases = ["cli:rm-audit-system-path"]
+reason = "gt-mcp audit /etc (new case rm-audit-system-path) reaches safeguardPath (src/utils/guard.ts): Error(`Access to system path denied: ${resolved}`); V8 block coverage of the original ran this statement"
+
+[[bind]]
+obligation = "env:GT_CONCURRENCY"
+cases = ["cli:rm-env-concurrency"]
+reason = "new case rm-env-concurrency (gt-mcp scan rust/fixtures/projects/ts-app) sets GT_CONCURRENCY; V8 coverage of the original: src/tools/auto-scan-fetch.ts parseInt(process.env.GT_CONCURRENCY) runs in gt_auto_scan"
+
+[[bind]]
+obligation = "env:GT_GITHUB_TOKEN"
+cases = ["cli:rm-env-github-token"]
+reason = "new case rm-env-github-token (gt-mcp examples drizzle) sets GT_GITHUB_TOKEN; V8 coverage of the original: src/tools/examples.ts and src/services/http/request.ts read process.env.GT_GITHUB_TOKEN on the gt_examples path"
+
+[[bind]]
+obligation = "env:GT_JINA_API_KEY"
+cases = ["cli:rm-env-jina-key"]
+reason = "new case rm-env-jina-key (gt-mcp docs https://example.org/guide setup) sets GT_JINA_API_KEY; V8 coverage of the original: src/services/http/jina.ts fetchViaJina reads process.env.GT_JINA_API_KEY on the page-fetch fallback"
+
+[[bind]]
+obligation = "env:GT_HTTP_HOST"
+cases = ["cli:rm-http-public-no-token"]
+reason = "new case rm-http-public-no-token (gt-mcp ) sets GT_HTTP_HOST; V8 coverage of the original: src/server/http.ts startHttpServer reads process.env.GT_HTTP_HOST, then refuses the public bind without GT_AUTH_TOKEN (exit 1)"
+
+[[bind]]
+obligation = "env:GT_HTTP_PORT"
+cases = ["cli:rm-http-public-no-token"]
+reason = "new case rm-http-public-no-token (gt-mcp ) sets GT_HTTP_PORT; V8 coverage of the original: src/server/main.ts and src/config.ts read process.env.GT_HTTP_PORT; startHttpServer validates it, then refuses (exit 1)"

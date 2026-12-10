@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["ask", "how do I paginate with drizzle"]
+status.code = 0
+fs.sandbox = true

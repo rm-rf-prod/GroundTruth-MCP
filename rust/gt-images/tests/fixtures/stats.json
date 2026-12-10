@@ -1,0 +1,4232 @@
+{
+ "libraries": 795,
+ "ecosystems": [
+  {
+   "label": "JavaScript / TypeScript",
+   "count": 528
+  },
+  {
+   "label": "Python",
+   "count": 162
+  },
+  {
+   "label": "Go",
+   "count": 50
+  },
+  {
+   "label": "Rust",
+   "count": 34
+  },
+  {
+   "label": "Java",
+   "count": 30
+  },
+  {
+   "label": "C / C++",
+   "count": 26
+  },
+  {
+   "label": "Language-agnostic",
+   "count": 24
+  },
+  {
+   "label": "C#",
+   "count": 15
+  },
+  {
+   "label": "Kotlin",
+   "count": 12
+  },
+  {
+   "label": "CSS",
+   "count": 10
+  },
+  {
+   "label": "PHP",
+   "count": 9
+  },
+  {
+   "label": "YAML",
+   "count": 9
+  },
+  {
+   "label": "SQL",
+   "count": 7
+  },
+  {
+   "label": "Elixir",
+   "count": 6
+  },
+  {
+   "label": "Ruby",
+   "count": 6
+  },
+  {
+   "label": "Swift",
+   "count": 4
+  },
+  {
+   "label": "Dart",
+   "count": 3
+  },
+  {
+   "label": "HTML",
+   "count": 2
+  },
+  {
+   "label": "Scala",
+   "count": 2
+  },
+  {
+   "label": "JSON",
+   "count": 1
+  },
+  {
+   "label": "Shell",
+   "count": 1
+  }
+ ],
+ "perLibrary": [
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Shell"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "SQL"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python",
+    "Go",
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "HTML"
+   ]
+  },
+  {
+   "$set": [
+    "HTML"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "SQL"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "SQL"
+   ]
+  },
+  {
+   "$set": [
+    "YAML",
+    "JSON"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "CSS",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Java",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "Swift"
+   ]
+  },
+  {
+   "$set": [
+    "Swift"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Scala",
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Dart"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "CSS",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "CSS"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Kotlin",
+    "Swift"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript",
+    "Go",
+    "Java",
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "SQL",
+    "Python",
+    "C / C++",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C#",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Go",
+    "JavaScript / TypeScript",
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++",
+    "C#",
+    "Java",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript",
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "SQL",
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Python",
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "C#",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "Dart"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Elixir"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "PHP"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Rust"
+   ]
+  },
+  {
+   "$set": [
+    "Dart"
+   ]
+  },
+  {
+   "$set": [
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "Ruby"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Kotlin"
+   ]
+  },
+  {
+   "$set": [
+    "Swift"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "Rust",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C#"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Scala"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python",
+    "Java",
+    "C#",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "Python",
+    "Go",
+    "Java",
+    "C#",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Java"
+   ]
+  },
+  {
+   "$set": [
+    "SQL"
+   ]
+  },
+  {
+   "$set": [
+    "SQL"
+   ]
+  },
+  {
+   "$set": [
+    "Java",
+    "Python",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  },
+  {
+   "$set": [
+    "Go",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "Python"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "Go"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++",
+    "Java",
+    "Python",
+    "Go",
+    "C#",
+    "JavaScript / TypeScript"
+   ]
+  },
+  {
+   "$set": [
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "Language-agnostic"
+   ]
+  },
+  {
+   "$set": [
+    "JavaScript / TypeScript",
+    "YAML"
+   ]
+  },
+  {
+   "$set": [
+    "C / C++"
+   ]
+  }
+ ],
+ "auditPatterns": 107,
+ "auditCategories": 18,
+ "toolCount": 14,
+ "toolNames": [
+  "gt_audit",
+  "gt_auto_scan",
+  "gt_batch_resolve",
+  "gt_best_practices",
+  "gt_changelog",
+  "gt_compare",
+  "gt_compat",
+  "gt_dispatch",
+  "gt_examples",
+  "gt_get_docs",
+  "gt_migration",
+  "gt_resolve_library",
+  "gt_search",
+  "gt_snippets"
+ ],
+ "version": "8.1.1"
+}

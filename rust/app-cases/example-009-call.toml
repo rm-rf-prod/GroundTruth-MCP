@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["call", "gt_resolve_library", "-"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,8 @@
+name: x
+dependencies:
+  flutter:
+    sdk: flutter
+  riverpod: ^2.5.0
+  dio: ^5.0.0
+dev_dependencies:
+  test: ^1.0.0

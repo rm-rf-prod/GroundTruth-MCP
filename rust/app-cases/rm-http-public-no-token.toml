@@ -1,0 +1,13 @@
+bin.name = "gt-mcp"
+args = []
+env.add.GT_CACHE_DIR = "rust/fixtures/gt-cache"
+env.add.GT_CACHE_TTL_MS = "999999999999"
+env.add.GT_HTTP_ALLOWED_HOSTS = "gt.example.test"
+env.add.GT_HTTP_HOST = "0.0.0.0"
+env.add.GT_HTTP_PORT = "18999"
+env.add.GT_NO_UPDATE_CHECK = "1"
+env.add.GT_NO_WATERMARK = "1"
+env.add.GT_SWR_STALE_TTL_MS = "999999999999"
+env.add.HOME = "rust/fixtures/home"
+status.code = 1
+fs.sandbox = true

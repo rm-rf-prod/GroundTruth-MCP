@@ -1,0 +1,3 @@
+gt-mcp: Option '--tokens' argument is ambiguous.
+Did you forget to specify the option argument for '--tokens'?
+To specify an option argument starting with a dash use '--tokens=-XYZ'.

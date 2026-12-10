@@ -1,0 +1,4 @@
+dependencies {
+  implementation 'org.springframework.boot:spring-boot-starter-web:3.3.0'
+  testImplementation 'junit:junit:4.13'
+}

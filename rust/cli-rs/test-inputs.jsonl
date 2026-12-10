@@ -1,0 +1,24 @@
+{"fn":"flagName","args":["tokensPerLib"],"from":{"source":"tests","test":"flagName > kebab-cases camelCase keys","file":"src/cli/args.test.ts","line":26}}
+{"fn":"flagName","args":["query"],"from":{"source":"tests","test":"flagName > kebab-cases camelCase keys","file":"src/cli/args.test.ts","line":27}}
+{"fn":"flagName","args":["libraryId"],"from":{"source":"tests","test":"buildInput > fills positionals in order and joins a rest positional into one string","file":"src/cli/args.test.ts","line":33}}
+{"fn":"flagName","args":["topic"],"from":{"source":"tests","test":"buildInput > fills positionals in order and joins a rest positional into one string","file":"src/cli/args.test.ts","line":33}}
+{"fn":"flagName","args":["tokens"],"from":{"source":"tests","test":"buildInput > fills positionals in order and joins a rest positional into one string","file":"src/cli/args.test.ts","line":33}}
+{"fn":"flagName","args":["projectPath"],"from":{"source":"tests","test":"buildInput > fills positionals in order and joins a rest positional into one string","file":"src/cli/args.test.ts","line":33}}
+{"fn":"flagName","args":["libraries"],"from":{"source":"tests","test":"buildInput > keeps a rest positional as a list for array fields","file":"src/cli/args.test.ts","line":38}}
+{"fn":"flagName","args":["criteria"],"from":{"source":"tests","test":"buildInput > keeps a rest positional as a list for array fields","file":"src/cli/args.test.ts","line":38}}
+{"fn":"flagName","args":["categories"],"from":{"source":"tests","test":"buildInput > maps kebab-case flags and splits repeated or comma-separated arrays","file":"src/cli/args.test.ts","line":43}}
+{"fn":"flagName","args":["maxFiles"],"from":{"source":"tests","test":"buildInput > maps kebab-case flags and splits repeated or comma-separated arrays","file":"src/cli/args.test.ts","line":43}}
+{"fn":"flagName","args":["refresh"],"from":{"source":"tests","test":"buildInput > supports --flag and --no-flag for booleans","file":"src/cli/args.test.ts","line":49}}
+{"fn":"route","args":[[],true],"from":{"source":"tests","test":"route() > [] with tty=true -> server","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[[],false],"from":{"source":"tests","test":"route() > [] with tty=false -> server","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["--version"],true],"from":{"source":"tests","test":"route() > [\"--version\"] with tty=true -> server","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["--health"],false],"from":{"source":"tests","test":"route() > [\"--health\"] with tty=false -> server","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["-h"],true],"from":{"source":"tests","test":"route() > [\"-h\"] with tty=true -> server","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["search"],false],"from":{"source":"tests","test":"route() > [\"search\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["gt_search"],false],"from":{"source":"tests","test":"route() > [\"gt_search\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["bp","react"],false],"from":{"source":"tests","test":"route() > [\"bp\",\"react\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["tools"],false],"from":{"source":"tests","test":"route() > [\"tools\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["call"],false],"from":{"source":"tests","test":"route() > [\"call\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["help"],false],"from":{"source":"tests","test":"route() > [\"help\"] with tty=false -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["frobnicate"],true],"from":{"source":"tests","test":"route() > [\"frobnicate\"] with tty=true -> cli","file":"src/cli/commands.test.ts","line":62}}
+{"fn":"route","args":[["frobnicate"],false],"from":{"source":"tests","test":"route() > [\"frobnicate\"] with tty=false -> server","file":"src/cli/commands.test.ts","line":62}}

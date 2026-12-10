@@ -1,0 +1,7 @@
+No results found for: "héllo wörld"
+
+**What to try next:**
+- Be more specific (e.g. 'React hooks best practices' instead of 'React')
+- Include the library name + topic (e.g. 'Next.js middleware authentication')
+- Try gt_resolve_library to find a specific library, then gt_get_docs
+- Try gt_get_docs with a direct URL as the libraryId

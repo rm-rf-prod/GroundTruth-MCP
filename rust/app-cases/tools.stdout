@@ -1,0 +1,15 @@
+COMMAND         TOOL                ARGUMENTS                              TITLE
+dispatch        gt_dispatch         <query...>                             GroundTruth Dispatch
+resolve         gt_resolve_library  <libraryName> [query...]               Resolve Library
+docs            gt_get_docs         <libraryId> [topic...]                 Get Documentation
+best-practices  gt_best_practices   <libraryId> [topic...]                 Get Best Practices
+scan            gt_auto_scan        [projectPath]                          Auto-Scan Project Dependencies
+search          gt_search           <query...>                             Search Any Topic
+audit           gt_audit            [projectPath]                          Audit Project Code
+changelog       gt_changelog        <libraryId> [version]                  Fetch Library Changelog
+compat          gt_compat           <feature...>                           Check Browser/Runtime Compatibility
+compare         gt_compare          <libraries...>                         Compare Libraries Side-by-Side
+examples        gt_examples         <library> [pattern...]                 Find Real-World Code Examples
+migrate         gt_migration        <libraryId> [fromVersion] [toVersion]  Get Migration Guide
+batch           gt_batch_resolve    <libraryNames...>                      Batch Resolve Libraries
+snippets        gt_snippets         <libraryId> [topic...]                 Get Code Snippets

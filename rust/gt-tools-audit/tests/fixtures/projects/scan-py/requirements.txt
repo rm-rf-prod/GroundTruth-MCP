@@ -1,0 +1,8 @@
+pandas==2.2.3
+requests>=2.30
+fastapi
+numpy~=2.0
+# comment
+-r other.txt
+flask[async]==3.0.0 ; python_version > '3.8'
+unknown-py-pkg-zz

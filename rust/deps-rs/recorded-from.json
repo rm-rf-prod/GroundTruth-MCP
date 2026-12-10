@@ -1,0 +1,63 @@
+{
+  "unit": "src/utils/deps/",
+  "files": 8,
+  "fingerprint": "3736078a1917440b",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 3310,
+  "cases_hash": "b926bffc132557f2",
+  "coverage": {
+    "lines": 11063,
+    "reached": 11009,
+    "files": [
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10639,
+        "missed": "10803-10804, 10811-10812, 10814-10816, 10818-10820, 10822-10827, 10829-10830, 10832-10835, 10837-10849"
+      },
+      {
+        "file": "src/utils/deps/manifest.ts",
+        "lines": 85,
+        "reached": 83,
+        "missed": "69-70"
+      },
+      {
+        "file": "src/utils/deps/parsers-js.ts",
+        "lines": 44,
+        "reached": 44,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/deps/parsers-native.ts",
+        "lines": 62,
+        "reached": 62,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/deps/parsers-notebook.ts",
+        "lines": 55,
+        "reached": 55,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/deps/parsers-python.ts",
+        "lines": 61,
+        "reached": 61,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/notebook.ts",
+        "lines": 82,
+        "reached": 65,
+        "missed": "31, 70-71, 80-93"
+      }
+    ]
+  },
+  "generated": 3310,
+  "dropped": 0,
+  "inapplicable": 0
+}

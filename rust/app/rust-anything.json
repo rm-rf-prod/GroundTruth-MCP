@@ -1,0 +1,59 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "gt-mcp",
+  "commands": [
+    "ask",
+    "audit",
+    "batch",
+    "best-practices",
+    "bp",
+    "call",
+    "changelog",
+    "compare",
+    "compat",
+    "dispatch",
+    "docs",
+    "examples",
+    "get-docs",
+    "help",
+    "migrate",
+    "nope",
+    "resolve",
+    "scan",
+    "search",
+    "snippets",
+    "tools"
+  ],
+  "units": [
+    {
+      "name": "server",
+      "crate": "server-rs",
+      "path": "../server-rs",
+      "commands": [
+        "gt-mcp",
+        "ask",
+        "audit",
+        "batch",
+        "best-practices",
+        "bp",
+        "call",
+        "changelog",
+        "compare",
+        "compat",
+        "dispatch",
+        "docs",
+        "examples",
+        "get-docs",
+        "help",
+        "migrate",
+        "nope",
+        "resolve",
+        "scan",
+        "search",
+        "snippets",
+        "tools"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_SERVER"
+    }
+  ]
+}

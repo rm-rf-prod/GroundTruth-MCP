@@ -1,0 +1,450 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Next.js — Migration Guide
+> From: v15 To: v16
+> Sources: https://nextjs.org/docs/app/guides/upgrading/version-16, GitHub: UPGRADING.md, GitHub Releases
+
+---
+
+## https://nextjs.org/docs/app/guides/upgrading/version-16
+
+---
+title: How to upgrade to version 16
+description: Upgrade your Next.js Application from Version 15 to 16.
+url: "https://nextjs.org/docs/app/guides/upgrading/version-16"
+docs_index: /docs/llms.txt
+lastUpdated: 2026-11-14
+navTitle: "Version 16"
+prerequisites:
+  - "Guides: /docs/app/guides"
+  - "Upgrading: /docs/app/guides/upgrading"
+---
+
+> For an index of all documentation, see [/docs/llms.txt](/docs/llms.txt).
+
+## Use a coding agent (recommended)
+
+Run the latest upgrade CLI from your app's directory:
+
+```bash title="Terminal"
+npx next@canary upgrade --agent=latest
+```
+
+The CLI prepares the Next.js 16 migration guides and codemod command for the agent, then asks it to apply the changes and verify the app. See [Upgrade with a coding agent](/docs/app/guides/upgrading/agent-upgrade) for details.
+
+## Or upgrade manually
+
+Upgrading manually follows a few steps, in order:
+
+1. Set up AI agent docs if you use a coding agent now or want future agent work grounded in version-matched docs.
+2. Run the upgrade codemod.
+3. If you prefer not to run the codemod, install packages manually.
+4. Continue through the breaking changes below, run the relevant checks, and fix any remaining issues.
+
+## Set up AI agent docs
+
+Before upgrading, point `AGENTS.md` at version-matched Next.js docs so a coding agent can help with the remaining steps:
+
+```bash title="Terminal"
+npx @next/codemod@canary agents-md
+```
+
+After upgrading, check that `AGENTS.md` points at the docs bundled with the installed version in `node_modules/next/dist/docs/`. Running `next dev` keeps this block up to date. If the setup downloaded docs into `.next-docs/`, remove that directory once nothing references it. See [Version-matched documentation](/docs/app/guides/ai-agents#version-matched-documentation) for the managed block and setup details.
+
+## Using the codemod
+
+To update to Next.js version 16, you can use the `upgrade` [codemod](/docs/app/guides/upgrading/codemods#160):
+
+**pnpm**
+
+```bash
+pnpm dlx @next/codemod@canary upgrade latest
+```
+
+**npm**
+
+```bash
+npx @next/codemod@canary upgrade latest
+```
+
+**yarn**
+
+```bash
+yarn dlx @next/codemod@canary upgrade latest
+```
+
+**bun**
+
+```bash
+bunx @next/codemod@canary upgrade latest
+```
+
+The [codemod](/docs/app/guides/upgrading/codemods#160) is able to:
+
+- Update `next.config.js` to use the new `turbopack` configuration
+- Migrate from `next lint` to the ESLint CLI
+- Migrate from deprecated `middleware` convention to `proxy`
+- Remove `unstable_` prefix from stabilized APIs
+- Remove `experimental_ppr` Route Segment Config from pages and layouts
+
+The `upgrade` codemod does not run every migration codemod. If your app still uses synchronous `params`, `searchParams`, `cookies()`, `headers()`, or `draftMode()` access from the Next.js 15 compatibility period, also run the async Request APIs codemod:
+
+```bash title="Terminal"
+npx @next/codemod@canary next-async-request-api .
+```
+
+## Install packages manually
+
+If you prefer to do it manually, install the latest Next.js and React versions:
+
+**pnpm**
+
+```bash
+pnpm add next@latest react@latest react-dom@latest
+```
+
+**npm**
+
+```bash
+npm install next@latest react@latest react-dom@latest
+```
+
+**yarn**
+
+```bash
+yarn add next@latest react@latest react-dom@latest
+```
+
+**bun**
+
+```bash
+bun add next@latest react@latest react-dom@latest
+```
+
+If you are using TypeScript, ensure you also upgrade `@types/react` and `@types/react-dom` to their latest versions.
+
+## Node.js runtime and browser support
+
+| Requirement   | Change / Details                                                   |
+| ------------- | ------------------------------------------------------------------ |
+| Node.js 20.9+ | Minimum version now `20.9.0` (LTS); Node.js 18 no longer supported |
+| TypeScript 5+ | Minimum version now `5.1.0`                                        |
+| Browsers      | Chrome 111+, Edge 111+, Firefox 111+, Safari 16.4+                 |
+
+## Turbopack by default
+
+Starting with **Next.js 16**, Turbopack is stable and used by default with `next dev` and `next build`
+
+Previously you had to enable Turbopack using `--turbopack`, or `--turbo`.
+
+```json title="package.json"
+{
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  }
+}
+```
+
+This is no longer necessary. You can update your `package.json` scripts:
+
+```json title="package.json"
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}
+```
+
+If your project has a [custom `webpack`](/docs/app/api-reference/config/next-config-js/webpack) configuration and you run `next build` (which now uses Turbopack by default), the build will **fail** to prevent misconfiguration issues.
+
+You have a few different ways to address this:
+
+- **Use Turbopack anyway:** Run with `next build --turbopack` to build using Turbopack and ignore your `webpack` config.
+- **Switch to Turbopack fully:** Migrate your `webpack` config to Turbopack-compatible options.
+- **Keep using Webpack:** Use the `--webpack` flag to opt out of Turbopack and build with Webpack.
+
+> **Good to know:**
+>
+> If you see failing builds because a `webpack` configuration was found, but you don't define one yourself, it is likely that a plugin is adding a `webpack` option
+
+### Opting out of Turbopack
+
+If you need to continue using Webpack, you can opt out with the `--webpack` flag. For example, to use Turbopack in development but Webpack for production builds:
+
+```json title="package.json"
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start"
+  }
+}
+```
+
+We recommend using Turbopack for development and production. Submit a comment to this [thread](https://github.com/vercel/next.js/discussions/77721), if you are unable to switch to Turbopack.
+
+### Turbopack configuration location
+
+The `experimental.turbopack` configuration is out of experimental.
+
+```ts title="next.config.ts"
+import type { NextConfig } from 'next'
+
+// Next.js 15 - experimental.turbopack
+const nextConfig: NextConfig = {
+  experimental: {
+    turbopack: {
+      // options
+    },
+  },
+}
+
+export default nextConfig
+```
+
+You can use it as a top-level `turbopack` option:
+
+```ts title="next.config.ts"
+import type { NextConfig } from 'next'
+
+// Next.js 16 - turbopack at the top level of nextConfig
+const nextConfig: NextConfig = {
+  turbopack: {
+    // options
+  },
+}
+
+export default nextConfig
+```
+
+Make sure to review the `Turbopack` configuration [options](/docs/app/api-reference/config/next-config-js/turbopack). **Next.js 16** introduces various improvements and new options, for example:
+
+- [Advanced Webpack loader conditions](/docs/app/api-reference/config/next-config-js/turbopack#advanced-webpack-loader-conditions)
+- [debugIds](/docs/app/api-reference/config/next-config-js/turbopack#debug-ids)
+
+### Resolve alias fallback
+
+In some projects, client-side code may import files containing Node.js native modules. This will cause `Module not found: Can't resolve 'fs'` type of errors.
+
+When this happens, you should refactor your code so that your client-side bundles do not reference these Node.js native modules.
+
+However, in some cases, this might not be possible. In Webpack the `resolve.fallback` option was typically used to **silence** the error. Turbopack offers a similar option, using `turbopack.resolveAlias`. In this case, tell Turbopack to load an empty module when `fs` is requested for the browser.
+
+```ts title="next.config.ts"
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  turbopack: {
+    resolveAlias: {
+      fs: {
+        browser: './empty.ts', // We recommend to fix code imports before using this method
+      },
+    },
+  },
+}
+
+export default nextConfig
+```
+
+It is preferable to refactor your modules so that client code doesn't ever import from modules using Node.js native modules.
+
+### Sass node\_modules imports
+
+Turbopack fully supports importing Sass files from `node_modules`. Note that while Webpack allowed the legacy tilde (`~`) prefix, Turbopack does not support this syntax.
+
+In Webpack:
+
+```scss title="styles/globals.scss"
+@import '~bootstrap/dist/css/bootstrap.min.css';
+```
+
+In Turbopack:
+
+```scss title="styles/globals.scss"
+@import 'bootstrap/dist/css/bootstrap.min.css';
+```
+
+If changing the imports is not possible, you can use `turbopack.resolveAlias`. For example:
+
+```ts title="next.config.ts"
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  turbopack: {
+    resolveAlias: {
+      '~*': '*',
+    },
+  },
+}
+
+export default nextConfig
+```
+
+### Turbopack File System Caching
+
+Turbopack stores compiler artifacts on disk between runs, for significantly faster compile times across restarts. Filesystem caching is enabled by default for both `next dev` and `next build`, through `experimental.turbopackFileSystemCacheForDev` and `experimental.turbopackFileSystemCacheForBuild`. See [Turbopack FileSystem Caching](/docs/app/api-reference/config/next-config-js/turbopackFileSystemCache) to configure or disable either one.
+
+## Async Request APIs (Breaking change)
+
+Version 15 introduced [Async Request APIs](https://nextjs.org/docs/app/guides/upgrading/version-15#async-request-apis-breaking-change) as a breaking change, with **temporary** synchronous compatibility.
+
+Starting with **Next.js 16**, synchronous access is fully removed. These APIs can only be accessed asynchronously.
+
+- [`cookies`](/docs/app/api-reference/functions/cookies)
+- [`headers`](/docs/app/api-reference/functions/headers)
+- [`draftMode`](/docs/app/api-reference/functions/draft-mode)
+- `params` in [`layout.js`](/docs/app/api-reference/file-conventions/layout), [`page.js`](/docs/app/api-reference/file-conventions/page), [`route.js`](/docs/app/api-reference/file-conventions/route), [`default.js`](/docs/app/api-reference/file-conventions/default), [`opengraph-image`](/docs/app/api-reference/file-conventions/metadata/opengraph-image#opengraph-image), [`twitter-image`](/docs/app/api-reference/file-conventions/metadata/opengraph-image#twitter-image), [`icon`](/docs/app/api-reference/file-conventions/metadata/app-icons#icon), and [`apple-icon`](/docs/app/api-reference/file-conventions/metadata/app-icons#apple-icon).
+- `searchParams` in [`page.js`](/docs/app/api-reference/file-conventions/page)
+
+Use the [codemod](/docs/app/guides/upgrading/codemods#migrate-to-async-dynamic-apis) to migrate to async Request-time APIs.
+
+### Migrating types for async Request-time APIs
+
+To help migrate to async `params` and `searchParams`, you can run [`npx next typegen`](/docs/app/api-reference/cli/next#next-typegen-options) to automatically generate these globally available types helpers:
+
+- [`PageProps`](/docs/app/api-reference/file-conventions/page#page-props-helper)
+- [`LayoutProps`](/docs/app/api-reference/file-conventions/layout#layout-props-helper)
+- [`RouteContext`](/docs/app/api-reference/file-conventions/route#route-context-helper)
+
+> **Good to know:**
+>
+> `typegen` was introduced in Next.js 15.5
+
+This simplifies type-safe migration to the new async API pattern, and enables you to update your components with full type safety, for example:
+
+```tsx title="/app/blog/[slug]/page.tsx"
+export default async function Page(props: PageProps<'/blog/[slug]'>) {
+  const { slug } = await props.params
+  const query = await props.searchParams
+  return <h1>Blog Post: {slug}</h1>
+}
+```
+
+This approach gives you fully type-safe access to `props.params`, including the `slug`, and to `searchParams`, directly within your page.
+
+## Async parameters for icon, and open-graph Image (Breaking change)
+
+> The props passed to the image generating functions in `opengraph-image`, `twitter-image`, `icon`, and `apple-icon`, are now Promises.
+
+In previous versions, both the `Image` (image generation function), and the `generateImageMetadata` received a `params` object. The `id` returned by `generateImageMetadata` was passed as a string to the image generation function.
+
+```js title="app/shop/[slug]/opengraph-image.js"
+// Next.js 15 - synchronous params access
+export function generateImageMetadata({ params }) {
+  const { slug } = params
+  return [{ id: '1' }, { id: '2' }]
+}
+
+// Next.js 15 - synchronous params and id access
+export default function Image({ params, id }) {
+  const slug = params.slug
+  const imageId = id // string
+  // ...
+}
+```
+
+Starting with **Next.js 16**, to align with the Async Request APIs change, the image generating function now receives `params` and `id` as promises. The `generateImageMetadata` function continues to receive synchronous `params`.
+
+```js title="app/shop/[slug]/opengraph-image.js"
+export async function generateImageMetadata({ params }) {
+  const { slug } = params
+  return [{ id: '1' }, { id: '2' }]
+}
+
+// Next.js 16 - asynchronous params and id access
+export default async function Image({ params, id }) {
+  const { slug } = await params // params now async
+  const imageId = await id // id is now Promise<string> when using generateImageMetadata
+  // ...
+}
+```
+
+## Async `id` parameter for `sitemap` (Breaking change)
+
+Previously, the `id` values returned from [`generateSitemaps`](/docs/app/api-reference/functions/generate-sitemaps) were passed directly to the `sitemap` generating function.
+
+```js title="app/product/sitemap.js"
+export async function generateSitemaps() {
+  return [{ id: 0 }, { id: 1 }, { id: 2 }, { id: 3 }]
+}
+
+// Next.js 15 - synchronous id access
+export default async function sitemap({ id }) {
+  const start = id * 50000 // id is a number
+  // ...
+}
+```
+
+Starting with **Next.js 16**, the `sitemap` generating function now receives `id` as a promise.
+
+```js title="app/product/sitemap.js"
+export async function generateSitemaps() {
+  return [{ id: 0 }, { id: 1 }, { id: 2 }, { id: 3 }]
+}
+
+// Next.js 16 - asynchronous id access
+export default async function sitemap({ id }) {
+  const resolvedId = await id // id is now Promise<string>
+  const start = Number(resolvedId) * 50000
+  // ...
+}
+```
+
+### Other experimental flags removed in Next.js 16
+
+The following experimental flags were removed in later Next.js 16 minor releases. Remove them from your Next config when upgrading to the corresponding version.
+
+| Flag                               | Version history                                                            | Migration                                                                                                                                              |
+| ---------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `experimental.viewTransition`      | Introduced in 15.2.0 and removed in 16.3.0.                                | Remove the flag. View transitions work in the App Router without configuration.                                                                        |
+| `experimental.appNewScrollHandler` | Introduced in 16.2.0, enabled by default in 16.3.0, and removed in 16.4.0. | Remove the flag. The `true` value already matched the default. The `false` opt-out is no longer available, and the new handler leaves focus unchanged. |
+
+## Troubleshooting
+
+### v16.5.0
+_Published: 2026-12-02_
+### Core Changes
+
+- Add more metadata to agent upgrade telemetry: #99925
+- perf: reduce build tree view allocations: #99930
+- fix: classify collapsed generated paths from child routes: #99864
+- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879
+- Reland experimental custom webpack support: #99234
+- Don't parse error message lines as stack frames in the server error inspector: #99888
+- Turbopack: Remove webp feature flag, always build with webp enabled: #99964
+- Gate upgrade reminder rules with agentUpgrade: #99990
+- Enable network access for Codex upgrades: #100074
+- Make it possible to disable `turbopackGc`: #100067
+- fix: use EntryKeySide in EntryKey side field: #100053
+- fix: use removePathPrefix instead of regex: #100063
+- Fix root params detection on Windows: #100065
+- Durable use cache: exclude context for path and code hashes: #99898
+- Ensure `workStore.page` is unnormalized for generateStaticParams: #99881
+- fix(codemod): find bundled docs via workspace packages in agents-md: #100017
+- fix(codemod): make agents-md docs root relative to the output file: #100016
+- docs: link ensureStatic TypeScript hints to its API reference: #100033
+- fix: scope managed agent-feedback wording so it limits feedback, not verification: #100020
+- Keep dev code frames sized to the terminal after a resize: #99916
+- docs: make agent feedback command work in npm workspaces: #100135
+- test: install local Next.js sibling packages in CNA tests: #100062
+- Don't blame the Pages Router for next/headers imported through a Client Component: #100087
+- Resolve relative imports in `next.config.ts` from the config directory: #99743
+- Upgrade React from `b618bbb4-20261007` to `07dde64d-20261013`: #100194
+- Remove staticInfo.rsc: #100172
+- fix(analyze): use route summaries as the analyzer route index: #100081
+- Reload on missed Turbopack startup CSS updates: #99963
+- Remove unused getParams matcher cache: #100078
+- fix: mark HTTP fetch failures as
+---
+
+## Evidence
+- [..]
+- Source: https://nextjs.org/docs/app/guides/upgrading/version-16
+- Source: GitHub: UPGRADING.md
+- Source: GitHub Releases
+- Topic coverage: 5/6 terms, 49 occurrences, present in headings + code blocks
+- Terms not found in source: v15

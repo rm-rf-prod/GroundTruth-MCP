@@ -1,0 +1,48 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "gt-mcp",
+  "run": [
+    "./start-original.sh",
+    "{port}"
+  ],
+  "normalize": [
+    "timestamps"
+  ],
+  "normalizers": {
+    "expires": "\"expiresAt\":[0-9]{13}"
+  },
+  "timeout_secs": 30,
+  "http": {
+    "fresh": [
+      "fixtures"
+    ]
+  },
+  "recorded": [
+    "input-001-get-health",
+    "input-002-get-nope",
+    "input-003-post-mcp",
+    "input-004-post-mcp",
+    "input-005-post-mcp",
+    "input-006-post-mcp",
+    "input-007-post-mcp",
+    "input-008-post-mcp",
+    "input-009-post-mcp",
+    "input-010-post-mcp",
+    "input-011-get-mcp",
+    "input-012-delete-mcp",
+    "input-013-get-metrics",
+    "trap-001-get-rust-anything-missin",
+    "trap-002-post-mcp",
+    "trap-003-post-mcp",
+    "trap-004-post-mcp",
+    "trap-005-post-mcp",
+    "trap-006-post-mcp",
+    "trap-007-post-mcp",
+    "trap-008-post-mcp",
+    "trap-009-post-mcp",
+    "trap-010-post-mcp",
+    "trap-011-post-mcp",
+    "trap-012-post-mcp",
+    "trap-013-post-mcp"
+  ]
+}

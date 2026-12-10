@@ -1,0 +1,1 @@
+{"status":"ok","uptime":0,"version":"8.1.1","tools":14,"registryEntries":795,"cache":{"memoryEntries":0,"diskInitialized":true},"circuitBreakers":{"open":0,"halfOpen":0,"closed":0},"telemetry":{"totalCalls":0,"successRate":1,"resolveRate":1,"errorRate":0,"byTool":{}}}

@@ -1,0 +1,50 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Hono Snippets
+> Topic: héllo wörld
+> Source: https://hono.dev/llms-full.txt
+> Indexed: [..] (cache)
+
+---
+
+Found 2 snippets.
+
+### 2. Hello World
+Edit src/index.tsx like the following:
+Language: `typescript`
+
+```typescript
+import { Hono } from 'hono'
+import { renderer } from './renderer'
+
+const app = new Hono()
+
+app.use(renderer)
+
+app.get('/', (c) => {
+  return c.render(<h1>Hello, Cloudflare Workers!</h1>)
+})
+
+export default app
+```
+Source: https://hono.dev/llms-full.txt
+
+### 2. Hello World
+The renderer is defined in src/renderer.tsx using Hono's JSX renderer middleware together with vite-ssr-components, which wires up Vite's client and assets:
+Language: `typescript`
+
+```typescript
+import { jsxRenderer } from 'hono/jsx-renderer'
+import { Link, ViteClient } from 'vite-ssr-components/hono'
+
+export const renderer = jsxRenderer(({ children }) => {
+  return (
+    
+      
+      {children}
+    
+  )
+})
+```
+Source: https://hono.dev/llms-full.txt
+

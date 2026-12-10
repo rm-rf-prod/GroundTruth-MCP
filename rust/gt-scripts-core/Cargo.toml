@@ -1,0 +1,29 @@
+[package]
+name = "gt-scripts-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "Pure parts of the scripts port (surface stats, JSON and file scan helpers): no file writes, no spawned programs"
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+tempfile = { version = "3", optional = true }
+
+[features]
+# the temp-tree helpers of the in-crate and gt-scripts tests
+test-support = ["dep:tempfile"]
+
+[dev-dependencies]
+tempfile = "3"
+gt-core = { path = "../gt-core" }
+serde_json = "1"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"
+unsafe_code = "forbid"

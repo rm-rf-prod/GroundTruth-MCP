@@ -1,0 +1,12 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+Could not fetch documentation for "example.org".
+
+**Sources attempted:**
+- https://example.org/guide
+
+**What to try next:**
+- Run gt_resolve_library to verify the library ID is correct
+- Try gt_search with your question as a freeform query
+- Provide a direct docs URL as the libraryId (e.g. 'https://docs.example.com')
+- Try without a topic filter to get the main docs page

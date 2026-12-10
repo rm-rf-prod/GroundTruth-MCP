@@ -1,0 +1,1 @@
+{"fn":"extractGithubUrl","args":[{"$undefined":true}],"from":{"source":"tests","test":"registry resolvers — publisher-controlled descriptions > npm description is sanitized and flattened","file":"src/services/resolve/registries.test.ts","line":44}}

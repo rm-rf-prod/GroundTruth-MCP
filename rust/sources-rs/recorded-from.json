@@ -1,0 +1,33 @@
+{
+  "unit": "src/sources/",
+  "files": 3224,
+  "fingerprint": "7c69095ec6f9a7c5",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 7104,
+  "cases_hash": "dd16a8952a0ac553",
+  "coverage": {
+    "lines": 10710,
+    "reached": 10710,
+    "files": [
+      {
+        "file": "src/sources/migration-paths.ts",
+        "lines": 36,
+        "reached": 36,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10674,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 7104,
+  "dropped": 0,
+  "inapplicable": 0
+}

@@ -1,0 +1,11 @@
+bin.name = "gt-mcp"
+args = ["docs", "react", "hooks"]
+env.add.GT_CACHE_DIR = "rust/fixtures/gt-cache"
+env.add.GT_CACHE_TTL_MS = "999999999999"
+env.add.GT_DEEP_FETCH_TIMEOUT_MS = "5000"
+env.add.GT_NO_UPDATE_CHECK = "1"
+env.add.GT_NO_WATERMARK = "1"
+env.add.GT_SWR_STALE_TTL_MS = "999999999999"
+env.add.HOME = "rust/fixtures/home"
+status.code = 0
+fs.sandbox = true

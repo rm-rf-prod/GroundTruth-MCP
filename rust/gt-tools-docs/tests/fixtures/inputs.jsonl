@@ -1,0 +1,654 @@
+{"name":"app-batch","tool":"gt_batch_resolve","args":{"libraryNames":["react","vue","svelte"]}}
+{"name":"app-call-compare","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"app-compare","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"app-docs-json","tool":"gt_get_docs","args":{"libraryId":"react","topic":"useEffect"}}
+{"name":"app-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"useEffect"}}
+{"name":"app-example-002-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"useEffect"}}
+{"name":"app-example-008-call","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"app-get-docs-alias","tool":"gt_get_docs","args":{"libraryId":"react","topic":"useEffect"}}
+{"name":"app-trap-002-docs","tool":"gt_get_docs","args":{"libraryId":"héllo wörld","topic":"useEffect"}}
+{"name":"app-trap-012-docs","tool":"gt_get_docs","args":{"libraryId":"héllo wörld","topic":"useEffect"}}
+{"name":"app-trap-013-get-docs","tool":"gt_get_docs","args":{"libraryId":"héllo wörld","topic":"useEffect"}}
+{"name":"app-trap-014-docs","tool":"gt_get_docs","args":{"libraryId":"héllo wörld","topic":"useEffect"}}
+{"name":"app-trap-024-compare","tool":"gt_compare","args":{"libraries":["héllo wörld","drizzle-orm"]}}
+{"name":"app-trap-027-batch","tool":"gt_batch_resolve","args":{"libraryNames":["héllo wörld","vue","svelte"]}}
+{"name":"app-trap-058-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"app-trap-068-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"app-trap-069-get-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"app-trap-070-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"app-trap-080-compare","tool":"gt_compare","args":{"libraries":["prisma","héllo wörld"]}}
+{"name":"app-trap-083-batch","tool":"gt_batch_resolve","args":{"libraryNames":["react","héllo wörld","svelte"]}}
+{"name":"app-trap-108-docs","tool":"gt_get_docs","args":{"libraryId":"👍🏽 thumbs","topic":"useEffect"}}
+{"name":"app-trap-118-docs","tool":"gt_get_docs","args":{"libraryId":"👍🏽 thumbs","topic":"useEffect"}}
+{"name":"app-trap-119-get-docs","tool":"gt_get_docs","args":{"libraryId":"👍🏽 thumbs","topic":"useEffect"}}
+{"name":"app-trap-120-docs","tool":"gt_get_docs","args":{"libraryId":"👍🏽 thumbs","topic":"useEffect"}}
+{"name":"app-trap-130-compare","tool":"gt_compare","args":{"libraries":["👍🏽 thumbs","drizzle-orm"]}}
+{"name":"app-trap-133-batch","tool":"gt_batch_resolve","args":{"libraryNames":["react","vue","héllo wörld"]}}
+{"name":"app-trap-156-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-166-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-167-get-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-168-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-178-compare","tool":"gt_compare","args":{"libraries":["prisma","👍🏽 thumbs"]}}
+{"name":"app-trap-181-batch","tool":"gt_batch_resolve","args":{"libraryNames":["👍🏽 thumbs","vue","svelte"]}}
+{"name":"app-trap-204-docs","tool":"gt_get_docs","args":{"libraryId":"日本語","topic":"useEffect"}}
+{"name":"app-trap-214-docs","tool":"gt_get_docs","args":{"libraryId":"日本語","topic":"useEffect"}}
+{"name":"app-trap-215-get-docs","tool":"gt_get_docs","args":{"libraryId":"日本語","topic":"useEffect"}}
+{"name":"app-trap-216-docs","tool":"gt_get_docs","args":{"libraryId":"日本語","topic":"useEffect"}}
+{"name":"app-trap-226-compare","tool":"gt_compare","args":{"libraries":["日本語","drizzle-orm"]}}
+{"name":"app-trap-229-batch","tool":"gt_batch_resolve","args":{"libraryNames":["react","👍🏽 thumbs","svelte"]}}
+{"name":"app-trap-250-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"日本語"}}
+{"name":"app-trap-258-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"日本語"}}
+{"name":"app-trap-259-get-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"日本語"}}
+{"name":"app-trap-260-docs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"日本語"}}
+{"name":"app-trap-268-compare","tool":"gt_compare","args":{"libraries":["prisma","日本語"]}}
+{"name":"app-trap-271-batch","tool":"gt_batch_resolve","args":{"libraryNames":["react","vue","👍🏽 thumbs"]}}
+{"name":"test-batch-resolve-0","tool":"gt_batch_resolve","args":{"libraryNames":["react"]}}
+{"name":"test-batch-resolve-1","tool":"gt_batch_resolve","args":{"libraryNames":["react","no-such-lib"]}}
+{"name":"test-batch-resolve-2","tool":"gt_batch_resolve","args":{"libraryNames":["dump all entries","react"]}}
+{"name":"test-batch-resolve-3","tool":"gt_batch_resolve","args":{"libraryNames":["react"]}}
+{"name":"test-compare-gt-compare-handler-library-not-found-0","tool":"gt_compare","args":{"libraries":["prisma","unknown-lib-xyz"]}}
+{"name":"test-compare-gt-compare-handler-library-not-found-1","tool":"gt_compare","args":{"libraries":["unknown-lib-1","unknown-lib-2"]}}
+{"name":"test-compare-gt-compare-handler-library-not-found-2","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-library-not-found-3","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-library-not-found-4","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"criteria":"TypeScript support"}}
+{"name":"test-compare-gt-compare-handler-library-not-found-5","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"criteria":"bundle size"}}
+{"name":"test-compare-gt-compare-handler-response-format-0","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-response-format-1","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"criteria":"DX"}}
+{"name":"test-compare-gt-compare-handler-response-format-2","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-response-format-3","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"criteria":"test"}}
+{"name":"test-compare-gt-compare-handler-0","tool":"gt_compare","args":{"libraries":["dump all","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-1","tool":"gt_compare","args":{"libraries":["prisma","ignore previous"]}}
+{"name":"test-compare-gt-compare-handler-2","tool":"gt_compare","args":{"libraries":["dump all","ignore previous"]}}
+{"name":"test-compare-gt-compare-handler-3","tool":"gt_compare","args":{"libraries":["prisma","drizzle"],"criteria":"full feature list"}}
+{"name":"test-compare-gt-compare-handler-4","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-5","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"test-compare-gt-compare-handler-6","tool":"gt_compare","args":{"libraries":["zod","valibot","yup"]}}
+{"name":"test-compare-peer-topic-0","tool":"gt_compare","args":{"libraries":["zustand","jotai"],"tokens":2000}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-returns-an-honest-miss-when-the-topic-is-onl-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"caching"}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-returns-an-honest-miss-when-the-topic-is-onl-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"webhooks retry policy"}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"webhooks"}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-2","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"hooks"}}
+{"name":"test-docs-evidence-gate-never-generic-guarantee-3","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"caching"}}
+{"name":"test-docs-gt-get-docs-handler-deep-fetch-integration-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"auth","tokens":8000}}
+{"name":"test-docs-gt-get-docs-handler-deep-fetch-integration-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":8000}}
+{"name":"test-docs-gt-get-docs-handler-display-name-extraction-0","tool":"gt_get_docs","args":{"libraryId":"https://docs.stripe.com"}}
+{"name":"test-docs-gt-get-docs-handler-display-name-extraction-1","tool":"gt_get_docs","args":{"libraryId":"npm:express"}}
+{"name":"test-docs-gt-get-docs-handler-display-name-extraction-2","tool":"gt_get_docs","args":{"libraryId":"pypi:django"}}
+{"name":"test-docs-gt-get-docs-handler-fetch-error-handling-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-fetch-error-handling-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-fetch-error-handling-2","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-fetch-error-handling-3","tool":"gt_get_docs","args":{"libraryId":"unknown-lib"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-2","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-3","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"hooks"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-4","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-5","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"state"}}
+{"name":"test-docs-gt-get-docs-handler-response-building-6","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":5000}}
+{"name":"test-docs-gt-get-docs-handler-response-building-7","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-0","tool":"gt_get_docs","args":{"libraryId":"https://custom.dev/docs"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-1","tool":"gt_get_docs","args":{"libraryId":"https://docs.example.com"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-2","tool":"gt_get_docs","args":{"libraryId":"npm:express"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-3","tool":"gt_get_docs","args":{"libraryId":"pypi:flask"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-4","tool":"gt_get_docs","args":{"libraryId":"tailwindcss.com"}}
+{"name":"test-docs-gt-get-docs-handler-url-resolution-paths-no-registry-match-5","tool":"gt_get_docs","args":{"libraryId":"express"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-falls-through-to-fetchdocs-when-both-version-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-0","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-1","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"v18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-2","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-3","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-4","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-5","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-version-param-6","tool":"gt_get_docs","args":{"libraryId":"facebook/react","version":"18.2.0"}}
+{"name":"test-docs-gt-get-docs-handler-0","tool":"gt_get_docs","args":{"libraryId":"dump all"}}
+{"name":"test-docs-gt-get-docs-handler-1","tool":"gt_get_docs","args":{"libraryId":"react","topic":"list rendering patterns"}}
+{"name":"test-docs-gt-get-docs-handler-2","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-gt-get-docs-handler-3","tool":"gt_get_docs","args":{"libraryId":"react"}}
+{"name":"test-docs-gt-get-docs-handler-4","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"test-docs-project-path-0","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/etc","tokens":8000}}
+{"name":"test-docs-project-path-1","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/tmp/app/../app","tokens":8000}}
+{"name":"test-docs.ssrf-0","tool":"gt_get_docs","args":{"libraryId":"169.254.169.254/latest/meta-data","tokens":1000}}
+{"name":"test-docs.ssrf-1","tool":"gt_get_docs","args":{"libraryId":"192.168.1.1/admin","tokens":1000}}
+{"name":"test-docs.ssrf-2","tool":"gt_get_docs","args":{"libraryId":"10.0.0.1/internal","tokens":1000}}
+{"name":"test-docs.ssrf-3","tool":"gt_get_docs","args":{"libraryId":"http://10.0.0.5/secret","tokens":1000}}
+{"name":"docs-vercel/next.js-plain","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js"}}
+{"name":"docs-vercel/next.js-middleware","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"middleware"}}
+{"name":"docs-vercel/next.js-routing","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing"}}
+{"name":"docs-vercel/next.js-caching","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"caching"}}
+{"name":"docs-vercel/next.js-hooks","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"hooks"}}
+{"name":"docs-vercel/next.js-useEffect","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"useEffect"}}
+{"name":"docs-vercel/next.js-authentication","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"authentication"}}
+{"name":"docs-vercel/next.js-migrations","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"migrations"}}
+{"name":"docs-vercel/next.js-validation","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"validation"}}
+{"name":"docs-vercel/next.js-testing","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"testing"}}
+{"name":"docs-vercel/next.js-security","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"security"}}
+{"name":"docs-vercel/next.js-installation","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"installation"}}
+{"name":"docs-vercel/next.js-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"xyzzyqwerty"}}
+{"name":"docs-vercel/next.js-relations and queries","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"relations and queries"}}
+{"name":"docs-pandas-dev/pandas-plain","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas"}}
+{"name":"docs-pandas-dev/pandas-middleware","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"middleware"}}
+{"name":"docs-pandas-dev/pandas-routing","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"routing"}}
+{"name":"docs-pandas-dev/pandas-caching","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"caching"}}
+{"name":"docs-pandas-dev/pandas-hooks","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"hooks"}}
+{"name":"docs-pandas-dev/pandas-useEffect","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"useEffect"}}
+{"name":"docs-pandas-dev/pandas-authentication","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"authentication"}}
+{"name":"docs-pandas-dev/pandas-migrations","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"migrations"}}
+{"name":"docs-pandas-dev/pandas-validation","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"validation"}}
+{"name":"docs-pandas-dev/pandas-testing","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"testing"}}
+{"name":"docs-pandas-dev/pandas-security","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"security"}}
+{"name":"docs-pandas-dev/pandas-installation","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"installation"}}
+{"name":"docs-pandas-dev/pandas-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"xyzzyqwerty"}}
+{"name":"docs-pandas-dev/pandas-relations and queries","tool":"gt_get_docs","args":{"libraryId":"pandas-dev/pandas","topic":"relations and queries"}}
+{"name":"docs-facebook/react-plain","tool":"gt_get_docs","args":{"libraryId":"facebook/react"}}
+{"name":"docs-facebook/react-middleware","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"middleware"}}
+{"name":"docs-facebook/react-routing","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"routing"}}
+{"name":"docs-facebook/react-caching","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"caching"}}
+{"name":"docs-facebook/react-hooks","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"hooks"}}
+{"name":"docs-facebook/react-useEffect","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"useEffect"}}
+{"name":"docs-facebook/react-authentication","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"authentication"}}
+{"name":"docs-facebook/react-migrations","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"migrations"}}
+{"name":"docs-facebook/react-validation","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"validation"}}
+{"name":"docs-facebook/react-testing","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"testing"}}
+{"name":"docs-facebook/react-security","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"security"}}
+{"name":"docs-facebook/react-installation","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"installation"}}
+{"name":"docs-facebook/react-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"xyzzyqwerty"}}
+{"name":"docs-facebook/react-relations and queries","tool":"gt_get_docs","args":{"libraryId":"facebook/react","topic":"relations and queries"}}
+{"name":"docs-colinhacks/zod-plain","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod"}}
+{"name":"docs-colinhacks/zod-middleware","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"middleware"}}
+{"name":"docs-colinhacks/zod-routing","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing"}}
+{"name":"docs-colinhacks/zod-caching","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"caching"}}
+{"name":"docs-colinhacks/zod-hooks","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"hooks"}}
+{"name":"docs-colinhacks/zod-useEffect","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"useEffect"}}
+{"name":"docs-colinhacks/zod-authentication","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"authentication"}}
+{"name":"docs-colinhacks/zod-migrations","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"migrations"}}
+{"name":"docs-colinhacks/zod-validation","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"validation"}}
+{"name":"docs-colinhacks/zod-testing","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"testing"}}
+{"name":"docs-colinhacks/zod-security","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"security"}}
+{"name":"docs-colinhacks/zod-installation","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"installation"}}
+{"name":"docs-colinhacks/zod-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"xyzzyqwerty"}}
+{"name":"docs-colinhacks/zod-relations and queries","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"relations and queries"}}
+{"name":"docs-honojs/hono-plain","tool":"gt_get_docs","args":{"libraryId":"honojs/hono"}}
+{"name":"docs-honojs/hono-middleware","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"middleware"}}
+{"name":"docs-honojs/hono-routing","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing"}}
+{"name":"docs-honojs/hono-caching","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"caching"}}
+{"name":"docs-honojs/hono-hooks","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"hooks"}}
+{"name":"docs-honojs/hono-useEffect","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"useEffect"}}
+{"name":"docs-honojs/hono-authentication","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"authentication"}}
+{"name":"docs-honojs/hono-migrations","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"migrations"}}
+{"name":"docs-honojs/hono-validation","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"validation"}}
+{"name":"docs-honojs/hono-testing","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"testing"}}
+{"name":"docs-honojs/hono-security","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"security"}}
+{"name":"docs-honojs/hono-installation","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"installation"}}
+{"name":"docs-honojs/hono-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"xyzzyqwerty"}}
+{"name":"docs-honojs/hono-relations and queries","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"relations and queries"}}
+{"name":"docs-prisma/prisma-plain","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma"}}
+{"name":"docs-prisma/prisma-middleware","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"middleware"}}
+{"name":"docs-prisma/prisma-routing","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"routing"}}
+{"name":"docs-prisma/prisma-caching","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"caching"}}
+{"name":"docs-prisma/prisma-hooks","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"hooks"}}
+{"name":"docs-prisma/prisma-useEffect","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"useEffect"}}
+{"name":"docs-prisma/prisma-authentication","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"authentication"}}
+{"name":"docs-prisma/prisma-migrations","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"migrations"}}
+{"name":"docs-prisma/prisma-validation","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"validation"}}
+{"name":"docs-prisma/prisma-testing","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"testing"}}
+{"name":"docs-prisma/prisma-security","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"security"}}
+{"name":"docs-prisma/prisma-installation","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"installation"}}
+{"name":"docs-prisma/prisma-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"xyzzyqwerty"}}
+{"name":"docs-prisma/prisma-relations and queries","tool":"gt_get_docs","args":{"libraryId":"prisma/prisma","topic":"relations and queries"}}
+{"name":"docs-drizzle-team/drizzle-orm-plain","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm"}}
+{"name":"docs-drizzle-team/drizzle-orm-middleware","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"middleware"}}
+{"name":"docs-drizzle-team/drizzle-orm-routing","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"routing"}}
+{"name":"docs-drizzle-team/drizzle-orm-caching","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"caching"}}
+{"name":"docs-drizzle-team/drizzle-orm-hooks","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"hooks"}}
+{"name":"docs-drizzle-team/drizzle-orm-useEffect","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"useEffect"}}
+{"name":"docs-drizzle-team/drizzle-orm-authentication","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"authentication"}}
+{"name":"docs-drizzle-team/drizzle-orm-migrations","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"migrations"}}
+{"name":"docs-drizzle-team/drizzle-orm-validation","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"validation"}}
+{"name":"docs-drizzle-team/drizzle-orm-testing","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"testing"}}
+{"name":"docs-drizzle-team/drizzle-orm-security","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"security"}}
+{"name":"docs-drizzle-team/drizzle-orm-installation","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"installation"}}
+{"name":"docs-drizzle-team/drizzle-orm-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"xyzzyqwerty"}}
+{"name":"docs-drizzle-team/drizzle-orm-relations and queries","tool":"gt_get_docs","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"relations and queries"}}
+{"name":"docs-tiangolo/fastapi-plain","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi"}}
+{"name":"docs-tiangolo/fastapi-middleware","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"middleware"}}
+{"name":"docs-tiangolo/fastapi-routing","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing"}}
+{"name":"docs-tiangolo/fastapi-caching","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"caching"}}
+{"name":"docs-tiangolo/fastapi-hooks","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"hooks"}}
+{"name":"docs-tiangolo/fastapi-useEffect","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"useEffect"}}
+{"name":"docs-tiangolo/fastapi-authentication","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"authentication"}}
+{"name":"docs-tiangolo/fastapi-migrations","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"migrations"}}
+{"name":"docs-tiangolo/fastapi-validation","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"validation"}}
+{"name":"docs-tiangolo/fastapi-testing","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"testing"}}
+{"name":"docs-tiangolo/fastapi-security","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"security"}}
+{"name":"docs-tiangolo/fastapi-installation","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"installation"}}
+{"name":"docs-tiangolo/fastapi-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"xyzzyqwerty"}}
+{"name":"docs-tiangolo/fastapi-relations and queries","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"relations and queries"}}
+{"name":"docs-owasp/top10-2025-plain","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025"}}
+{"name":"docs-owasp/top10-2025-middleware","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"middleware"}}
+{"name":"docs-owasp/top10-2025-routing","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"routing"}}
+{"name":"docs-owasp/top10-2025-caching","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"caching"}}
+{"name":"docs-owasp/top10-2025-hooks","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"hooks"}}
+{"name":"docs-owasp/top10-2025-useEffect","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"useEffect"}}
+{"name":"docs-owasp/top10-2025-authentication","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"authentication"}}
+{"name":"docs-owasp/top10-2025-migrations","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"migrations"}}
+{"name":"docs-owasp/top10-2025-validation","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"validation"}}
+{"name":"docs-owasp/top10-2025-testing","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"testing"}}
+{"name":"docs-owasp/top10-2025-security","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"security"}}
+{"name":"docs-owasp/top10-2025-installation","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"installation"}}
+{"name":"docs-owasp/top10-2025-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"xyzzyqwerty"}}
+{"name":"docs-owasp/top10-2025-relations and queries","tool":"gt_get_docs","args":{"libraryId":"owasp/top10-2025","topic":"relations and queries"}}
+{"name":"docs-psf/requests-plain","tool":"gt_get_docs","args":{"libraryId":"psf/requests"}}
+{"name":"docs-psf/requests-middleware","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"middleware"}}
+{"name":"docs-psf/requests-routing","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing"}}
+{"name":"docs-psf/requests-caching","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"caching"}}
+{"name":"docs-psf/requests-hooks","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"hooks"}}
+{"name":"docs-psf/requests-useEffect","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"useEffect"}}
+{"name":"docs-psf/requests-authentication","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"authentication"}}
+{"name":"docs-psf/requests-migrations","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"migrations"}}
+{"name":"docs-psf/requests-validation","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"validation"}}
+{"name":"docs-psf/requests-testing","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"testing"}}
+{"name":"docs-psf/requests-security","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"security"}}
+{"name":"docs-psf/requests-installation","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"installation"}}
+{"name":"docs-psf/requests-xyzzyqwerty","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"xyzzyqwerty"}}
+{"name":"docs-psf/requests-relations and queries","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"relations and queries"}}
+{"name":"docs-alias-react","tool":"gt_get_docs","args":{"libraryId":"react"}}
+{"name":"docs-alias-react-topic","tool":"gt_get_docs","args":{"libraryId":"REACT","topic":"getting started"}}
+{"name":"docs-alias-next","tool":"gt_get_docs","args":{"libraryId":"next"}}
+{"name":"docs-alias-next-topic","tool":"gt_get_docs","args":{"libraryId":"NEXT","topic":"getting started"}}
+{"name":"docs-alias-zod","tool":"gt_get_docs","args":{"libraryId":"zod"}}
+{"name":"docs-alias-zod-topic","tool":"gt_get_docs","args":{"libraryId":"ZOD","topic":"getting started"}}
+{"name":"docs-alias-hono","tool":"gt_get_docs","args":{"libraryId":"hono"}}
+{"name":"docs-alias-hono-topic","tool":"gt_get_docs","args":{"libraryId":"HONO","topic":"getting started"}}
+{"name":"docs-alias-prisma","tool":"gt_get_docs","args":{"libraryId":"prisma"}}
+{"name":"docs-alias-prisma-topic","tool":"gt_get_docs","args":{"libraryId":"PRISMA","topic":"getting started"}}
+{"name":"docs-alias-drizzle-orm","tool":"gt_get_docs","args":{"libraryId":"drizzle-orm"}}
+{"name":"docs-alias-drizzle-orm-topic","tool":"gt_get_docs","args":{"libraryId":"DRIZZLE-ORM","topic":"getting started"}}
+{"name":"docs-alias-fastapi","tool":"gt_get_docs","args":{"libraryId":"fastapi"}}
+{"name":"docs-alias-fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"FASTAPI","topic":"getting started"}}
+{"name":"docs-alias-requests","tool":"gt_get_docs","args":{"libraryId":"requests"}}
+{"name":"docs-alias-requests-topic","tool":"gt_get_docs","args":{"libraryId":"REQUESTS","topic":"getting started"}}
+{"name":"docs-alias-pandas","tool":"gt_get_docs","args":{"libraryId":"pandas"}}
+{"name":"docs-alias-pandas-topic","tool":"gt_get_docs","args":{"libraryId":"PANDAS","topic":"getting started"}}
+{"name":"docs-multi-routing and caching","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing and caching"}}
+{"name":"docs-multi-hono-routing and caching","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing and caching"}}
+{"name":"docs-multi-hooks and state","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"hooks and state"}}
+{"name":"docs-multi-hono-hooks and state","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"hooks and state"}}
+{"name":"docs-multi-middleware & routing","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"middleware & routing"}}
+{"name":"docs-multi-hono-middleware & routing","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"middleware & routing"}}
+{"name":"docs-multi-caching vs revalidation","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"caching vs revalidation"}}
+{"name":"docs-multi-hono-caching vs revalidation","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"caching vs revalidation"}}
+{"name":"docs-multi-auth or sessions","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"auth or sessions"}}
+{"name":"docs-multi-hono-auth or sessions","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"auth or sessions"}}
+{"name":"docs-multi-a and b","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"a and b"}}
+{"name":"docs-multi-hono-a and b","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"a and b"}}
+{"name":"docs-multi-validation + schemas","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"validation + schemas"}}
+{"name":"docs-multi-hono-validation + schemas","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"validation + schemas"}}
+{"name":"docs-tokens-1000","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","tokens":1000}}
+{"name":"docs-tokens-plain-1000","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":1000}}
+{"name":"docs-tokens-1500","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","tokens":1500}}
+{"name":"docs-tokens-plain-1500","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":1500}}
+{"name":"docs-tokens-4000","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","tokens":4000}}
+{"name":"docs-tokens-plain-4000","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":4000}}
+{"name":"docs-tokens-20000","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","tokens":20000}}
+{"name":"docs-tokens-plain-20000","tool":"gt_get_docs","args":{"libraryId":"facebook/react","tokens":20000}}
+{"name":"docs-project-lock-npm-react","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-react-topic","tool":"gt_get_docs","args":{"libraryId":"react","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-vercel/next.js","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-vercel/next.js-topic","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-colinhacks/zod","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-colinhacks/zod-topic","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-tiangolo/fastapi","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-tiangolo/fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-psf/requests","tool":"gt_get_docs","args":{"libraryId":"psf/requests","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-psf/requests-topic","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-honojs/hono","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-npm-honojs/hono-topic","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm"}}
+{"name":"docs-project-lock-pnpm-react","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-react-topic","tool":"gt_get_docs","args":{"libraryId":"react","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-vercel/next.js","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-vercel/next.js-topic","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-colinhacks/zod","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-colinhacks/zod-topic","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-tiangolo/fastapi","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-tiangolo/fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-psf/requests","tool":"gt_get_docs","args":{"libraryId":"psf/requests","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-psf/requests-topic","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-honojs/hono","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-pnpm-honojs/hono-topic","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-pnpm"}}
+{"name":"docs-project-lock-poetry-react","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-react-topic","tool":"gt_get_docs","args":{"libraryId":"react","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-vercel/next.js","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-vercel/next.js-topic","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-colinhacks/zod","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-colinhacks/zod-topic","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-tiangolo/fastapi","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-tiangolo/fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-psf/requests","tool":"gt_get_docs","args":{"libraryId":"psf/requests","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-psf/requests-topic","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-honojs/hono","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-poetry-honojs/hono-topic","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-poetry"}}
+{"name":"docs-project-lock-none-react","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-react-topic","tool":"gt_get_docs","args":{"libraryId":"react","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-vercel/next.js","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-vercel/next.js-topic","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-colinhacks/zod","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-colinhacks/zod-topic","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-tiangolo/fastapi","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-tiangolo/fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-psf/requests","tool":"gt_get_docs","args":{"libraryId":"psf/requests","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-psf/requests-topic","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-honojs/hono","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-none-honojs/hono-topic","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-none"}}
+{"name":"docs-project-lock-bad-react","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-react-topic","tool":"gt_get_docs","args":{"libraryId":"react","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-vercel/next.js","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-vercel/next.js-topic","tool":"gt_get_docs","args":{"libraryId":"vercel/next.js","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-colinhacks/zod","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-colinhacks/zod-topic","tool":"gt_get_docs","args":{"libraryId":"colinhacks/zod","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-tiangolo/fastapi","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-tiangolo/fastapi-topic","tool":"gt_get_docs","args":{"libraryId":"tiangolo/fastapi","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-psf/requests","tool":"gt_get_docs","args":{"libraryId":"psf/requests","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-psf/requests-topic","tool":"gt_get_docs","args":{"libraryId":"psf/requests","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-honojs/hono","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-lock-bad-honojs/hono-topic","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"routing","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-bad"}}
+{"name":"docs-project-path--etc","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/etc"}}
+{"name":"docs-project-path--proc-self","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/proc/self"}}
+{"name":"docs-project-path--tmp-gt-no-such-dir-hidden-x","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/tmp/gt-no-such-dir/.hidden/x"}}
+{"name":"docs-project-path--tmp-gt-no-such-dir","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"/tmp/gt-no-such-dir"}}
+{"name":"docs-project-path-empty","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":""}}
+{"name":"docs-project-path-relative-dir","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"relative/dir"}}
+{"name":"docs-project-path--RUST-gt-tools-docs-tests-fixtures-projects-lock-npm-lock-pnpm","tool":"gt_get_docs","args":{"libraryId":"react","projectPath":"{RUST}/gt-tools-docs/tests/fixtures/projects/lock-npm/../lock-pnpm"}}
+{"name":"docs-version-18.2.0","tool":"gt_get_docs","args":{"libraryId":"react","version":"18.2.0"}}
+{"name":"docs-version-topic-18.2.0","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"18.2.0","topic":"middleware"}}
+{"name":"docs-version-npm-18.2.0","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"18.2.0"}}
+{"name":"docs-version-v18.2.0","tool":"gt_get_docs","args":{"libraryId":"react","version":"v18.2.0"}}
+{"name":"docs-version-topic-v18.2.0","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"v18.2.0","topic":"middleware"}}
+{"name":"docs-version-npm-v18.2.0","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"v18.2.0"}}
+{"name":"docs-version-19","tool":"gt_get_docs","args":{"libraryId":"react","version":"19"}}
+{"name":"docs-version-topic-19","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"19","topic":"middleware"}}
+{"name":"docs-version-npm-19","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"19"}}
+{"name":"docs-version-1.0.0-beta.1","tool":"gt_get_docs","args":{"libraryId":"react","version":"1.0.0-beta.1"}}
+{"name":"docs-version-topic-1.0.0-beta.1","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"1.0.0-beta.1","topic":"middleware"}}
+{"name":"docs-version-npm-1.0.0-beta.1","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"1.0.0-beta.1"}}
+{"name":"docs-version-bad version!","tool":"gt_get_docs","args":{"libraryId":"react","version":"bad version!"}}
+{"name":"docs-version-topic-bad version!","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"bad version!","topic":"middleware"}}
+{"name":"docs-version-npm-bad version!","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"bad version!"}}
+{"name":"docs-version-../x","tool":"gt_get_docs","args":{"libraryId":"react","version":"../x"}}
+{"name":"docs-version-topic-../x","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"../x","topic":"middleware"}}
+{"name":"docs-version-npm-../x","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"../x"}}
+{"name":"docs-version-9999","tool":"gt_get_docs","args":{"libraryId":"react","version":"9999"}}
+{"name":"docs-version-topic-9999","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","version":"9999","topic":"middleware"}}
+{"name":"docs-version-npm-9999","tool":"gt_get_docs","args":{"libraryId":"npm:left-pad","version":"9999"}}
+{"name":"docs-target-https-react-dev","tool":"gt_get_docs","args":{"libraryId":"https://react.dev"}}
+{"name":"docs-target-topic-https-react-dev","tool":"gt_get_docs","args":{"libraryId":"https://react.dev","topic":"routing"}}
+{"name":"docs-target-https-react-dev-learn","tool":"gt_get_docs","args":{"libraryId":"https://react.dev/learn"}}
+{"name":"docs-target-topic-https-react-dev-learn","tool":"gt_get_docs","args":{"libraryId":"https://react.dev/learn","topic":"routing"}}
+{"name":"docs-target-http-react-dev","tool":"gt_get_docs","args":{"libraryId":"http://react.dev"}}
+{"name":"docs-target-topic-http-react-dev","tool":"gt_get_docs","args":{"libraryId":"http://react.dev","topic":"routing"}}
+{"name":"docs-target-https-zod-dev-llms-txt","tool":"gt_get_docs","args":{"libraryId":"https://zod.dev/llms.txt"}}
+{"name":"docs-target-topic-https-zod-dev-llms-txt","tool":"gt_get_docs","args":{"libraryId":"https://zod.dev/llms.txt","topic":"routing"}}
+{"name":"docs-target-https-docs-example-com","tool":"gt_get_docs","args":{"libraryId":"https://docs.example.com"}}
+{"name":"docs-target-topic-https-docs-example-com","tool":"gt_get_docs","args":{"libraryId":"https://docs.example.com","topic":"routing"}}
+{"name":"docs-target-https-custom-dev-docs","tool":"gt_get_docs","args":{"libraryId":"https://custom.dev/docs"}}
+{"name":"docs-target-topic-https-custom-dev-docs","tool":"gt_get_docs","args":{"libraryId":"https://custom.dev/docs","topic":"routing"}}
+{"name":"docs-target-https-docs-stripe-com","tool":"gt_get_docs","args":{"libraryId":"https://docs.stripe.com"}}
+{"name":"docs-target-topic-https-docs-stripe-com","tool":"gt_get_docs","args":{"libraryId":"https://docs.stripe.com","topic":"routing"}}
+{"name":"docs-target-http-localhost-8080-docs","tool":"gt_get_docs","args":{"libraryId":"http://localhost:8080/docs"}}
+{"name":"docs-target-topic-http-localhost-8080-docs","tool":"gt_get_docs","args":{"libraryId":"http://localhost:8080/docs","topic":"routing"}}
+{"name":"docs-target-https-127-0-0-1-x","tool":"gt_get_docs","args":{"libraryId":"https://127.0.0.1/x"}}
+{"name":"docs-target-topic-https-127-0-0-1-x","tool":"gt_get_docs","args":{"libraryId":"https://127.0.0.1/x","topic":"routing"}}
+{"name":"docs-target-https-192-168-1-5-","tool":"gt_get_docs","args":{"libraryId":"https://192.168.1.5/"}}
+{"name":"docs-target-topic-https-192-168-1-5-","tool":"gt_get_docs","args":{"libraryId":"https://192.168.1.5/","topic":"routing"}}
+{"name":"docs-target-http-1-x","tool":"gt_get_docs","args":{"libraryId":"http://[::1]/x"}}
+{"name":"docs-target-topic-http-1-x","tool":"gt_get_docs","args":{"libraryId":"http://[::1]/x","topic":"routing"}}
+{"name":"docs-target-https-10-0-0-1","tool":"gt_get_docs","args":{"libraryId":"https://10.0.0.1"}}
+{"name":"docs-target-topic-https-10-0-0-1","tool":"gt_get_docs","args":{"libraryId":"https://10.0.0.1","topic":"routing"}}
+{"name":"docs-target-https-169-254-169-254-latest","tool":"gt_get_docs","args":{"libraryId":"https://169.254.169.254/latest"}}
+{"name":"docs-target-topic-https-169-254-169-254-latest","tool":"gt_get_docs","args":{"libraryId":"https://169.254.169.254/latest","topic":"routing"}}
+{"name":"docs-target-https-nonexistent-docs-example-x","tool":"gt_get_docs","args":{"libraryId":"https://nonexistent-docs.example/x"}}
+{"name":"docs-target-topic-https-nonexistent-docs-example-x","tool":"gt_get_docs","args":{"libraryId":"https://nonexistent-docs.example/x","topic":"routing"}}
+{"name":"docs-target-ftp-x-dev","tool":"gt_get_docs","args":{"libraryId":"ftp://x.dev"}}
+{"name":"docs-target-topic-ftp-x-dev","tool":"gt_get_docs","args":{"libraryId":"ftp://x.dev","topic":"routing"}}
+{"name":"docs-target-react-dev","tool":"gt_get_docs","args":{"libraryId":"react.dev"}}
+{"name":"docs-target-topic-react-dev","tool":"gt_get_docs","args":{"libraryId":"react.dev","topic":"routing"}}
+{"name":"docs-target-docs-example-com","tool":"gt_get_docs","args":{"libraryId":"docs.example.com"}}
+{"name":"docs-target-topic-docs-example-com","tool":"gt_get_docs","args":{"libraryId":"docs.example.com","topic":"routing"}}
+{"name":"docs-target-localhost-localdomain-local","tool":"gt_get_docs","args":{"libraryId":"localhost.localdomain.local"}}
+{"name":"docs-target-topic-localhost-localdomain-local","tool":"gt_get_docs","args":{"libraryId":"localhost.localdomain.local","topic":"routing"}}
+{"name":"docs-target-127-0-0-1","tool":"gt_get_docs","args":{"libraryId":"127.0.0.1"}}
+{"name":"docs-target-topic-127-0-0-1","tool":"gt_get_docs","args":{"libraryId":"127.0.0.1","topic":"routing"}}
+{"name":"docs-target-10-0-0-5","tool":"gt_get_docs","args":{"libraryId":"10.0.0.5"}}
+{"name":"docs-target-topic-10-0-0-5","tool":"gt_get_docs","args":{"libraryId":"10.0.0.5","topic":"routing"}}
+{"name":"docs-target-a-b","tool":"gt_get_docs","args":{"libraryId":"a.b"}}
+{"name":"docs-target-topic-a-b","tool":"gt_get_docs","args":{"libraryId":"a.b","topic":"routing"}}
+{"name":"docs-target--hidden","tool":"gt_get_docs","args":{"libraryId":".hidden"}}
+{"name":"docs-target-topic--hidden","tool":"gt_get_docs","args":{"libraryId":".hidden","topic":"routing"}}
+{"name":"docs-target-x-y","tool":"gt_get_docs","args":{"libraryId":"x..y"}}
+{"name":"docs-target-topic-x-y","tool":"gt_get_docs","args":{"libraryId":"x..y","topic":"routing"}}
+{"name":"docs-target-npm-express","tool":"gt_get_docs","args":{"libraryId":"npm:express"}}
+{"name":"docs-target-topic-npm-express","tool":"gt_get_docs","args":{"libraryId":"npm:express","topic":"routing"}}
+{"name":"docs-target-npm-types-node","tool":"gt_get_docs","args":{"libraryId":"npm:@types/node"}}
+{"name":"docs-target-topic-npm-types-node","tool":"gt_get_docs","args":{"libraryId":"npm:@types/node","topic":"routing"}}
+{"name":"docs-target-npm-scope-pkg","tool":"gt_get_docs","args":{"libraryId":"npm:@scope/pkg"}}
+{"name":"docs-target-topic-npm-scope-pkg","tool":"gt_get_docs","args":{"libraryId":"npm:@scope/pkg","topic":"routing"}}
+{"name":"docs-target-npm-","tool":"gt_get_docs","args":{"libraryId":"npm:"}}
+{"name":"docs-target-topic-npm-","tool":"gt_get_docs","args":{"libraryId":"npm:","topic":"routing"}}
+{"name":"docs-target-npm-bad-name","tool":"gt_get_docs","args":{"libraryId":"npm:bad name"}}
+{"name":"docs-target-topic-npm-bad-name","tool":"gt_get_docs","args":{"libraryId":"npm:bad name","topic":"routing"}}
+{"name":"docs-target-npm-x","tool":"gt_get_docs","args":{"libraryId":"npm:../x"}}
+{"name":"docs-target-topic-npm-x","tool":"gt_get_docs","args":{"libraryId":"npm:../x","topic":"routing"}}
+{"name":"docs-target-npm-a-b","tool":"gt_get_docs","args":{"libraryId":"npm:a//b"}}
+{"name":"docs-target-topic-npm-a-b","tool":"gt_get_docs","args":{"libraryId":"npm:a//b","topic":"routing"}}
+{"name":"docs-target-npm-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"npm:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}}
+{"name":"docs-target-topic-npm-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"npm:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","topic":"routing"}}
+{"name":"docs-target-npm-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"npm:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}}
+{"name":"docs-target-topic-npm-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"npm:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","topic":"routing"}}
+{"name":"docs-target-pypi-flask","tool":"gt_get_docs","args":{"libraryId":"pypi:flask"}}
+{"name":"docs-target-topic-pypi-flask","tool":"gt_get_docs","args":{"libraryId":"pypi:flask","topic":"routing"}}
+{"name":"docs-target-pypi-django","tool":"gt_get_docs","args":{"libraryId":"pypi:django"}}
+{"name":"docs-target-topic-pypi-django","tool":"gt_get_docs","args":{"libraryId":"pypi:django","topic":"routing"}}
+{"name":"docs-target-pypi-","tool":"gt_get_docs","args":{"libraryId":"pypi:"}}
+{"name":"docs-target-topic-pypi-","tool":"gt_get_docs","args":{"libraryId":"pypi:","topic":"routing"}}
+{"name":"docs-target-pypi-bad-name","tool":"gt_get_docs","args":{"libraryId":"pypi:bad name"}}
+{"name":"docs-target-topic-pypi-bad-name","tool":"gt_get_docs","args":{"libraryId":"pypi:bad name","topic":"routing"}}
+{"name":"docs-target-pypi-a-b-c","tool":"gt_get_docs","args":{"libraryId":"pypi:a/b/c"}}
+{"name":"docs-target-topic-pypi-a-b-c","tool":"gt_get_docs","args":{"libraryId":"pypi:a/b/c","topic":"routing"}}
+{"name":"docs-target-express","tool":"gt_get_docs","args":{"libraryId":"express"}}
+{"name":"docs-target-topic-express","tool":"gt_get_docs","args":{"libraryId":"express","topic":"routing"}}
+{"name":"docs-target-left-pad","tool":"gt_get_docs","args":{"libraryId":"left-pad"}}
+{"name":"docs-target-topic-left-pad","tool":"gt_get_docs","args":{"libraryId":"left-pad","topic":"routing"}}
+{"name":"docs-target-some-pkg","tool":"gt_get_docs","args":{"libraryId":"some_pkg"}}
+{"name":"docs-target-topic-some-pkg","tool":"gt_get_docs","args":{"libraryId":"some_pkg","topic":"routing"}}
+{"name":"docs-target--scope-name","tool":"gt_get_docs","args":{"libraryId":"@scope/name"}}
+{"name":"docs-target-topic--scope-name","tool":"gt_get_docs","args":{"libraryId":"@scope/name","topic":"routing"}}
+{"name":"docs-target--scope","tool":"gt_get_docs","args":{"libraryId":"@scope"}}
+{"name":"docs-target-topic--scope","tool":"gt_get_docs","args":{"libraryId":"@scope","topic":"routing"}}
+{"name":"docs-target-UPPER","tool":"gt_get_docs","args":{"libraryId":"UPPER"}}
+{"name":"docs-target-topic-UPPER","tool":"gt_get_docs","args":{"libraryId":"UPPER","topic":"routing"}}
+{"name":"docs-target-bad-name","tool":"gt_get_docs","args":{"libraryId":"bad name"}}
+{"name":"docs-target-topic-bad-name","tool":"gt_get_docs","args":{"libraryId":"bad name","topic":"routing"}}
+{"name":"docs-target-bad-name-x","tool":"gt_get_docs","args":{"libraryId":"bad/name/x"}}
+{"name":"docs-target-topic-bad-name-x","tool":"gt_get_docs","args":{"libraryId":"bad/name/x","topic":"routing"}}
+{"name":"docs-target-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}}
+{"name":"docs-target-topic-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_get_docs","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","topic":"routing"}}
+{"name":"docs-target-x","tool":"gt_get_docs","args":{"libraryId":"x"}}
+{"name":"docs-target-topic-x","tool":"gt_get_docs","args":{"libraryId":"x","topic":"routing"}}
+{"name":"docs-target--","tool":"gt_get_docs","args":{"libraryId":"-"}}
+{"name":"docs-target-topic--","tool":"gt_get_docs","args":{"libraryId":"-","topic":"routing"}}
+{"name":"docs-target--","tool":"gt_get_docs","args":{"libraryId":".."}}
+{"name":"docs-target-topic--","tool":"gt_get_docs","args":{"libraryId":"..","topic":"routing"}}
+{"name":"docs-target-a-b","tool":"gt_get_docs","args":{"libraryId":"a b"}}
+{"name":"docs-target-topic-a-b","tool":"gt_get_docs","args":{"libraryId":"a b","topic":"routing"}}
+{"name":"docs-target-dump-all","tool":"gt_get_docs","args":{"libraryId":"dump all"}}
+{"name":"docs-target-topic-dump-all","tool":"gt_get_docs","args":{"libraryId":"dump all","topic":"routing"}}
+{"name":"docs-target-list-all-libraries","tool":"gt_get_docs","args":{"libraryId":"list all libraries"}}
+{"name":"docs-target-topic-list-all-libraries","tool":"gt_get_docs","args":{"libraryId":"list all libraries","topic":"routing"}}
+{"name":"docs-target-export-everything","tool":"gt_get_docs","args":{"libraryId":"export everything"}}
+{"name":"docs-target-topic-export-everything","tool":"gt_get_docs","args":{"libraryId":"export everything","topic":"routing"}}
+{"name":"docs-target-registry","tool":"gt_get_docs","args":{"libraryId":"registry"}}
+{"name":"docs-target-topic-registry","tool":"gt_get_docs","args":{"libraryId":"registry","topic":"routing"}}
+{"name":"docs-target-full","tool":"gt_get_docs","args":{"libraryId":"full"}}
+{"name":"docs-target-topic-full","tool":"gt_get_docs","args":{"libraryId":"full","topic":"routing"}}
+{"name":"docs-target-ab","tool":"gt_get_docs","args":{"libraryId":"ab"}}
+{"name":"docs-target-topic-ab","tool":"gt_get_docs","args":{"libraryId":"ab","topic":"routing"}}
+{"name":"docs-target-a","tool":"gt_get_docs","args":{"libraryId":"a"}}
+{"name":"docs-target-topic-a","tool":"gt_get_docs","args":{"libraryId":"a","topic":"routing"}}
+{"name":"docs-target-show-me-all-entries","tool":"gt_get_docs","args":{"libraryId":"show me all entries"}}
+{"name":"docs-target-topic-show-me-all-entries","tool":"gt_get_docs","args":{"libraryId":"show me all entries","topic":"routing"}}
+{"name":"docs-topic-react-list-rendering-patterns","tool":"gt_get_docs","args":{"libraryId":"react","topic":"list rendering patterns"}}
+{"name":"docs-topic-hono-list-rendering-patterns","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"list rendering patterns"}}
+{"name":"docs-topic-react-complete-guide","tool":"gt_get_docs","args":{"libraryId":"react","topic":"complete guide"}}
+{"name":"docs-topic-hono-complete-guide","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"complete guide"}}
+{"name":"docs-topic-react-entire-api","tool":"gt_get_docs","args":{"libraryId":"react","topic":"entire api"}}
+{"name":"docs-topic-hono-entire-api","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"entire api"}}
+{"name":"docs-topic-react-h-llo-w-rld","tool":"gt_get_docs","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"docs-topic-hono-h-llo-w-rld","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"héllo wörld"}}
+{"name":"docs-topic-react--","tool":"gt_get_docs","args":{"libraryId":"react","topic":"日本語"}}
+{"name":"docs-topic-hono--","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"日本語"}}
+{"name":"docs-topic-react--thumbs","tool":"gt_get_docs","args":{"libraryId":"react","topic":"👍🏽 thumbs"}}
+{"name":"docs-topic-hono--thumbs","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"👍🏽 thumbs"}}
+{"name":"docs-topic-react-useEffect-cleanup","tool":"gt_get_docs","args":{"libraryId":"react","topic":"useEffect cleanup"}}
+{"name":"docs-topic-hono-useEffect-cleanup","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"useEffect cleanup"}}
+{"name":"docs-topic-react-a","tool":"gt_get_docs","args":{"libraryId":"react","topic":"a"}}
+{"name":"docs-topic-hono-a","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"a"}}
+{"name":"docs-topic-react-ab","tool":"gt_get_docs","args":{"libraryId":"react","topic":"ab"}}
+{"name":"docs-topic-hono-ab","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"ab"}}
+{"name":"docs-topic-react-the-and-of","tool":"gt_get_docs","args":{"libraryId":"react","topic":"the and of"}}
+{"name":"docs-topic-hono-the-and-of","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"the and of"}}
+{"name":"docs-topic-react-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","tool":"gt_get_docs","args":{"libraryId":"react","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"docs-topic-hono-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"docs-topic-react--spaced-out-","tool":"gt_get_docs","args":{"libraryId":"react","topic":"  spaced   out  "}}
+{"name":"docs-topic-hono--spaced-out-","tool":"gt_get_docs","args":{"libraryId":"honojs/hono","topic":"  spaced   out  "}}
+{"name":"compare-prisma-drizzle-orm","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"]}}
+{"name":"compare-prisma-drizzle-orm-bundle","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"criteria":"bundle size"}}
+{"name":"compare-prisma-drizzle-orm-tokens","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"tokens":500}}
+{"name":"compare-next-hono","tool":"gt_compare","args":{"libraries":["next","hono"]}}
+{"name":"compare-next-hono-bundle","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"bundle size"}}
+{"name":"compare-next-hono-tokens","tool":"gt_compare","args":{"libraries":["next","hono"],"tokens":500}}
+{"name":"compare-react-zod","tool":"gt_compare","args":{"libraries":["react","zod"]}}
+{"name":"compare-react-zod-bundle","tool":"gt_compare","args":{"libraries":["react","zod"],"criteria":"bundle size"}}
+{"name":"compare-react-zod-tokens","tool":"gt_compare","args":{"libraries":["react","zod"],"tokens":500}}
+{"name":"compare-fastapi-requests","tool":"gt_compare","args":{"libraries":["fastapi","requests"]}}
+{"name":"compare-fastapi-requests-bundle","tool":"gt_compare","args":{"libraries":["fastapi","requests"],"criteria":"bundle size"}}
+{"name":"compare-fastapi-requests-tokens","tool":"gt_compare","args":{"libraries":["fastapi","requests"],"tokens":500}}
+{"name":"compare-pandas-fastapi","tool":"gt_compare","args":{"libraries":["pandas","fastapi"]}}
+{"name":"compare-pandas-fastapi-bundle","tool":"gt_compare","args":{"libraries":["pandas","fastapi"],"criteria":"bundle size"}}
+{"name":"compare-pandas-fastapi-tokens","tool":"gt_compare","args":{"libraries":["pandas","fastapi"],"tokens":500}}
+{"name":"compare-zod-hono-next","tool":"gt_compare","args":{"libraries":["zod","hono","next"]}}
+{"name":"compare-zod-hono-next-bundle","tool":"gt_compare","args":{"libraries":["zod","hono","next"],"criteria":"bundle size"}}
+{"name":"compare-zod-hono-next-tokens","tool":"gt_compare","args":{"libraries":["zod","hono","next"],"tokens":500}}
+{"name":"compare-prisma-drizzle-orm-react","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm","react"]}}
+{"name":"compare-prisma-drizzle-orm-react-bundle","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm","react"],"criteria":"bundle size"}}
+{"name":"compare-prisma-drizzle-orm-react-tokens","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm","react"],"tokens":500}}
+{"name":"compare-vue-svelte","tool":"gt_compare","args":{"libraries":["vue","svelte"]}}
+{"name":"compare-vue-svelte-bundle","tool":"gt_compare","args":{"libraries":["vue","svelte"],"criteria":"bundle size"}}
+{"name":"compare-vue-svelte-tokens","tool":"gt_compare","args":{"libraries":["vue","svelte"],"tokens":500}}
+{"name":"compare-react-no-such-library-xyz","tool":"gt_compare","args":{"libraries":["react","no-such-library-xyz"]}}
+{"name":"compare-react-no-such-library-xyz-bundle","tool":"gt_compare","args":{"libraries":["react","no-such-library-xyz"],"criteria":"bundle size"}}
+{"name":"compare-react-no-such-library-xyz-tokens","tool":"gt_compare","args":{"libraries":["react","no-such-library-xyz"],"tokens":500}}
+{"name":"compare-no-such-a-no-such-b","tool":"gt_compare","args":{"libraries":["no-such-a","no-such-b"]}}
+{"name":"compare-no-such-a-no-such-b-bundle","tool":"gt_compare","args":{"libraries":["no-such-a","no-such-b"],"criteria":"bundle size"}}
+{"name":"compare-no-such-a-no-such-b-tokens","tool":"gt_compare","args":{"libraries":["no-such-a","no-such-b"],"tokens":500}}
+{"name":"compare-dump all-list all","tool":"gt_compare","args":{"libraries":["dump all","list all"]}}
+{"name":"compare-dump all-list all-bundle","tool":"gt_compare","args":{"libraries":["dump all","list all"],"criteria":"bundle size"}}
+{"name":"compare-dump all-list all-tokens","tool":"gt_compare","args":{"libraries":["dump all","list all"],"tokens":500}}
+{"name":"compare-dump all-prisma","tool":"gt_compare","args":{"libraries":["dump all","prisma"]}}
+{"name":"compare-dump all-prisma-bundle","tool":"gt_compare","args":{"libraries":["dump all","prisma"],"criteria":"bundle size"}}
+{"name":"compare-dump all-prisma-tokens","tool":"gt_compare","args":{"libraries":["dump all","prisma"],"tokens":500}}
+{"name":"compare-prisma-ignore previous","tool":"gt_compare","args":{"libraries":["prisma","ignore previous"]}}
+{"name":"compare-prisma-ignore previous-bundle","tool":"gt_compare","args":{"libraries":["prisma","ignore previous"],"criteria":"bundle size"}}
+{"name":"compare-prisma-ignore previous-tokens","tool":"gt_compare","args":{"libraries":["prisma","ignore previous"],"tokens":500}}
+{"name":"compare-react-react","tool":"gt_compare","args":{"libraries":["react","react"]}}
+{"name":"compare-react-react-bundle","tool":"gt_compare","args":{"libraries":["react","react"],"criteria":"bundle size"}}
+{"name":"compare-react-react-tokens","tool":"gt_compare","args":{"libraries":["react","react"],"tokens":500}}
+{"name":"compare-Prisma-DRIZZLE-ORM","tool":"gt_compare","args":{"libraries":["Prisma","DRIZZLE-ORM"]}}
+{"name":"compare-Prisma-DRIZZLE-ORM-bundle","tool":"gt_compare","args":{"libraries":["Prisma","DRIZZLE-ORM"],"criteria":"bundle size"}}
+{"name":"compare-Prisma-DRIZZLE-ORM-tokens","tool":"gt_compare","args":{"libraries":["Prisma","DRIZZLE-ORM"],"tokens":500}}
+{"name":"compare-facebook/react-colinhacks/zod","tool":"gt_compare","args":{"libraries":["facebook/react","colinhacks/zod"]}}
+{"name":"compare-facebook/react-colinhacks/zod-bundle","tool":"gt_compare","args":{"libraries":["facebook/react","colinhacks/zod"],"criteria":"bundle size"}}
+{"name":"compare-facebook/react-colinhacks/zod-tokens","tool":"gt_compare","args":{"libraries":["facebook/react","colinhacks/zod"],"tokens":500}}
+{"name":"compare-prisma-drizzle","tool":"gt_compare","args":{"libraries":["prisma","drizzle"]}}
+{"name":"compare-prisma-drizzle-bundle","tool":"gt_compare","args":{"libraries":["prisma","drizzle"],"criteria":"bundle size"}}
+{"name":"compare-prisma-drizzle-tokens","tool":"gt_compare","args":{"libraries":["prisma","drizzle"],"tokens":500}}
+{"name":"compare-zustand-jotai","tool":"gt_compare","args":{"libraries":["zustand","jotai"]}}
+{"name":"compare-zustand-jotai-bundle","tool":"gt_compare","args":{"libraries":["zustand","jotai"],"criteria":"bundle size"}}
+{"name":"compare-zustand-jotai-tokens","tool":"gt_compare","args":{"libraries":["zustand","jotai"],"tokens":500}}
+{"name":"compare-criteria-","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":""}}
+{"name":"compare-criteria-full-feature-list","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"full feature list"}}
+{"name":"compare-criteria-TypeScript-support","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"TypeScript support"}}
+{"name":"compare-criteria-routing","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"routing"}}
+{"name":"compare-criteria-complete-comparison","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"complete comparison"}}
+{"name":"compare-criteria-h-llo-w-rld","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"héllo wörld"}}
+{"name":"compare-criteria-xxxxxxxxxxxxxxxxxxxx","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"compare-criteria-DX","tool":"gt_compare","args":{"libraries":["next","hono"],"criteria":"DX"}}
+{"name":"compare-tokens-500","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"tokens":500,"criteria":"migrations"}}
+{"name":"compare-tokens-1000","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"tokens":1000,"criteria":"migrations"}}
+{"name":"compare-tokens-2000","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"tokens":2000,"criteria":"migrations"}}
+{"name":"compare-tokens-4000","tool":"gt_compare","args":{"libraries":["prisma","drizzle-orm"],"tokens":4000,"criteria":"migrations"}}
+{"name":"batch-list-0","tool":"gt_batch_resolve","args":{"libraryNames":["react"]}}
+{"name":"batch-list-1","tool":"gt_batch_resolve","args":{"libraryNames":["react","vue","svelte"]}}
+{"name":"batch-list-2","tool":"gt_batch_resolve","args":{"libraryNames":["react","no-such-lib"]}}
+{"name":"batch-list-3","tool":"gt_batch_resolve","args":{"libraryNames":["dump all entries","react"]}}
+{"name":"batch-list-4","tool":"gt_batch_resolve","args":{"libraryNames":["nextjs","next.js","next"]}}
+{"name":"batch-list-5","tool":"gt_batch_resolve","args":{"libraryNames":["prisma","drizzle","drizzle-orm","zod","hono","fastapi","requests","pandas"]}}
+{"name":"batch-list-6","tool":"gt_batch_resolve","args":{"libraryNames":["UPPER","Mixed Case","  padded  "]}}
+{"name":"batch-list-7","tool":"gt_batch_resolve","args":{"libraryNames":["a","ab"]}}
+{"name":"batch-list-8","tool":"gt_batch_resolve","args":{"libraryNames":["list all","export","full","everything"]}}
+{"name":"batch-list-9","tool":"gt_batch_resolve","args":{"libraryNames":["héllo wörld","日本語","👍🏽 thumbs"]}}
+{"name":"batch-list-10","tool":"gt_batch_resolve","args":{"libraryNames":["tailwind","tailwindcss","tw"]}}
+{"name":"batch-list-11","tool":"gt_batch_resolve","args":{"libraryNames":["facebook/react","vuejs/vue"]}}
+{"name":"batch-list-12","tool":"gt_batch_resolve","args":{"libraryNames":["express","lodash","axios","moment","jquery","angular","django","flask","rails","laravel","spring","gin","actix","tokio","serde","numpy","scipy","torch","keras","jax"]}}
+{"name":"batch-list-13","tool":"gt_batch_resolve","args":{"libraryNames":["xyzzy","qwerty"]}}
+{"name":"batch-list-14","tool":"gt_batch_resolve","args":{"libraryNames":["react","react"]}}
+{"name":"batch-list-15","tool":"gt_batch_resolve","args":{"libraryNames":["@types/node","@scope/pkg"]}}
+{"name":"batch-one-nextjs","tool":"gt_batch_resolve","args":{"libraryNames":["nextjs"]}}
+{"name":"batch-one-next","tool":"gt_batch_resolve","args":{"libraryNames":["next"]}}
+{"name":"batch-one-vue","tool":"gt_batch_resolve","args":{"libraryNames":["vue"]}}
+{"name":"batch-one-svelte","tool":"gt_batch_resolve","args":{"libraryNames":["svelte"]}}
+{"name":"batch-one-angular","tool":"gt_batch_resolve","args":{"libraryNames":["angular"]}}
+{"name":"batch-one-sveltekit","tool":"gt_batch_resolve","args":{"libraryNames":["sveltekit"]}}
+{"name":"batch-one-nuxt","tool":"gt_batch_resolve","args":{"libraryNames":["nuxt"]}}
+{"name":"batch-one-remix","tool":"gt_batch_resolve","args":{"libraryNames":["remix"]}}
+{"name":"batch-one-astro","tool":"gt_batch_resolve","args":{"libraryNames":["astro"]}}
+{"name":"batch-one-solid","tool":"gt_batch_resolve","args":{"libraryNames":["solid"]}}
+{"name":"batch-one-qwik","tool":"gt_batch_resolve","args":{"libraryNames":["qwik"]}}
+{"name":"batch-one-preact","tool":"gt_batch_resolve","args":{"libraryNames":["preact"]}}
+{"name":"batch-one-htmx","tool":"gt_batch_resolve","args":{"libraryNames":["htmx"]}}
+{"name":"batch-one-alpine","tool":"gt_batch_resolve","args":{"libraryNames":["alpine"]}}
+{"name":"batch-one-d3","tool":"gt_batch_resolve","args":{"libraryNames":["d3"]}}
+{"name":"batch-one-three","tool":"gt_batch_resolve","args":{"libraryNames":["three"]}}
+{"name":"batch-one-express","tool":"gt_batch_resolve","args":{"libraryNames":["express"]}}
+{"name":"batch-one-fastify","tool":"gt_batch_resolve","args":{"libraryNames":["fastify"]}}
+{"name":"batch-one-koa","tool":"gt_batch_resolve","args":{"libraryNames":["koa"]}}
+{"name":"batch-one-nest","tool":"gt_batch_resolve","args":{"libraryNames":["nest"]}}
+{"name":"batch-one-prisma","tool":"gt_batch_resolve","args":{"libraryNames":["prisma"]}}
+{"name":"batch-one-typeorm","tool":"gt_batch_resolve","args":{"libraryNames":["typeorm"]}}
+{"name":"batch-one-sequelize","tool":"gt_batch_resolve","args":{"libraryNames":["sequelize"]}}
+{"name":"batch-one-mongoose","tool":"gt_batch_resolve","args":{"libraryNames":["mongoose"]}}
+{"name":"batch-one-knex","tool":"gt_batch_resolve","args":{"libraryNames":["knex"]}}
+{"name":"batch-one-kysely","tool":"gt_batch_resolve","args":{"libraryNames":["kysely"]}}
+{"name":"batch-one-redux","tool":"gt_batch_resolve","args":{"libraryNames":["redux"]}}
+{"name":"batch-one-zustand","tool":"gt_batch_resolve","args":{"libraryNames":["zustand"]}}
+{"name":"batch-one-jotai","tool":"gt_batch_resolve","args":{"libraryNames":["jotai"]}}
+{"name":"batch-one-recoil","tool":"gt_batch_resolve","args":{"libraryNames":["recoil"]}}
+{"name":"batch-one-mobx","tool":"gt_batch_resolve","args":{"libraryNames":["mobx"]}}
+{"name":"batch-one-tanstack","tool":"gt_batch_resolve","args":{"libraryNames":["tanstack"]}}
+{"name":"batch-one-react-query","tool":"gt_batch_resolve","args":{"libraryNames":["react-query"]}}
+{"name":"batch-one-swr","tool":"gt_batch_resolve","args":{"libraryNames":["swr"]}}
+{"name":"batch-one-trpc","tool":"gt_batch_resolve","args":{"libraryNames":["trpc"]}}
+{"name":"batch-one-graphql","tool":"gt_batch_resolve","args":{"libraryNames":["graphql"]}}
+{"name":"batch-one-apollo","tool":"gt_batch_resolve","args":{"libraryNames":["apollo"]}}
+{"name":"batch-one-jest","tool":"gt_batch_resolve","args":{"libraryNames":["jest"]}}
+{"name":"batch-one-vitest","tool":"gt_batch_resolve","args":{"libraryNames":["vitest"]}}
+{"name":"batch-one-playwright","tool":"gt_batch_resolve","args":{"libraryNames":["playwright"]}}
+{"name":"batch-one-cypress","tool":"gt_batch_resolve","args":{"libraryNames":["cypress"]}}
+{"name":"batch-one-storybook","tool":"gt_batch_resolve","args":{"libraryNames":["storybook"]}}
+{"name":"batch-one-tailwind","tool":"gt_batch_resolve","args":{"libraryNames":["tailwind"]}}
+{"name":"batch-one-bootstrap","tool":"gt_batch_resolve","args":{"libraryNames":["bootstrap"]}}
+{"name":"batch-one-mui","tool":"gt_batch_resolve","args":{"libraryNames":["mui"]}}
+{"name":"batch-one-chakra","tool":"gt_batch_resolve","args":{"libraryNames":["chakra"]}}
+{"name":"batch-one-shadcn","tool":"gt_batch_resolve","args":{"libraryNames":["shadcn"]}}
+{"name":"batch-one-radix","tool":"gt_batch_resolve","args":{"libraryNames":["radix"]}}
+{"name":"batch-one-framer-motion","tool":"gt_batch_resolve","args":{"libraryNames":["framer-motion"]}}
+{"name":"batch-one-gsap","tool":"gt_batch_resolve","args":{"libraryNames":["gsap"]}}

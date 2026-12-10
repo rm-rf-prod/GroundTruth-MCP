@@ -1,0 +1,267 @@
+{
+  "unit": "src/utils/",
+  "files": 3289,
+  "fingerprint": "938fd6becc7e837d",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 10473,
+  "cases_hash": "5241e56bfa899f91",
+  "coverage": {
+    "lines": 13995,
+    "reached": 13174,
+    "files": [
+      {
+        "file": "src/config.ts",
+        "lines": 63,
+        "reached": 55,
+        "missed": "26-27, 34, 36-38, 45-46"
+      },
+      {
+        "file": "src/constants.ts",
+        "lines": 90,
+        "reached": 88,
+        "missed": "26-27"
+      },
+      {
+        "file": "src/services/cache.ts",
+        "lines": 11,
+        "reached": 11,
+        "missed": ""
+      },
+      {
+        "file": "src/services/disk-cache.ts",
+        "lines": 166,
+        "reached": 36,
+        "missed": "36-44, 47-49, 51-76, 78-84, 87-89, 92-103, 106-122, 124-138, 140-165, 168-179"
+      },
+      {
+        "file": "src/services/http/body.ts",
+        "lines": 41,
+        "reached": 12,
+        "missed": "5-6, 16-40, 44-45"
+      },
+      {
+        "file": "src/services/http/dispatcher.ts",
+        "lines": 40,
+        "reached": 30,
+        "missed": "16, 20-28"
+      },
+      {
+        "file": "src/services/http/negative-cache.ts",
+        "lines": 89,
+        "reached": 46,
+        "missed": "18-19, 30-38, 40-47, 50-51, 54-55, 66-67, 70-71, 82-88, 91-92, 95-97, 101-104"
+      },
+      {
+        "file": "src/services/http/request.ts",
+        "lines": 152,
+        "reached": 89,
+        "missed": "24-25, 33-34, 45-48, 52-55, 61-65, 87-89, 106, 108-109, 116-130, 132-156"
+      },
+      {
+        "file": "src/services/http/semaphore.ts",
+        "lines": 83,
+        "reached": 54,
+        "missed": "25-38, 45-47, 53-55, 57-59, 78-79, 84-87"
+      },
+      {
+        "file": "src/services/http/ssrf.ts",
+        "lines": 74,
+        "reached": 2,
+        "missed": "4-32, 34-76"
+      },
+      {
+        "file": "src/services/lru-cache.ts",
+        "lines": 61,
+        "reached": 19,
+        "missed": "22-35, 37-49, 51-53, 55-58, 60-62, 65-69"
+      },
+      {
+        "file": "src/sources/nav-patterns.ts",
+        "lines": 80,
+        "reached": 80,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10641,
+        "missed": "10811-10812, 10814-10816, 10818-10820, 10822-10827, 10829-10830, 10832-10835, 10837-10849"
+      },
+      {
+        "file": "src/sources/topic-synonyms.ts",
+        "lines": 76,
+        "reached": 76,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/bm25.ts",
+        "lines": 98,
+        "reached": 98,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/decode-entities.ts",
+        "lines": 143,
+        "reached": 139,
+        "missed": "79-80, 106-107"
+      },
+      {
+        "file": "src/utils/evidence/match.ts",
+        "lines": 129,
+        "reached": 75,
+        "missed": "84-100, 102-105, 107-113, 115-117, 119-126, 128-134, 136-138, 140-142, 144-145"
+      },
+      {
+        "file": "src/utils/evidence/render.ts",
+        "lines": 103,
+        "reached": 23,
+        "missed": "15-26, 28-52, 56-60, 64-69, 78-90, 92-99, 101-103, 105-110, 112-113"
+      },
+      {
+        "file": "src/utils/evidence.ts",
+        "lines": 9,
+        "reached": 9,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/extract.ts",
+        "lines": 119,
+        "reached": 115,
+        "missed": "97-98, 135-136"
+      },
+      {
+        "file": "src/utils/guard.ts",
+        "lines": 159,
+        "reached": 85,
+        "missed": "27-36, 38-41, 43-45, 47-48, 55-60, 62-64, 66, 68-73, 75-91, 93-96, 99-100, 146-159, 165-166"
+      },
+      {
+        "file": "src/utils/html/clean.ts",
+        "lines": 112,
+        "reached": 109,
+        "missed": "41, 89, 122"
+      },
+      {
+        "file": "src/utils/html/links.ts",
+        "lines": 39,
+        "reached": 39,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/html/table.ts",
+        "lines": 32,
+        "reached": 32,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/html-to-md.ts",
+        "lines": 159,
+        "reached": 157,
+        "missed": "101-102"
+      },
+      {
+        "file": "src/utils/injection-scan.ts",
+        "lines": 122,
+        "reached": 121,
+        "missed": "91"
+      },
+      {
+        "file": "src/utils/lockfile.ts",
+        "lines": 87,
+        "reached": 87,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/logger.ts",
+        "lines": 46,
+        "reached": 18,
+        "missed": "22-24, 27, 29-52"
+      },
+      {
+        "file": "src/utils/notebook.ts",
+        "lines": 82,
+        "reached": 67,
+        "missed": "44, 80-93"
+      },
+      {
+        "file": "src/utils/quality.ts",
+        "lines": 107,
+        "reached": 107,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/release-filter.ts",
+        "lines": 33,
+        "reached": 27,
+        "missed": "25-30"
+      },
+      {
+        "file": "src/utils/replace-stable.ts",
+        "lines": 12,
+        "reached": 12,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/result-guarantee.ts",
+        "lines": 66,
+        "reached": 66,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/sanitize.ts",
+        "lines": 133,
+        "reached": 132,
+        "missed": "91"
+      },
+      {
+        "file": "src/utils/sections.ts",
+        "lines": 86,
+        "reached": 53,
+        "missed": "57-59, 61-63, 65-77, 79-88, 90-93"
+      },
+      {
+        "file": "src/utils/tokenize.ts",
+        "lines": 56,
+        "reached": 56,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/url-host.ts",
+        "lines": 8,
+        "reached": 8,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/url-join.ts",
+        "lines": 73,
+        "reached": 72,
+        "missed": "64"
+      },
+      {
+        "file": "src/utils/version-band.ts",
+        "lines": 92,
+        "reached": 92,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/version-check.ts",
+        "lines": 56,
+        "reached": 38,
+        "missed": "9-10, 17-21, 23-25, 39, 45-48, 54-55, 59"
+      },
+      {
+        "file": "src/utils/watermark.ts",
+        "lines": 134,
+        "reached": 98,
+        "missed": "56-64, 68-76, 88-90, 92-95, 125-126, 128-131, 133-137"
+      }
+    ]
+  },
+  "generated": 10473,
+  "dropped": 0,
+  "inapplicable": 0
+}

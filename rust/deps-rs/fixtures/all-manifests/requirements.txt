@@ -1,0 +1,7 @@
+# c
+fastapi==0.115
+requests>=2.31
+-r other.txt
+numpy[extra]~=1.2
+
+flask

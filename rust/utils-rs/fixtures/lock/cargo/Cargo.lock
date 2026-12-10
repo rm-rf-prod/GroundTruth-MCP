@@ -1,0 +1,9 @@
+version = 4
+
+[[package]]
+name = "serde"
+version = "1.0.228"
+
+[[package]]
+name = "regress"
+version = "0.12.0"

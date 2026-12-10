@@ -1,0 +1,9 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# CSS container queries — no compatibility evidence found
+
+No MDN document or caniuse entry with verifiable data for "CSS container queries" could be fetched. Rather than guess, check directly:
+- https://developer.mozilla.org/en-US/search?q=CSS%20container%20queries
+- https://caniuse.com/?search=CSS%20container%20queries
+
+Tip: use the exact feature name (e.g. 'container queries', 'Array.prototype.at') — marketing names often miss.

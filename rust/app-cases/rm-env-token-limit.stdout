@@ -1,0 +1,21 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# React Documentation
+> Source: llms-txt — https://react.dev/llms.txt
+> Topic: hooks
+> Note: Only a documentation INDEX was found. These are its links that match your topic — fetch them for the answer.
+
+---
+
+- [Reusing Logic with Custom Hooks](https://react.dev/learn/reusing-logic-with-custom-hooks.md)
+- [Hooks](https://react.dev/reference/react/hooks.md)
+- [useFormStatus](https://react.dev/reference/react-dom/hooks/useFormStatus.md)
+- [Lints](https://react.dev/reference/eslint-plugin-react-hooks.md)
+- [exhaustive-deps](https://react.dev/reference/eslint-plugin-react-hooks/lints/exhaustive-deps.md)
+---
+
+## Evidence
+- [..]
+- Source: https://react.dev/llms.txt (llms-txt, fetched 2026-12-09)
+- Topic coverage: 1/1 terms, 9 occurrences, present in headings
+- Retrieval: topic-targeted deep fetch (initial page lacked sufficient topic evidence)

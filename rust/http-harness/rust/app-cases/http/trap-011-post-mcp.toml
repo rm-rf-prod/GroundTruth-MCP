@@ -1,0 +1,22 @@
+[request]
+method = "POST"
+path = "/mcp"
+body = '{"n":9007199254740993,"f":1e21,"t":0.1,"neg":-7}'
+
+[request.headers]
+content-type = "application/json"
+host = "127.0.0.1"
+
+[response]
+status = 400
+optional_headers = []
+
+[response.headers]
+content-security-policy = "default-src 'none'; frame-ancestors 'none'"
+content-type = "application/json"
+cross-origin-opener-policy = "same-origin"
+cross-origin-resource-policy = "same-origin"
+referrer-policy = "no-referrer"
+x-content-type-options = "nosniff"
+x-dns-prefetch-control = "off"
+x-frame-options = "DENY"

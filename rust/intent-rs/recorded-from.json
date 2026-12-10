@@ -1,0 +1,57 @@
+{
+  "unit": "src/services/intent/",
+  "files": 21,
+  "fingerprint": "41dd88f1b76e8280",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 6531,
+  "cases_hash": "f6d9702387fa6709",
+  "coverage": {
+    "lines": 11126,
+    "reached": 11003,
+    "files": [
+      {
+        "file": "src/services/intent/corroborate.ts",
+        "lines": 84,
+        "reached": 32,
+        "missed": "24-35, 38-48, 51-55, 57-60, 62-63, 65-71, 83-93"
+      },
+      {
+        "file": "src/services/intent/detect.ts",
+        "lines": 68,
+        "reached": 68,
+        "missed": ""
+      },
+      {
+        "file": "src/services/intent/library-detect.ts",
+        "lines": 117,
+        "reached": 81,
+        "missed": "82-87, 89-103, 117-131"
+      },
+      {
+        "file": "src/services/intent/routing-table.ts",
+        "lines": 27,
+        "reached": 27,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/intent-hints.ts",
+        "lines": 156,
+        "reached": 156,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10639,
+        "missed": "10803-10804, 10811-10812, 10814-10816, 10818-10820, 10822-10827, 10829-10830, 10832-10835, 10837-10849"
+      }
+    ]
+  },
+  "generated": 6531,
+  "dropped": 0,
+  "inapplicable": 0
+}

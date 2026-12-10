@@ -1,0 +1,4 @@
+{
+ // comment
+ "imports": {"std/": "https://deno.land/std/", "npm:chalk@5": "npm:chalk@5", "@std/path": "jsr:@std/path@1"}
+}

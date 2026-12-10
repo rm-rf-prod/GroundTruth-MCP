@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["search", "OWASP SSRF prevention"]
+status.code = 0
+fs.sandbox = true

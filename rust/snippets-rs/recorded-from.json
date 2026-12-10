@@ -1,0 +1,87 @@
+{
+  "unit": "src/utils/snippets/",
+  "files": 12,
+  "fingerprint": "2987cd314542069c",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 997,
+  "cases_hash": "daad30502f45081f",
+  "coverage": {
+    "lines": 941,
+    "reached": 579,
+    "files": [
+      {
+        "file": "src/config.ts",
+        "lines": 63,
+        "reached": 51,
+        "missed": "24, 26-28, 34, 36-38, 44-47"
+      },
+      {
+        "file": "src/constants.ts",
+        "lines": 90,
+        "reached": 88,
+        "missed": "26-27"
+      },
+      {
+        "file": "src/sources/topic-synonyms.ts",
+        "lines": 76,
+        "reached": 76,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/bm25.ts",
+        "lines": 98,
+        "reached": 19,
+        "missed": "16-22, 24-25, 27-34, 36, 38-39, 41-46, 48-51, 53-57, 59-75, 77-78, 80-81, 88-93, 95-105, 107-112"
+      },
+      {
+        "file": "src/utils/extract.ts",
+        "lines": 119,
+        "reached": 19,
+        "missed": "16-20, 22-27, 29-32, 34-36, 38-41, 43, 45-47, 49-52, 54-55, 57-60, 62-66, 68-74, 76-84, 86-101, 103-108, 110-112, 114-121, 129-138"
+      },
+      {
+        "file": "src/utils/replace-stable.ts",
+        "lines": 12,
+        "reached": 12,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/sections.ts",
+        "lines": 86,
+        "reached": 11,
+        "missed": "14-22, 25-28, 30-50, 52-59, 61-63, 65-77, 79-88, 90-94, 96-97"
+      },
+      {
+        "file": "src/utils/snippets/extract.ts",
+        "lines": 161,
+        "reached": 160,
+        "missed": "62"
+      },
+      {
+        "file": "src/utils/snippets/rank.ts",
+        "lines": 88,
+        "reached": 88,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/tokenize.ts",
+        "lines": 56,
+        "reached": 32,
+        "missed": "16-17, 21-26, 34-42, 51-53, 57-60"
+      },
+      {
+        "file": "src/utils/version-band.ts",
+        "lines": 92,
+        "reached": 23,
+        "missed": "8-14, 17-28, 45-51, 53-56, 58-77, 79-92, 94-98"
+      }
+    ]
+  },
+  "generated": 997,
+  "dropped": 0,
+  "inapplicable": 0
+}

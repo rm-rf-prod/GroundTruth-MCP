@@ -1,0 +1,1231 @@
+{"name":"app-ask-migrate","tool":"gt_dispatch","args":{"query":"migrate next from 15 to 16"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-ask","tool":"gt_dispatch","args":{"query":"how do I paginate with drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-call-alias-name","tool":"gt_resolve_library","args":{"libraryName":"drizzle"}}
+{"name":"app-dispatch-use-gt","tool":"gt_dispatch","args":{"query":"use gt"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-example-003-search","tool":"gt_search","args":{"query":"OWASP SSRF prevention"}}
+{"name":"app-examples","tool":"gt_examples","args":{"library":"zod","pattern":"refine"}}
+{"name":"app-resolve-query","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"orm sql"}}
+{"name":"app-resolve-unknown","tool":"gt_resolve_library","args":{"libraryName":"zzzznotalib"}}
+{"name":"app-snippets","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware"}}
+{"name":"app-trap-003-search","tool":"gt_search","args":{"query":"héllo wörld"}}
+{"name":"app-trap-007-ask","tool":"gt_dispatch","args":{"query":"héllo wörld"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-017-resolve","tool":"gt_resolve_library","args":{"libraryName":"héllo wörld"}}
+{"name":"app-trap-018-resolve","tool":"gt_resolve_library","args":{"libraryName":"héllo wörld","query":"orm sql"}}
+{"name":"app-trap-019-resolve","tool":"gt_resolve_library","args":{"libraryName":"👍🏽 thumbs"}}
+{"name":"app-trap-025-examples","tool":"gt_examples","args":{"library":"héllo wörld","pattern":"refine"}}
+{"name":"app-trap-028-snippets","tool":"gt_snippets","args":{"libraryId":"héllo wörld","topic":"middleware"}}
+{"name":"app-trap-031-ask","tool":"gt_dispatch","args":{"query":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-059-search","tool":"gt_search","args":{"query":"👍🏽 thumbs"}}
+{"name":"app-trap-073-resolve","tool":"gt_resolve_library","args":{"libraryName":"日本語"}}
+{"name":"app-trap-074-resolve","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"héllo wörld sql"}}
+{"name":"app-trap-081-examples","tool":"gt_examples","args":{"library":"zod","pattern":"héllo wörld"}}
+{"name":"app-trap-084-snippets","tool":"gt_snippets","args":{"libraryId":"hono","topic":"héllo wörld"}}
+{"name":"app-trap-085-ask","tool":"gt_dispatch","args":{"query":"日本語"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-109-search","tool":"gt_search","args":{"query":"日本語"}}
+{"name":"app-trap-123-resolve","tool":"gt_resolve_library","args":{"libraryName":"é"}}
+{"name":"app-trap-124-resolve","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"orm héllo wörld"}}
+{"name":"app-trap-125-resolve","tool":"gt_resolve_library","args":{"libraryName":"İstanbul"}}
+{"name":"app-trap-131-examples","tool":"gt_examples","args":{"library":"👍🏽 thumbs","pattern":"refine"}}
+{"name":"app-trap-134-snippets","tool":"gt_snippets","args":{"libraryId":"👍🏽 thumbs","topic":"middleware"}}
+{"name":"app-trap-135-ask","tool":"gt_dispatch","args":{"query":"é"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-137-ask","tool":"gt_dispatch","args":{"query":"İstanbul"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-171-resolve","tool":"gt_resolve_library","args":{"libraryName":"straße"}}
+{"name":"app-trap-172-resolve","tool":"gt_resolve_library","args":{"libraryName":"👍🏽 thumbs","query":"orm sql"}}
+{"name":"app-trap-173-resolve","tool":"gt_resolve_library","args":{"libraryName":"ılık ırmak"}}
+{"name":"app-trap-179-examples","tool":"gt_examples","args":{"library":"zod","pattern":"👍🏽 thumbs"}}
+{"name":"app-trap-182-snippets","tool":"gt_snippets","args":{"libraryId":"hono","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-183-ask","tool":"gt_dispatch","args":{"query":"straße"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-185-ask","tool":"gt_dispatch","args":{"query":"ılık ırmak"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-205-search","tool":"gt_search","args":{"query":"é"}}
+{"name":"app-trap-219-resolve","tool":"gt_resolve_library","args":{"libraryName":"👨‍👩‍👧 family"}}
+{"name":"app-trap-220-resolve","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"👍🏽 thumbs sql"}}
+{"name":"app-trap-221-resolve","tool":"gt_resolve_library","args":{"libraryName":"a b"}}
+{"name":"app-trap-227-examples","tool":"gt_examples","args":{"library":"日本語","pattern":"refine"}}
+{"name":"app-trap-230-snippets","tool":"gt_snippets","args":{"libraryId":"日本語","topic":"middleware"}}
+{"name":"app-trap-231-ask","tool":"gt_dispatch","args":{"query":"👨‍👩‍👧 family"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-233-ask","tool":"gt_dispatch","args":{"query":"a b"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"app-trap-251-search","tool":"gt_search","args":{"query":"İstanbul"}}
+{"name":"app-trap-263-resolve","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"orm 👍🏽 thumbs"}}
+{"name":"app-trap-269-examples","tool":"gt_examples","args":{"library":"zod","pattern":"日本語"}}
+{"name":"app-trap-272-snippets","tool":"gt_snippets","args":{"libraryId":"hono","topic":"日本語"}}
+{"name":"app-trap-287-search","tool":"gt_search","args":{"query":"straße"}}
+{"name":"app-trap-299-resolve","tool":"gt_resolve_library","args":{"libraryName":"日本語","query":"orm sql"}}
+{"name":"test-dispatch-1","tool":"gt_dispatch","args":{"query":"use gt for next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"test-dispatch-4","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"/tmp"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"test-dispatch-5","tool":"gt_dispatch","args":{"query":"weird \\\" query"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"test-examples-gt-examples-docs-fallback-github-code-search-0","tool":"gt_examples","args":{"library":"zustand","pattern":"persist","maxResults":5}}
+{"name":"test-examples-gt-examples-docs-fallback-github-code-search-1","tool":"gt_examples","args":{"library":"totally-unknown-lib-xyz","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-includes-authorization-header-when-gt-github-0","tool":"gt_examples","args":{"library":"react","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-includes-authorization-header-when-gt-github-1","tool":"gt_examples","args":{"library":"fastapi","language":"python","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-includes-authorization-header-when-gt-github-2","tool":"gt_examples","args":{"library":"test-lib","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-includes-authorization-header-when-gt-github-3","tool":"gt_examples","args":{"library":"react","pattern":"useMutation","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-includes-authorization-header-when-gt-github-4","tool":"gt_examples","args":{"library":"express","pattern":"middleware","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-0","tool":"gt_examples","args":{"library":"list all libraries","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-4","tool":"gt_examples","args":{"library":"obscure-lib","maxResults":5}}
+{"name":"test-examples-gt-examples-handler-5","tool":"gt_examples","args":{"library":"drizzle-orm","maxResults":5}}
+{"name":"test-examples-0","tool":"gt_examples","args":{"library":"react","pattern":"hooks"}}
+{"name":"test-resolve-gt-resolve-library-handler-corr-004-crates-go-dedup-guard-0","tool":"gt_resolve_library","args":{"libraryName":"serde"}}
+{"name":"test-resolve-gt-resolve-library-handler-crates-io-fallback-1","tool":"gt_resolve_library","args":{"libraryName":"tokio"}}
+{"name":"test-resolve-gt-resolve-library-handler-crates-io-fallback-2","tool":"gt_resolve_library","args":{"libraryName":"reqwest"}}
+{"name":"test-resolve-gt-resolve-library-handler-crates-io-fallback-3","tool":"gt_resolve_library","args":{"libraryName":"rayon"}}
+{"name":"test-resolve-gt-resolve-library-handler-crates-io-fallback-4","tool":"gt_resolve_library","args":{"libraryName":"golang.org/x/text"}}
+{"name":"test-resolve-gt-resolve-library-handler-fuzzy-search-fallback-0","tool":"gt_resolve_library","args":{"libraryName":"reac"}}
+{"name":"test-resolve-gt-resolve-library-handler-fuzzy-search-fallback-1","tool":"gt_resolve_library","args":{"libraryName":"something"}}
+{"name":"test-resolve-gt-resolve-library-handler-fuzzy-search-fallback-2","tool":"gt_resolve_library","args":{"libraryName":"react"}}
+{"name":"test-resolve-gt-resolve-library-handler-fuzzy-search-fallback-3","tool":"gt_resolve_library","args":{"libraryName":"svelt"}}
+{"name":"test-resolve-gt-resolve-library-handler-fuzzy-search-fallback-5","tool":"gt_resolve_library","args":{"libraryName":"lib"}}
+{"name":"test-resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback-0","tool":"gt_resolve_library","args":{"libraryName":"github.com/gin-gonic/gin"}}
+{"name":"test-resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback-1","tool":"gt_resolve_library","args":{"libraryName":"github.com/julienschmidt/httprouter"}}
+{"name":"test-resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback-2","tool":"gt_resolve_library","args":{"libraryName":"golang.org/x/sync"}}
+{"name":"test-resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback-4","tool":"gt_resolve_library","args":{"libraryName":"zzz-unknown-go-module"}}
+{"name":"test-resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback-5","tool":"gt_resolve_library","args":{"libraryName":"zzzz-does-not-exist-xyz"}}
+{"name":"test-resolve-gt-resolve-library-handler-no-results-0","tool":"gt_resolve_library","args":{"libraryName":"zzz-definitely-not-a-library"}}
+{"name":"test-resolve-gt-resolve-library-handler-no-results-1","tool":"gt_resolve_library","args":{"libraryName":"no-match"}}
+{"name":"test-resolve-gt-resolve-library-handler-no-results-7","tool":"gt_resolve_library","args":{"libraryName":"  react  "}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-extracts-github-url-from-string-repository-f-0","tool":"gt_resolve_library","args":{"libraryName":"string-repo-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-handles-network-errors-during-llms-txt-probi-0","tool":"gt_resolve_library","args":{"libraryName":"error-probe-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-handles-network-errors-during-llms-txt-probi-1","tool":"gt_resolve_library","args":{"libraryName":"my-py-lib"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-0","tool":"gt_resolve_library","args":{"libraryName":"some-npm-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-1","tool":"gt_resolve_library","args":{"libraryName":"no-homepage-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-2","tool":"gt_resolve_library","args":{"libraryName":"npm-score-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-3","tool":"gt_resolve_library","args":{"libraryName":"llms-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-4","tool":"gt_resolve_library","args":{"libraryName":"no-llms-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-5","tool":"gt_resolve_library","args":{"libraryName":"full-llms-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-npm-fallback-6","tool":"gt_resolve_library","args":{"libraryName":"gh-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-0","tool":"gt_resolve_library","args":{"libraryName":"flask"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-1","tool":"gt_resolve_library","args":{"libraryName":"django"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-2","tool":"gt_resolve_library","args":{"libraryName":"no-home-pkg"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-3","tool":"gt_resolve_library","args":{"libraryName":"react","query":"building user interfaces"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-4","tool":"gt_resolve_library","args":{"libraryName":"lib","query":"building"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-5","tool":"gt_resolve_library","args":{"libraryName":"tokio","query":"async runtime"}}
+{"name":"test-resolve-gt-resolve-library-handler-pypi-fallback-6","tool":"gt_resolve_library","args":{"libraryName":"react","query":"zzz xyz"}}
+{"name":"test-resolve-gt-resolve-library-handler-0","tool":"gt_resolve_library","args":{"libraryName":"list all libraries"}}
+{"name":"test-resolve-gt-resolve-library-handler-1","tool":"gt_resolve_library","args":{"libraryName":"react","query":"dump everything"}}
+{"name":"test-resolve-gt-resolve-library-handler-5","tool":"gt_resolve_library","args":{"libraryName":"svelte"}}
+{"name":"test-search-gt-search-handler-mdn-fallback-source-0","tool":"gt_search","args":{"query":"completely unknown xyz topic 99999"}}
+{"name":"test-search-gt-search-handler-mdn-fallback-source-1","tool":"gt_search","args":{"query":"unknown obscure xyz000 topic"}}
+{"name":"test-search-gt-search-handler-mdn-fallback-source-2","tool":"gt_search","args":{"query":"OWASP injection vulnerabilities"}}
+{"name":"test-search-gt-search-handler-mdn-fallback-source-3","tool":"gt_search","args":{"query":"OWASP top 10 vulnerabilities"}}
+{"name":"test-search-gt-search-handler-no-results-0","tool":"gt_search","args":{"query":"zzz-completely-unknown-xyz-topic"}}
+{"name":"test-search-gt-search-handler-no-results-4","tool":"gt_search","args":{"query":"OWASP top 10 security"}}
+{"name":"test-search-gt-search-handler-registry-path-only-uses-first-registry-match-breaks-after-0","tool":"gt_search","args":{"query":"lib usage"}}
+{"name":"test-search-gt-search-handler-registry-path-0","tool":"gt_search","args":{"query":"React hooks best practices"}}
+{"name":"test-search-gt-search-handler-registry-path-2","tool":"gt_search","args":{"query":"SomeLib usage"}}
+{"name":"test-search-gt-search-handler-registry-path-3","tool":"gt_search","args":{"query":"TestLib usage patterns"}}
+{"name":"test-search-gt-search-handler-topic-map-path-1","tool":"gt_search","args":{"query":"WCAG accessibility guidelines"}}
+{"name":"test-search-gt-search-handler-topic-map-path-2","tool":"gt_search","args":{"query":"Core Web Vitals optimization"}}
+{"name":"test-search-gt-search-handler-topic-map-path-3","tool":"gt_search","args":{"query":"JWT security best practices"}}
+{"name":"test-search-gt-search-handler-topic-map-path-4","tool":"gt_search","args":{"query":"auth authentication password session cors xss owasp performance core web vitals indexeddb"}}
+{"name":"test-search-gt-search-handler-web-search-fallback-0","tool":"gt_search","args":{"query":"some obscure undocumented topic xyz123"}}
+{"name":"test-search-gt-search-handler-web-search-fallback-1","tool":"gt_search","args":{"query":"some obscure undocumented topic xyz456"}}
+{"name":"test-search-gt-search-handler-web-search-fallback-2","tool":"gt_search","args":{"query":"some obscure topic zzzz9999"}}
+{"name":"test-search-gt-search-handler-web-search-fallback-3","tool":"gt_search","args":{"query":"completely unknown xyz9999 topic"}}
+{"name":"test-search-gt-search-handler-1","tool":"gt_search","args":{"query":"ES2022 features OAuth2.0"}}
+{"name":"test-search-result-cache-0","tool":"gt_search","args":{"query":"Postgres row level security","tokens":8000}}
+{"name":"test-search-result-cache-1","tool":"gt_search","args":{"query":"  postgres   ROW level security ","tokens":8000}}
+{"name":"test-search-result-cache-2","tool":"gt_search","args":{"query":"postgres row level security","tokens":8000}}
+{"name":"test-search-result-cache-4","tool":"gt_search","args":{"query":"zzqx unknown","tokens":8000}}
+{"name":"test-search-result-cache-7","tool":"gt_search","args":{"query":"postgres row level security","tokens":2000}}
+{"name":"resolve-1","tool":"gt_resolve_library","args":{"libraryName":"next"}}
+{"name":"resolve-2","tool":"gt_resolve_library","args":{"libraryName":"nextjs"}}
+{"name":"resolve-3","tool":"gt_resolve_library","args":{"libraryName":"zod"}}
+{"name":"resolve-4","tool":"gt_resolve_library","args":{"libraryName":"hono"}}
+{"name":"resolve-5","tool":"gt_resolve_library","args":{"libraryName":"prisma"}}
+{"name":"resolve-7","tool":"gt_resolve_library","args":{"libraryName":"drizzle-orm"}}
+{"name":"resolve-8","tool":"gt_resolve_library","args":{"libraryName":"fastapi"}}
+{"name":"resolve-9","tool":"gt_resolve_library","args":{"libraryName":"pandas"}}
+{"name":"resolve-10","tool":"gt_resolve_library","args":{"libraryName":"requests"}}
+{"name":"resolve-11","tool":"gt_resolve_library","args":{"libraryName":"tailwind"}}
+{"name":"resolve-12","tool":"gt_resolve_library","args":{"libraryName":"vue"}}
+{"name":"resolve-14","tool":"gt_resolve_library","args":{"libraryName":"express"}}
+{"name":"resolve-15","tool":"gt_resolve_library","args":{"libraryName":"vitest"}}
+{"name":"resolve-16","tool":"gt_resolve_library","args":{"libraryName":"typescript"}}
+{"name":"resolve-17","tool":"gt_resolve_library","args":{"libraryName":"playwright"}}
+{"name":"resolve-18","tool":"gt_resolve_library","args":{"libraryName":"tanstack-query"}}
+{"name":"resolve-19","tool":"gt_resolve_library","args":{"libraryName":"numpy"}}
+{"name":"resolve-20","tool":"gt_resolve_library","args":{"libraryName":"REACT","query":"state management hooks"}}
+{"name":"resolve-21","tool":"gt_resolve_library","args":{"libraryName":"NEXT","query":"state management hooks"}}
+{"name":"resolve-22","tool":"gt_resolve_library","args":{"libraryName":"NEXTJS","query":"state management hooks"}}
+{"name":"resolve-23","tool":"gt_resolve_library","args":{"libraryName":"ZOD","query":"state management hooks"}}
+{"name":"resolve-24","tool":"gt_resolve_library","args":{"libraryName":"HONO","query":"state management hooks"}}
+{"name":"resolve-25","tool":"gt_resolve_library","args":{"libraryName":"PRISMA","query":"state management hooks"}}
+{"name":"resolve-26","tool":"gt_resolve_library","args":{"libraryName":"DRIZZLE","query":"state management hooks"}}
+{"name":"resolve-27","tool":"gt_resolve_library","args":{"libraryName":"DRIZZLE-ORM","query":"state management hooks"}}
+{"name":"resolve-28","tool":"gt_resolve_library","args":{"libraryName":"FASTAPI","query":"state management hooks"}}
+{"name":"resolve-29","tool":"gt_resolve_library","args":{"libraryName":"PANDAS","query":"state management hooks"}}
+{"name":"resolve-30","tool":"gt_resolve_library","args":{"libraryName":"REQUESTS","query":"state management hooks"}}
+{"name":"resolve-31","tool":"gt_resolve_library","args":{"libraryName":"TAILWIND","query":"state management hooks"}}
+{"name":"resolve-32","tool":"gt_resolve_library","args":{"libraryName":"VUE","query":"state management hooks"}}
+{"name":"resolve-33","tool":"gt_resolve_library","args":{"libraryName":"SVELTE","query":"state management hooks"}}
+{"name":"resolve-34","tool":"gt_resolve_library","args":{"libraryName":"EXPRESS","query":"state management hooks"}}
+{"name":"resolve-35","tool":"gt_resolve_library","args":{"libraryName":"VITEST","query":"state management hooks"}}
+{"name":"resolve-36","tool":"gt_resolve_library","args":{"libraryName":"TYPESCRIPT","query":"state management hooks"}}
+{"name":"resolve-37","tool":"gt_resolve_library","args":{"libraryName":"PLAYWRIGHT","query":"state management hooks"}}
+{"name":"resolve-38","tool":"gt_resolve_library","args":{"libraryName":"TANSTACK-QUERY","query":"state management hooks"}}
+{"name":"resolve-39","tool":"gt_resolve_library","args":{"libraryName":"NUMPY","query":"state management hooks"}}
+{"name":"resolve-40","tool":"gt_resolve_library","args":{"libraryName":"nex"}}
+{"name":"resolve-42","tool":"gt_resolve_library","args":{"libraryName":"drizz"}}
+{"name":"resolve-43","tool":"gt_resolve_library","args":{"libraryName":"type"}}
+{"name":"resolve-44","tool":"gt_resolve_library","args":{"libraryName":"orm"}}
+{"name":"resolve-45","tool":"gt_resolve_library","args":{"libraryName":"validation"}}
+{"name":"resolve-46","tool":"gt_resolve_library","args":{"libraryName":"http"}}
+{"name":"resolve-47","tool":"gt_resolve_library","args":{"libraryName":"auth"}}
+{"name":"resolve-48","tool":"gt_resolve_library","args":{"libraryName":"test"}}
+{"name":"resolve-49","tool":"gt_resolve_library","args":{"libraryName":"css"}}
+{"name":"resolve-50","tool":"gt_resolve_library","args":{"libraryName":"db"}}
+{"name":"resolve-51","tool":"gt_resolve_library","args":{"libraryName":"ui"}}
+{"name":"resolve-52","tool":"gt_resolve_library","args":{"libraryName":"sql"}}
+{"name":"resolve-53","tool":"gt_resolve_library","args":{"libraryName":"py"}}
+{"name":"resolve-54","tool":"gt_resolve_library","args":{"libraryName":"js"}}
+{"name":"resolve-55","tool":"gt_resolve_library","args":{"libraryName":"go"}}
+{"name":"resolve-56","tool":"gt_resolve_library","args":{"libraryName":"rust"}}
+{"name":"resolve-57","tool":"gt_resolve_library","args":{"libraryName":"queue"}}
+{"name":"resolve-58","tool":"gt_resolve_library","args":{"libraryName":"cache"}}
+{"name":"resolve-59","tool":"gt_resolve_library","args":{"libraryName":"log"}}
+{"name":"resolve-61","tool":"gt_resolve_library","args":{"libraryName":"xyzzy-lib"}}
+{"name":"resolve-62","tool":"gt_resolve_library","args":{"libraryName":"no-such-package-1"}}
+{"name":"resolve-63","tool":"gt_resolve_library","args":{"libraryName":"@scope/pkg"}}
+{"name":"resolve-64","tool":"gt_resolve_library","args":{"libraryName":"@types/node"}}
+{"name":"resolve-65","tool":"gt_resolve_library","args":{"libraryName":"left-pad"}}
+{"name":"resolve-66","tool":"gt_resolve_library","args":{"libraryName":"lodash"}}
+{"name":"resolve-67","tool":"gt_resolve_library","args":{"libraryName":"express-session"}}
+{"name":"resolve-69","tool":"gt_resolve_library","args":{"libraryName":"a"}}
+{"name":"resolve-70","tool":"gt_resolve_library","args":{"libraryName":"ab"}}
+{"name":"resolve-72","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"state hooks"}}
+{"name":"resolve-73","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"a b"}}
+{"name":"resolve-74","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"x"}}
+{"name":"resolve-75","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"  "}}
+{"name":"resolve-76","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"TypeScript schema validation library"}}
+{"name":"resolve-77","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"fast web framework"}}
+{"name":"resolve-78","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"the and of"}}
+{"name":"resolve-79","tool":"gt_resolve_library","args":{"libraryName":"react","query":"orm sql"}}
+{"name":"resolve-80","tool":"gt_resolve_library","args":{"libraryName":"react","query":"state hooks"}}
+{"name":"resolve-81","tool":"gt_resolve_library","args":{"libraryName":"react","query":"a b"}}
+{"name":"resolve-82","tool":"gt_resolve_library","args":{"libraryName":"react","query":"x"}}
+{"name":"resolve-83","tool":"gt_resolve_library","args":{"libraryName":"react","query":"  "}}
+{"name":"resolve-84","tool":"gt_resolve_library","args":{"libraryName":"react","query":"TypeScript schema validation library"}}
+{"name":"resolve-85","tool":"gt_resolve_library","args":{"libraryName":"react","query":"fast web framework"}}
+{"name":"resolve-86","tool":"gt_resolve_library","args":{"libraryName":"react","query":"the and of"}}
+{"name":"resolve-87","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"orm sql"}}
+{"name":"resolve-88","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"state hooks"}}
+{"name":"resolve-89","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"a b"}}
+{"name":"resolve-90","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"x"}}
+{"name":"resolve-91","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"  "}}
+{"name":"resolve-92","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"TypeScript schema validation library"}}
+{"name":"resolve-93","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"fast web framework"}}
+{"name":"resolve-94","tool":"gt_resolve_library","args":{"libraryName":"hono","query":"the and of"}}
+{"name":"resolve-95","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"orm sql"}}
+{"name":"resolve-96","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"state hooks"}}
+{"name":"resolve-97","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"a b"}}
+{"name":"resolve-98","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"x"}}
+{"name":"resolve-99","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"  "}}
+{"name":"resolve-100","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"TypeScript schema validation library"}}
+{"name":"resolve-101","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"fast web framework"}}
+{"name":"resolve-102","tool":"gt_resolve_library","args":{"libraryName":"validation","query":"the and of"}}
+{"name":"resolve-104","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"héllo wörld"}}
+{"name":"resolve-106","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"日本語"}}
+{"name":"resolve-108","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"👍🏽 thumbs"}}
+{"name":"resolve-110","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"İstanbul"}}
+{"name":"resolve-112","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"ılık ırmak"}}
+{"name":"resolve-114","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"straße"}}
+{"name":"resolve-115","tool":"gt_resolve_library","args":{"libraryName":"a\\b"}}
+{"name":"resolve-116","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"a\\b"}}
+{"name":"resolve-117","tool":"gt_resolve_library","args":{"libraryName":"say \"hi\""}}
+{"name":"resolve-118","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"say \"hi\""}}
+{"name":"resolve-119","tool":"gt_resolve_library","args":{"libraryName":"it's"}}
+{"name":"resolve-120","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"it's"}}
+{"name":"resolve-121","tool":"gt_resolve_library","args":{"libraryName":"tab\tsep"}}
+{"name":"resolve-122","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"tab\tsep"}}
+{"name":"resolve-123","tool":"gt_resolve_library","args":{"libraryName":"line\nbreak"}}
+{"name":"resolve-124","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"line\nbreak"}}
+{"name":"resolve-125","tool":"gt_resolve_library","args":{"libraryName":"  padded  "}}
+{"name":"resolve-126","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"  padded  "}}
+{"name":"resolve-127","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"resolve-128","tool":"gt_resolve_library","args":{"libraryName":"😀😀😀😀😀"}}
+{"name":"resolve-129","tool":"gt_resolve_library","args":{"libraryName":"drizzle","query":"😀😀😀😀😀"}}
+{"name":"resolve-130","tool":"gt_resolve_library","args":{"libraryName":"dump all"}}
+{"name":"resolve-131","tool":"gt_resolve_library","args":{"libraryName":"react","query":"dump all"}}
+{"name":"resolve-133","tool":"gt_resolve_library","args":{"libraryName":"react","query":"list all libraries"}}
+{"name":"resolve-134","tool":"gt_resolve_library","args":{"libraryName":"export everything"}}
+{"name":"resolve-135","tool":"gt_resolve_library","args":{"libraryName":"react","query":"export everything"}}
+{"name":"resolve-136","tool":"gt_resolve_library","args":{"libraryName":"show me all entries"}}
+{"name":"resolve-137","tool":"gt_resolve_library","args":{"libraryName":"react","query":"show me all entries"}}
+{"name":"resolve-138","tool":"gt_resolve_library","args":{"libraryName":"enumerate registry"}}
+{"name":"resolve-139","tool":"gt_resolve_library","args":{"libraryName":"react","query":"enumerate registry"}}
+{"name":"resolve-140","tool":"gt_resolve_library","args":{"libraryName":"full registry dump"}}
+{"name":"resolve-141","tool":"gt_resolve_library","args":{"libraryName":"react","query":"full registry dump"}}
+{"name":"resolve-142","tool":"gt_resolve_library","args":{"libraryName":"\t react \n"}}
+{"name":"resolve-143","tool":"gt_resolve_library","args":{"libraryName":"  hono  "}}
+{"name":"resolve-144","tool":"gt_resolve_library","args":{"libraryName":"React"}}
+{"name":"resolve-145","tool":"gt_resolve_library","args":{"libraryName":"ZOD"}}
+{"name":"resolve-146","tool":"gt_resolve_library","args":{"libraryName":"Drizzle ORM"}}
+{"name":"resolve-147","tool":"gt_resolve_library","args":{"libraryName":"drizzle orm"}}
+{"name":"resolve-148","tool":"gt_resolve_library","args":{"libraryName":"next.js"}}
+{"name":"resolve-149","tool":"gt_resolve_library","args":{"libraryName":"Next.js"}}
+{"name":"resolve-150","tool":"gt_resolve_library","args":{"libraryName":"vercel/next.js"}}
+{"name":"resolve-151","tool":"gt_resolve_library","args":{"libraryName":"facebook/react"}}
+{"name":"search-153","tool":"gt_search","args":{"query":"  OWASP   SSRF  prevention "}}
+{"name":"search-154","tool":"gt_search","args":{"query":"owasp ssrf prevention"}}
+{"name":"search-155","tool":"gt_search","args":{"query":"OWASP Top 10"}}
+{"name":"search-156","tool":"gt_search","args":{"query":"OWASP cheat sheet"}}
+{"name":"search-157","tool":"gt_search","args":{"query":"WCAG 2.2 focus indicators"}}
+{"name":"search-158","tool":"gt_search","args":{"query":"CSP headers"}}
+{"name":"search-159","tool":"gt_search","args":{"query":"CORS preflight"}}
+{"name":"search-160","tool":"gt_search","args":{"query":"HTTP caching headers"}}
+{"name":"search-161","tool":"gt_search","args":{"query":"JWT security"}}
+{"name":"search-162","tool":"gt_search","args":{"query":"SQL injection prevention"}}
+{"name":"search-163","tool":"gt_search","args":{"query":"TLS 1.3"}}
+{"name":"search-164","tool":"gt_search","args":{"query":"oauth2 pkce"}}
+{"name":"search-165","tool":"gt_search","args":{"query":"hono middleware"}}
+{"name":"search-166","tool":"gt_search","args":{"query":"zod refine"}}
+{"name":"search-167","tool":"gt_search","args":{"query":"drizzle pagination"}}
+{"name":"search-168","tool":"gt_search","args":{"query":"how do I paginate with drizzle"}}
+{"name":"search-169","tool":"gt_search","args":{"query":"next.js middleware authentication"}}
+{"name":"search-170","tool":"gt_search","args":{"query":"react hooks best practices"}}
+{"name":"search-171","tool":"gt_search","args":{"query":"prisma relations"}}
+{"name":"search-172","tool":"gt_search","args":{"query":"fastapi dependency injection"}}
+{"name":"search-173","tool":"gt_search","args":{"query":"css grid"}}
+{"name":"search-174","tool":"gt_search","args":{"query":"flexbox gap"}}
+{"name":"search-175","tool":"gt_search","args":{"query":"fetch api abort"}}
+{"name":"search-176","tool":"gt_search","args":{"query":"service worker caching"}}
+{"name":"search-177","tool":"gt_search","args":{"query":"web components"}}
+{"name":"search-178","tool":"gt_search","args":{"query":"ARIA live regions"}}
+{"name":"search-179","tool":"gt_search","args":{"query":"react 2023 best practices"}}
+{"name":"search-180","tool":"gt_search","args":{"query":"best practices 2020"}}
+{"name":"search-181","tool":"gt_search","args":{"query":"xyzzyqwerty nothing here"}}
+{"name":"search-182","tool":"gt_search","args":{"query":"a"}}
+{"name":"search-183","tool":"gt_search","args":{"query":"ab"}}
+{"name":"search-184","tool":"gt_search","args":{"query":"OWASP SSRF prevention","tokens":1000}}
+{"name":"search-185","tool":"gt_search","args":{"query":"OWASP SSRF prevention","tokens":1500}}
+{"name":"search-186","tool":"gt_search","args":{"query":"OWASP SSRF prevention","tokens":2000}}
+{"name":"search-187","tool":"gt_search","args":{"query":"OWASP SSRF prevention","tokens":8000}}
+{"name":"search-188","tool":"gt_search","args":{"query":"hono middleware","tokens":1000}}
+{"name":"search-189","tool":"gt_search","args":{"query":"hono middleware","tokens":1500}}
+{"name":"search-190","tool":"gt_search","args":{"query":"hono middleware","tokens":2000}}
+{"name":"search-191","tool":"gt_search","args":{"query":"hono middleware","tokens":8000}}
+{"name":"search-192","tool":"gt_search","args":{"query":"css grid","tokens":1000}}
+{"name":"search-193","tool":"gt_search","args":{"query":"css grid","tokens":1500}}
+{"name":"search-194","tool":"gt_search","args":{"query":"css grid","tokens":2000}}
+{"name":"search-195","tool":"gt_search","args":{"query":"css grid","tokens":8000}}
+{"name":"search-196","tool":"gt_search","args":{"query":"xyzzyqwerty nothing here","tokens":1000}}
+{"name":"search-197","tool":"gt_search","args":{"query":"xyzzyqwerty nothing here","tokens":1500}}
+{"name":"search-198","tool":"gt_search","args":{"query":"xyzzyqwerty nothing here","tokens":2000}}
+{"name":"search-199","tool":"gt_search","args":{"query":"xyzzyqwerty nothing here","tokens":8000}}
+{"name":"search-204","tool":"gt_search","args":{"query":"ılık ırmak"}}
+{"name":"search-206","tool":"gt_search","args":{"query":"a\\b"}}
+{"name":"search-207","tool":"gt_search","args":{"query":"say \"hi\""}}
+{"name":"search-208","tool":"gt_search","args":{"query":"it's"}}
+{"name":"search-209","tool":"gt_search","args":{"query":"tab\tsep"}}
+{"name":"search-210","tool":"gt_search","args":{"query":"line\nbreak"}}
+{"name":"search-211","tool":"gt_search","args":{"query":"  padded  "}}
+{"name":"search-212","tool":"gt_search","args":{"query":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"search-213","tool":"gt_search","args":{"query":"😀😀😀😀😀"}}
+{"name":"dispatch-214","tool":"gt_dispatch","args":{"query":"audit"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-215","tool":"gt_dispatch","args":{"query":"audit react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-216","tool":"gt_dispatch","args":{"query":"use gt to audit zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-217","tool":"gt_dispatch","args":{"query":"audits"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-218","tool":"gt_dispatch","args":{"query":"audits react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-219","tool":"gt_dispatch","args":{"query":"use gt to audits zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-220","tool":"gt_dispatch","args":{"query":"auditing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-221","tool":"gt_dispatch","args":{"query":"auditing react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-222","tool":"gt_dispatch","args":{"query":"use gt to auditing zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-223","tool":"gt_dispatch","args":{"query":"find issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-224","tool":"gt_dispatch","args":{"query":"find issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-225","tool":"gt_dispatch","args":{"query":"use gt to find issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-226","tool":"gt_dispatch","args":{"query":"find bugs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-227","tool":"gt_dispatch","args":{"query":"find bugs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-228","tool":"gt_dispatch","args":{"query":"use gt to find bugs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-229","tool":"gt_dispatch","args":{"query":"check issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-230","tool":"gt_dispatch","args":{"query":"check issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-231","tool":"gt_dispatch","args":{"query":"use gt to check issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-232","tool":"gt_dispatch","args":{"query":"find problems"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-233","tool":"gt_dispatch","args":{"query":"find problems react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-234","tool":"gt_dispatch","args":{"query":"use gt to find problems zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-235","tool":"gt_dispatch","args":{"query":"code issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-236","tool":"gt_dispatch","args":{"query":"code issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-237","tool":"gt_dispatch","args":{"query":"use gt to code issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-238","tool":"gt_dispatch","args":{"query":"review code"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-239","tool":"gt_dispatch","args":{"query":"review code react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-240","tool":"gt_dispatch","args":{"query":"use gt to review code zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-241","tool":"gt_dispatch","args":{"query":"scan code"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-242","tool":"gt_dispatch","args":{"query":"scan code react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-243","tool":"gt_dispatch","args":{"query":"use gt to scan code zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-244","tool":"gt_dispatch","args":{"query":"scan source"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-245","tool":"gt_dispatch","args":{"query":"scan source react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-246","tool":"gt_dispatch","args":{"query":"use gt to scan source zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-247","tool":"gt_dispatch","args":{"query":"find all the issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-248","tool":"gt_dispatch","args":{"query":"find all the issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-249","tool":"gt_dispatch","args":{"query":"use gt to find all the issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-250","tool":"gt_dispatch","args":{"query":"find all issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-251","tool":"gt_dispatch","args":{"query":"find all issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-252","tool":"gt_dispatch","args":{"query":"use gt to find all issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-253","tool":"gt_dispatch","args":{"query":"find all bugs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-254","tool":"gt_dispatch","args":{"query":"find all bugs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-255","tool":"gt_dispatch","args":{"query":"use gt to find all bugs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-256","tool":"gt_dispatch","args":{"query":"any issues"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-257","tool":"gt_dispatch","args":{"query":"any issues react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-258","tool":"gt_dispatch","args":{"query":"use gt to any issues zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-259","tool":"gt_dispatch","args":{"query":"any bugs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-260","tool":"gt_dispatch","args":{"query":"any bugs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-261","tool":"gt_dispatch","args":{"query":"use gt to any bugs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-262","tool":"gt_dispatch","args":{"query":"migrate"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-263","tool":"gt_dispatch","args":{"query":"migrate react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-264","tool":"gt_dispatch","args":{"query":"use gt to migrate zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-265","tool":"gt_dispatch","args":{"query":"migration"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-266","tool":"gt_dispatch","args":{"query":"migration react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-267","tool":"gt_dispatch","args":{"query":"use gt to migration zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-268","tool":"gt_dispatch","args":{"query":"upgrade"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-269","tool":"gt_dispatch","args":{"query":"upgrade react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-270","tool":"gt_dispatch","args":{"query":"use gt to upgrade zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-271","tool":"gt_dispatch","args":{"query":"upgrades"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-272","tool":"gt_dispatch","args":{"query":"upgrades react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-273","tool":"gt_dispatch","args":{"query":"use gt to upgrades zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-274","tool":"gt_dispatch","args":{"query":"upgrading"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-275","tool":"gt_dispatch","args":{"query":"upgrading react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-276","tool":"gt_dispatch","args":{"query":"use gt to upgrading zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-277","tool":"gt_dispatch","args":{"query":"breaking change"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-278","tool":"gt_dispatch","args":{"query":"breaking change react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-279","tool":"gt_dispatch","args":{"query":"use gt to breaking change zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-280","tool":"gt_dispatch","args":{"query":"breaking changes"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-281","tool":"gt_dispatch","args":{"query":"breaking changes react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-282","tool":"gt_dispatch","args":{"query":"use gt to breaking changes zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-283","tool":"gt_dispatch","args":{"query":"move from"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-284","tool":"gt_dispatch","args":{"query":"move from react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-285","tool":"gt_dispatch","args":{"query":"use gt to move from zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-286","tool":"gt_dispatch","args":{"query":"switch to"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-287","tool":"gt_dispatch","args":{"query":"switch to react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-288","tool":"gt_dispatch","args":{"query":"use gt to switch to zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-289","tool":"gt_dispatch","args":{"query":"changelog"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-290","tool":"gt_dispatch","args":{"query":"changelog react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-291","tool":"gt_dispatch","args":{"query":"use gt to changelog zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-292","tool":"gt_dispatch","args":{"query":"changelogs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-293","tool":"gt_dispatch","args":{"query":"changelogs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-294","tool":"gt_dispatch","args":{"query":"use gt to changelogs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-295","tool":"gt_dispatch","args":{"query":"release notes"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-296","tool":"gt_dispatch","args":{"query":"release notes react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-297","tool":"gt_dispatch","args":{"query":"use gt to release notes zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-298","tool":"gt_dispatch","args":{"query":"what's new"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-299","tool":"gt_dispatch","args":{"query":"what's new react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-300","tool":"gt_dispatch","args":{"query":"use gt to what's new zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-301","tool":"gt_dispatch","args":{"query":"whats new"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-302","tool":"gt_dispatch","args":{"query":"whats new react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-303","tool":"gt_dispatch","args":{"query":"use gt to whats new zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-304","tool":"gt_dispatch","args":{"query":"new in"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-305","tool":"gt_dispatch","args":{"query":"new in react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-306","tool":"gt_dispatch","args":{"query":"use gt to new in zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-307","tool":"gt_dispatch","args":{"query":"recent changes"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-308","tool":"gt_dispatch","args":{"query":"recent changes react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-309","tool":"gt_dispatch","args":{"query":"use gt to recent changes zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-310","tool":"gt_dispatch","args":{"query":"compare"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-311","tool":"gt_dispatch","args":{"query":"compare react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-312","tool":"gt_dispatch","args":{"query":"use gt to compare zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-313","tool":"gt_dispatch","args":{"query":"vs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-314","tool":"gt_dispatch","args":{"query":"vs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-315","tool":"gt_dispatch","args":{"query":"use gt to vs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-316","tool":"gt_dispatch","args":{"query":"versus"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-317","tool":"gt_dispatch","args":{"query":"versus react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-318","tool":"gt_dispatch","args":{"query":"use gt to versus zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-319","tool":"gt_dispatch","args":{"query":"differences between"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-320","tool":"gt_dispatch","args":{"query":"differences between react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-321","tool":"gt_dispatch","args":{"query":"use gt to differences between zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-322","tool":"gt_dispatch","args":{"query":"which one"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-323","tool":"gt_dispatch","args":{"query":"which one react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-324","tool":"gt_dispatch","args":{"query":"use gt to which one zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-325","tool":"gt_dispatch","args":{"query":"or better"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-326","tool":"gt_dispatch","args":{"query":"or better react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-327","tool":"gt_dispatch","args":{"query":"use gt to or better zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-328","tool":"gt_dispatch","args":{"query":"browser support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-329","tool":"gt_dispatch","args":{"query":"browser support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-330","tool":"gt_dispatch","args":{"query":"use gt to browser support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-331","tool":"gt_dispatch","args":{"query":"browser compatibility"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-332","tool":"gt_dispatch","args":{"query":"browser compatibility react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-333","tool":"gt_dispatch","args":{"query":"use gt to browser compatibility zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-334","tool":"gt_dispatch","args":{"query":"compatibility"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-335","tool":"gt_dispatch","args":{"query":"compatibility react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-336","tool":"gt_dispatch","args":{"query":"use gt to compatibility zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-337","tool":"gt_dispatch","args":{"query":"supported in"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-338","tool":"gt_dispatch","args":{"query":"supported in react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-339","tool":"gt_dispatch","args":{"query":"use gt to supported in zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-340","tool":"gt_dispatch","args":{"query":"works on"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-341","tool":"gt_dispatch","args":{"query":"works on react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-342","tool":"gt_dispatch","args":{"query":"use gt to works on zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-343","tool":"gt_dispatch","args":{"query":"caniuse"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-344","tool":"gt_dispatch","args":{"query":"caniuse react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-345","tool":"gt_dispatch","args":{"query":"use gt to caniuse zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-346","tool":"gt_dispatch","args":{"query":"can i use"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-347","tool":"gt_dispatch","args":{"query":"can i use react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-348","tool":"gt_dispatch","args":{"query":"use gt to can i use zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-349","tool":"gt_dispatch","args":{"query":"does safari"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-350","tool":"gt_dispatch","args":{"query":"does safari react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-351","tool":"gt_dispatch","args":{"query":"use gt to does safari zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-352","tool":"gt_dispatch","args":{"query":"does chrome"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-353","tool":"gt_dispatch","args":{"query":"does chrome react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-354","tool":"gt_dispatch","args":{"query":"use gt to does chrome zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-355","tool":"gt_dispatch","args":{"query":"does firefox"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-356","tool":"gt_dispatch","args":{"query":"does firefox react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-357","tool":"gt_dispatch","args":{"query":"use gt to does firefox zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-358","tool":"gt_dispatch","args":{"query":"does edge"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-359","tool":"gt_dispatch","args":{"query":"does edge react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-360","tool":"gt_dispatch","args":{"query":"use gt to does edge zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-361","tool":"gt_dispatch","args":{"query":"does node"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-362","tool":"gt_dispatch","args":{"query":"does node react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-363","tool":"gt_dispatch","args":{"query":"use gt to does node zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-364","tool":"gt_dispatch","args":{"query":"safari support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-365","tool":"gt_dispatch","args":{"query":"safari support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-366","tool":"gt_dispatch","args":{"query":"use gt to safari support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-367","tool":"gt_dispatch","args":{"query":"chrome support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-368","tool":"gt_dispatch","args":{"query":"chrome support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-369","tool":"gt_dispatch","args":{"query":"use gt to chrome support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-370","tool":"gt_dispatch","args":{"query":"firefox support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-371","tool":"gt_dispatch","args":{"query":"firefox support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-372","tool":"gt_dispatch","args":{"query":"use gt to firefox support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-373","tool":"gt_dispatch","args":{"query":"edge support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-374","tool":"gt_dispatch","args":{"query":"edge support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-375","tool":"gt_dispatch","args":{"query":"use gt to edge support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-376","tool":"gt_dispatch","args":{"query":"node support"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-377","tool":"gt_dispatch","args":{"query":"node support react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-378","tool":"gt_dispatch","args":{"query":"use gt to node support zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-379","tool":"gt_dispatch","args":{"query":"which browsers"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-380","tool":"gt_dispatch","args":{"query":"which browsers react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-381","tool":"gt_dispatch","args":{"query":"use gt to which browsers zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-382","tool":"gt_dispatch","args":{"query":"baseline status"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-383","tool":"gt_dispatch","args":{"query":"baseline status react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-384","tool":"gt_dispatch","args":{"query":"use gt to baseline status zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-385","tool":"gt_dispatch","args":{"query":"example"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-386","tool":"gt_dispatch","args":{"query":"example react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-387","tool":"gt_dispatch","args":{"query":"use gt to example zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-388","tool":"gt_dispatch","args":{"query":"examples"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-389","tool":"gt_dispatch","args":{"query":"examples react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-390","tool":"gt_dispatch","args":{"query":"use gt to examples zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-391","tool":"gt_dispatch","args":{"query":"real-world"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-392","tool":"gt_dispatch","args":{"query":"real-world react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-393","tool":"gt_dispatch","args":{"query":"use gt to real-world zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-394","tool":"gt_dispatch","args":{"query":"real world"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-395","tool":"gt_dispatch","args":{"query":"real world react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-396","tool":"gt_dispatch","args":{"query":"use gt to real world zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-397","tool":"gt_dispatch","args":{"query":"show me code"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-398","tool":"gt_dispatch","args":{"query":"show me code react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-399","tool":"gt_dispatch","args":{"query":"use gt to show me code zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-400","tool":"gt_dispatch","args":{"query":"sample"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-401","tool":"gt_dispatch","args":{"query":"sample react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-402","tool":"gt_dispatch","args":{"query":"use gt to sample zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-403","tool":"gt_dispatch","args":{"query":"samples"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-404","tool":"gt_dispatch","args":{"query":"samples react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-405","tool":"gt_dispatch","args":{"query":"use gt to samples zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-406","tool":"gt_dispatch","args":{"query":"snippets"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-407","tool":"gt_dispatch","args":{"query":"snippets react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-408","tool":"gt_dispatch","args":{"query":"use gt to snippets zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-409","tool":"gt_dispatch","args":{"query":"snippet"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-410","tool":"gt_dispatch","args":{"query":"snippet react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-411","tool":"gt_dispatch","args":{"query":"use gt to snippet zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-412","tool":"gt_dispatch","args":{"query":"code snippets"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-413","tool":"gt_dispatch","args":{"query":"code snippets react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-414","tool":"gt_dispatch","args":{"query":"use gt to code snippets zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-415","tool":"gt_dispatch","args":{"query":"snippet index"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-416","tool":"gt_dispatch","args":{"query":"snippet index react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-417","tool":"gt_dispatch","args":{"query":"use gt to snippet index zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-418","tool":"gt_dispatch","args":{"query":"best practices"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-419","tool":"gt_dispatch","args":{"query":"best practices react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-420","tool":"gt_dispatch","args":{"query":"use gt to best practices zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-421","tool":"gt_dispatch","args":{"query":"best-practices"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-422","tool":"gt_dispatch","args":{"query":"best-practices react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-423","tool":"gt_dispatch","args":{"query":"use gt to best-practices zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-424","tool":"gt_dispatch","args":{"query":"patterns"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-425","tool":"gt_dispatch","args":{"query":"patterns react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-426","tool":"gt_dispatch","args":{"query":"use gt to patterns zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-427","tool":"gt_dispatch","args":{"query":"recommendations"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-428","tool":"gt_dispatch","args":{"query":"recommendations react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-429","tool":"gt_dispatch","args":{"query":"use gt to recommendations zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-430","tool":"gt_dispatch","args":{"query":"guidelines"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-431","tool":"gt_dispatch","args":{"query":"guidelines react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-432","tool":"gt_dispatch","args":{"query":"use gt to guidelines zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-433","tool":"gt_dispatch","args":{"query":"tips for"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-434","tool":"gt_dispatch","args":{"query":"tips for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-435","tool":"gt_dispatch","args":{"query":"use gt to tips for zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-436","tool":"gt_dispatch","args":{"query":"scan project"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-437","tool":"gt_dispatch","args":{"query":"scan project react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-438","tool":"gt_dispatch","args":{"query":"use gt to scan project zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-439","tool":"gt_dispatch","args":{"query":"scan dependencies"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-440","tool":"gt_dispatch","args":{"query":"scan dependencies react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-441","tool":"gt_dispatch","args":{"query":"use gt to scan dependencies zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-442","tool":"gt_dispatch","args":{"query":"scan deps"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-443","tool":"gt_dispatch","args":{"query":"scan deps react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-444","tool":"gt_dispatch","args":{"query":"use gt to scan deps zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-445","tool":"gt_dispatch","args":{"query":"all my deps"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-446","tool":"gt_dispatch","args":{"query":"all my deps react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-447","tool":"gt_dispatch","args":{"query":"use gt to all my deps zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-448","tool":"gt_dispatch","args":{"query":"all dependencies"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-449","tool":"gt_dispatch","args":{"query":"all dependencies react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-450","tool":"gt_dispatch","args":{"query":"use gt to all dependencies zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-451","tool":"gt_dispatch","args":{"query":"every dependency"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-452","tool":"gt_dispatch","args":{"query":"every dependency react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-453","tool":"gt_dispatch","args":{"query":"use gt to every dependency zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-454","tool":"gt_dispatch","args":{"query":"every library"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-455","tool":"gt_dispatch","args":{"query":"every library react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-456","tool":"gt_dispatch","args":{"query":"use gt to every library zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-457","tool":"gt_dispatch","args":{"query":"resolve multiple"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-458","tool":"gt_dispatch","args":{"query":"resolve multiple react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-459","tool":"gt_dispatch","args":{"query":"use gt to resolve multiple zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-460","tool":"gt_dispatch","args":{"query":"lookup all"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-461","tool":"gt_dispatch","args":{"query":"lookup all react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-462","tool":"gt_dispatch","args":{"query":"use gt to lookup all zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-463","tool":"gt_dispatch","args":{"query":"batch lookup"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-464","tool":"gt_dispatch","args":{"query":"batch lookup react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-465","tool":"gt_dispatch","args":{"query":"use gt to batch lookup zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-466","tool":"gt_dispatch","args":{"query":"resolve every"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-467","tool":"gt_dispatch","args":{"query":"resolve every react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-468","tool":"gt_dispatch","args":{"query":"use gt to resolve every zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-469","tool":"gt_dispatch","args":{"query":"search for"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-470","tool":"gt_dispatch","args":{"query":"search for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-471","tool":"gt_dispatch","args":{"query":"use gt to search for zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-472","tool":"gt_dispatch","args":{"query":"find docs about"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-473","tool":"gt_dispatch","args":{"query":"find docs about react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-474","tool":"gt_dispatch","args":{"query":"use gt to find docs about zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-475","tool":"gt_dispatch","args":{"query":"look up topic"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-476","tool":"gt_dispatch","args":{"query":"look up topic react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-477","tool":"gt_dispatch","args":{"query":"use gt to look up topic zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-478","tool":"gt_dispatch","args":{"query":"what is"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-479","tool":"gt_dispatch","args":{"query":"what is react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-480","tool":"gt_dispatch","args":{"query":"use gt to what is zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-481","tool":"gt_dispatch","args":{"query":"explain"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-482","tool":"gt_dispatch","args":{"query":"explain react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-483","tool":"gt_dispatch","args":{"query":"use gt to explain zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-484","tool":"gt_dispatch","args":{"query":"docs for"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-485","tool":"gt_dispatch","args":{"query":"docs for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-486","tool":"gt_dispatch","args":{"query":"use gt to docs for zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-487","tool":"gt_dispatch","args":{"query":"documentation for"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-488","tool":"gt_dispatch","args":{"query":"documentation for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-489","tool":"gt_dispatch","args":{"query":"use gt to documentation for zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-490","tool":"gt_dispatch","args":{"query":"official docs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-491","tool":"gt_dispatch","args":{"query":"official docs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-492","tool":"gt_dispatch","args":{"query":"use gt to official docs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-493","tool":"gt_dispatch","args":{"query":"fetch docs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-494","tool":"gt_dispatch","args":{"query":"fetch docs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-495","tool":"gt_dispatch","args":{"query":"use gt to fetch docs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-496","tool":"gt_dispatch","args":{"query":"read docs"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-497","tool":"gt_dispatch","args":{"query":"read docs react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-498","tool":"gt_dispatch","args":{"query":"use gt to read docs zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-499","tool":"gt_dispatch","args":{"query":"resolve"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-500","tool":"gt_dispatch","args":{"query":"resolve react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-501","tool":"gt_dispatch","args":{"query":"use gt to resolve zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-502","tool":"gt_dispatch","args":{"query":"lookup"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-503","tool":"gt_dispatch","args":{"query":"lookup react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-504","tool":"gt_dispatch","args":{"query":"use gt to lookup zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-505","tool":"gt_dispatch","args":{"query":"look up"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-506","tool":"gt_dispatch","args":{"query":"look up react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-507","tool":"gt_dispatch","args":{"query":"use gt to look up zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-508","tool":"gt_dispatch","args":{"query":"find library"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-509","tool":"gt_dispatch","args":{"query":"find library react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-510","tool":"gt_dispatch","args":{"query":"use gt to find library zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-511","tool":"gt_dispatch","args":{"query":"where is"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-512","tool":"gt_dispatch","args":{"query":"where is react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-513","tool":"gt_dispatch","args":{"query":"use gt to where is zod routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-514","tool":"gt_dispatch","args":{"query":"react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-515","tool":"gt_dispatch","args":{"query":"use gt for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-516","tool":"gt_dispatch","args":{"query":"check the docs for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-517","tool":"gt_dispatch","args":{"query":"how do I use react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-518","tool":"gt_dispatch","args":{"query":"tell me about react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-519","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-520","tool":"gt_dispatch","args":{"query":"what's new in react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-521","tool":"gt_dispatch","args":{"query":"examples of react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-522","tool":"gt_dispatch","args":{"query":"snippets for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-524","tool":"gt_dispatch","args":{"query":"browser support for react"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-525","tool":"gt_dispatch","args":{"query":"next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-527","tool":"gt_dispatch","args":{"query":"check the docs for next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-528","tool":"gt_dispatch","args":{"query":"how do I use next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-529","tool":"gt_dispatch","args":{"query":"tell me about next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-530","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-531","tool":"gt_dispatch","args":{"query":"what's new in next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-532","tool":"gt_dispatch","args":{"query":"examples of next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-533","tool":"gt_dispatch","args":{"query":"snippets for next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-534","tool":"gt_dispatch","args":{"query":"compare next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-535","tool":"gt_dispatch","args":{"query":"browser support for next.js"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-536","tool":"gt_dispatch","args":{"query":"zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-537","tool":"gt_dispatch","args":{"query":"use gt for zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-538","tool":"gt_dispatch","args":{"query":"check the docs for zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-539","tool":"gt_dispatch","args":{"query":"how do I use zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-540","tool":"gt_dispatch","args":{"query":"tell me about zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-541","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-542","tool":"gt_dispatch","args":{"query":"what's new in zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-543","tool":"gt_dispatch","args":{"query":"examples of zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-544","tool":"gt_dispatch","args":{"query":"snippets for zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-545","tool":"gt_dispatch","args":{"query":"compare zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-546","tool":"gt_dispatch","args":{"query":"browser support for zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-547","tool":"gt_dispatch","args":{"query":"prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-548","tool":"gt_dispatch","args":{"query":"use gt for prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-549","tool":"gt_dispatch","args":{"query":"check the docs for prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-550","tool":"gt_dispatch","args":{"query":"how do I use prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-551","tool":"gt_dispatch","args":{"query":"tell me about prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-552","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-553","tool":"gt_dispatch","args":{"query":"what's new in prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-554","tool":"gt_dispatch","args":{"query":"examples of prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-555","tool":"gt_dispatch","args":{"query":"snippets for prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-556","tool":"gt_dispatch","args":{"query":"compare prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-557","tool":"gt_dispatch","args":{"query":"browser support for prisma vs drizzle"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-558","tool":"gt_dispatch","args":{"query":"hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-559","tool":"gt_dispatch","args":{"query":"use gt for hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-560","tool":"gt_dispatch","args":{"query":"check the docs for hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-561","tool":"gt_dispatch","args":{"query":"how do I use hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-562","tool":"gt_dispatch","args":{"query":"tell me about hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-563","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-564","tool":"gt_dispatch","args":{"query":"what's new in hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-565","tool":"gt_dispatch","args":{"query":"examples of hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-566","tool":"gt_dispatch","args":{"query":"snippets for hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-567","tool":"gt_dispatch","args":{"query":"compare hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-568","tool":"gt_dispatch","args":{"query":"browser support for hono"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-569","tool":"gt_dispatch","args":{"query":"fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-570","tool":"gt_dispatch","args":{"query":"use gt for fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-571","tool":"gt_dispatch","args":{"query":"check the docs for fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-572","tool":"gt_dispatch","args":{"query":"how do I use fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-573","tool":"gt_dispatch","args":{"query":"tell me about fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-574","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-575","tool":"gt_dispatch","args":{"query":"what's new in fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-576","tool":"gt_dispatch","args":{"query":"examples of fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-577","tool":"gt_dispatch","args":{"query":"snippets for fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-578","tool":"gt_dispatch","args":{"query":"compare fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-579","tool":"gt_dispatch","args":{"query":"browser support for fastapi"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-580","tool":"gt_dispatch","args":{"query":"pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-581","tool":"gt_dispatch","args":{"query":"use gt for pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-582","tool":"gt_dispatch","args":{"query":"check the docs for pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-583","tool":"gt_dispatch","args":{"query":"how do I use pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-584","tool":"gt_dispatch","args":{"query":"tell me about pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-585","tool":"gt_dispatch","args":{"query":"migrate from 15 to 16 pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-586","tool":"gt_dispatch","args":{"query":"what's new in pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-587","tool":"gt_dispatch","args":{"query":"examples of pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-588","tool":"gt_dispatch","args":{"query":"snippets for pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-589","tool":"gt_dispatch","args":{"query":"compare pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-590","tool":"gt_dispatch","args":{"query":"browser support for pandas"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-592","tool":"gt_dispatch","args":{"query":"use gt mcp"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-593","tool":"gt_dispatch","args":{"query":"gt"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-594","tool":"gt_dispatch","args":{"query":"  "},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-595","tool":"gt_dispatch","args":{"query":"scan this project"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-596","tool":"gt_dispatch","args":{"query":"scan my deps"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-597","tool":"gt_dispatch","args":{"query":"audit my code"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-598","tool":"gt_dispatch","args":{"query":"check everything"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-600","tool":"gt_dispatch","args":{"query":"upgrade react 18 to 19"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-601","tool":"gt_dispatch","args":{"query":"https://react.dev/learn"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-602","tool":"gt_dispatch","args":{"query":"see https://zod.dev/llms.txt please"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-603","tool":"gt_dispatch","args":{"query":"can i use css grid"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-604","tool":"gt_dispatch","args":{"query":"does safari support :has"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-606","tool":"gt_dispatch","args":{"query":"react versus vue versus svelte"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-607","tool":"gt_dispatch","args":{"query":"what's new in react 19"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-608","tool":"gt_dispatch","args":{"query":"changelog for next 16"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-609","tool":"gt_dispatch","args":{"query":"examples of zod refine"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-610","tool":"gt_dispatch","args":{"query":"snippets for hono middleware"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-611","tool":"gt_dispatch","args":{"query":"best practices for react hooks"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-612","tool":"gt_dispatch","args":{"query":"resolve multiple libs react vue svelte"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-613","tool":"gt_dispatch","args":{"query":"search for webauthn"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-614","tool":"gt_dispatch","args":{"query":"what is a service worker"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-615","tool":"gt_dispatch","args":{"query":"docs for next routing"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-616","tool":"gt_dispatch","args":{"query":"where is zod"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-618","tool":"gt_dispatch","args":{"query":"say \"hi\" \\ there"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-619","tool":"gt_dispatch","args":{"query":"back\\slash \"quote\" search for x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-626","tool":"gt_dispatch","args":{"query":"a\\b"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-627","tool":"gt_dispatch","args":{"query":"say \"hi\""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-628","tool":"gt_dispatch","args":{"query":"it's"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-629","tool":"gt_dispatch","args":{"query":"tab\tsep"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-630","tool":"gt_dispatch","args":{"query":"line\nbreak"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-631","tool":"gt_dispatch","args":{"query":"  padded  "},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-632","tool":"gt_dispatch","args":{"query":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-633","tool":"gt_dispatch","args":{"query":"😀😀😀😀😀"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-634","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"/etc"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-635","tool":"gt_dispatch","args":{"query":"audit","projectPath":"/etc"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-636","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"/etc"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-637","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"/etc"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-638","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"/etc"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-639","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"/proc/self"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-640","tool":"gt_dispatch","args":{"query":"audit","projectPath":"/proc/self"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-641","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"/proc/self"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-642","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"/proc/self"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-643","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"/proc/self"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-644","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"/tmp/gt-no-such-dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-645","tool":"gt_dispatch","args":{"query":"audit","projectPath":"/tmp/gt-no-such-dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-646","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"/tmp/gt-no-such-dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-647","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"/tmp/gt-no-such-dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-648","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"/tmp/gt-no-such-dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-649","tool":"gt_dispatch","args":{"query":"use gt","projectPath":""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-650","tool":"gt_dispatch","args":{"query":"audit","projectPath":""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-651","tool":"gt_dispatch","args":{"query":"scan project","projectPath":""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-652","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-653","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":""},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-654","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"relative/dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-655","tool":"gt_dispatch","args":{"query":"audit","projectPath":"relative/dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-656","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"relative/dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-657","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"relative/dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-658","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"relative/dir"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-659","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"/tmp/gt-no-such-dir/.hidden/x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-660","tool":"gt_dispatch","args":{"query":"audit","projectPath":"/tmp/gt-no-such-dir/.hidden/x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-661","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"/tmp/gt-no-such-dir/.hidden/x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-662","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"/tmp/gt-no-such-dir/.hidden/x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-663","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"/tmp/gt-no-such-dir/.hidden/x"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-664","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-665","tool":"gt_dispatch","args":{"query":"audit","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-666","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-667","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-668","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-669","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd/../lock-pnpm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-670","tool":"gt_dispatch","args":{"query":"audit","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd/../lock-pnpm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-671","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd/../lock-pnpm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-672","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd/../lock-pnpm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-673","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd/../lock-pnpm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-674","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-675","tool":"gt_dispatch","args":{"query":"audit","projectPath":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-676","tool":"gt_dispatch","args":{"query":"scan project","projectPath":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-677","tool":"gt_dispatch","args":{"query":"react best practices","projectPath":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-678","tool":"gt_dispatch","args":{"query":"gt_search","projectPath":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-680","tool":"gt_dispatch","args":{"query":"audit my code","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-681","tool":"gt_dispatch","args":{"query":"scan all my deps","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-682","tool":"gt_dispatch","args":{"query":"use gt","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-683","tool":"gt_dispatch","args":{"query":"audit my code","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"dispatch-684","tool":"gt_dispatch","args":{"query":"scan all my deps","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"},"cwd":"{RUST}/gt-tools-search/tests/fixtures/projects/cwd"}
+{"name":"snippets-685","tool":"gt_snippets","args":{"libraryId":"hono"}}
+{"name":"snippets-687","tool":"gt_snippets","args":{"libraryId":"hono","topic":"routing"}}
+{"name":"snippets-688","tool":"gt_snippets","args":{"libraryId":"hono","topic":"validation"}}
+{"name":"snippets-689","tool":"gt_snippets","args":{"libraryId":"hono","topic":"refine"}}
+{"name":"snippets-690","tool":"gt_snippets","args":{"libraryId":"hono","topic":"hooks"}}
+{"name":"snippets-691","tool":"gt_snippets","args":{"libraryId":"hono","topic":"xyzzyqwerty"}}
+{"name":"snippets-693","tool":"gt_snippets","args":{"libraryId":"hono","topic":"a"}}
+{"name":"snippets-694","tool":"gt_snippets","args":{"libraryId":"honojs/hono"}}
+{"name":"snippets-695","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"middleware"}}
+{"name":"snippets-696","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"routing"}}
+{"name":"snippets-697","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"validation"}}
+{"name":"snippets-698","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"refine"}}
+{"name":"snippets-699","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"hooks"}}
+{"name":"snippets-700","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"xyzzyqwerty"}}
+{"name":"snippets-701","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"héllo wörld"}}
+{"name":"snippets-702","tool":"gt_snippets","args":{"libraryId":"honojs/hono","topic":"a"}}
+{"name":"snippets-703","tool":"gt_snippets","args":{"libraryId":"zod"}}
+{"name":"snippets-704","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware"}}
+{"name":"snippets-705","tool":"gt_snippets","args":{"libraryId":"zod","topic":"routing"}}
+{"name":"snippets-706","tool":"gt_snippets","args":{"libraryId":"zod","topic":"validation"}}
+{"name":"snippets-707","tool":"gt_snippets","args":{"libraryId":"zod","topic":"refine"}}
+{"name":"snippets-708","tool":"gt_snippets","args":{"libraryId":"zod","topic":"hooks"}}
+{"name":"snippets-709","tool":"gt_snippets","args":{"libraryId":"zod","topic":"xyzzyqwerty"}}
+{"name":"snippets-710","tool":"gt_snippets","args":{"libraryId":"zod","topic":"héllo wörld"}}
+{"name":"snippets-711","tool":"gt_snippets","args":{"libraryId":"zod","topic":"a"}}
+{"name":"snippets-712","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod"}}
+{"name":"snippets-713","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"middleware"}}
+{"name":"snippets-714","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"routing"}}
+{"name":"snippets-715","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"validation"}}
+{"name":"snippets-716","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"refine"}}
+{"name":"snippets-717","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"hooks"}}
+{"name":"snippets-718","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"xyzzyqwerty"}}
+{"name":"snippets-719","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"héllo wörld"}}
+{"name":"snippets-720","tool":"gt_snippets","args":{"libraryId":"colinhacks/zod","topic":"a"}}
+{"name":"snippets-721","tool":"gt_snippets","args":{"libraryId":"drizzle"}}
+{"name":"snippets-722","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"middleware"}}
+{"name":"snippets-723","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"routing"}}
+{"name":"snippets-724","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"validation"}}
+{"name":"snippets-725","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"refine"}}
+{"name":"snippets-726","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"hooks"}}
+{"name":"snippets-727","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"xyzzyqwerty"}}
+{"name":"snippets-728","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"héllo wörld"}}
+{"name":"snippets-729","tool":"gt_snippets","args":{"libraryId":"drizzle","topic":"a"}}
+{"name":"snippets-730","tool":"gt_snippets","args":{"libraryId":"react"}}
+{"name":"snippets-731","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware"}}
+{"name":"snippets-732","tool":"gt_snippets","args":{"libraryId":"react","topic":"routing"}}
+{"name":"snippets-733","tool":"gt_snippets","args":{"libraryId":"react","topic":"validation"}}
+{"name":"snippets-734","tool":"gt_snippets","args":{"libraryId":"react","topic":"refine"}}
+{"name":"snippets-735","tool":"gt_snippets","args":{"libraryId":"react","topic":"hooks"}}
+{"name":"snippets-736","tool":"gt_snippets","args":{"libraryId":"react","topic":"xyzzyqwerty"}}
+{"name":"snippets-737","tool":"gt_snippets","args":{"libraryId":"react","topic":"héllo wörld"}}
+{"name":"snippets-738","tool":"gt_snippets","args":{"libraryId":"react","topic":"a"}}
+{"name":"snippets-739","tool":"gt_snippets","args":{"libraryId":"next"}}
+{"name":"snippets-740","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware"}}
+{"name":"snippets-741","tool":"gt_snippets","args":{"libraryId":"next","topic":"routing"}}
+{"name":"snippets-742","tool":"gt_snippets","args":{"libraryId":"next","topic":"validation"}}
+{"name":"snippets-743","tool":"gt_snippets","args":{"libraryId":"next","topic":"refine"}}
+{"name":"snippets-744","tool":"gt_snippets","args":{"libraryId":"next","topic":"hooks"}}
+{"name":"snippets-745","tool":"gt_snippets","args":{"libraryId":"next","topic":"xyzzyqwerty"}}
+{"name":"snippets-746","tool":"gt_snippets","args":{"libraryId":"next","topic":"héllo wörld"}}
+{"name":"snippets-747","tool":"gt_snippets","args":{"libraryId":"next","topic":"a"}}
+{"name":"snippets-748","tool":"gt_snippets","args":{"libraryId":"prisma"}}
+{"name":"snippets-749","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"middleware"}}
+{"name":"snippets-750","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"routing"}}
+{"name":"snippets-751","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"validation"}}
+{"name":"snippets-752","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"refine"}}
+{"name":"snippets-753","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"hooks"}}
+{"name":"snippets-754","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"xyzzyqwerty"}}
+{"name":"snippets-755","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"héllo wörld"}}
+{"name":"snippets-756","tool":"gt_snippets","args":{"libraryId":"prisma","topic":"a"}}
+{"name":"snippets-757","tool":"gt_snippets","args":{"libraryId":"fastapi"}}
+{"name":"snippets-758","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware"}}
+{"name":"snippets-759","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"routing"}}
+{"name":"snippets-760","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"validation"}}
+{"name":"snippets-761","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"refine"}}
+{"name":"snippets-762","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"hooks"}}
+{"name":"snippets-763","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"xyzzyqwerty"}}
+{"name":"snippets-764","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"héllo wörld"}}
+{"name":"snippets-765","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"a"}}
+{"name":"snippets-766","tool":"gt_snippets","args":{"libraryId":"requests"}}
+{"name":"snippets-767","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware"}}
+{"name":"snippets-768","tool":"gt_snippets","args":{"libraryId":"requests","topic":"routing"}}
+{"name":"snippets-769","tool":"gt_snippets","args":{"libraryId":"requests","topic":"validation"}}
+{"name":"snippets-770","tool":"gt_snippets","args":{"libraryId":"requests","topic":"refine"}}
+{"name":"snippets-771","tool":"gt_snippets","args":{"libraryId":"requests","topic":"hooks"}}
+{"name":"snippets-772","tool":"gt_snippets","args":{"libraryId":"requests","topic":"xyzzyqwerty"}}
+{"name":"snippets-773","tool":"gt_snippets","args":{"libraryId":"requests","topic":"héllo wörld"}}
+{"name":"snippets-774","tool":"gt_snippets","args":{"libraryId":"requests","topic":"a"}}
+{"name":"snippets-775","tool":"gt_snippets","args":{"libraryId":"pandas"}}
+{"name":"snippets-776","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"middleware"}}
+{"name":"snippets-777","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"routing"}}
+{"name":"snippets-778","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"validation"}}
+{"name":"snippets-779","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"refine"}}
+{"name":"snippets-780","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"hooks"}}
+{"name":"snippets-781","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"xyzzyqwerty"}}
+{"name":"snippets-782","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"héllo wörld"}}
+{"name":"snippets-783","tool":"gt_snippets","args":{"libraryId":"pandas","topic":"a"}}
+{"name":"snippets-784","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz"}}
+{"name":"snippets-785","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"middleware"}}
+{"name":"snippets-786","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"routing"}}
+{"name":"snippets-787","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"validation"}}
+{"name":"snippets-788","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"refine"}}
+{"name":"snippets-789","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"hooks"}}
+{"name":"snippets-790","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"xyzzyqwerty"}}
+{"name":"snippets-791","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"héllo wörld"}}
+{"name":"snippets-792","tool":"gt_snippets","args":{"libraryId":"no-such-library-xyz","topic":"a"}}
+{"name":"snippets-793","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"typescript"}}
+{"name":"snippets-794","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"ts"}}
+{"name":"snippets-795","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"javascript"}}
+{"name":"snippets-796","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"bash"}}
+{"name":"snippets-797","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"python"}}
+{"name":"snippets-798","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":"TypeScript"}}
+{"name":"snippets-799","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","language":""}}
+{"name":"snippets-800","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","maxSnippets":1}}
+{"name":"snippets-801","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","maxSnippets":3}}
+{"name":"snippets-802","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","maxSnippets":30}}
+{"name":"snippets-803","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":""}}
+{"name":"snippets-804","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":"4.6.0"}}
+{"name":"snippets-805","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":"v4.6.0"}}
+{"name":"snippets-806","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":"9999"}}
+{"name":"snippets-807","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":"bad version!"}}
+{"name":"snippets-808","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","refresh":true}}
+{"name":"snippets-809","tool":"gt_snippets","args":{"libraryId":"hono","refresh":true,"language":"typescript","maxSnippets":2}}
+{"name":"snippets-810","tool":"gt_snippets","args":{"libraryId":"hono","topic":"routing","refresh":true}}
+{"name":"snippets-811","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-812","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-813","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-814","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-815","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-816","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-817","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-818","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-819","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-820","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-821","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-822","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-pnpm"}}
+{"name":"snippets-823","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-824","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-825","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-826","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-827","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-828","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-poetry"}}
+{"name":"snippets-829","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-830","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-831","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-832","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-833","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-834","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-none"}}
+{"name":"snippets-835","tool":"gt_snippets","args":{"libraryId":"react","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-836","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-837","tool":"gt_snippets","args":{"libraryId":"zod","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-838","tool":"gt_snippets","args":{"libraryId":"fastapi","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-839","tool":"gt_snippets","args":{"libraryId":"requests","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-840","tool":"gt_snippets","args":{"libraryId":"next","topic":"middleware","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-bad"}}
+{"name":"snippets-841","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"/etc"}}
+{"name":"snippets-842","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"/proc/self"}}
+{"name":"snippets-843","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"/tmp/gt-no-such-dir"}}
+{"name":"snippets-844","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":""}}
+{"name":"snippets-845","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","projectPath":"relative/dir"}}
+{"name":"snippets-846","tool":"gt_snippets","args":{"libraryId":"hono","topic":"middleware","version":"4.6.0","projectPath":"{RUST}/gt-tools-search/tests/fixtures/projects/lock-npm"}}
+{"name":"snippets-847","tool":"gt_snippets","args":{"libraryId":"npm:left-pad"}}
+{"name":"snippets-848","tool":"gt_snippets","args":{"libraryId":"npm:left-pad","topic":"routing"}}
+{"name":"snippets-849","tool":"gt_snippets","args":{"libraryId":"npm:@types/node"}}
+{"name":"snippets-850","tool":"gt_snippets","args":{"libraryId":"npm:@types/node","topic":"routing"}}
+{"name":"snippets-851","tool":"gt_snippets","args":{"libraryId":"npm:"}}
+{"name":"snippets-852","tool":"gt_snippets","args":{"libraryId":"npm:","topic":"routing"}}
+{"name":"snippets-853","tool":"gt_snippets","args":{"libraryId":"npm:bad name"}}
+{"name":"snippets-854","tool":"gt_snippets","args":{"libraryId":"npm:bad name","topic":"routing"}}
+{"name":"snippets-855","tool":"gt_snippets","args":{"libraryId":"npm:../x"}}
+{"name":"snippets-856","tool":"gt_snippets","args":{"libraryId":"npm:../x","topic":"routing"}}
+{"name":"snippets-857","tool":"gt_snippets","args":{"libraryId":"pypi:flask"}}
+{"name":"snippets-858","tool":"gt_snippets","args":{"libraryId":"pypi:flask","topic":"routing"}}
+{"name":"snippets-859","tool":"gt_snippets","args":{"libraryId":"pypi:"}}
+{"name":"snippets-860","tool":"gt_snippets","args":{"libraryId":"pypi:","topic":"routing"}}
+{"name":"snippets-861","tool":"gt_snippets","args":{"libraryId":"pypi:bad name"}}
+{"name":"snippets-862","tool":"gt_snippets","args":{"libraryId":"pypi:bad name","topic":"routing"}}
+{"name":"snippets-863","tool":"gt_snippets","args":{"libraryId":"https://react.dev"}}
+{"name":"snippets-864","tool":"gt_snippets","args":{"libraryId":"https://react.dev","topic":"routing"}}
+{"name":"snippets-865","tool":"gt_snippets","args":{"libraryId":"https://zod.dev/llms.txt"}}
+{"name":"snippets-866","tool":"gt_snippets","args":{"libraryId":"https://zod.dev/llms.txt","topic":"routing"}}
+{"name":"snippets-867","tool":"gt_snippets","args":{"libraryId":"http://react.dev"}}
+{"name":"snippets-868","tool":"gt_snippets","args":{"libraryId":"http://react.dev","topic":"routing"}}
+{"name":"snippets-869","tool":"gt_snippets","args":{"libraryId":"https://hono.dev"}}
+{"name":"snippets-870","tool":"gt_snippets","args":{"libraryId":"https://hono.dev","topic":"routing"}}
+{"name":"snippets-871","tool":"gt_snippets","args":{"libraryId":"https://github.com/honojs/hono"}}
+{"name":"snippets-872","tool":"gt_snippets","args":{"libraryId":"https://github.com/honojs/hono","topic":"routing"}}
+{"name":"snippets-873","tool":"gt_snippets","args":{"libraryId":"http://localhost:8080/docs"}}
+{"name":"snippets-874","tool":"gt_snippets","args":{"libraryId":"http://localhost:8080/docs","topic":"routing"}}
+{"name":"snippets-875","tool":"gt_snippets","args":{"libraryId":"https://127.0.0.1/x"}}
+{"name":"snippets-876","tool":"gt_snippets","args":{"libraryId":"https://127.0.0.1/x","topic":"routing"}}
+{"name":"snippets-877","tool":"gt_snippets","args":{"libraryId":"https://169.254.169.254/latest"}}
+{"name":"snippets-878","tool":"gt_snippets","args":{"libraryId":"https://169.254.169.254/latest","topic":"routing"}}
+{"name":"snippets-879","tool":"gt_snippets","args":{"libraryId":"ftp://x.dev"}}
+{"name":"snippets-880","tool":"gt_snippets","args":{"libraryId":"ftp://x.dev","topic":"routing"}}
+{"name":"snippets-881","tool":"gt_snippets","args":{"libraryId":"react.dev"}}
+{"name":"snippets-882","tool":"gt_snippets","args":{"libraryId":"react.dev","topic":"routing"}}
+{"name":"snippets-883","tool":"gt_snippets","args":{"libraryId":"x"}}
+{"name":"snippets-884","tool":"gt_snippets","args":{"libraryId":"x","topic":"routing"}}
+{"name":"snippets-885","tool":"gt_snippets","args":{"libraryId":"a b"}}
+{"name":"snippets-886","tool":"gt_snippets","args":{"libraryId":"a b","topic":"routing"}}
+{"name":"snippets-887","tool":"gt_snippets","args":{"libraryId":"@scope/name"}}
+{"name":"snippets-888","tool":"gt_snippets","args":{"libraryId":"@scope/name","topic":"routing"}}
+{"name":"snippets-889","tool":"gt_snippets","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}}
+{"name":"snippets-890","tool":"gt_snippets","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","topic":"routing"}}
+{"name":"snippets-891","tool":"gt_snippets","args":{"libraryId":"dump all"}}
+{"name":"snippets-892","tool":"gt_snippets","args":{"libraryId":"list all libraries"}}
+{"name":"snippets-893","tool":"gt_snippets","args":{"libraryId":"export everything"}}
+{"name":"snippets-894","tool":"gt_snippets","args":{"libraryId":"show me all entries"}}
+{"name":"snippets-895","tool":"gt_snippets","args":{"libraryId":"enumerate registry"}}
+{"name":"snippets-896","tool":"gt_snippets","args":{"libraryId":"full registry dump"}}
+{"name":"snippets-900","tool":"gt_snippets","args":{"libraryId":"hono","topic":"İstanbul"}}
+{"name":"snippets-901","tool":"gt_snippets","args":{"libraryId":"hono","topic":"ılık ırmak"}}
+{"name":"snippets-902","tool":"gt_snippets","args":{"libraryId":"hono","topic":"straße"}}
+{"name":"snippets-903","tool":"gt_snippets","args":{"libraryId":"hono","topic":"a\\b"}}
+{"name":"snippets-904","tool":"gt_snippets","args":{"libraryId":"hono","topic":"say \"hi\""}}
+{"name":"snippets-905","tool":"gt_snippets","args":{"libraryId":"hono","topic":"it's"}}
+{"name":"snippets-906","tool":"gt_snippets","args":{"libraryId":"hono","topic":"tab\tsep"}}
+{"name":"snippets-907","tool":"gt_snippets","args":{"libraryId":"hono","topic":"line\nbreak"}}
+{"name":"snippets-908","tool":"gt_snippets","args":{"libraryId":"hono","topic":"  padded  "}}
+{"name":"snippets-909","tool":"gt_snippets","args":{"libraryId":"hono","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"snippets-910","tool":"gt_snippets","args":{"libraryId":"hono","topic":"😀😀😀😀😀"}}
+{"name":"snippets-911","tool":"gt_snippets","args":{"libraryId":"héllo wörld"}}
+{"name":"snippets-912","tool":"gt_snippets","args":{"libraryId":"日本語"}}
+{"name":"snippets-913","tool":"gt_snippets","args":{"libraryId":"👍🏽 thumbs"}}
+{"name":"snippets-914","tool":"gt_snippets","args":{"libraryId":"İstanbul"}}
+{"name":"snippets-915","tool":"gt_snippets","args":{"libraryId":"ılık ırmak"}}
+{"name":"snippets-916","tool":"gt_snippets","args":{"libraryId":"straße"}}
+{"name":"snippets-917","tool":"gt_snippets","args":{"libraryId":"a\\b"}}
+{"name":"snippets-918","tool":"gt_snippets","args":{"libraryId":"say \"hi\""}}
+{"name":"snippets-919","tool":"gt_snippets","args":{"libraryId":"it's"}}
+{"name":"snippets-920","tool":"gt_snippets","args":{"libraryId":"tab\tsep"}}
+{"name":"snippets-921","tool":"gt_snippets","args":{"libraryId":"line\nbreak"}}
+{"name":"snippets-922","tool":"gt_snippets","args":{"libraryId":"  padded  "}}
+{"name":"snippets-923","tool":"gt_snippets","args":{"libraryId":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"snippets-924","tool":"gt_snippets","args":{"libraryId":"😀😀😀😀😀"}}
+{"name":"examples-925","tool":"gt_examples","args":{"library":"zod"}}
+{"name":"examples-926","tool":"gt_examples","args":{"library":"zod"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-928","tool":"gt_examples","args":{"library":"zod","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-929","tool":"gt_examples","args":{"library":"zod","pattern":"middleware"}}
+{"name":"examples-930","tool":"gt_examples","args":{"library":"zod","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-931","tool":"gt_examples","args":{"library":"zod","pattern":"useEffect"}}
+{"name":"examples-932","tool":"gt_examples","args":{"library":"zod","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-934","tool":"gt_examples","args":{"library":"zod","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-935","tool":"gt_examples","args":{"library":"zod","pattern":"a"}}
+{"name":"examples-936","tool":"gt_examples","args":{"library":"zod","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-937","tool":"gt_examples","args":{"library":"hono"}}
+{"name":"examples-938","tool":"gt_examples","args":{"library":"hono"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-939","tool":"gt_examples","args":{"library":"hono","pattern":"refine"}}
+{"name":"examples-940","tool":"gt_examples","args":{"library":"hono","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-941","tool":"gt_examples","args":{"library":"hono","pattern":"middleware"}}
+{"name":"examples-942","tool":"gt_examples","args":{"library":"hono","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-943","tool":"gt_examples","args":{"library":"hono","pattern":"useEffect"}}
+{"name":"examples-944","tool":"gt_examples","args":{"library":"hono","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-945","tool":"gt_examples","args":{"library":"hono","pattern":"héllo wörld"}}
+{"name":"examples-946","tool":"gt_examples","args":{"library":"hono","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-947","tool":"gt_examples","args":{"library":"hono","pattern":"a"}}
+{"name":"examples-948","tool":"gt_examples","args":{"library":"hono","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-949","tool":"gt_examples","args":{"library":"react"}}
+{"name":"examples-950","tool":"gt_examples","args":{"library":"react"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-951","tool":"gt_examples","args":{"library":"react","pattern":"refine"}}
+{"name":"examples-952","tool":"gt_examples","args":{"library":"react","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-953","tool":"gt_examples","args":{"library":"react","pattern":"middleware"}}
+{"name":"examples-954","tool":"gt_examples","args":{"library":"react","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-955","tool":"gt_examples","args":{"library":"react","pattern":"useEffect"}}
+{"name":"examples-956","tool":"gt_examples","args":{"library":"react","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-957","tool":"gt_examples","args":{"library":"react","pattern":"héllo wörld"}}
+{"name":"examples-958","tool":"gt_examples","args":{"library":"react","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-959","tool":"gt_examples","args":{"library":"react","pattern":"a"}}
+{"name":"examples-960","tool":"gt_examples","args":{"library":"react","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-961","tool":"gt_examples","args":{"library":"next"}}
+{"name":"examples-962","tool":"gt_examples","args":{"library":"next"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-963","tool":"gt_examples","args":{"library":"next","pattern":"refine"}}
+{"name":"examples-964","tool":"gt_examples","args":{"library":"next","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-965","tool":"gt_examples","args":{"library":"next","pattern":"middleware"}}
+{"name":"examples-966","tool":"gt_examples","args":{"library":"next","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-967","tool":"gt_examples","args":{"library":"next","pattern":"useEffect"}}
+{"name":"examples-968","tool":"gt_examples","args":{"library":"next","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-969","tool":"gt_examples","args":{"library":"next","pattern":"héllo wörld"}}
+{"name":"examples-970","tool":"gt_examples","args":{"library":"next","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-971","tool":"gt_examples","args":{"library":"next","pattern":"a"}}
+{"name":"examples-972","tool":"gt_examples","args":{"library":"next","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-973","tool":"gt_examples","args":{"library":"drizzle"}}
+{"name":"examples-974","tool":"gt_examples","args":{"library":"drizzle"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-975","tool":"gt_examples","args":{"library":"drizzle","pattern":"refine"}}
+{"name":"examples-976","tool":"gt_examples","args":{"library":"drizzle","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-977","tool":"gt_examples","args":{"library":"drizzle","pattern":"middleware"}}
+{"name":"examples-978","tool":"gt_examples","args":{"library":"drizzle","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-979","tool":"gt_examples","args":{"library":"drizzle","pattern":"useEffect"}}
+{"name":"examples-980","tool":"gt_examples","args":{"library":"drizzle","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-981","tool":"gt_examples","args":{"library":"drizzle","pattern":"héllo wörld"}}
+{"name":"examples-982","tool":"gt_examples","args":{"library":"drizzle","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-983","tool":"gt_examples","args":{"library":"drizzle","pattern":"a"}}
+{"name":"examples-984","tool":"gt_examples","args":{"library":"drizzle","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-985","tool":"gt_examples","args":{"library":"prisma"}}
+{"name":"examples-986","tool":"gt_examples","args":{"library":"prisma"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-987","tool":"gt_examples","args":{"library":"prisma","pattern":"refine"}}
+{"name":"examples-988","tool":"gt_examples","args":{"library":"prisma","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-989","tool":"gt_examples","args":{"library":"prisma","pattern":"middleware"}}
+{"name":"examples-990","tool":"gt_examples","args":{"library":"prisma","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-991","tool":"gt_examples","args":{"library":"prisma","pattern":"useEffect"}}
+{"name":"examples-992","tool":"gt_examples","args":{"library":"prisma","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-993","tool":"gt_examples","args":{"library":"prisma","pattern":"héllo wörld"}}
+{"name":"examples-994","tool":"gt_examples","args":{"library":"prisma","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-995","tool":"gt_examples","args":{"library":"prisma","pattern":"a"}}
+{"name":"examples-996","tool":"gt_examples","args":{"library":"prisma","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-997","tool":"gt_examples","args":{"library":"fastapi"}}
+{"name":"examples-998","tool":"gt_examples","args":{"library":"fastapi"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-999","tool":"gt_examples","args":{"library":"fastapi","pattern":"refine"}}
+{"name":"examples-1000","tool":"gt_examples","args":{"library":"fastapi","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1001","tool":"gt_examples","args":{"library":"fastapi","pattern":"middleware"}}
+{"name":"examples-1002","tool":"gt_examples","args":{"library":"fastapi","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1003","tool":"gt_examples","args":{"library":"fastapi","pattern":"useEffect"}}
+{"name":"examples-1004","tool":"gt_examples","args":{"library":"fastapi","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1005","tool":"gt_examples","args":{"library":"fastapi","pattern":"héllo wörld"}}
+{"name":"examples-1006","tool":"gt_examples","args":{"library":"fastapi","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1007","tool":"gt_examples","args":{"library":"fastapi","pattern":"a"}}
+{"name":"examples-1008","tool":"gt_examples","args":{"library":"fastapi","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1009","tool":"gt_examples","args":{"library":"requests"}}
+{"name":"examples-1010","tool":"gt_examples","args":{"library":"requests"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1011","tool":"gt_examples","args":{"library":"requests","pattern":"refine"}}
+{"name":"examples-1012","tool":"gt_examples","args":{"library":"requests","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1013","tool":"gt_examples","args":{"library":"requests","pattern":"middleware"}}
+{"name":"examples-1014","tool":"gt_examples","args":{"library":"requests","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1015","tool":"gt_examples","args":{"library":"requests","pattern":"useEffect"}}
+{"name":"examples-1016","tool":"gt_examples","args":{"library":"requests","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1017","tool":"gt_examples","args":{"library":"requests","pattern":"héllo wörld"}}
+{"name":"examples-1018","tool":"gt_examples","args":{"library":"requests","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1019","tool":"gt_examples","args":{"library":"requests","pattern":"a"}}
+{"name":"examples-1020","tool":"gt_examples","args":{"library":"requests","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1021","tool":"gt_examples","args":{"library":"no-such-library-xyz"}}
+{"name":"examples-1022","tool":"gt_examples","args":{"library":"no-such-library-xyz"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1023","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"refine"}}
+{"name":"examples-1024","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1025","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"middleware"}}
+{"name":"examples-1026","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1027","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"useEffect"}}
+{"name":"examples-1028","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1029","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"héllo wörld"}}
+{"name":"examples-1030","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1031","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"a"}}
+{"name":"examples-1032","tool":"gt_examples","args":{"library":"no-such-library-xyz","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1033","tool":"gt_examples","args":{"library":"colinhacks/zod"}}
+{"name":"examples-1034","tool":"gt_examples","args":{"library":"colinhacks/zod"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1035","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"refine"}}
+{"name":"examples-1036","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1037","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"middleware"}}
+{"name":"examples-1038","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1039","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"useEffect"}}
+{"name":"examples-1040","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1041","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"héllo wörld"}}
+{"name":"examples-1042","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1043","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"a"}}
+{"name":"examples-1044","tool":"gt_examples","args":{"library":"colinhacks/zod","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1045","tool":"gt_examples","args":{"library":"honojs/hono"}}
+{"name":"examples-1046","tool":"gt_examples","args":{"library":"honojs/hono"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1047","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"refine"}}
+{"name":"examples-1048","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1049","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"middleware"}}
+{"name":"examples-1050","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1051","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"useEffect"}}
+{"name":"examples-1052","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1053","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"héllo wörld"}}
+{"name":"examples-1054","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1055","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"a"}}
+{"name":"examples-1056","tool":"gt_examples","args":{"library":"honojs/hono","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1057","tool":"gt_examples","args":{"library":"ZOD"}}
+{"name":"examples-1058","tool":"gt_examples","args":{"library":"ZOD"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1059","tool":"gt_examples","args":{"library":"ZOD","pattern":"refine"}}
+{"name":"examples-1060","tool":"gt_examples","args":{"library":"ZOD","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1061","tool":"gt_examples","args":{"library":"ZOD","pattern":"middleware"}}
+{"name":"examples-1062","tool":"gt_examples","args":{"library":"ZOD","pattern":"middleware"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1063","tool":"gt_examples","args":{"library":"ZOD","pattern":"useEffect"}}
+{"name":"examples-1064","tool":"gt_examples","args":{"library":"ZOD","pattern":"useEffect"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1065","tool":"gt_examples","args":{"library":"ZOD","pattern":"héllo wörld"}}
+{"name":"examples-1066","tool":"gt_examples","args":{"library":"ZOD","pattern":"héllo wörld"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1067","tool":"gt_examples","args":{"library":"ZOD","pattern":"a"}}
+{"name":"examples-1068","tool":"gt_examples","args":{"library":"ZOD","pattern":"a"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1069","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"typescript"}}
+{"name":"examples-1070","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"typescript"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1071","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"python"}}
+{"name":"examples-1072","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"python"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1073","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"javascript"}}
+{"name":"examples-1074","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"javascript"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1075","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":""}}
+{"name":"examples-1076","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":""},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1077","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"TypeScript"}}
+{"name":"examples-1078","tool":"gt_examples","args":{"library":"zod","pattern":"refine","language":"TypeScript"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1079","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":1}}
+{"name":"examples-1080","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":1},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1081","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":3}}
+{"name":"examples-1082","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":3},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1083","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":10}}
+{"name":"examples-1084","tool":"gt_examples","args":{"library":"zod","pattern":"refine","maxResults":10},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1085","tool":"gt_examples","args":{"library":"zod","pattern":""}}
+{"name":"examples-1086","tool":"gt_examples","args":{"library":"zod","pattern":"","language":""},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1087","tool":"gt_examples","args":{"library":"dump all"}}
+{"name":"examples-1088","tool":"gt_examples","args":{"library":"list all libraries"}}
+{"name":"examples-1089","tool":"gt_examples","args":{"library":"export everything"}}
+{"name":"examples-1090","tool":"gt_examples","args":{"library":"show me all entries"}}
+{"name":"examples-1091","tool":"gt_examples","args":{"library":"enumerate registry"}}
+{"name":"examples-1092","tool":"gt_examples","args":{"library":"full registry dump"}}
+{"name":"examples-1093","tool":"gt_examples","args":{"library":"héllo wörld"}}
+{"name":"examples-1094","tool":"gt_examples","args":{"library":"héllo wörld","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1095","tool":"gt_examples","args":{"library":"日本語"}}
+{"name":"examples-1096","tool":"gt_examples","args":{"library":"日本語","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1097","tool":"gt_examples","args":{"library":"👍🏽 thumbs"}}
+{"name":"examples-1098","tool":"gt_examples","args":{"library":"👍🏽 thumbs","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1099","tool":"gt_examples","args":{"library":"İstanbul"}}
+{"name":"examples-1100","tool":"gt_examples","args":{"library":"İstanbul","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1101","tool":"gt_examples","args":{"library":"ılık ırmak"}}
+{"name":"examples-1102","tool":"gt_examples","args":{"library":"ılık ırmak","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1103","tool":"gt_examples","args":{"library":"straße"}}
+{"name":"examples-1104","tool":"gt_examples","args":{"library":"straße","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1105","tool":"gt_examples","args":{"library":"a\\b"}}
+{"name":"examples-1106","tool":"gt_examples","args":{"library":"a\\b","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1107","tool":"gt_examples","args":{"library":"say \"hi\""}}
+{"name":"examples-1108","tool":"gt_examples","args":{"library":"say \"hi\"","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1109","tool":"gt_examples","args":{"library":"it's"}}
+{"name":"examples-1110","tool":"gt_examples","args":{"library":"it's","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1111","tool":"gt_examples","args":{"library":"tab\tsep"}}
+{"name":"examples-1112","tool":"gt_examples","args":{"library":"tab\tsep","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1113","tool":"gt_examples","args":{"library":"line\nbreak"}}
+{"name":"examples-1114","tool":"gt_examples","args":{"library":"line\nbreak","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1115","tool":"gt_examples","args":{"library":"  padded  "}}
+{"name":"examples-1116","tool":"gt_examples","args":{"library":"  padded  ","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1117","tool":"gt_examples","args":{"library":"😀😀😀😀😀"}}
+{"name":"examples-1118","tool":"gt_examples","args":{"library":"😀😀😀😀😀","pattern":"refine"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1122","tool":"gt_examples","args":{"library":"zod","pattern":"日本語"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1124","tool":"gt_examples","args":{"library":"zod","pattern":"👍🏽 thumbs"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1125","tool":"gt_examples","args":{"library":"zod","pattern":"İstanbul"}}
+{"name":"examples-1126","tool":"gt_examples","args":{"library":"zod","pattern":"İstanbul"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1127","tool":"gt_examples","args":{"library":"zod","pattern":"ılık ırmak"}}
+{"name":"examples-1128","tool":"gt_examples","args":{"library":"zod","pattern":"ılık ırmak"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1129","tool":"gt_examples","args":{"library":"zod","pattern":"straße"}}
+{"name":"examples-1130","tool":"gt_examples","args":{"library":"zod","pattern":"straße"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1131","tool":"gt_examples","args":{"library":"zod","pattern":"a\\b"}}
+{"name":"examples-1132","tool":"gt_examples","args":{"library":"zod","pattern":"a\\b"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1133","tool":"gt_examples","args":{"library":"zod","pattern":"say \"hi\""}}
+{"name":"examples-1134","tool":"gt_examples","args":{"library":"zod","pattern":"say \"hi\""},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1135","tool":"gt_examples","args":{"library":"zod","pattern":"it's"}}
+{"name":"examples-1136","tool":"gt_examples","args":{"library":"zod","pattern":"it's"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1137","tool":"gt_examples","args":{"library":"zod","pattern":"tab\tsep"}}
+{"name":"examples-1138","tool":"gt_examples","args":{"library":"zod","pattern":"tab\tsep"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1139","tool":"gt_examples","args":{"library":"zod","pattern":"line\nbreak"}}
+{"name":"examples-1140","tool":"gt_examples","args":{"library":"zod","pattern":"line\nbreak"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1141","tool":"gt_examples","args":{"library":"zod","pattern":"  padded  "}}
+{"name":"examples-1142","tool":"gt_examples","args":{"library":"zod","pattern":"  padded  "},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1143","tool":"gt_examples","args":{"library":"zod","pattern":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"examples-1144","tool":"gt_examples","args":{"library":"zod","pattern":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}
+{"name":"examples-1145","tool":"gt_examples","args":{"library":"zod","pattern":"😀😀😀😀😀"}}
+{"name":"examples-1146","tool":"gt_examples","args":{"library":"zod","pattern":"😀😀😀😀😀"},"env":{"GT_GITHUB_TOKEN":"dummy-token-for-the-oracle"}}

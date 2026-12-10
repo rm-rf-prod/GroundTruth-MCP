@@ -1,0 +1,81 @@
+{
+  "unit": "src/utils/evidence/",
+  "files": 11,
+  "fingerprint": "d5ffbd15c93e41ef",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 1359,
+  "cases_hash": "9d003e51762631cf",
+  "coverage": {
+    "lines": 912,
+    "reached": 453,
+    "files": [
+      {
+        "file": "src/config.ts",
+        "lines": 63,
+        "reached": 55,
+        "missed": "26-27, 34, 36-38, 45-46"
+      },
+      {
+        "file": "src/constants.ts",
+        "lines": 90,
+        "reached": 88,
+        "missed": "26-27"
+      },
+      {
+        "file": "src/sources/topic-synonyms.ts",
+        "lines": 76,
+        "reached": 76,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/bm25.ts",
+        "lines": 98,
+        "reached": 19,
+        "missed": "16-22, 24-25, 27-34, 36, 38-39, 41-46, 48-51, 53-57, 59-75, 77-78, 80-81, 88-93, 95-105, 107-112"
+      },
+      {
+        "file": "src/utils/evidence/match.ts",
+        "lines": 129,
+        "reached": 75,
+        "missed": "84-100, 102-105, 107-113, 115-117, 119-126, 128-134, 136-138, 140-142, 144-145"
+      },
+      {
+        "file": "src/utils/evidence/render.ts",
+        "lines": 103,
+        "reached": 61,
+        "missed": "15-26, 28-52, 56-60"
+      },
+      {
+        "file": "src/utils/extract.ts",
+        "lines": 119,
+        "reached": 19,
+        "missed": "16-20, 22-27, 29-32, 34-36, 38-41, 43, 45-47, 49-52, 54-55, 57-60, 62-66, 68-74, 76-84, 86-101, 103-108, 110-112, 114-121, 129-138"
+      },
+      {
+        "file": "src/utils/sections.ts",
+        "lines": 86,
+        "reached": 11,
+        "missed": "14-22, 25-28, 30-50, 52-59, 61-63, 65-77, 79-88, 90-94, 96-97"
+      },
+      {
+        "file": "src/utils/tokenize.ts",
+        "lines": 56,
+        "reached": 26,
+        "missed": "4-9, 16-17, 21-26, 34-42, 51-53, 57-60"
+      },
+      {
+        "file": "src/utils/version-band.ts",
+        "lines": 92,
+        "reached": 23,
+        "missed": "8-14, 17-28, 45-51, 53-56, 58-77, 79-92, 94-98"
+      }
+    ]
+  },
+  "generated": 1359,
+  "dropped": 0,
+  "inapplicable": 0
+}

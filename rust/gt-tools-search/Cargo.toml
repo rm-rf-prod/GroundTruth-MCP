@@ -1,0 +1,38 @@
+[package]
+name = "gt-tools-search"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "The gt_resolve_library, gt_search, gt_dispatch, gt_snippets and gt_examples tools of the GroundTruth Rust port (src/tools/resolve.ts, search.ts, dispatch.ts, snippets.ts, examples*.ts)"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+gt-net = { path = "../gt-net" }
+gt-sources = { path = "../gt-sources" }
+gt-utils = { path = "../gt-utils" }
+gt-docs = { path = "../gt-docs" }
+gt-svc = { path = "../gt-svc" }
+gt-snippets = { path = "../gt-snippets" }
+gt-tools-audit = { path = "../gt-tools-audit" }
+gt-tools-docs = { path = "../gt-tools-docs" }
+futures = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[dev-dependencies]
+gt-core = { path = "../gt-core", features = ["test-support"] }
+gt-net = { path = "../gt-net", features = ["test-support"] }
+gt-docs = { path = "../gt-docs", features = ["test-support"] }
+gt-svc = { path = "../gt-svc", features = ["test-support"] }
+tempfile = "3"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

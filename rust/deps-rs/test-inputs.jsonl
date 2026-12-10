@@ -1,0 +1,6 @@
+{"fn":"parseNotebookDependencies","args":[["%pip install -q -U pandas==2.1.0 'numpy>=1.26' scikit-learn[extra]","!pip install --upgrade requests~=2.31 httpx # http client","%conda install -c conda-forge -y scipy=1.11 conda-forge::networkx","!python -m pip install --index-url https://example.org/simple matplotlib"]]}
+{"fn":"parseNotebookDependencies","args":[["%pip install -r requirements.txt ./local git+https://github.com/a/b.git ."]]}
+{"fn":"parseNotebookDependencies","args":[["import numpy as np\nimport pandas as pd, matplotlib.pyplot as plt\nfrom sklearn.model_selection import train_test_split\n    import torch"]]}
+{"fn":"parseNotebookDependencies","args":[["import os\nimport re\nimport json\nimport sys\nfrom pathlib import Path\nfrom typing import List\nimport math, time, logging, io, string"]]}
+{"fn":"parseNotebookDependencies","args":[["from . import helpers\nfrom my_local_module import f\nimport my_local_module","%load_ext autoreload"]]}
+{"fn":"parseNotebookDependencies","args":[["import numpy","%pip install numpy","from numpy import array"]]}

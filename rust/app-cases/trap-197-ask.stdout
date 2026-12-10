@@ -1,0 +1,21 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Dispatch — routed to `gt_search`
+
+> Confidence: **55%**  •  Reason: no specific tool matched — defaulting to freeform search
+
+## Recommended call
+```json
+{
+  "tool": "gt_search",
+  "args": {
+    "query": "é"
+  }
+}
+```
+
+## Why this routing?
+No specific library or scope detected. `gt_search` is the catch-all: any topic, any web standard, any best-practice page.
+
+## Next step
+Invoke the recommended tool with the args above. The arguments are checked against the target tool's required fields. If the routing looks wrong, fall back to `gt_search({ query: "é" })` — it never fails to return *something* useful.

@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["search", "日本語"]
+status.code = 0
+fs.sandbox = true

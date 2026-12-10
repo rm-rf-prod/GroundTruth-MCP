@@ -1,0 +1,1 @@
+$: doubled = count * 2;

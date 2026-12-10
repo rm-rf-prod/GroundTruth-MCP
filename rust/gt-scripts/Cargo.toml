@@ -1,0 +1,50 @@
+[package]
+name = "gt-scripts"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "The scripts/ and postinstall.mjs of the GroundTruth MCP original, as a library and the gt-scripts binary"
+
+[lib]
+name = "gt_scripts"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gt-scripts"
+path = "src/main.rs"
+required-features = ["postinstall", "check-urls"]
+
+[features]
+default = ["postinstall", "check-urls"]
+# shared helpers of the in-crate and integration tests
+test-support = ["dep:tempfile", "gt-scripts-core/test-support"]
+# install key handling: reuses the hardened key file code of gt-utils
+postinstall = ["dep:gt-utils"]
+# link checker: tokio and reqwest
+check-urls = ["dep:reqwest", "dep:tokio", "dep:futures"]
+
+[dependencies]
+gt-scripts-core = { path = "../gt-scripts-core" }
+gt-core = { path = "../gt-core" }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+gt-utils = { path = "../gt-utils", optional = true }
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls"], optional = true }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "net"], optional = true }
+futures = { version = "0.3", optional = true }
+url = "2"
+tempfile = { version = "3", optional = true }
+
+[dev-dependencies]
+gt-core = { path = "../gt-core" }
+serde_json = "1"
+gt-scripts = { path = ".", features = ["test-support"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "net", "io-util"] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"
+unsafe_code = "forbid"

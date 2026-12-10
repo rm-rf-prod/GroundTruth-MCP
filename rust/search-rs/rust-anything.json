@@ -1,0 +1,252 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/search/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "search-rs",
+  "exports": [
+    {
+      "name": "buildDirectDocsUrls",
+      "file": "src/services/search/candidates.ts",
+      "line": 24,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Array<{ url: string; name: string }>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildJinaFallbackUrls",
+      "file": "src/services/search/candidates.ts",
+      "line": 86,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Array<{ url: string; name: string }>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "absorb",
+      "file": "src/services/search/fetch-topic.ts",
+      "line": 54,
+      "params": [
+        {
+          "name": "fetched",
+          "ts_type": "SearchSource[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "results",
+          "ts_type": "SearchSource[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "limit",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "mutates": [
+        "results"
+      ]
+    },
+    {
+      "name": "findTopicUrls",
+      "file": "src/services/search/topic-match.ts",
+      "line": 23,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Array<{ urls: string[]; name: string }>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractHrefUrls",
+      "file": "src/services/search/url-rank.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractUrlsFromHtml",
+      "file": "src/services/search/url-rank.ts",
+      "line": 42,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractDDGUrls",
+      "file": "src/services/search/url-rank.ts",
+      "line": 83,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isAuthoritativeUrl",
+      "file": "src/services/search/url-rank.ts",
+      "line": 104,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "scoreDocUrl",
+      "file": "src/services/search/url-rank.ts",
+      "line": 116,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "collectSearchSources",
+      "file": "src/services/search/collect.ts",
+      "line": 18,
+      "reason": "network: the whole sourcing pipeline (registry docs, topic pages, MDN, search engines, DevDocs, Jina)"
+    },
+    {
+      "name": "searchMDN",
+      "file": "src/services/search/engines.ts",
+      "line": 8,
+      "reason": "network: MDN search API, memoised in the doc cache"
+    },
+    {
+      "name": "webSearch",
+      "file": "src/services/search/engines.ts",
+      "line": 10,
+      "reason": "network: DuckDuckGo, SearXNG and Mojeek, memoised in the doc cache"
+    },
+    {
+      "name": "searchDDGInstant",
+      "file": "src/services/search/engines.ts",
+      "line": 44,
+      "reason": "network: DuckDuckGo instant answer API"
+    },
+    {
+      "name": "fetchTopicContent",
+      "file": "src/services/search/fetch-topic.ts",
+      "line": 16,
+      "reason": "network: fetches a page, then reads and writes the doc cache"
+    },
+    {
+      "name": "fetchAll",
+      "file": "src/services/search/fetch-topic.ts",
+      "line": 67,
+      "reason": "network: fans out page fetches with a grace window"
+    },
+    {
+      "name": "addWebSearchSources",
+      "file": "src/services/search/fetch-topic.ts",
+      "line": 90,
+      "reason": "network: web search, then page fetches"
+    },
+    {
+      "name": "registryMatches",
+      "file": "src/services/search/registry-match.ts",
+      "line": 35,
+      "reason": "uses `RegistryMatch`, which mentions `The`, a class or library type"
+    },
+    {
+      "name": "remembered",
+      "file": "src/services/search/remember.ts",
+      "line": 7,
+      "reason": "takes or returns a function"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

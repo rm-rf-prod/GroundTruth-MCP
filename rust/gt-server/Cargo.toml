@@ -1,0 +1,52 @@
+[package]
+name = "gt-server"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "MCP layer (stdio and Streamable HTTP), one-shot CLI and entry point of the GroundTruth Rust port"
+
+[lib]
+crate-type = ["rlib"]
+
+[[bin]]
+name = "gt-server-dev"
+path = "src/bin/gt-server-dev.rs"
+required-features = ["dev-bin"]
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+gt-net = { path = "../gt-net", default-features = false }
+gt-registry = { path = "../gt-registry" }
+gt-utils = { path = "../gt-utils", optional = true }
+gt-intent = { path = "../gt-intent", optional = true }
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "macros", "sync", "time", "fs", "net", "io-util", "io-std", "signal"] }
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+hyper = { version = "1", features = ["server", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio", "server", "http1"] }
+http-body-util = "0.1"
+bytes = "1"
+url = "2"
+sha2 = "0.11.3"
+getrandom = "0.3"
+rustix = { version = "1", features = ["fs"] }
+
+[features]
+default = []
+# Dev binary with a stub Host: reads the installed key and the routing table through gt-utils and gt-intent.
+dev-bin = ["dep:gt-utils", "dep:gt-intent"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+tempfile = "3"
+toml = "1"
+gt-net = { path = "../gt-net", default-features = false, features = ["test-support"] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

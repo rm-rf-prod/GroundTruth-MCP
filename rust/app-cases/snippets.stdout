@@ -1,0 +1,154 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Hono Snippets
+> Topic: middleware
+> Source: https://hono.dev/llms-full.txt
+> Indexed: [..] (cache)
+
+---
+
+Found 10 snippets.
+
+### Cloudflare Pages Middleware
+Cloudflare Pages uses its own middleware system that is different from Hono's middleware. You can enable it by exporting onRequest in a file named middleware.ts like this:
+Language: `typescript`
+
+```typescript
+// functions/_middleware.ts
+export async function onRequest(pagesContext) {
+  console.log(`You are accessing ${pagesContext.request.url}`)
+  return await pagesContext.next()
+}
+```
+Source: https://hono.dev/llms-full.txt
+
+### Cloudflare Pages Middleware
+Using handleMiddleware, you can use Hono's middleware as Cloudflare Pages middleware.
+Language: `typescript`
+
+```typescript
+// functions/_middleware.ts
+import { handleMiddleware } from 'hono/cloudflare-pages'
+
+export const onRequest = handleMiddleware(async (c, next) => {
+  console.log(`You are accessing ${c.req.url}`)
+  await next()
+})
+```
+Source: https://hono.dev/llms-full.txt
+
+### Cloudflare Pages Middleware
+You can also use built-in and 3rd party middleware for Hono. For example, to add Basic Authentication, you can use Hono's Basic Authentication Middleware.
+Language: `typescript`
+
+```typescript
+// functions/_middleware.ts
+import { handleMiddleware } from 'hono/cloudflare-pages'
+import { basicAuth } from 'hono/basic-auth'
+
+export const onRequest = handleMiddleware(
+  basicAuth({
+    username: 'hono',
+    password: 'acoolproject',
+  })
+)
+```
+Source: https://hono.dev/llms-full.txt
+
+### Bearer Auth Middleware
+The Bearer Auth Middleware provides authentication by verifying an API token in the Request header. The HTTP clients accessing the endpoint will add the Authorization header with Bearer {token} as the header value. Using curl from the terminal, it would look like this:
+Language: `bash`
+
+```bash
+curl -H 'Authorization: Bearer honoiscool' http://localhost:8787/auth/page
+```
+Source: https://hono.dev/llms-full.txt
+
+### Using verifyWithJwks outside of middleware
+The verifyWithJwks utility function can be used to verify JWT tokens outside of Hono's middleware context, such as in SvelteKit SSR pages or other server-side environments:
+Language: `typescript`
+
+```typescript
+const id_payload = await verifyWithJwks(
+  id_token,
+  {
+    jwks_uri: 'https://your-auth-server/.well-known/jwks.json',
+    allowedAlgorithms: ['RS256'],
+  },
+  {
+    cf: { cacheEverything: true, cacheTtl: 3600 },
+  }
+)
+```
+Source: https://hono.dev/llms-full.txt
+
+### Pretty JSON Middleware
+Pretty JSON middleware enables "JSON pretty print" for JSON response body. Adding ?pretty to url query param, the JSON strings are prettified.
+Language: `javascript`
+
+```javascript
+// GET /
+{"project":{"name":"Hono","repository":"https://github.com/honojs/hono"}}
+```
+Source: https://hono.dev/llms-full.txt
+
+### Middleware Conflict
+Please be cautious about the order of specification when dealing with middleware that manipulates the same header. In this case, Secure-headers operates and the x-powered-by is removed:
+Language: `typescript`
+
+```typescript
+const app = new Hono()
+app.use(secureHeaders())
+app.use(poweredBy())
+```
+Source: https://hono.dev/llms-full.txt
+
+### Cloudflare Pages Middleware
+If you want to apply multiple middleware, you can write it like this:
+Language: `typescript`
+
+```typescript
+import { handleMiddleware } from 'hono/cloudflare-pages'
+
+// ...
+
+export const onRequest = [
+  handleMiddleware(middleware1),
+  handleMiddleware(middleware2),
+  handleMiddleware(middleware3),
+]
+```
+Source: https://hono.dev/llms-full.txt
+
+### ✅ Do: Use Middleware for HEAD-Specific Logic
+Language: `typescript`
+
+```typescript
+// GOOD: Use middleware when HEAD needs different behavior
+app.use('/api/resource', async (c, next) => {
+  await next()
+
+  // Add HEAD-specific headers after the handler
+  if (c.req.method === 'HEAD') {
+    c.header('X-HEAD-Processed', 'true')
+    // Don't compute expensive body content for HEAD
+    c.res = new Response(null, c.res)
+  }
+})
+```
+Source: https://hono.dev/llms-full.txt
+
+### Middleware & Helpers
+- SSG - Streaming - GraphQL Server - Firebase Authentication - Sentry - Others! For example, adding ETag and request logging only takes a few lines of code with Hono:
+Language: `typescript`
+
+```typescript
+import { Hono } from 'hono'
+import { etag } from 'hono/etag'
+import { logger } from 'hono/logger'
+
+const app = new Hono()
+app.use(etag(), logger())
+```
+Source: https://hono.dev/llms-full.txt
+

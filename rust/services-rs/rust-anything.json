@@ -1,0 +1,837 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "services-rs",
+  "exports": [
+    {
+      "name": "extractDomain",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 37,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isHtmlBlob",
+      "file": "src/services/content-guards.ts",
+      "line": 11,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isErrorPage",
+      "file": "src/services/content-guards.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isLoginWall",
+      "file": "src/services/content-guards.ts",
+      "line": 56,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isCloudflareChallenge",
+      "file": "src/services/content-guards.ts",
+      "line": 77,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isRateLimitPage",
+      "file": "src/services/content-guards.ts",
+      "line": 93,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isMarketingPage",
+      "file": "src/services/content-guards.ts",
+      "line": 108,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isEmptySPAShell",
+      "file": "src/services/content-guards.ts",
+      "line": 125,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isGarbageContent",
+      "file": "src/services/content-guards.ts",
+      "line": 148,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{ garbage: boolean; reason: string }",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "assemblePages",
+      "file": "src/services/deep-fetch-pages.ts",
+      "line": 124,
+      "params": [
+        {
+          "name": "pages",
+          "ts_type": "Array<{ content: string; url: string }>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "splitTopics",
+      "file": "src/services/deep-fetch.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isGitHubHost",
+      "file": "src/services/github-url.ts",
+      "line": 1,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hasDotSegment",
+      "file": "src/services/github-url.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "gitHubDocFile",
+      "file": "src/services/github-url.ts",
+      "line": 30,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{ repoUrl: string; path: string } | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectIntent",
+      "file": "src/services/intent-router.ts",
+      "line": 43,
+      "params": [
+        {
+          "name": "arg0",
+          "ts_type": "IntentInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "IntentMatch",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "scoreTopicRelevance",
+      "file": "src/services/links.ts",
+      "line": 11,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hasTopicIdentifiers",
+      "file": "src/services/links.ts",
+      "line": 53,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractInternalLinks",
+      "file": "src/services/links.ts",
+      "line": 82,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "baseUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Array<{ url: string; text: string }>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rankLinksForTopic",
+      "file": "src/services/links.ts",
+      "line": 119,
+      "params": [
+        {
+          "name": "links",
+          "ts_type": "Array<{ url: string; text: string }>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Array<{ url: string; text: string; score: number }>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildTopicUrls",
+      "file": "src/services/links.ts",
+      "line": 145,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "urlPatterns",
+          "ts_type": "string[]",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isIndexContent",
+      "file": "src/services/llms-index.ts",
+      "line": 11,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rankIndexLinks",
+      "file": "src/services/llms-index.ts",
+      "line": 31,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "baseUrl",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatBaseline",
+      "file": "src/services/mdn-bcd.ts",
+      "line": 191,
+      "params": [
+        {
+          "name": "baseline",
+          "ts_type": "MdnDocMeta[\"baseline\"]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "resolveChangelogTarget",
+      "file": "src/services/changelog-sources.ts",
+      "line": 12,
+      "reason": "ported in gt-svc (changelog-sources.ts)"
+    },
+    {
+      "name": "fetchChangelog",
+      "file": "src/services/changelog-sources.ts",
+      "line": 23,
+      "reason": "ported in gt-svc (changelog-sources.ts)"
+    },
+    {
+      "name": "isCircuitOpen",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 45,
+      "reason": "reads the module-level circuit state: proven by gt-net circuit tests"
+    },
+    {
+      "name": "recordSuccess",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 67,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "recordFailure",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 77,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "getCircuitState",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 98,
+      "reason": "reads the module-level circuit state: proven by gt-net circuit tests"
+    },
+    {
+      "name": "resetCircuit",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 102,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "resetAllCircuits",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 106,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "getCircuitSummary",
+      "file": "src/services/circuit-breaker.ts",
+      "line": 110,
+      "reason": "takes nothing and reads the clock or randomness (`Date.now`): one recorded case is one moment"
+    },
+    {
+      "name": "resolveMdnCandidates",
+      "file": "src/services/compat-sources.ts",
+      "line": 21,
+      "reason": "ported in gt-svc (compat-sources.ts)"
+    },
+    {
+      "name": "fetchBcdSection",
+      "file": "src/services/compat-sources.ts",
+      "line": 71,
+      "reason": "ported in gt-svc (compat-sources.ts)"
+    },
+    {
+      "name": "fetchRenderedMdn",
+      "file": "src/services/compat-sources.ts",
+      "line": 124,
+      "reason": "ported in gt-svc (compat-sources.ts)"
+    },
+    {
+      "name": "fetchCaniuse",
+      "file": "src/services/compat-sources.ts",
+      "line": 138,
+      "reason": "ported in gt-svc (compat-sources.ts)"
+    },
+    {
+      "name": "fetchMdnSearchPage",
+      "file": "src/services/compat-sources.ts",
+      "line": 144,
+      "reason": "ported in gt-svc (compat-sources.ts)"
+    },
+    {
+      "name": "fetchFirstSuccessful",
+      "file": "src/services/deep-fetch-pages.ts",
+      "line": 14,
+      "reason": "network: fetches pages, first good one wins"
+    },
+    {
+      "name": "settleWithGrace",
+      "file": "src/services/deep-fetch-pages.ts",
+      "line": 36,
+      "reason": "generic over `T`: values of any shape, functions included"
+    },
+    {
+      "name": "fetchMultiplePages",
+      "file": "src/services/deep-fetch-pages.ts",
+      "line": 60,
+      "reason": "network: fans out page fetches with a grace window"
+    },
+    {
+      "name": "pageNavLinks",
+      "file": "src/services/deep-fetch-pages.ts",
+      "line": 85,
+      "reason": "network: fetches the page HTML for its sidebar links"
+    },
+    {
+      "name": "deepFetchForTopic",
+      "file": "src/services/deep-fetch.ts",
+      "line": 21,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "DiskCache",
+      "file": "src/services/disk-cache.ts",
+      "line": 25,
+      "reason": "class: async or generator method `get`, async or generator method `flush`, async or generator method `has`, async or generator method `prune`"
+    },
+    {
+      "name": "stamp",
+      "file": "src/services/doc-fetch-cache.ts",
+      "line": 13,
+      "reason": "reads the clock (fetchedAt)"
+    },
+    {
+      "name": "cacheDocs",
+      "file": "src/services/doc-fetch-cache.ts",
+      "line": 24,
+      "reason": "writes the memory and disk cache, then stamps with the clock"
+    },
+    {
+      "name": "readDocs",
+      "file": "src/services/doc-fetch-cache.ts",
+      "line": 37,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "fetchLlmsDocs",
+      "file": "src/services/doc-fetch-sources.ts",
+      "line": 20,
+      "reason": "uses `LlmsDocs`, which mentions `The`, a class or library type"
+    },
+    {
+      "name": "fetchPage",
+      "file": "src/services/doc-fetch-sources.ts",
+      "line": 44,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "fetchDocs",
+      "file": "src/services/doc-fetch.ts",
+      "line": 25,
+      "reason": "network: llms.txt, page and Jina chain with the cache"
+    },
+    {
+      "name": "fetchGitHubContent",
+      "file": "src/services/github.ts",
+      "line": 39,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "fetchGitHubReleases",
+      "file": "src/services/github.ts",
+      "line": 81,
+      "reason": "network: GitHub API"
+    },
+    {
+      "name": "fetchGitHubExamples",
+      "file": "src/services/github.ts",
+      "line": 138,
+      "reason": "network: raw.githubusercontent.com"
+    },
+    {
+      "name": "topicLinkScorer",
+      "file": "src/services/links.ts",
+      "line": 66,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "followNestedLlmsIndex",
+      "file": "src/services/llms-index.ts",
+      "line": 118,
+      "reason": "network: fetches the nested llms.txt"
+    },
+    {
+      "name": "LRUCache",
+      "file": "src/services/lru-cache.ts",
+      "line": 10,
+      "reason": "class: `get`: uses `RevalidatingRead`, which has function members"
+    },
+    {
+      "name": "fetchMdnDocMeta",
+      "file": "src/services/mdn-bcd.ts",
+      "line": 68,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "renderBcdTable",
+      "file": "src/services/mdn-bcd.ts",
+      "line": 152,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "recordToolCall",
+      "file": "src/services/metrics.ts",
+      "line": 30,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "getMetricsSummary",
+      "file": "src/services/metrics.ts",
+      "line": 60,
+      "reason": "reads module-level metrics state: proven by gt-net metrics tests"
+    },
+    {
+      "name": "getUptimeSeconds",
+      "file": "src/services/metrics.ts",
+      "line": 76,
+      "reason": "takes nothing and reads the clock or randomness (`Date.now`): one recorded case is one moment"
+    },
+    {
+      "name": "formatPrometheus",
+      "file": "src/services/metrics.ts",
+      "line": 80,
+      "reason": "reads module-level metrics state: proven by gt-net metrics tests"
+    },
+    {
+      "name": "resetMetrics",
+      "file": "src/services/metrics.ts",
+      "line": 146,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "fetchVersionGuide",
+      "file": "src/services/migration-sources.ts",
+      "line": 20,
+      "reason": "ported in gt-svc (migration-sources.ts)"
+    },
+    {
+      "name": "fetchGitHubMigrationDocs",
+      "file": "src/services/migration-sources.ts",
+      "line": 37,
+      "reason": "ported in gt-svc (migration-sources.ts)"
+    },
+    {
+      "name": "fetchConventionalUpgradeDocs",
+      "file": "src/services/migration-sources.ts",
+      "line": 73,
+      "reason": "ported in gt-svc (migration-sources.ts)"
+    },
+    {
+      "name": "searchForUpgradeGuide",
+      "file": "src/services/migration-sources.ts",
+      "line": 95,
+      "reason": "ported in gt-svc (migration-sources.ts)"
+    },
+    {
+      "name": "fetchNpmPackage",
+      "file": "src/services/packages.ts",
+      "line": 36,
+      "reason": "network: npm registry"
+    },
+    {
+      "name": "fetchDevDocs",
+      "file": "src/services/packages.ts",
+      "line": 53,
+      "reason": "network: devdocs via Jina"
+    },
+    {
+      "name": "fetchPypiPackage",
+      "file": "src/services/packages.ts",
+      "line": 76,
+      "reason": "network: PyPI"
+    },
+    {
+      "name": "resolveDynamic",
+      "file": "src/services/resolve.ts",
+      "line": 38,
+      "reason": "network: npm, PyPI, crates.io and Go lookups, ported in gt-svc and proven by its stub tests"
+    },
+    {
+      "name": "buildServerInstructions",
+      "file": "src/services/server-instructions.ts",
+      "line": 16,
+      "reason": "ported in gt-server (server-instructions.ts)"
+    },
+    {
+      "name": "fetchSitemapUrls",
+      "file": "src/services/sitemap.ts",
+      "line": 25,
+      "reason": "network: sitemap.xml"
+    },
+    {
+      "name": "SnippetStore",
+      "file": "src/services/snippet-store.ts",
+      "line": 12,
+      "reason": "class: async or generator method `save`, async or generator method `load`, async or generator method `has`, async or generator method `query`"
+    },
+    {
+      "name": "pushOutcome",
+      "file": "src/services/telemetry-outcomes.ts",
+      "line": 17,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "getRecentOutcomes",
+      "file": "src/services/telemetry-outcomes.ts",
+      "line": 25,
+      "reason": "reads module-level telemetry state: proven by gt-net outcome tests"
+    },
+    {
+      "name": "getInvocationSummary",
+      "file": "src/services/telemetry-outcomes.ts",
+      "line": 30,
+      "reason": "reads module-level telemetry state: proven by gt-net outcome tests"
+    },
+    {
+      "name": "resetTelemetry",
+      "file": "src/services/telemetry-outcomes.ts",
+      "line": 83,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "generateRequestId",
+      "file": "src/services/telemetry.ts",
+      "line": 46,
+      "reason": "random: proven by gt-net guard tests"
+    },
+    {
+      "name": "startCall",
+      "file": "src/services/telemetry.ts",
+      "line": 54,
+      "reason": "uses `TelemetryContext`, which mentions `Optional`, a class or library type"
+    },
+    {
+      "name": "endCallSuccess",
+      "file": "src/services/telemetry.ts",
+      "line": 102,
+      "reason": "uses `TelemetryContext`, which mentions `Optional`, a class or library type"
+    },
+    {
+      "name": "endCallError",
+      "file": "src/services/telemetry.ts",
+      "line": 106,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "withTelemetry",
+      "file": "src/services/telemetry.ts",
+      "line": 120,
+      "reason": "takes or returns a function"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

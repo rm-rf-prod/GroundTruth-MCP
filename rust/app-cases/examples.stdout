@@ -1,0 +1,95 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Code Examples: zod — refine
+> GitHub code search needs GT_GITHUB_TOKEN — showing documentation-derived examples instead. Showing examples from the official documentation instead.
+> Source: https://github.com/colinhacks/zod
+
+---
+
+Found 5 snippets.
+
+### .refine()
+ZodZod Mini
+Language: `text`
+
+```text
+const myString = z.string().refine((val) => val.length <= 255);
+```
+Source: https://zod.dev/api?id=refinements
+
+### Refinements
+All checks (.refine(), .min(), .max(), etc.) are still executed in both directions.
+Language: `text`
+
+```text
+const schema = stringToDate.refine((date) => date.getFullYear() >= 2000, "Must be this millennium");
+ 
+schema.encode(new Date("2000-01-01"));
+// => Date
+ 
+schema.encode(new Date("1999-01-01"));
+// => ❌ ZodError: [
+//   {
+//     "code": "custom",
+//     "path": [],
+//     "message": "Must be this millennium"
+//   }
+// ]
+```
+Source: https://zod.dev/codecs?id=refinements
+
+### Refinements live inside schemas
+In Zod 3, they were stored in a ZodEffects class that wrapped the original schema. This was inconvenient, as it meant you couldn't interleave .refine() with other schema methods like .min().
+Language: `text`
+
+```text
+z.string()
+  .refine(val => val.includes("@"))
+  .min(5);
+// ^ ❌ Property 'min' does not exist on type ZodEffects<ZodString, string, string>
+```
+Source: https://zod.dev/v4?id=refinements-live-inside-schemas
+
+### .superRefine()
+The regular .refine API only generates a single issue with a "custom" error code, but .superRefine() makes it possible to create multiple issues using any of Zod's internal issue types. ZodZod Mini
+Language: `text`
+
+```text
+const UniqueStringArray = z.array(z.string()).superRefine((val, ctx) => {
+  if (val.length > 3) {
+    ctx.addIssue({
+      code: "too_big",
+      maximum: 3,
+      origin: "array",
+      inclusive: true,
+      message: "Too many items 😡",
+      input: val,
+    });
+  }
+ 
+  if (val.length !== new Set(val).size) {
+    ctx.addIssue({
+      code: "custom",
+      message: `No duplicates allowed.`,
+      input: val,
+    });
+  }
+});
+```
+Source: https://zod.dev/api?id=refinements
+
+### Refinements
+To avoid unexpected errors in your custom .refine() logic, Zod performs two "passes" during z.encode(). The first pass ensures the input type conforms to the expected type (no invalidtype errors). If that passes, Zod performs the second pass which executes the refinement logic.
+Language: `text`
+
+```text
+const schema = z.string().trim();
+ 
+schema.decode("  hello  ");
+// => "hello"
+ 
+schema.encode("  hello  ");
+// => "hello"
+```
+Source: https://zod.dev/codecs?id=refinements
+

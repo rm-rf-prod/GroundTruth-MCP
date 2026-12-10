@@ -1,0 +1,526 @@
+[
+ {
+  "name": "ok",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "ok": {
+   "libraries": 7,
+   "ecosystems": [
+    {
+     "label": "C / C++",
+     "count": 2
+    },
+    {
+     "label": "Elixir",
+     "count": 1
+    },
+    {
+     "label": "Go",
+     "count": 1
+    },
+    {
+     "label": "JavaScript / TypeScript",
+     "count": 1
+    },
+    {
+     "label": "Language-agnostic",
+     "count": 1
+    },
+    {
+     "label": "Python",
+     "count": 1
+    },
+    {
+     "label": "Rust",
+     "count": 1
+    },
+    {
+     "label": "Zig",
+     "count": 1
+    }
+   ],
+   "perLibrary": [
+    {
+     "$set": [
+      "JavaScript / TypeScript"
+     ]
+    },
+    {
+     "$set": [
+      "Python"
+     ]
+    },
+    {
+     "$set": [
+      "Rust",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": [
+      "Language-agnostic"
+     ]
+    },
+    {
+     "$set": [
+      "Zig",
+      "Elixir",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": []
+    },
+    {
+     "$set": [
+      "Go"
+     ]
+    }
+   ],
+   "auditPatterns": 3,
+   "auditCategories": 3,
+   "toolCount": 3,
+   "toolNames": [
+    "gt_audit",
+    "gt_batch",
+    "gt_docs"
+   ],
+   "version": "1.2.3"
+  }
+ },
+ {
+  "name": "no-registry",
+  "partial": false,
+  "files": {
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "ENOENT: no such file or directory, open '{root}/src/sources/registry.ts'",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-audit",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "ENOENT: no such file or directory, open '{root}/src/sources/audit-patterns.ts'",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-register-tools",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "ENOENT: no such file or directory, open '{root}/src/server/register-tools.ts'",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-tools-dir",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "ENOENT: no such file or directory, scandir '{root}/src/tools'",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-package",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n"
+  },
+  "error": "ENOENT: no such file or directory, open '{root}/package.json'",
+  "error_type": "Error"
+ },
+ {
+  "name": "empty-registry",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "registry parse mismatch: 0 ids vs 0 language arrays",
+  "error_type": "Error"
+ },
+ {
+  "name": "language-mismatch",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"a\",\n    language: [\"go\"],\n  },\n];\n  {\n    id: \"b\",\n  },\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "registry parse mismatch: 2 ids vs 1 language arrays",
+  "error_type": "Error"
+ },
+ {
+  "name": "tool-mismatch",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "registerOneTool(s);\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "error": "tool mismatch: register-tools.ts registers 1, src/tools declares 3",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-version",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{}"
+  },
+  "ok": {
+   "libraries": 7,
+   "ecosystems": [
+    {
+     "label": "C / C++",
+     "count": 2
+    },
+    {
+     "label": "Elixir",
+     "count": 1
+    },
+    {
+     "label": "Go",
+     "count": 1
+    },
+    {
+     "label": "JavaScript / TypeScript",
+     "count": 1
+    },
+    {
+     "label": "Language-agnostic",
+     "count": 1
+    },
+    {
+     "label": "Python",
+     "count": 1
+    },
+    {
+     "label": "Rust",
+     "count": 1
+    },
+    {
+     "label": "Zig",
+     "count": 1
+    }
+   ],
+   "perLibrary": [
+    {
+     "$set": [
+      "JavaScript / TypeScript"
+     ]
+    },
+    {
+     "$set": [
+      "Python"
+     ]
+    },
+    {
+     "$set": [
+      "Rust",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": [
+      "Language-agnostic"
+     ]
+    },
+    {
+     "$set": [
+      "Zig",
+      "Elixir",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": []
+    },
+    {
+     "$set": [
+      "Go"
+     ]
+    }
+   ],
+   "auditPatterns": 3,
+   "auditCategories": 3,
+   "toolCount": 3,
+   "toolNames": [
+    "gt_audit",
+    "gt_batch",
+    "gt_docs"
+   ],
+   "version": {
+    "$undefined": true
+   }
+  }
+ },
+ {
+  "name": "null-package",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "null"
+  },
+  "error": "Cannot read properties of null (reading 'version')",
+  "error_type": "TypeError"
+ },
+ {
+  "name": "numeric-version",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"version\": 7}"
+  },
+  "ok": {
+   "libraries": 7,
+   "ecosystems": [
+    {
+     "label": "C / C++",
+     "count": 2
+    },
+    {
+     "label": "Elixir",
+     "count": 1
+    },
+    {
+     "label": "Go",
+     "count": 1
+    },
+    {
+     "label": "JavaScript / TypeScript",
+     "count": 1
+    },
+    {
+     "label": "Language-agnostic",
+     "count": 1
+    },
+    {
+     "label": "Python",
+     "count": 1
+    },
+    {
+     "label": "Rust",
+     "count": 1
+    },
+    {
+     "label": "Zig",
+     "count": 1
+    }
+   ],
+   "perLibrary": [
+    {
+     "$set": [
+      "JavaScript / TypeScript"
+     ]
+    },
+    {
+     "$set": [
+      "Python"
+     ]
+    },
+    {
+     "$set": [
+      "Rust",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": [
+      "Language-agnostic"
+     ]
+    },
+    {
+     "$set": [
+      "Zig",
+      "Elixir",
+      "C / C++"
+     ]
+    },
+    {
+     "$set": []
+    },
+    {
+     "$set": [
+      "Go"
+     ]
+    }
+   ],
+   "auditPatterns": 3,
+   "auditCategories": 3,
+   "toolCount": 3,
+   "toolNames": [
+    "gt_audit",
+    "gt_batch",
+    "gt_docs"
+   ],
+   "version": 7
+  }
+ },
+ {
+  "name": "ties-only",
+  "partial": false,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"a\",\n    language: [\"go\"],\n  },\n  {\n    id: \"b\",\n    language: [\"rust\"],\n  },\n  {\n    id: \"c\",\n    language: [\"go\", \"rust\"],\n  },\n  {\n    id: \"d\",\n    language: [\"Swift\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{\"name\":\"mini\",\"version\":\"1.2.3\"}"
+  },
+  "ok": {
+   "libraries": 4,
+   "ecosystems": [
+    {
+     "label": "Go",
+     "count": 2
+    },
+    {
+     "label": "Rust",
+     "count": 2
+    },
+    {
+     "label": "Swift",
+     "count": 1
+    }
+   ],
+   "perLibrary": [
+    {
+     "$set": [
+      "Go"
+     ]
+    },
+    {
+     "$set": [
+      "Rust"
+     ]
+    },
+    {
+     "$set": [
+      "Go",
+      "Rust"
+     ]
+    },
+    {
+     "$set": [
+      "Swift"
+     ]
+    }
+   ],
+   "auditPatterns": 3,
+   "auditCategories": 3,
+   "toolCount": 3,
+   "toolNames": [
+    "gt_audit",
+    "gt_batch",
+    "gt_docs"
+   ],
+   "version": "1.2.3"
+  }
+ },
+ {
+  "name": "invalid-package",
+  "partial": true,
+  "files": {
+   "src/sources/registry.ts": "export const REGISTRY = [\n  {\n    id: \"react\",\n    language: [\"TypeScript\", \"javascript\"],\n  },\n  {\n    id: \"numpy\",\n    language: [\"python\"],\n  },\n  {\n    id: \"serde\",\n    language: [\"rust\", \"c\", \"cpp\"],\n  },\n  {\n    id: \"nginx\",\n    language: [\"agnostic\"],\n  },\n  {\n    id: \"odd\",\n    language: [\"zig\", \"Elixir\", \"c++\"],\n  },\n  {\n    id: \"empty\",\n    language: [],\n  },\n  {\n    id: \"tied\",\n    language: [\"go\"],\n  },\n];\n",
+   "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+   "src/server/register-tools.ts": "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
+   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
+   "src/tools/audit.ts": "server.registerTool(\n  \"gt_audit\",\n  {},\n);\n",
+   "src/tools/batch.ts": "x.registerTool(\"gt_batch\", {});\nx.registerTool(\"not_gt\", {});\n",
+   "src/tools/audit.test.ts": "registerTool(\"gt_skipped\", {});\n",
+   "src/tools/notes.md": "registerTool(\"gt_note\", {});\n",
+   "package.json": "{"
+  },
+  "error": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+  "error_type": "SyntaxError"
+ }
+]

@@ -1,0 +1,1 @@
+<title>My site</title>

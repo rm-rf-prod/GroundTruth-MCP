@@ -1,0 +1,17 @@
+[request]
+method = "GET"
+path = "/metrics"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-security-policy = "default-src 'none'; frame-ancestors 'none'"
+content-type = "text/plain; version=0.0.4; charset=utf-8"
+cross-origin-opener-policy = "same-origin"
+cross-origin-resource-policy = "same-origin"
+referrer-policy = "no-referrer"
+x-content-type-options = "nosniff"
+x-dns-prefetch-control = "off"
+x-frame-options = "DENY"

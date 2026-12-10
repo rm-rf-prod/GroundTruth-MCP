@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["call", "gt_compare", '{"libraries":["prisma","drizzle-orm"]}']
+status.code = 0
+fs.sandbox = true

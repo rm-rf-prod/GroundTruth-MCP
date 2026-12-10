@@ -1,0 +1,194 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/intent/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "intent-rs",
+  "exports": [
+    {
+      "name": "removeNoise",
+      "file": "src/services/intent/detect.ts",
+      "line": 9,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stripNoise",
+      "file": "src/services/intent/detect.ts",
+      "line": 17,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isProjectLevelInvocation",
+      "file": "src/services/intent/detect.ts",
+      "line": 22,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractMigrationVersions",
+      "file": "src/services/intent/detect.ts",
+      "line": 29,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{ from?: string; to?: string }",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractTopic",
+      "file": "src/services/intent/detect.ts",
+      "line": 38,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "residualTopic",
+      "file": "src/services/intent/detect.ts",
+      "line": 62,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "phrases",
+          "ts_type": "readonly string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "tokenize",
+      "file": "src/services/intent/library-detect.ts",
+      "line": 34,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveName",
+      "file": "src/services/intent/library-detect.ts",
+      "line": 68,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "LibraryEntry | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "renderRoutingTable",
+      "file": "src/services/intent/routing-table.ts",
+      "line": 6,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "corroborator",
+      "file": "src/services/intent/corroborate.ts",
+      "line": 82,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "detectLibrary",
+      "file": "src/services/intent/library-detect.ts",
+      "line": 116,
+      "reason": "uses `DetectedLibrary`, which mentions `Registry`, a class or library type"
+    },
+    {
+      "name": "routeVerb",
+      "file": "src/services/intent/verb-routes.ts",
+      "line": 27,
+      "reason": "uses `VerbContext`, which mentions `Original`, a class or library type"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,36 @@
+[package]
+name = "gt-tools-docs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "The gt_get_docs, gt_compare and gt_batch_resolve tools of the GroundTruth Rust port, and the report helpers later tools share (src/tools/docs*.ts, compare.ts, batch-resolve.ts, resolve-format.ts, snippets-report.ts, snippets-resolve.ts, best-practices-report.ts)"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+gt-net = { path = "../gt-net" }
+gt-sources = { path = "../gt-sources" }
+gt-utils = { path = "../gt-utils" }
+gt-docs = { path = "../gt-docs" }
+gt-evidence = { path = "../gt-evidence" }
+gt-snippets = { path = "../gt-snippets" }
+gt-tools-audit = { path = "../gt-tools-audit" }
+futures = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+url = "2"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[dev-dependencies]
+gt-core = { path = "../gt-core", features = ["test-support"] }
+serde = "1"
+tempfile = "3"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

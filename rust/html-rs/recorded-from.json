@@ -1,0 +1,51 @@
+{
+  "unit": "src/utils/html/",
+  "files": 7,
+  "fingerprint": "9a3e1065a00b7ca7",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 1789,
+  "cases_hash": "a3f59a95bd651e9c",
+  "coverage": {
+    "lines": 338,
+    "reached": 289,
+    "files": [
+      {
+        "file": "src/utils/decode-entities.ts",
+        "lines": 143,
+        "reached": 95,
+        "missed": "69-70, 74-75, 79-80, 82-84, 95-108, 116-129, 139-149"
+      },
+      {
+        "file": "src/utils/html/clean.ts",
+        "lines": 112,
+        "reached": 111,
+        "missed": "89"
+      },
+      {
+        "file": "src/utils/html/links.ts",
+        "lines": 39,
+        "reached": 39,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/html/table.ts",
+        "lines": 32,
+        "reached": 32,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/replace-stable.ts",
+        "lines": 12,
+        "reached": 12,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 1789,
+  "dropped": 0,
+  "inapplicable": 0
+}

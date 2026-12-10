@@ -1,0 +1,16 @@
+[request]
+method = "GET"
+path = "/rust-anything-missing"
+
+[response]
+status = 404
+optional_headers = []
+
+[response.headers]
+content-security-policy = "default-src 'none'; frame-ancestors 'none'"
+cross-origin-opener-policy = "same-origin"
+cross-origin-resource-policy = "same-origin"
+referrer-policy = "no-referrer"
+x-content-type-options = "nosniff"
+x-dns-prefetch-control = "off"
+x-frame-options = "DENY"

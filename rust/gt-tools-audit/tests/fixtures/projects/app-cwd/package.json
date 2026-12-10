@@ -1,0 +1,7 @@
+{
+  "name": "app-cwd",
+  "dependencies": {
+    "react": "^19.0.0",
+    "zod": "^4.0.0"
+  }
+}

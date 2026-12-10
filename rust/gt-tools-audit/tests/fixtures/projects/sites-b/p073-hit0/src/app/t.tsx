@@ -1,0 +1,1 @@
+props.count = 1

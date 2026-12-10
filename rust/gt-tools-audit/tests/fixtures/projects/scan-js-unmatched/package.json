@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "no-such-lib-aaa": "1.0.0",
+    "no-such-lib-bbb": "1.0.0",
+    "@x/no-such-lib-ccc": "1.0.0"
+  }
+}

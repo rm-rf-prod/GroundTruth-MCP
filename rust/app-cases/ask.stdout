@@ -1,0 +1,22 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Dispatch — routed to `gt_best_practices`
+
+> Confidence: **85%**  •  Reason: library "Drizzle ORM" mentioned, no specific verb
+
+## Recommended call
+```json
+{
+  "tool": "gt_best_practices",
+  "args": {
+    "libraryId": "drizzle-team/drizzle-orm",
+    "topic": "paginate"
+  }
+}
+```
+
+## Why this routing?
+You named a specific library, so `gt_best_practices` is the lowest-friction tool — it returns current production patterns, performance, security, and testing guidance for that one library.
+
+## Next step
+Invoke the recommended tool with the args above. The arguments are checked against the target tool's required fields. If the routing looks wrong, fall back to `gt_search({ query: "how do I paginate with drizzle" })` — it never fails to return *something* useful.

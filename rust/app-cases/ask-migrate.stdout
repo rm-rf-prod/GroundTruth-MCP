@@ -1,0 +1,23 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Dispatch — routed to `gt_migration`
+
+> Confidence: **92%**  •  Reason: detected migration verb ("migrate") for Next.js
+
+## Recommended call
+```json
+{
+  "tool": "gt_migration",
+  "args": {
+    "libraryId": "vercel/next.js",
+    "fromVersion": "15",
+    "toVersion": "16"
+  }
+}
+```
+
+## Why this routing?
+You mentioned an upgrade or migration. `gt_migration` pulls the official migration guide plus breaking-change list for the named library, scoped by version range when supplied.
+
+## Next step
+Invoke the recommended tool with the args above. The arguments are checked against the target tool's required fields. If the routing looks wrong, fall back to `gt_search({ query: "migrate next from 15 to 16" })` — it never fails to return *something* useful.

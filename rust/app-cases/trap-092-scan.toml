@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["scan", "👍🏽 thumbs"]
+status.code = 0
+fs.sandbox = true

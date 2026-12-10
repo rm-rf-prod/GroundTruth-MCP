@@ -1,0 +1,153 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "scripts/lib/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "scripts-lib-rs",
+  "exports": [
+    {
+      "name": "applyLlmsStats",
+      "file": "scripts/lib/surface-stats.mjs",
+      "line": 9,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "applyServerJsonStats",
+      "file": "scripts/lib/surface-stats.mjs",
+      "line": 17,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "applyPackageJsonStats",
+      "file": "scripts/lib/surface-stats.mjs",
+      "line": 27,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "read",
+      "file": "scripts/lib/fs-scan.mjs",
+      "line": 7,
+      "reason": "reads files of the live repo tree (root comes from the script location), so the recording would hold repo content and absolute paths"
+    },
+    {
+      "name": "write",
+      "file": "scripts/lib/fs-scan.mjs",
+      "line": 11,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "countMatches",
+      "file": "scripts/lib/fs-scan.mjs",
+      "line": 15,
+      "reason": "takes a RegExp, the recorder can only pass JSON values which JS turns into a pattern string"
+    },
+    {
+      "name": "findSourceFiles",
+      "file": "scripts/lib/fs-scan.mjs",
+      "line": 25,
+      "reason": "walks the live repo tree and fills a caller-supplied array, result depends on repo state"
+    },
+    {
+      "name": "findTestFiles",
+      "file": "scripts/lib/fs-scan.mjs",
+      "line": 39,
+      "reason": "walks the live repo tree and fills a caller-supplied array, result depends on repo state"
+    },
+    {
+      "name": "computeStats",
+      "file": "scripts/lib/project-stats.mjs",
+      "line": 10,
+      "reason": "spawns npx vitest and ends the process on failure"
+    },
+    {
+      "name": "computeLibraryCount",
+      "file": "scripts/lib/project-stats.mjs",
+      "line": 33,
+      "reason": "reads the live registry table, the count changes whenever the registry does"
+    },
+    {
+      "name": "updateReadme",
+      "file": "scripts/lib/readme-stats.mjs",
+      "line": 6,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "updateConstants",
+      "file": "scripts/lib/readme-stats.mjs",
+      "line": 59,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "updatePublicSurfaces",
+      "file": "scripts/lib/surface-stats.mjs",
+      "line": 40,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "sweepVersions",
+      "file": "scripts/lib/version-sweep.mjs",
+      "line": 10,
+      "reason": "rewrites files across the repo tree"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

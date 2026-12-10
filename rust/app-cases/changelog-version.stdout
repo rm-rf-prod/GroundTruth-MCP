@@ -1,0 +1,30 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# React Changelog
+Filtered to: **19**
+Source: https://github.com/react/react/releases
+
+### v19.3.1
+_Published: 2026-10-14_
+## React Server Components
+
+- Improve transport protocol ([#37845](https://github.com/facebook/react/pull/37845) by @unstubbable and @eps1lon)
+
+### v19.2.9
+_Published: 2026-10-14_
+## React Server Components
+
+- Improve transport protocol ([#37844](https://github.com/facebook/react/pull/37844) by @unstubbable and @eps1lon)
+
+### v19.1.10
+_Published: 2026-10-14_
+## React Server Components
+
+- Improve transport protocol ([#37843](https://github.com/facebook/react/pull/37843) by @unstubbable and @eps1lon)
+---
+
+## Evidence
+- [..]
+- Source: https://github.com/react/react/releases (changelog)
+- Topic coverage: 1/2 terms, 3 occurrences, present in headings
+- Terms not found in source: release

@@ -1,0 +1,148 @@
+[
+ {
+  "name": "ok",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"a\",\"before\":4,\"after\":2,\"unit\":\"ms\"}]}",
+  "ok": [
+   {
+    "label": "a",
+    "before": 4,
+    "after": 2,
+    "unit": "ms"
+   }
+  ]
+ },
+ {
+  "name": "ok-higher",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\",\"better\":\"higher\"}]}",
+  "ok": [
+   {
+    "label": "x",
+    "before": 1,
+    "after": 2,
+    "unit": "ms",
+    "better": "higher"
+   }
+  ]
+ },
+ {
+  "name": "missing",
+  "partial": false,
+  "text": null,
+  "error": "--bench {file}: cannot read JSON (ENOENT: no such file or directory, open '{file}')",
+  "error_type": "Error"
+ },
+ {
+  "name": "invalid-json",
+  "partial": true,
+  "text": "{",
+  "error": "--bench {file}: cannot read JSON (Expected property name or '}' in JSON at position 1 (line 1 column 2))",
+  "error_type": "Error"
+ },
+ {
+  "name": "empty-file",
+  "partial": true,
+  "text": "",
+  "error": "--bench {file}: cannot read JSON (Unexpected end of JSON input)",
+  "error_type": "Error"
+ },
+ {
+  "name": "null-json",
+  "partial": false,
+  "text": "null",
+  "error": "--bench {file}: \"metrics\" must be a non-empty array",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-metrics",
+  "partial": false,
+  "text": "{}",
+  "error": "--bench {file}: \"metrics\" must be a non-empty array",
+  "error_type": "Error"
+ },
+ {
+  "name": "empty-metrics",
+  "partial": false,
+  "text": "{\"metrics\":[]}",
+  "error": "--bench {file}: \"metrics\" must be a non-empty array",
+  "error_type": "Error"
+ },
+ {
+  "name": "metrics-object",
+  "partial": false,
+  "text": "{\"metrics\":{}}",
+  "error": "--bench {file}: \"metrics\" must be a non-empty array",
+  "error_type": "Error"
+ },
+ {
+  "name": "nine-metrics",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: at most 8 metrics fit the 1600x900 layout, got 9",
+  "error_type": "Error"
+ },
+ {
+  "name": "null-metric",
+  "partial": false,
+  "text": "{\"metrics\":[null]}",
+  "error": "--bench {file}: metrics[0].label must be a non-empty string",
+  "error_type": "Error"
+ },
+ {
+  "name": "blank-label",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"  \",\"before\":1,\"after\":2,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[0].label must be a non-empty string",
+  "error_type": "Error"
+ },
+ {
+  "name": "numeric-label",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":5,\"before\":1,\"after\":2,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[0].label must be a non-empty string",
+  "error_type": "Error"
+ },
+ {
+  "name": "zero-before",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":0,\"after\":2,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[0].before must be a positive number",
+  "error_type": "Error"
+ },
+ {
+  "name": "string-after",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":\"2\",\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[0].after must be a positive number",
+  "error_type": "Error"
+ },
+ {
+  "name": "infinite-after",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":1e999,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[0].after must be a positive number",
+  "error_type": "Error"
+ },
+ {
+  "name": "no-unit",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":2}]}",
+  "error": "--bench {file}: metrics[0].unit must be a string",
+  "error_type": "Error"
+ },
+ {
+  "name": "bad-better",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\",\"better\":\"up\"}]}",
+  "error": "--bench {file}: metrics[0].better must be \"lower\" or \"higher\"",
+  "error_type": "Error"
+ },
+ {
+  "name": "second-bad",
+  "partial": false,
+  "text": "{\"metrics\":[{\"label\":\"x\",\"before\":1,\"after\":2,\"unit\":\"ms\"},{\"label\":\"y\",\"before\":-1,\"after\":2,\"unit\":\"ms\"}]}",
+  "error": "--bench {file}: metrics[1].before must be a positive number",
+  "error_type": "Error"
+ }
+]

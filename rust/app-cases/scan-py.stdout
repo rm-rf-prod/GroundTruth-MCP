@@ -1,0 +1,171 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Project Dependency Scan
+> Path: [CWD]/rust/fixtures/projects/py-app
+> Topic: latest best practices
+> Found 3 dependencies across 2 file(s)
+> Matched 3 to registry, fetched best practices for 3
+
+**Files scanned:**
+- requirements.txt (2 deps)
+- analysis.ipynb (1 deps)
+
+
+
+
+---
+## FastAPI
+> Source: https://fastapi.tiangolo.com
+
+## Installation¶
+
+
+First, [install `uv`](https://docs.astral.sh/uv/getting-started/installation/), and then add FastAPI to your project:
+
+```
+$ uv add "fastapi[standard]"
+
+---> 100%
+```
+
+**Note**: Make sure you put `"fastapi[standard]"` in quotes to ensure it works in all terminals.
+
+
+If you prefer to use `pip`, install `fastapi[standard]` inside a virtual environment. See the [installation guide](tutorial/#install-fastapi) for the alternative steps.
+
+
+
+---
+## Deploy to other cloud providers¶
+
+
+FastAPI is open source and based on standards. You can deploy FastAPI apps to any cloud provider you choose.
+
+
+Follow your cloud provider's guides to deploy FastAPI apps with them. 🤓
+
+
+
+---
+## Additional Optional Dependencies¶
+
+
+There are some additional dependencies you might want to install.
+
+
+Additional optional Pydantic dependencies:
+
+
+- [`pydantic-settings`](https://pydantic.dev/docs/validation/latest/concepts/pydantic_settings/) - for settings management.
+
+- [`pydantic-extra-types`](https://github.com/pydantic/pydantic-extra-types) - for extra types to be used with Pydantic.
+
+
+Additional optional FastAPI dependencies:
+
+
+- [`orjson`](https://github.com/ijl/orjson) - Required if you want to use `ORJSONResponse`.
+
+- [`ujson`](https://github.com/ultrajson/ultrajson) - Required if you want to use `UJSONResponse`.
+
+
+
+
+---
+
+## Requests
+> Source: https://requests.readthedocs.io/en/latest/dev/contributing/
+
+## Contributor’s Guide ¶
+
+If you’re reading this, you’re probably interested in contributing to Requests. Thank you very much! Open source projects live-and-die based on the support they receive from others, and the fact that you’re even considering contributing to the Requests project is *very* generous of you.
+
+This document lays out guidelines and advice for contributing to this project. If you’re thinking of contributing, please start by reading this document and getting a feel for how contributing to this project works. If you have any questions, feel free to reach out to either [Nate Prewitt](https://www.nateprewitt.com/), [Ian Cordasco](https://www.coglib.com/~icordasc/), or [Seth Michael Larson](https://sethmlarson.dev/), the primary maintainers.
+
+The guide is split into sections based on the type of contribution you’re thinking of making, with a section that covers general guidelines for all contributors.
+
+
+---
+## [Table of Contents](https://requests.readthedocs.io/en/latest/)
+
+- Contributor’s Guide
+  - Code of Conduct
+  - Get Early Feedback
+  - Contribution Suitability
+  - Code Contributions
+    - Steps for Submitting Code
+    - Code Review
+    - Code Style
+    - New Contributors
+  - Documentation Contributions
+  - Bug Reports
+  - Feature Requests
+
+
+---
+## Related Topics
+
+- [Documentation overview](https://requests.readthedocs.io/en/latest/)
+  - Previous: [Developer Interface](https://requests.readthedocs.io/en/latest/api/ "previous chapter")
+  - Next: [Authors](https://requests.readthedocs.io/en/latest/dev/authors/ "next chapter")
+
+
+
+---
+
+## Pandas
+> Source: https://pandas.pydata.org/docs
+
+# pandas documentation#
+
+
+**Date**: Nov 30, 2026 **Version**: 3.1.2
+
+
+**Download documentation**: [Zipped HTML](pandas.zip)
+
+
+**Previous versions**: Documentation of previous pandas versions is available at
+[pandas.pydata.org](https://pandas.pydata.org/).
+
+
+**Useful links**:
+[Binary Installers](https://pypi.org/project/pandas) |
+[Source Repository](https://github.com/pandas-dev/pandas) |
+[Issues & Ideas](https://github.com/pandas-dev/pandas/issues) |
+[Q&A Support](https://stackoverflow.com/questions/tagged/pandas) |
+[Mailing List](https://groups.google.com/g/pydata)
+
+
+`pandas` is an open source, BSD-licensed library providing high-performance,
+easy-to-use data structures and data analysis tools for the [Python](https://www.python.org/)
+programming language.
+
+
+Getting started
+
+New to *pandas*? Check out the getting started guides. They contain an
+introduction to *pandas’* main concepts and links to additional tutorials.
+
+
+User guide
+
+The user guide provides in-depth information on the
+key concepts of pandas with useful background information and explanation.
+
+
+API reference
+
+The reference guide contains a detailed description of
+the pandas API. The reference describes how the methods work and which parameters can
+be used. It assumes that you have an understanding of the key concepts.
+
+
+Developer guide
+
+Saw a typo in the documentation? Want to improve
+existing functionalities? The contributing guidelines will guide
+you through the process of improving pandas.
+
+---
+

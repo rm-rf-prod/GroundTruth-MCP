@@ -1,0 +1,3388 @@
+{"fn":"removeNoise","args":["react hooks best practices"]}
+{"fn":"stripNoise","args":["react hooks best practices"]}
+{"fn":"isProjectLevelInvocation","args":["react hooks best practices"]}
+{"fn":"extractMigrationVersions","args":["react hooks best practices"]}
+{"fn":"extractTopic","args":["react hooks best practices"]}
+{"fn":"tokenize","args":["react hooks best practices"]}
+{"fn":"removeNoise","args":["upgrade next 14 to 15"]}
+{"fn":"stripNoise","args":["upgrade next 14 to 15"]}
+{"fn":"isProjectLevelInvocation","args":["upgrade next 14 to 15"]}
+{"fn":"extractMigrationVersions","args":["upgrade next 14 to 15"]}
+{"fn":"extractTopic","args":["upgrade next 14 to 15"]}
+{"fn":"tokenize","args":["upgrade next 14 to 15"]}
+{"fn":"removeNoise","args":["how do I use tailwind v4 container queries"]}
+{"fn":"stripNoise","args":["how do I use tailwind v4 container queries"]}
+{"fn":"isProjectLevelInvocation","args":["how do I use tailwind v4 container queries"]}
+{"fn":"extractMigrationVersions","args":["how do I use tailwind v4 container queries"]}
+{"fn":"extractTopic","args":["how do I use tailwind v4 container queries"]}
+{"fn":"tokenize","args":["how do I use tailwind v4 container queries"]}
+{"fn":"removeNoise","args":["pydantic v2 validators"]}
+{"fn":"stripNoise","args":["pydantic v2 validators"]}
+{"fn":"isProjectLevelInvocation","args":["pydantic v2 validators"]}
+{"fn":"extractMigrationVersions","args":["pydantic v2 validators"]}
+{"fn":"extractTopic","args":["pydantic v2 validators"]}
+{"fn":"tokenize","args":["pydantic v2 validators"]}
+{"fn":"removeNoise","args":["use gt for react"]}
+{"fn":"stripNoise","args":["use gt for react"]}
+{"fn":"isProjectLevelInvocation","args":["use gt for react"]}
+{"fn":"extractMigrationVersions","args":["use gt for react"]}
+{"fn":"extractTopic","args":["use gt for react"]}
+{"fn":"tokenize","args":["use gt for react"]}
+{"fn":"removeNoise","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"stripNoise","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"isProjectLevelInvocation","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"extractMigrationVersions","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"extractTopic","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"tokenize","args":["please use gt mcp to check docs for @tanstack/react-query"]}
+{"fn":"removeNoise","args":["migrate prisma from 5 to 6"]}
+{"fn":"stripNoise","args":["migrate prisma from 5 to 6"]}
+{"fn":"isProjectLevelInvocation","args":["migrate prisma from 5 to 6"]}
+{"fn":"extractMigrationVersions","args":["migrate prisma from 5 to 6"]}
+{"fn":"extractTopic","args":["migrate prisma from 5 to 6"]}
+{"fn":"tokenize","args":["migrate prisma from 5 to 6"]}
+{"fn":"removeNoise","args":["what's new in react 19"]}
+{"fn":"stripNoise","args":["what's new in react 19"]}
+{"fn":"isProjectLevelInvocation","args":["what's new in react 19"]}
+{"fn":"extractMigrationVersions","args":["what's new in react 19"]}
+{"fn":"extractTopic","args":["what's new in react 19"]}
+{"fn":"tokenize","args":["what's new in react 19"]}
+{"fn":"removeNoise","args":["use groundtruth"]}
+{"fn":"stripNoise","args":["use groundtruth"]}
+{"fn":"isProjectLevelInvocation","args":["use groundtruth"]}
+{"fn":"extractMigrationVersions","args":["use groundtruth"]}
+{"fn":"extractTopic","args":["use groundtruth"]}
+{"fn":"tokenize","args":["use groundtruth"]}
+{"fn":"removeNoise","args":["the gt-mcp"]}
+{"fn":"stripNoise","args":["the gt-mcp"]}
+{"fn":"isProjectLevelInvocation","args":["the gt-mcp"]}
+{"fn":"extractMigrationVersions","args":["the gt-mcp"]}
+{"fn":"extractTopic","args":["the gt-mcp"]}
+{"fn":"tokenize","args":["the gt-mcp"]}
+{"fn":"removeNoise","args":["can i use css container queries"]}
+{"fn":"stripNoise","args":["can i use css container queries"]}
+{"fn":"isProjectLevelInvocation","args":["can i use css container queries"]}
+{"fn":"extractMigrationVersions","args":["can i use css container queries"]}
+{"fn":"extractTopic","args":["can i use css container queries"]}
+{"fn":"tokenize","args":["can i use css container queries"]}
+{"fn":"removeNoise","args":["can  i\tuse   structured clone"]}
+{"fn":"stripNoise","args":["can  i\tuse   structured clone"]}
+{"fn":"isProjectLevelInvocation","args":["can  i\tuse   structured clone"]}
+{"fn":"extractMigrationVersions","args":["can  i\tuse   structured clone"]}
+{"fn":"extractTopic","args":["can  i\tuse   structured clone"]}
+{"fn":"tokenize","args":["can  i\tuse   structured clone"]}
+{"fn":"removeNoise","args":["I can use  use"]}
+{"fn":"stripNoise","args":["I can use  use"]}
+{"fn":"isProjectLevelInvocation","args":["I can use  use"]}
+{"fn":"extractMigrationVersions","args":["I can use  use"]}
+{"fn":"extractTopic","args":["I can use  use"]}
+{"fn":"tokenize","args":["I can use  use"]}
+{"fn":"removeNoise","args":["Can I use the gt mcp"]}
+{"fn":"stripNoise","args":["Can I use the gt mcp"]}
+{"fn":"isProjectLevelInvocation","args":["Can I use the gt mcp"]}
+{"fn":"extractMigrationVersions","args":["Can I use the gt mcp"]}
+{"fn":"extractTopic","args":["Can I use the gt mcp"]}
+{"fn":"tokenize","args":["Can I use the gt mcp"]}
+{"fn":"removeNoise","args":["scan project"]}
+{"fn":"stripNoise","args":["scan project"]}
+{"fn":"isProjectLevelInvocation","args":["scan project"]}
+{"fn":"extractMigrationVersions","args":["scan project"]}
+{"fn":"extractTopic","args":["scan project"]}
+{"fn":"tokenize","args":["scan project"]}
+{"fn":"removeNoise","args":["use gt"]}
+{"fn":"stripNoise","args":["use gt"]}
+{"fn":"isProjectLevelInvocation","args":["use gt"]}
+{"fn":"extractMigrationVersions","args":["use gt"]}
+{"fn":"extractTopic","args":["use gt"]}
+{"fn":"tokenize","args":["use gt"]}
+{"fn":"removeNoise","args":[""]}
+{"fn":"stripNoise","args":[""]}
+{"fn":"isProjectLevelInvocation","args":[""]}
+{"fn":"extractMigrationVersions","args":[""]}
+{"fn":"extractTopic","args":[""]}
+{"fn":"tokenize","args":[""]}
+{"fn":"removeNoise","args":["   "]}
+{"fn":"stripNoise","args":["   "]}
+{"fn":"isProjectLevelInvocation","args":["   "]}
+{"fn":"extractMigrationVersions","args":["   "]}
+{"fn":"extractTopic","args":["   "]}
+{"fn":"tokenize","args":["   "]}
+{"fn":"removeNoise","args":[" ﻿"]}
+{"fn":"stripNoise","args":[" ﻿"]}
+{"fn":"isProjectLevelInvocation","args":[" ﻿"]}
+{"fn":"extractMigrationVersions","args":[" ﻿"]}
+{"fn":"extractTopic","args":[" ﻿"]}
+{"fn":"tokenize","args":[" ﻿"]}
+{"fn":"removeNoise","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"stripNoise","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"isProjectLevelInvocation","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"extractMigrationVersions","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"extractTopic","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"tokenize","args":["@scope/pkg-name usage about hooks"]}
+{"fn":"removeNoise","args":["about @tanstack/react-query invalidation"]}
+{"fn":"stripNoise","args":["about @tanstack/react-query invalidation"]}
+{"fn":"isProjectLevelInvocation","args":["about @tanstack/react-query invalidation"]}
+{"fn":"extractMigrationVersions","args":["about @tanstack/react-query invalidation"]}
+{"fn":"extractTopic","args":["about @tanstack/react-query invalidation"]}
+{"fn":"tokenize","args":["about @tanstack/react-query invalidation"]}
+{"fn":"removeNoise","args":["regarding vue-router guards"]}
+{"fn":"stripNoise","args":["regarding vue-router guards"]}
+{"fn":"isProjectLevelInvocation","args":["regarding vue-router guards"]}
+{"fn":"extractMigrationVersions","args":["regarding vue-router guards"]}
+{"fn":"extractTopic","args":["regarding vue-router guards"]}
+{"fn":"tokenize","args":["regarding vue-router guards"]}
+{"fn":"removeNoise","args":["\"zod refine\" examples"]}
+{"fn":"stripNoise","args":["\"zod refine\" examples"]}
+{"fn":"isProjectLevelInvocation","args":["\"zod refine\" examples"]}
+{"fn":"extractMigrationVersions","args":["\"zod refine\" examples"]}
+{"fn":"extractTopic","args":["\"zod refine\" examples"]}
+{"fn":"tokenize","args":["\"zod refine\" examples"]}
+{"fn":"removeNoise","args":["'ab'"]}
+{"fn":"stripNoise","args":["'ab'"]}
+{"fn":"isProjectLevelInvocation","args":["'ab'"]}
+{"fn":"extractMigrationVersions","args":["'ab'"]}
+{"fn":"extractTopic","args":["'ab'"]}
+{"fn":"tokenize","args":["'ab'"]}
+{"fn":"removeNoise","args":["for the app router and server actions"]}
+{"fn":"stripNoise","args":["for the app router and server actions"]}
+{"fn":"isProjectLevelInvocation","args":["for the app router and server actions"]}
+{"fn":"extractMigrationVersions","args":["for the app router and server actions"]}
+{"fn":"extractTopic","args":["for the app router and server actions"]}
+{"fn":"tokenize","args":["for the app router and server actions"]}
+{"fn":"removeNoise","args":["on re: caching"]}
+{"fn":"stripNoise","args":["on re: caching"]}
+{"fn":"isProjectLevelInvocation","args":["on re: caching"]}
+{"fn":"extractMigrationVersions","args":["on re: caching"]}
+{"fn":"extractTopic","args":["on re: caching"]}
+{"fn":"tokenize","args":["on re: caching"]}
+{"fn":"removeNoise","args":["re caching strategies"]}
+{"fn":"stripNoise","args":["re caching strategies"]}
+{"fn":"isProjectLevelInvocation","args":["re caching strategies"]}
+{"fn":"extractMigrationVersions","args":["re caching strategies"]}
+{"fn":"extractTopic","args":["re caching strategies"]}
+{"fn":"tokenize","args":["re caching strategies"]}
+{"fn":"removeNoise","args":["docs for vue3 composition api"]}
+{"fn":"stripNoise","args":["docs for vue3 composition api"]}
+{"fn":"isProjectLevelInvocation","args":["docs for vue3 composition api"]}
+{"fn":"extractMigrationVersions","args":["docs for vue3 composition api"]}
+{"fn":"extractTopic","args":["docs for vue3 composition api"]}
+{"fn":"tokenize","args":["docs for vue3 composition api"]}
+{"fn":"removeNoise","args":["from v14.2 to v15.0 of next"]}
+{"fn":"stripNoise","args":["from v14.2 to v15.0 of next"]}
+{"fn":"isProjectLevelInvocation","args":["from v14.2 to v15.0 of next"]}
+{"fn":"extractMigrationVersions","args":["from v14.2 to v15.0 of next"]}
+{"fn":"extractTopic","args":["from v14.2 to v15.0 of next"]}
+{"fn":"tokenize","args":["from v14.2 to v15.0 of next"]}
+{"fn":"removeNoise","args":["next 14 → 15"]}
+{"fn":"stripNoise","args":["next 14 → 15"]}
+{"fn":"isProjectLevelInvocation","args":["next 14 → 15"]}
+{"fn":"extractMigrationVersions","args":["next 14 → 15"]}
+{"fn":"extractTopic","args":["next 14 → 15"]}
+{"fn":"tokenize","args":["next 14 → 15"]}
+{"fn":"removeNoise","args":["react 18->19"]}
+{"fn":"stripNoise","args":["react 18->19"]}
+{"fn":"isProjectLevelInvocation","args":["react 18->19"]}
+{"fn":"extractMigrationVersions","args":["react 18->19"]}
+{"fn":"extractTopic","args":["react 18->19"]}
+{"fn":"tokenize","args":["react 18->19"]}
+{"fn":"removeNoise","args":["next@14 to next@15"]}
+{"fn":"stripNoise","args":["next@14 to next@15"]}
+{"fn":"isProjectLevelInvocation","args":["next@14 to next@15"]}
+{"fn":"extractMigrationVersions","args":["next@14 to next@15"]}
+{"fn":"extractTopic","args":["next@14 to next@15"]}
+{"fn":"tokenize","args":["next@14 to next@15"]}
+{"fn":"removeNoise","args":["1.2.3 to 4.5.6"]}
+{"fn":"stripNoise","args":["1.2.3 to 4.5.6"]}
+{"fn":"isProjectLevelInvocation","args":["1.2.3 to 4.5.6"]}
+{"fn":"extractMigrationVersions","args":["1.2.3 to 4.5.6"]}
+{"fn":"extractTopic","args":["1.2.3 to 4.5.6"]}
+{"fn":"tokenize","args":["1.2.3 to 4.5.6"]}
+{"fn":"removeNoise","args":["from 1 to 2 zod"]}
+{"fn":"stripNoise","args":["from 1 to 2 zod"]}
+{"fn":"isProjectLevelInvocation","args":["from 1 to 2 zod"]}
+{"fn":"extractMigrationVersions","args":["from 1 to 2 zod"]}
+{"fn":"extractTopic","args":["from 1 to 2 zod"]}
+{"fn":"tokenize","args":["from 1 to 2 zod"]}
+{"fn":"removeNoise","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"stripNoise","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"isProjectLevelInvocation","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"extractMigrationVersions","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"extractTopic","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"tokenize","args":["İstanbul ıgnore ſcript Kelvin K"]}
+{"fn":"removeNoise","args":["über Größe naïve café"]}
+{"fn":"stripNoise","args":["über Größe naïve café"]}
+{"fn":"isProjectLevelInvocation","args":["über Größe naïve café"]}
+{"fn":"extractMigrationVersions","args":["über Größe naïve café"]}
+{"fn":"extractTopic","args":["über Größe naïve café"]}
+{"fn":"tokenize","args":["über Größe naïve café"]}
+{"fn":"removeNoise","args":["日本語のドキュメント react"]}
+{"fn":"stripNoise","args":["日本語のドキュメント react"]}
+{"fn":"isProjectLevelInvocation","args":["日本語のドキュメント react"]}
+{"fn":"extractMigrationVersions","args":["日本語のドキュメント react"]}
+{"fn":"extractTopic","args":["日本語のドキュメント react"]}
+{"fn":"tokenize","args":["日本語のドキュメント react"]}
+{"fn":"removeNoise","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"stripNoise","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"isProjectLevelInvocation","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"extractMigrationVersions","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"extractTopic","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"tokenize","args":["emoji 👍🏽 hooks about 🚀 launch"]}
+{"fn":"removeNoise","args":["use gt forreact"]}
+{"fn":"stripNoise","args":["use gt forreact"]}
+{"fn":"isProjectLevelInvocation","args":["use gt forreact"]}
+{"fn":"extractMigrationVersions","args":["use gt forreact"]}
+{"fn":"extractTopic","args":["use gt forreact"]}
+{"fn":"tokenize","args":["use gt forreact"]}
+{"fn":"removeNoise","args":["react-use hooks"]}
+{"fn":"stripNoise","args":["react-use hooks"]}
+{"fn":"isProjectLevelInvocation","args":["react-use hooks"]}
+{"fn":"extractMigrationVersions","args":["react-use hooks"]}
+{"fn":"extractTopic","args":["react-use hooks"]}
+{"fn":"tokenize","args":["react-use hooks"]}
+{"fn":"removeNoise","args":["browser-use python agent"]}
+{"fn":"stripNoise","args":["browser-use python agent"]}
+{"fn":"isProjectLevelInvocation","args":["browser-use python agent"]}
+{"fn":"extractMigrationVersions","args":["browser-use python agent"]}
+{"fn":"extractTopic","args":["browser-use python agent"]}
+{"fn":"tokenize","args":["browser-use python agent"]}
+{"fn":"removeNoise","args":["npm-run-all scripts"]}
+{"fn":"stripNoise","args":["npm-run-all scripts"]}
+{"fn":"isProjectLevelInvocation","args":["npm-run-all scripts"]}
+{"fn":"extractMigrationVersions","args":["npm-run-all scripts"]}
+{"fn":"extractTopic","args":["npm-run-all scripts"]}
+{"fn":"tokenize","args":["npm-run-all scripts"]}
+{"fn":"removeNoise","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"stripNoise","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"isProjectLevelInvocation","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"extractMigrationVersions","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"extractTopic","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"tokenize","args":["please just quickly use gt to run the invoke call"]}
+{"fn":"removeNoise","args":["can you could you let's i want to i need simply react"]}
+{"fn":"stripNoise","args":["can you could you let's i want to i need simply react"]}
+{"fn":"isProjectLevelInvocation","args":["can you could you let's i want to i need simply react"]}
+{"fn":"extractMigrationVersions","args":["can you could you let's i want to i need simply react"]}
+{"fn":"extractTopic","args":["can you could you let's i want to i need simply react"]}
+{"fn":"tokenize","args":["can you could you let's i want to i need simply react"]}
+{"fn":"removeNoise","args":["about word word word word word word word word word word "]}
+{"fn":"stripNoise","args":["about word word word word word word word word word word "]}
+{"fn":"isProjectLevelInvocation","args":["about word word word word word word word word word word "]}
+{"fn":"extractMigrationVersions","args":["about word word word word word word word word word word "]}
+{"fn":"extractTopic","args":["about word word word word word word word word word word "]}
+{"fn":"tokenize","args":["about word word word word word word word word word word "]}
+{"fn":"removeNoise","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"stripNoise","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"isProjectLevelInvocation","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"extractMigrationVersions","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"extractTopic","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"tokenize","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"]}
+{"fn":"removeNoise","args":["dependencies in this project"]}
+{"fn":"stripNoise","args":["dependencies in this project"]}
+{"fn":"isProjectLevelInvocation","args":["dependencies in this project"]}
+{"fn":"extractMigrationVersions","args":["dependencies in this project"]}
+{"fn":"extractTopic","args":["dependencies in this project"]}
+{"fn":"tokenize","args":["dependencies in this project"]}
+{"fn":"removeNoise","args":["my code"]}
+{"fn":"stripNoise","args":["my code"]}
+{"fn":"isProjectLevelInvocation","args":["my code"]}
+{"fn":"extractMigrationVersions","args":["my code"]}
+{"fn":"extractTopic","args":["my code"]}
+{"fn":"tokenize","args":["my code"]}
+{"fn":"removeNoise","args":["files? deps"]}
+{"fn":"stripNoise","args":["files? deps"]}
+{"fn":"isProjectLevelInvocation","args":["files? deps"]}
+{"fn":"extractMigrationVersions","args":["files? deps"]}
+{"fn":"extractTopic","args":["files? deps"]}
+{"fn":"tokenize","args":["files? deps"]}
+{"fn":"removeNoise","args":["the repo"]}
+{"fn":"stripNoise","args":["the repo"]}
+{"fn":"isProjectLevelInvocation","args":["the repo"]}
+{"fn":"extractMigrationVersions","args":["the repo"]}
+{"fn":"extractTopic","args":["the repo"]}
+{"fn":"tokenize","args":["the repo"]}
+{"fn":"removeNoise","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"stripNoise","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"isProjectLevelInvocation","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"extractMigrationVersions","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"extractTopic","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"tokenize","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token"]}
+{"fn":"removeNoise","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"stripNoise","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"isProjectLevelInvocation","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"extractMigrationVersions","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"extractTopic","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"tokenize","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e"]}
+{"fn":"removeNoise","args":["  leading and trailing  "]}
+{"fn":"stripNoise","args":["  leading and trailing  "]}
+{"fn":"isProjectLevelInvocation","args":["  leading and trailing  "]}
+{"fn":"extractMigrationVersions","args":["  leading and trailing  "]}
+{"fn":"extractTopic","args":["  leading and trailing  "]}
+{"fn":"tokenize","args":["  leading and trailing  "]}
+{"fn":"removeNoise","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"stripNoise","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"isProjectLevelInvocation","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"extractMigrationVersions","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"extractTopic","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"tokenize","args":["tabs\tand\nnewlines\r\nhere"]}
+{"fn":"removeNoise","args":[".net core dependency injection"]}
+{"fn":"stripNoise","args":[".net core dependency injection"]}
+{"fn":"isProjectLevelInvocation","args":[".net core dependency injection"]}
+{"fn":"extractMigrationVersions","args":[".net core dependency injection"]}
+{"fn":"extractTopic","args":[".net core dependency injection"]}
+{"fn":"tokenize","args":[".net core dependency injection"]}
+{"fn":"removeNoise","args":["c++ cmake presets"]}
+{"fn":"stripNoise","args":["c++ cmake presets"]}
+{"fn":"isProjectLevelInvocation","args":["c++ cmake presets"]}
+{"fn":"extractMigrationVersions","args":["c++ cmake presets"]}
+{"fn":"extractTopic","args":["c++ cmake presets"]}
+{"fn":"tokenize","args":["c++ cmake presets"]}
+{"fn":"removeNoise","args":["rust tokio spawn a task"]}
+{"fn":"stripNoise","args":["rust tokio spawn a task"]}
+{"fn":"isProjectLevelInvocation","args":["rust tokio spawn a task"]}
+{"fn":"extractMigrationVersions","args":["rust tokio spawn a task"]}
+{"fn":"extractTopic","args":["rust tokio spawn a task"]}
+{"fn":"tokenize","args":["rust tokio spawn a task"]}
+{"fn":"removeNoise","args":["go gin middleware"]}
+{"fn":"stripNoise","args":["go gin middleware"]}
+{"fn":"isProjectLevelInvocation","args":["go gin middleware"]}
+{"fn":"extractMigrationVersions","args":["go gin middleware"]}
+{"fn":"extractTopic","args":["go gin middleware"]}
+{"fn":"tokenize","args":["go gin middleware"]}
+{"fn":"removeNoise","args":["how do I use Click groups"]}
+{"fn":"stripNoise","args":["how do I use Click groups"]}
+{"fn":"isProjectLevelInvocation","args":["how do I use Click groups"]}
+{"fn":"extractMigrationVersions","args":["how do I use Click groups"]}
+{"fn":"extractTopic","args":["how do I use Click groups"]}
+{"fn":"tokenize","args":["how do I use Click groups"]}
+{"fn":"removeNoise","args":["tables with `rich`"]}
+{"fn":"stripNoise","args":["tables with `rich`"]}
+{"fn":"isProjectLevelInvocation","args":["tables with `rich`"]}
+{"fn":"extractMigrationVersions","args":["tables with `rich`"]}
+{"fn":"extractTopic","args":["tables with `rich`"]}
+{"fn":"tokenize","args":["tables with `rich`"]}
+{"fn":"removeNoise","args":["effect-ts layers"]}
+{"fn":"stripNoise","args":["effect-ts layers"]}
+{"fn":"isProjectLevelInvocation","args":["effect-ts layers"]}
+{"fn":"extractMigrationVersions","args":["effect-ts layers"]}
+{"fn":"extractTopic","args":["effect-ts layers"]}
+{"fn":"tokenize","args":["effect-ts layers"]}
+{"fn":"removeNoise","args":["docs for spring"]}
+{"fn":"stripNoise","args":["docs for spring"]}
+{"fn":"isProjectLevelInvocation","args":["docs for spring"]}
+{"fn":"extractMigrationVersions","args":["docs for spring"]}
+{"fn":"extractTopic","args":["docs for spring"]}
+{"fn":"tokenize","args":["docs for spring"]}
+{"fn":"removeNoise","args":["clean up subscription useEffect"]}
+{"fn":"stripNoise","args":["clean up subscription useEffect"]}
+{"fn":"isProjectLevelInvocation","args":["clean up subscription useEffect"]}
+{"fn":"extractMigrationVersions","args":["clean up subscription useEffect"]}
+{"fn":"extractTopic","args":["clean up subscription useEffect"]}
+{"fn":"tokenize","args":["clean up subscription useEffect"]}
+{"fn":"removeNoise","args":["how to use socket.io rooms"]}
+{"fn":"stripNoise","args":["how to use socket.io rooms"]}
+{"fn":"isProjectLevelInvocation","args":["how to use socket.io rooms"]}
+{"fn":"extractMigrationVersions","args":["how to use socket.io rooms"]}
+{"fn":"extractTopic","args":["how to use socket.io rooms"]}
+{"fn":"tokenize","args":["how to use socket.io rooms"]}
+{"fn":"removeNoise","args":["drizzle-kit migrations"]}
+{"fn":"stripNoise","args":["drizzle-kit migrations"]}
+{"fn":"isProjectLevelInvocation","args":["drizzle-kit migrations"]}
+{"fn":"extractMigrationVersions","args":["drizzle-kit migrations"]}
+{"fn":"extractTopic","args":["drizzle-kit migrations"]}
+{"fn":"tokenize","args":["drizzle-kit migrations"]}
+{"fn":"removeNoise","args":["next.js app router"]}
+{"fn":"stripNoise","args":["next.js app router"]}
+{"fn":"isProjectLevelInvocation","args":["next.js app router"]}
+{"fn":"extractMigrationVersions","args":["next.js app router"]}
+{"fn":"extractTopic","args":["next.js app router"]}
+{"fn":"tokenize","args":["next.js app router"]}
+{"fn":"removeNoise","args":["what is the best way to test react components"]}
+{"fn":"stripNoise","args":["what is the best way to test react components"]}
+{"fn":"isProjectLevelInvocation","args":["what is the best way to test react components"]}
+{"fn":"extractMigrationVersions","args":["what is the best way to test react components"]}
+{"fn":"extractTopic","args":["what is the best way to test react components"]}
+{"fn":"tokenize","args":["what is the best way to test react components"]}
+{"fn":"removeNoise","args":["next.js caching"]}
+{"fn":"stripNoise","args":["next.js caching"]}
+{"fn":"isProjectLevelInvocation","args":["next.js caching"]}
+{"fn":"extractMigrationVersions","args":["next.js caching"]}
+{"fn":"extractTopic","args":["next.js caching"]}
+{"fn":"tokenize","args":["next.js caching"]}
+{"fn":"removeNoise","args":["tanstack query invalidation"]}
+{"fn":"stripNoise","args":["tanstack query invalidation"]}
+{"fn":"isProjectLevelInvocation","args":["tanstack query invalidation"]}
+{"fn":"extractMigrationVersions","args":["tanstack query invalidation"]}
+{"fn":"extractTopic","args":["tanstack query invalidation"]}
+{"fn":"tokenize","args":["tanstack query invalidation"]}
+{"fn":"removeNoise","args":["zod refine"]}
+{"fn":"stripNoise","args":["zod refine"]}
+{"fn":"isProjectLevelInvocation","args":["zod refine"]}
+{"fn":"extractMigrationVersions","args":["zod refine"]}
+{"fn":"extractTopic","args":["zod refine"]}
+{"fn":"tokenize","args":["zod refine"]}
+{"fn":"removeNoise","args":["react native reanimated worklets"]}
+{"fn":"stripNoise","args":["react native reanimated worklets"]}
+{"fn":"isProjectLevelInvocation","args":["react native reanimated worklets"]}
+{"fn":"extractMigrationVersions","args":["react native reanimated worklets"]}
+{"fn":"extractTopic","args":["react native reanimated worklets"]}
+{"fn":"tokenize","args":["react native reanimated worklets"]}
+{"fn":"removeNoise","args":["drizzle migrations"]}
+{"fn":"stripNoise","args":["drizzle migrations"]}
+{"fn":"isProjectLevelInvocation","args":["drizzle migrations"]}
+{"fn":"extractMigrationVersions","args":["drizzle migrations"]}
+{"fn":"extractTopic","args":["drizzle migrations"]}
+{"fn":"tokenize","args":["drizzle migrations"]}
+{"fn":"removeNoise","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"stripNoise","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"isProjectLevelInvocation","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"extractMigrationVersions","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"extractTopic","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"tokenize","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"removeNoise","args":["marked markdown renderer options"]}
+{"fn":"stripNoise","args":["marked markdown renderer options"]}
+{"fn":"isProjectLevelInvocation","args":["marked markdown renderer options"]}
+{"fn":"extractMigrationVersions","args":["marked markdown renderer options"]}
+{"fn":"extractTopic","args":["marked markdown renderer options"]}
+{"fn":"tokenize","args":["marked markdown renderer options"]}
+{"fn":"removeNoise","args":["faker locale"]}
+{"fn":"stripNoise","args":["faker locale"]}
+{"fn":"isProjectLevelInvocation","args":["faker locale"]}
+{"fn":"extractMigrationVersions","args":["faker locale"]}
+{"fn":"extractTopic","args":["faker locale"]}
+{"fn":"tokenize","args":["faker locale"]}
+{"fn":"removeNoise","args":["expo router dynamic routes"]}
+{"fn":"stripNoise","args":["expo router dynamic routes"]}
+{"fn":"isProjectLevelInvocation","args":["expo router dynamic routes"]}
+{"fn":"extractMigrationVersions","args":["expo router dynamic routes"]}
+{"fn":"extractTopic","args":["expo router dynamic routes"]}
+{"fn":"tokenize","args":["expo router dynamic routes"]}
+{"fn":"removeNoise","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"stripNoise","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"isProjectLevelInvocation","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"extractMigrationVersions","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"extractTopic","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"tokenize","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"removeNoise","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"stripNoise","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"isProjectLevelInvocation","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"extractMigrationVersions","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"extractTopic","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"tokenize","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"removeNoise","args":["prisma relations"]}
+{"fn":"stripNoise","args":["prisma relations"]}
+{"fn":"isProjectLevelInvocation","args":["prisma relations"]}
+{"fn":"extractMigrationVersions","args":["prisma relations"]}
+{"fn":"extractTopic","args":["prisma relations"]}
+{"fn":"tokenize","args":["prisma relations"]}
+{"fn":"removeNoise","args":["tailwind css dark mode"]}
+{"fn":"stripNoise","args":["tailwind css dark mode"]}
+{"fn":"isProjectLevelInvocation","args":["tailwind css dark mode"]}
+{"fn":"extractMigrationVersions","args":["tailwind css dark mode"]}
+{"fn":"extractTopic","args":["tailwind css dark mode"]}
+{"fn":"tokenize","args":["tailwind css dark mode"]}
+{"fn":"removeNoise","args":["vite plugin config"]}
+{"fn":"stripNoise","args":["vite plugin config"]}
+{"fn":"isProjectLevelInvocation","args":["vite plugin config"]}
+{"fn":"extractMigrationVersions","args":["vite plugin config"]}
+{"fn":"extractTopic","args":["vite plugin config"]}
+{"fn":"tokenize","args":["vite plugin config"]}
+{"fn":"removeNoise","args":["vitest mocking modules"]}
+{"fn":"stripNoise","args":["vitest mocking modules"]}
+{"fn":"isProjectLevelInvocation","args":["vitest mocking modules"]}
+{"fn":"extractMigrationVersions","args":["vitest mocking modules"]}
+{"fn":"extractTopic","args":["vitest mocking modules"]}
+{"fn":"tokenize","args":["vitest mocking modules"]}
+{"fn":"removeNoise","args":["playwright locators"]}
+{"fn":"stripNoise","args":["playwright locators"]}
+{"fn":"isProjectLevelInvocation","args":["playwright locators"]}
+{"fn":"extractMigrationVersions","args":["playwright locators"]}
+{"fn":"extractTopic","args":["playwright locators"]}
+{"fn":"tokenize","args":["playwright locators"]}
+{"fn":"removeNoise","args":["svelte runes"]}
+{"fn":"stripNoise","args":["svelte runes"]}
+{"fn":"isProjectLevelInvocation","args":["svelte runes"]}
+{"fn":"extractMigrationVersions","args":["svelte runes"]}
+{"fn":"extractTopic","args":["svelte runes"]}
+{"fn":"tokenize","args":["svelte runes"]}
+{"fn":"removeNoise","args":["sveltekit form actions"]}
+{"fn":"stripNoise","args":["sveltekit form actions"]}
+{"fn":"isProjectLevelInvocation","args":["sveltekit form actions"]}
+{"fn":"extractMigrationVersions","args":["sveltekit form actions"]}
+{"fn":"extractTopic","args":["sveltekit form actions"]}
+{"fn":"tokenize","args":["sveltekit form actions"]}
+{"fn":"removeNoise","args":["vue composition api"]}
+{"fn":"stripNoise","args":["vue composition api"]}
+{"fn":"isProjectLevelInvocation","args":["vue composition api"]}
+{"fn":"extractMigrationVersions","args":["vue composition api"]}
+{"fn":"extractTopic","args":["vue composition api"]}
+{"fn":"tokenize","args":["vue composition api"]}
+{"fn":"removeNoise","args":["nuxt server routes"]}
+{"fn":"stripNoise","args":["nuxt server routes"]}
+{"fn":"isProjectLevelInvocation","args":["nuxt server routes"]}
+{"fn":"extractMigrationVersions","args":["nuxt server routes"]}
+{"fn":"extractTopic","args":["nuxt server routes"]}
+{"fn":"tokenize","args":["nuxt server routes"]}
+{"fn":"removeNoise","args":["astro content collections"]}
+{"fn":"stripNoise","args":["astro content collections"]}
+{"fn":"isProjectLevelInvocation","args":["astro content collections"]}
+{"fn":"extractMigrationVersions","args":["astro content collections"]}
+{"fn":"extractTopic","args":["astro content collections"]}
+{"fn":"tokenize","args":["astro content collections"]}
+{"fn":"removeNoise","args":["remix loaders"]}
+{"fn":"stripNoise","args":["remix loaders"]}
+{"fn":"isProjectLevelInvocation","args":["remix loaders"]}
+{"fn":"extractMigrationVersions","args":["remix loaders"]}
+{"fn":"extractTopic","args":["remix loaders"]}
+{"fn":"tokenize","args":["remix loaders"]}
+{"fn":"removeNoise","args":["hono middleware"]}
+{"fn":"stripNoise","args":["hono middleware"]}
+{"fn":"isProjectLevelInvocation","args":["hono middleware"]}
+{"fn":"extractMigrationVersions","args":["hono middleware"]}
+{"fn":"extractTopic","args":["hono middleware"]}
+{"fn":"tokenize","args":["hono middleware"]}
+{"fn":"removeNoise","args":["express error handling middleware"]}
+{"fn":"stripNoise","args":["express error handling middleware"]}
+{"fn":"isProjectLevelInvocation","args":["express error handling middleware"]}
+{"fn":"extractMigrationVersions","args":["express error handling middleware"]}
+{"fn":"extractTopic","args":["express error handling middleware"]}
+{"fn":"tokenize","args":["express error handling middleware"]}
+{"fn":"removeNoise","args":["fastify plugins"]}
+{"fn":"stripNoise","args":["fastify plugins"]}
+{"fn":"isProjectLevelInvocation","args":["fastify plugins"]}
+{"fn":"extractMigrationVersions","args":["fastify plugins"]}
+{"fn":"extractTopic","args":["fastify plugins"]}
+{"fn":"tokenize","args":["fastify plugins"]}
+{"fn":"removeNoise","args":["nestjs guards"]}
+{"fn":"stripNoise","args":["nestjs guards"]}
+{"fn":"isProjectLevelInvocation","args":["nestjs guards"]}
+{"fn":"extractMigrationVersions","args":["nestjs guards"]}
+{"fn":"extractTopic","args":["nestjs guards"]}
+{"fn":"tokenize","args":["nestjs guards"]}
+{"fn":"removeNoise","args":["trpc procedures"]}
+{"fn":"stripNoise","args":["trpc procedures"]}
+{"fn":"isProjectLevelInvocation","args":["trpc procedures"]}
+{"fn":"extractMigrationVersions","args":["trpc procedures"]}
+{"fn":"extractTopic","args":["trpc procedures"]}
+{"fn":"tokenize","args":["trpc procedures"]}
+{"fn":"removeNoise","args":["zustand persist middleware"]}
+{"fn":"stripNoise","args":["zustand persist middleware"]}
+{"fn":"isProjectLevelInvocation","args":["zustand persist middleware"]}
+{"fn":"extractMigrationVersions","args":["zustand persist middleware"]}
+{"fn":"extractTopic","args":["zustand persist middleware"]}
+{"fn":"tokenize","args":["zustand persist middleware"]}
+{"fn":"removeNoise","args":["redux toolkit slices"]}
+{"fn":"stripNoise","args":["redux toolkit slices"]}
+{"fn":"isProjectLevelInvocation","args":["redux toolkit slices"]}
+{"fn":"extractMigrationVersions","args":["redux toolkit slices"]}
+{"fn":"extractTopic","args":["redux toolkit slices"]}
+{"fn":"tokenize","args":["redux toolkit slices"]}
+{"fn":"removeNoise","args":["jotai atoms"]}
+{"fn":"stripNoise","args":["jotai atoms"]}
+{"fn":"isProjectLevelInvocation","args":["jotai atoms"]}
+{"fn":"extractMigrationVersions","args":["jotai atoms"]}
+{"fn":"extractTopic","args":["jotai atoms"]}
+{"fn":"tokenize","args":["jotai atoms"]}
+{"fn":"removeNoise","args":["swr revalidation"]}
+{"fn":"stripNoise","args":["swr revalidation"]}
+{"fn":"isProjectLevelInvocation","args":["swr revalidation"]}
+{"fn":"extractMigrationVersions","args":["swr revalidation"]}
+{"fn":"extractTopic","args":["swr revalidation"]}
+{"fn":"tokenize","args":["swr revalidation"]}
+{"fn":"removeNoise","args":["react hook form validation"]}
+{"fn":"stripNoise","args":["react hook form validation"]}
+{"fn":"isProjectLevelInvocation","args":["react hook form validation"]}
+{"fn":"extractMigrationVersions","args":["react hook form validation"]}
+{"fn":"extractTopic","args":["react hook form validation"]}
+{"fn":"tokenize","args":["react hook form validation"]}
+{"fn":"removeNoise","args":["framer motion layout animations"]}
+{"fn":"stripNoise","args":["framer motion layout animations"]}
+{"fn":"isProjectLevelInvocation","args":["framer motion layout animations"]}
+{"fn":"extractMigrationVersions","args":["framer motion layout animations"]}
+{"fn":"extractTopic","args":["framer motion layout animations"]}
+{"fn":"tokenize","args":["framer motion layout animations"]}
+{"fn":"removeNoise","args":["gsap scrolltrigger"]}
+{"fn":"stripNoise","args":["gsap scrolltrigger"]}
+{"fn":"isProjectLevelInvocation","args":["gsap scrolltrigger"]}
+{"fn":"extractMigrationVersions","args":["gsap scrolltrigger"]}
+{"fn":"extractTopic","args":["gsap scrolltrigger"]}
+{"fn":"tokenize","args":["gsap scrolltrigger"]}
+{"fn":"removeNoise","args":["three.js shadows"]}
+{"fn":"stripNoise","args":["three.js shadows"]}
+{"fn":"isProjectLevelInvocation","args":["three.js shadows"]}
+{"fn":"extractMigrationVersions","args":["three.js shadows"]}
+{"fn":"extractTopic","args":["three.js shadows"]}
+{"fn":"tokenize","args":["three.js shadows"]}
+{"fn":"removeNoise","args":["react three fiber canvas"]}
+{"fn":"stripNoise","args":["react three fiber canvas"]}
+{"fn":"isProjectLevelInvocation","args":["react three fiber canvas"]}
+{"fn":"extractMigrationVersions","args":["react three fiber canvas"]}
+{"fn":"extractTopic","args":["react three fiber canvas"]}
+{"fn":"tokenize","args":["react three fiber canvas"]}
+{"fn":"removeNoise","args":["storybook interaction tests"]}
+{"fn":"stripNoise","args":["storybook interaction tests"]}
+{"fn":"isProjectLevelInvocation","args":["storybook interaction tests"]}
+{"fn":"extractMigrationVersions","args":["storybook interaction tests"]}
+{"fn":"extractTopic","args":["storybook interaction tests"]}
+{"fn":"tokenize","args":["storybook interaction tests"]}
+{"fn":"removeNoise","args":["eslint flat config"]}
+{"fn":"stripNoise","args":["eslint flat config"]}
+{"fn":"isProjectLevelInvocation","args":["eslint flat config"]}
+{"fn":"extractMigrationVersions","args":["eslint flat config"]}
+{"fn":"extractTopic","args":["eslint flat config"]}
+{"fn":"tokenize","args":["eslint flat config"]}
+{"fn":"removeNoise","args":["biome lint rules"]}
+{"fn":"stripNoise","args":["biome lint rules"]}
+{"fn":"isProjectLevelInvocation","args":["biome lint rules"]}
+{"fn":"extractMigrationVersions","args":["biome lint rules"]}
+{"fn":"extractTopic","args":["biome lint rules"]}
+{"fn":"tokenize","args":["biome lint rules"]}
+{"fn":"removeNoise","args":["turborepo remote caching"]}
+{"fn":"stripNoise","args":["turborepo remote caching"]}
+{"fn":"isProjectLevelInvocation","args":["turborepo remote caching"]}
+{"fn":"extractMigrationVersions","args":["turborepo remote caching"]}
+{"fn":"extractTopic","args":["turborepo remote caching"]}
+{"fn":"tokenize","args":["turborepo remote caching"]}
+{"fn":"removeNoise","args":["pnpm workspaces"]}
+{"fn":"stripNoise","args":["pnpm workspaces"]}
+{"fn":"isProjectLevelInvocation","args":["pnpm workspaces"]}
+{"fn":"extractMigrationVersions","args":["pnpm workspaces"]}
+{"fn":"extractTopic","args":["pnpm workspaces"]}
+{"fn":"tokenize","args":["pnpm workspaces"]}
+{"fn":"removeNoise","args":["webpack code splitting"]}
+{"fn":"stripNoise","args":["webpack code splitting"]}
+{"fn":"isProjectLevelInvocation","args":["webpack code splitting"]}
+{"fn":"extractMigrationVersions","args":["webpack code splitting"]}
+{"fn":"extractTopic","args":["webpack code splitting"]}
+{"fn":"tokenize","args":["webpack code splitting"]}
+{"fn":"removeNoise","args":["esbuild plugins"]}
+{"fn":"stripNoise","args":["esbuild plugins"]}
+{"fn":"isProjectLevelInvocation","args":["esbuild plugins"]}
+{"fn":"extractMigrationVersions","args":["esbuild plugins"]}
+{"fn":"extractTopic","args":["esbuild plugins"]}
+{"fn":"tokenize","args":["esbuild plugins"]}
+{"fn":"removeNoise","args":["babel preset env"]}
+{"fn":"stripNoise","args":["babel preset env"]}
+{"fn":"isProjectLevelInvocation","args":["babel preset env"]}
+{"fn":"extractMigrationVersions","args":["babel preset env"]}
+{"fn":"extractTopic","args":["babel preset env"]}
+{"fn":"tokenize","args":["babel preset env"]}
+{"fn":"removeNoise","args":["mocha hooks"]}
+{"fn":"stripNoise","args":["mocha hooks"]}
+{"fn":"isProjectLevelInvocation","args":["mocha hooks"]}
+{"fn":"extractMigrationVersions","args":["mocha hooks"]}
+{"fn":"extractTopic","args":["mocha hooks"]}
+{"fn":"tokenize","args":["mocha hooks"]}
+{"fn":"removeNoise","args":["jest snapshot testing"]}
+{"fn":"stripNoise","args":["jest snapshot testing"]}
+{"fn":"isProjectLevelInvocation","args":["jest snapshot testing"]}
+{"fn":"extractMigrationVersions","args":["jest snapshot testing"]}
+{"fn":"extractTopic","args":["jest snapshot testing"]}
+{"fn":"tokenize","args":["jest snapshot testing"]}
+{"fn":"removeNoise","args":["cypress intercept"]}
+{"fn":"stripNoise","args":["cypress intercept"]}
+{"fn":"isProjectLevelInvocation","args":["cypress intercept"]}
+{"fn":"extractMigrationVersions","args":["cypress intercept"]}
+{"fn":"extractTopic","args":["cypress intercept"]}
+{"fn":"tokenize","args":["cypress intercept"]}
+{"fn":"removeNoise","args":["msw handlers"]}
+{"fn":"stripNoise","args":["msw handlers"]}
+{"fn":"isProjectLevelInvocation","args":["msw handlers"]}
+{"fn":"extractMigrationVersions","args":["msw handlers"]}
+{"fn":"extractTopic","args":["msw handlers"]}
+{"fn":"tokenize","args":["msw handlers"]}
+{"fn":"removeNoise","args":["axios interceptors"]}
+{"fn":"stripNoise","args":["axios interceptors"]}
+{"fn":"isProjectLevelInvocation","args":["axios interceptors"]}
+{"fn":"extractMigrationVersions","args":["axios interceptors"]}
+{"fn":"extractTopic","args":["axios interceptors"]}
+{"fn":"tokenize","args":["axios interceptors"]}
+{"fn":"removeNoise","args":["lodash debounce"]}
+{"fn":"stripNoise","args":["lodash debounce"]}
+{"fn":"isProjectLevelInvocation","args":["lodash debounce"]}
+{"fn":"extractMigrationVersions","args":["lodash debounce"]}
+{"fn":"extractTopic","args":["lodash debounce"]}
+{"fn":"tokenize","args":["lodash debounce"]}
+{"fn":"removeNoise","args":["date-fns format"]}
+{"fn":"stripNoise","args":["date-fns format"]}
+{"fn":"isProjectLevelInvocation","args":["date-fns format"]}
+{"fn":"extractMigrationVersions","args":["date-fns format"]}
+{"fn":"extractTopic","args":["date-fns format"]}
+{"fn":"tokenize","args":["date-fns format"]}
+{"fn":"removeNoise","args":["date fns format distance"]}
+{"fn":"stripNoise","args":["date fns format distance"]}
+{"fn":"isProjectLevelInvocation","args":["date fns format distance"]}
+{"fn":"extractMigrationVersions","args":["date fns format distance"]}
+{"fn":"extractTopic","args":["date fns format distance"]}
+{"fn":"tokenize","args":["date fns format distance"]}
+{"fn":"removeNoise","args":["socket.io rooms"]}
+{"fn":"stripNoise","args":["socket.io rooms"]}
+{"fn":"isProjectLevelInvocation","args":["socket.io rooms"]}
+{"fn":"extractMigrationVersions","args":["socket.io rooms"]}
+{"fn":"extractTopic","args":["socket.io rooms"]}
+{"fn":"tokenize","args":["socket.io rooms"]}
+{"fn":"removeNoise","args":["mongoose schemas"]}
+{"fn":"stripNoise","args":["mongoose schemas"]}
+{"fn":"isProjectLevelInvocation","args":["mongoose schemas"]}
+{"fn":"extractMigrationVersions","args":["mongoose schemas"]}
+{"fn":"extractTopic","args":["mongoose schemas"]}
+{"fn":"tokenize","args":["mongoose schemas"]}
+{"fn":"removeNoise","args":["sequelize associations"]}
+{"fn":"stripNoise","args":["sequelize associations"]}
+{"fn":"isProjectLevelInvocation","args":["sequelize associations"]}
+{"fn":"extractMigrationVersions","args":["sequelize associations"]}
+{"fn":"extractTopic","args":["sequelize associations"]}
+{"fn":"tokenize","args":["sequelize associations"]}
+{"fn":"removeNoise","args":["knex migrations"]}
+{"fn":"stripNoise","args":["knex migrations"]}
+{"fn":"isProjectLevelInvocation","args":["knex migrations"]}
+{"fn":"extractMigrationVersions","args":["knex migrations"]}
+{"fn":"extractTopic","args":["knex migrations"]}
+{"fn":"tokenize","args":["knex migrations"]}
+{"fn":"removeNoise","args":["kysely joins"]}
+{"fn":"stripNoise","args":["kysely joins"]}
+{"fn":"isProjectLevelInvocation","args":["kysely joins"]}
+{"fn":"extractMigrationVersions","args":["kysely joins"]}
+{"fn":"extractTopic","args":["kysely joins"]}
+{"fn":"tokenize","args":["kysely joins"]}
+{"fn":"removeNoise","args":["stripe webhooks"]}
+{"fn":"stripNoise","args":["stripe webhooks"]}
+{"fn":"isProjectLevelInvocation","args":["stripe webhooks"]}
+{"fn":"extractMigrationVersions","args":["stripe webhooks"]}
+{"fn":"extractTopic","args":["stripe webhooks"]}
+{"fn":"tokenize","args":["stripe webhooks"]}
+{"fn":"removeNoise","args":["clerk middleware"]}
+{"fn":"stripNoise","args":["clerk middleware"]}
+{"fn":"isProjectLevelInvocation","args":["clerk middleware"]}
+{"fn":"extractMigrationVersions","args":["clerk middleware"]}
+{"fn":"extractTopic","args":["clerk middleware"]}
+{"fn":"tokenize","args":["clerk middleware"]}
+{"fn":"removeNoise","args":["supabase row level security"]}
+{"fn":"stripNoise","args":["supabase row level security"]}
+{"fn":"isProjectLevelInvocation","args":["supabase row level security"]}
+{"fn":"extractMigrationVersions","args":["supabase row level security"]}
+{"fn":"extractTopic","args":["supabase row level security"]}
+{"fn":"tokenize","args":["supabase row level security"]}
+{"fn":"removeNoise","args":["firebase auth"]}
+{"fn":"stripNoise","args":["firebase auth"]}
+{"fn":"isProjectLevelInvocation","args":["firebase auth"]}
+{"fn":"extractMigrationVersions","args":["firebase auth"]}
+{"fn":"extractTopic","args":["firebase auth"]}
+{"fn":"tokenize","args":["firebase auth"]}
+{"fn":"removeNoise","args":["langchain retrievers"]}
+{"fn":"stripNoise","args":["langchain retrievers"]}
+{"fn":"isProjectLevelInvocation","args":["langchain retrievers"]}
+{"fn":"extractMigrationVersions","args":["langchain retrievers"]}
+{"fn":"extractTopic","args":["langchain retrievers"]}
+{"fn":"tokenize","args":["langchain retrievers"]}
+{"fn":"removeNoise","args":["sass mixins"]}
+{"fn":"stripNoise","args":["sass mixins"]}
+{"fn":"isProjectLevelInvocation","args":["sass mixins"]}
+{"fn":"extractMigrationVersions","args":["sass mixins"]}
+{"fn":"extractTopic","args":["sass mixins"]}
+{"fn":"tokenize","args":["sass mixins"]}
+{"fn":"removeNoise","args":["bootstrap 5 navbar"]}
+{"fn":"stripNoise","args":["bootstrap 5 navbar"]}
+{"fn":"isProjectLevelInvocation","args":["bootstrap 5 navbar"]}
+{"fn":"extractMigrationVersions","args":["bootstrap 5 navbar"]}
+{"fn":"extractTopic","args":["bootstrap 5 navbar"]}
+{"fn":"tokenize","args":["bootstrap 5 navbar"]}
+{"fn":"removeNoise","args":["emotion css prop"]}
+{"fn":"stripNoise","args":["emotion css prop"]}
+{"fn":"isProjectLevelInvocation","args":["emotion css prop"]}
+{"fn":"extractMigrationVersions","args":["emotion css prop"]}
+{"fn":"extractTopic","args":["emotion css prop"]}
+{"fn":"tokenize","args":["emotion css prop"]}
+{"fn":"removeNoise","args":["mermaid sequence diagram"]}
+{"fn":"stripNoise","args":["mermaid sequence diagram"]}
+{"fn":"isProjectLevelInvocation","args":["mermaid sequence diagram"]}
+{"fn":"extractMigrationVersions","args":["mermaid sequence diagram"]}
+{"fn":"extractTopic","args":["mermaid sequence diagram"]}
+{"fn":"tokenize","args":["mermaid sequence diagram"]}
+{"fn":"removeNoise","args":["monaco editor themes"]}
+{"fn":"stripNoise","args":["monaco editor themes"]}
+{"fn":"isProjectLevelInvocation","args":["monaco editor themes"]}
+{"fn":"extractMigrationVersions","args":["monaco editor themes"]}
+{"fn":"extractTopic","args":["monaco editor themes"]}
+{"fn":"tokenize","args":["monaco editor themes"]}
+{"fn":"removeNoise","args":["commander subcommands"]}
+{"fn":"stripNoise","args":["commander subcommands"]}
+{"fn":"isProjectLevelInvocation","args":["commander subcommands"]}
+{"fn":"extractMigrationVersions","args":["commander subcommands"]}
+{"fn":"extractTopic","args":["commander subcommands"]}
+{"fn":"tokenize","args":["commander subcommands"]}
+{"fn":"removeNoise","args":["tsx watch mode typescript"]}
+{"fn":"stripNoise","args":["tsx watch mode typescript"]}
+{"fn":"isProjectLevelInvocation","args":["tsx watch mode typescript"]}
+{"fn":"extractMigrationVersions","args":["tsx watch mode typescript"]}
+{"fn":"extractTopic","args":["tsx watch mode typescript"]}
+{"fn":"tokenize","args":["tsx watch mode typescript"]}
+{"fn":"removeNoise","args":["h3 framework routing"]}
+{"fn":"stripNoise","args":["h3 framework routing"]}
+{"fn":"isProjectLevelInvocation","args":["h3 framework routing"]}
+{"fn":"extractMigrationVersions","args":["h3 framework routing"]}
+{"fn":"extractTopic","args":["h3 framework routing"]}
+{"fn":"tokenize","args":["h3 framework routing"]}
+{"fn":"removeNoise","args":["ofetch retry"]}
+{"fn":"stripNoise","args":["ofetch retry"]}
+{"fn":"isProjectLevelInvocation","args":["ofetch retry"]}
+{"fn":"extractMigrationVersions","args":["ofetch retry"]}
+{"fn":"extractTopic","args":["ofetch retry"]}
+{"fn":"tokenize","args":["ofetch retry"]}
+{"fn":"removeNoise","args":["inertia.js react adapter"]}
+{"fn":"stripNoise","args":["inertia.js react adapter"]}
+{"fn":"isProjectLevelInvocation","args":["inertia.js react adapter"]}
+{"fn":"extractMigrationVersions","args":["inertia.js react adapter"]}
+{"fn":"extractTopic","args":["inertia.js react adapter"]}
+{"fn":"tokenize","args":["inertia.js react adapter"]}
+{"fn":"removeNoise","args":["livewire components"]}
+{"fn":"stripNoise","args":["livewire components"]}
+{"fn":"isProjectLevelInvocation","args":["livewire components"]}
+{"fn":"extractMigrationVersions","args":["livewire components"]}
+{"fn":"extractTopic","args":["livewire components"]}
+{"fn":"tokenize","args":["livewire components"]}
+{"fn":"removeNoise","args":["renovate config presets"]}
+{"fn":"stripNoise","args":["renovate config presets"]}
+{"fn":"isProjectLevelInvocation","args":["renovate config presets"]}
+{"fn":"extractMigrationVersions","args":["renovate config presets"]}
+{"fn":"extractTopic","args":["renovate config presets"]}
+{"fn":"tokenize","args":["renovate config presets"]}
+{"fn":"removeNoise","args":["envoy proxy filters"]}
+{"fn":"stripNoise","args":["envoy proxy filters"]}
+{"fn":"isProjectLevelInvocation","args":["envoy proxy filters"]}
+{"fn":"extractMigrationVersions","args":["envoy proxy filters"]}
+{"fn":"extractTopic","args":["envoy proxy filters"]}
+{"fn":"tokenize","args":["envoy proxy filters"]}
+{"fn":"removeNoise","args":["aspire dashboard"]}
+{"fn":"stripNoise","args":["aspire dashboard"]}
+{"fn":"isProjectLevelInvocation","args":["aspire dashboard"]}
+{"fn":"extractMigrationVersions","args":["aspire dashboard"]}
+{"fn":"extractTopic","args":["aspire dashboard"]}
+{"fn":"tokenize","args":["aspire dashboard"]}
+{"fn":"removeNoise","args":["testcontainers postgres module"]}
+{"fn":"stripNoise","args":["testcontainers postgres module"]}
+{"fn":"isProjectLevelInvocation","args":["testcontainers postgres module"]}
+{"fn":"extractMigrationVersions","args":["testcontainers postgres module"]}
+{"fn":"extractTopic","args":["testcontainers postgres module"]}
+{"fn":"tokenize","args":["testcontainers postgres module"]}
+{"fn":"removeNoise","args":["babylon.js scene setup"]}
+{"fn":"stripNoise","args":["babylon.js scene setup"]}
+{"fn":"isProjectLevelInvocation","args":["babylon.js scene setup"]}
+{"fn":"extractMigrationVersions","args":["babylon.js scene setup"]}
+{"fn":"extractTopic","args":["babylon.js scene setup"]}
+{"fn":"tokenize","args":["babylon.js scene setup"]}
+{"fn":"removeNoise","args":["react native permissions camera"]}
+{"fn":"stripNoise","args":["react native permissions camera"]}
+{"fn":"isProjectLevelInvocation","args":["react native permissions camera"]}
+{"fn":"extractMigrationVersions","args":["react native permissions camera"]}
+{"fn":"extractTopic","args":["react native permissions camera"]}
+{"fn":"tokenize","args":["react native permissions camera"]}
+{"fn":"removeNoise","args":["rn permissions request"]}
+{"fn":"stripNoise","args":["rn permissions request"]}
+{"fn":"isProjectLevelInvocation","args":["rn permissions request"]}
+{"fn":"extractMigrationVersions","args":["rn permissions request"]}
+{"fn":"extractTopic","args":["rn permissions request"]}
+{"fn":"tokenize","args":["rn permissions request"]}
+{"fn":"removeNoise","args":["python click options"]}
+{"fn":"stripNoise","args":["python click options"]}
+{"fn":"isProjectLevelInvocation","args":["python click options"]}
+{"fn":"extractMigrationVersions","args":["python click options"]}
+{"fn":"extractTopic","args":["python click options"]}
+{"fn":"tokenize","args":["python click options"]}
+{"fn":"removeNoise","args":["pillow resize image"]}
+{"fn":"stripNoise","args":["pillow resize image"]}
+{"fn":"isProjectLevelInvocation","args":["pillow resize image"]}
+{"fn":"extractMigrationVersions","args":["pillow resize image"]}
+{"fn":"extractTopic","args":["pillow resize image"]}
+{"fn":"tokenize","args":["pillow resize image"]}
+{"fn":"removeNoise","args":["uv lockfile"]}
+{"fn":"stripNoise","args":["uv lockfile"]}
+{"fn":"isProjectLevelInvocation","args":["uv lockfile"]}
+{"fn":"extractMigrationVersions","args":["uv lockfile"]}
+{"fn":"extractTopic","args":["uv lockfile"]}
+{"fn":"tokenize","args":["uv lockfile"]}
+{"fn":"removeNoise","args":["ray serve deployment"]}
+{"fn":"stripNoise","args":["ray serve deployment"]}
+{"fn":"isProjectLevelInvocation","args":["ray serve deployment"]}
+{"fn":"extractMigrationVersions","args":["ray serve deployment"]}
+{"fn":"extractTopic","args":["ray serve deployment"]}
+{"fn":"tokenize","args":["ray serve deployment"]}
+{"fn":"removeNoise","args":["fastapi dependency injection"]}
+{"fn":"stripNoise","args":["fastapi dependency injection"]}
+{"fn":"isProjectLevelInvocation","args":["fastapi dependency injection"]}
+{"fn":"extractMigrationVersions","args":["fastapi dependency injection"]}
+{"fn":"extractTopic","args":["fastapi dependency injection"]}
+{"fn":"tokenize","args":["fastapi dependency injection"]}
+{"fn":"removeNoise","args":["django select_related vs prefetch_related"]}
+{"fn":"stripNoise","args":["django select_related vs prefetch_related"]}
+{"fn":"isProjectLevelInvocation","args":["django select_related vs prefetch_related"]}
+{"fn":"extractMigrationVersions","args":["django select_related vs prefetch_related"]}
+{"fn":"extractTopic","args":["django select_related vs prefetch_related"]}
+{"fn":"tokenize","args":["django select_related vs prefetch_related"]}
+{"fn":"removeNoise","args":["flask blueprints"]}
+{"fn":"stripNoise","args":["flask blueprints"]}
+{"fn":"isProjectLevelInvocation","args":["flask blueprints"]}
+{"fn":"extractMigrationVersions","args":["flask blueprints"]}
+{"fn":"extractTopic","args":["flask blueprints"]}
+{"fn":"tokenize","args":["flask blueprints"]}
+{"fn":"removeNoise","args":["pydantic validators"]}
+{"fn":"stripNoise","args":["pydantic validators"]}
+{"fn":"isProjectLevelInvocation","args":["pydantic validators"]}
+{"fn":"extractMigrationVersions","args":["pydantic validators"]}
+{"fn":"extractTopic","args":["pydantic validators"]}
+{"fn":"tokenize","args":["pydantic validators"]}
+{"fn":"removeNoise","args":["sqlalchemy async sessions"]}
+{"fn":"stripNoise","args":["sqlalchemy async sessions"]}
+{"fn":"isProjectLevelInvocation","args":["sqlalchemy async sessions"]}
+{"fn":"extractMigrationVersions","args":["sqlalchemy async sessions"]}
+{"fn":"extractTopic","args":["sqlalchemy async sessions"]}
+{"fn":"tokenize","args":["sqlalchemy async sessions"]}
+{"fn":"removeNoise","args":["celery beat schedule"]}
+{"fn":"stripNoise","args":["celery beat schedule"]}
+{"fn":"isProjectLevelInvocation","args":["celery beat schedule"]}
+{"fn":"extractMigrationVersions","args":["celery beat schedule"]}
+{"fn":"extractTopic","args":["celery beat schedule"]}
+{"fn":"tokenize","args":["celery beat schedule"]}
+{"fn":"removeNoise","args":["httpx async client"]}
+{"fn":"stripNoise","args":["httpx async client"]}
+{"fn":"isProjectLevelInvocation","args":["httpx async client"]}
+{"fn":"extractMigrationVersions","args":["httpx async client"]}
+{"fn":"extractTopic","args":["httpx async client"]}
+{"fn":"tokenize","args":["httpx async client"]}
+{"fn":"removeNoise","args":["requests session retries in python"]}
+{"fn":"stripNoise","args":["requests session retries in python"]}
+{"fn":"isProjectLevelInvocation","args":["requests session retries in python"]}
+{"fn":"extractMigrationVersions","args":["requests session retries in python"]}
+{"fn":"extractTopic","args":["requests session retries in python"]}
+{"fn":"tokenize","args":["requests session retries in python"]}
+{"fn":"removeNoise","args":["numpy broadcasting"]}
+{"fn":"stripNoise","args":["numpy broadcasting"]}
+{"fn":"isProjectLevelInvocation","args":["numpy broadcasting"]}
+{"fn":"extractMigrationVersions","args":["numpy broadcasting"]}
+{"fn":"extractTopic","args":["numpy broadcasting"]}
+{"fn":"tokenize","args":["numpy broadcasting"]}
+{"fn":"removeNoise","args":["pandas groupby"]}
+{"fn":"stripNoise","args":["pandas groupby"]}
+{"fn":"isProjectLevelInvocation","args":["pandas groupby"]}
+{"fn":"extractMigrationVersions","args":["pandas groupby"]}
+{"fn":"extractTopic","args":["pandas groupby"]}
+{"fn":"tokenize","args":["pandas groupby"]}
+{"fn":"removeNoise","args":["polars lazy frames"]}
+{"fn":"stripNoise","args":["polars lazy frames"]}
+{"fn":"isProjectLevelInvocation","args":["polars lazy frames"]}
+{"fn":"extractMigrationVersions","args":["polars lazy frames"]}
+{"fn":"extractTopic","args":["polars lazy frames"]}
+{"fn":"tokenize","args":["polars lazy frames"]}
+{"fn":"removeNoise","args":["pytest fixtures"]}
+{"fn":"stripNoise","args":["pytest fixtures"]}
+{"fn":"isProjectLevelInvocation","args":["pytest fixtures"]}
+{"fn":"extractMigrationVersions","args":["pytest fixtures"]}
+{"fn":"extractTopic","args":["pytest fixtures"]}
+{"fn":"tokenize","args":["pytest fixtures"]}
+{"fn":"removeNoise","args":["ruff lint rules"]}
+{"fn":"stripNoise","args":["ruff lint rules"]}
+{"fn":"isProjectLevelInvocation","args":["ruff lint rules"]}
+{"fn":"extractMigrationVersions","args":["ruff lint rules"]}
+{"fn":"extractTopic","args":["ruff lint rules"]}
+{"fn":"tokenize","args":["ruff lint rules"]}
+{"fn":"removeNoise","args":["mypy strict mode"]}
+{"fn":"stripNoise","args":["mypy strict mode"]}
+{"fn":"isProjectLevelInvocation","args":["mypy strict mode"]}
+{"fn":"extractMigrationVersions","args":["mypy strict mode"]}
+{"fn":"extractTopic","args":["mypy strict mode"]}
+{"fn":"tokenize","args":["mypy strict mode"]}
+{"fn":"removeNoise","args":["poetry lock file"]}
+{"fn":"stripNoise","args":["poetry lock file"]}
+{"fn":"isProjectLevelInvocation","args":["poetry lock file"]}
+{"fn":"extractMigrationVersions","args":["poetry lock file"]}
+{"fn":"extractTopic","args":["poetry lock file"]}
+{"fn":"tokenize","args":["poetry lock file"]}
+{"fn":"removeNoise","args":["rich progress bar in python"]}
+{"fn":"stripNoise","args":["rich progress bar in python"]}
+{"fn":"isProjectLevelInvocation","args":["rich progress bar in python"]}
+{"fn":"extractMigrationVersions","args":["rich progress bar in python"]}
+{"fn":"extractTopic","args":["rich progress bar in python"]}
+{"fn":"tokenize","args":["rich progress bar in python"]}
+{"fn":"removeNoise","args":["textual widgets"]}
+{"fn":"stripNoise","args":["textual widgets"]}
+{"fn":"isProjectLevelInvocation","args":["textual widgets"]}
+{"fn":"extractMigrationVersions","args":["textual widgets"]}
+{"fn":"extractTopic","args":["textual widgets"]}
+{"fn":"tokenize","args":["textual widgets"]}
+{"fn":"removeNoise","args":["spacy named entity recognition"]}
+{"fn":"stripNoise","args":["spacy named entity recognition"]}
+{"fn":"isProjectLevelInvocation","args":["spacy named entity recognition"]}
+{"fn":"extractMigrationVersions","args":["spacy named entity recognition"]}
+{"fn":"extractTopic","args":["spacy named entity recognition"]}
+{"fn":"tokenize","args":["spacy named entity recognition"]}
+{"fn":"removeNoise","args":["hypothesis property based testing"]}
+{"fn":"stripNoise","args":["hypothesis property based testing"]}
+{"fn":"isProjectLevelInvocation","args":["hypothesis property based testing"]}
+{"fn":"extractMigrationVersions","args":["hypothesis property based testing"]}
+{"fn":"extractTopic","args":["hypothesis property based testing"]}
+{"fn":"tokenize","args":["hypothesis property based testing"]}
+{"fn":"removeNoise","args":["scrapy spiders"]}
+{"fn":"stripNoise","args":["scrapy spiders"]}
+{"fn":"isProjectLevelInvocation","args":["scrapy spiders"]}
+{"fn":"extractMigrationVersions","args":["scrapy spiders"]}
+{"fn":"extractTopic","args":["scrapy spiders"]}
+{"fn":"tokenize","args":["scrapy spiders"]}
+{"fn":"removeNoise","args":["streamlit session state"]}
+{"fn":"stripNoise","args":["streamlit session state"]}
+{"fn":"isProjectLevelInvocation","args":["streamlit session state"]}
+{"fn":"extractMigrationVersions","args":["streamlit session state"]}
+{"fn":"extractTopic","args":["streamlit session state"]}
+{"fn":"tokenize","args":["streamlit session state"]}
+{"fn":"removeNoise","args":["matplotlib subplots"]}
+{"fn":"stripNoise","args":["matplotlib subplots"]}
+{"fn":"isProjectLevelInvocation","args":["matplotlib subplots"]}
+{"fn":"extractMigrationVersions","args":["matplotlib subplots"]}
+{"fn":"extractTopic","args":["matplotlib subplots"]}
+{"fn":"tokenize","args":["matplotlib subplots"]}
+{"fn":"removeNoise","args":["scikit-learn pipelines"]}
+{"fn":"stripNoise","args":["scikit-learn pipelines"]}
+{"fn":"isProjectLevelInvocation","args":["scikit-learn pipelines"]}
+{"fn":"extractMigrationVersions","args":["scikit-learn pipelines"]}
+{"fn":"extractTopic","args":["scikit-learn pipelines"]}
+{"fn":"tokenize","args":["scikit-learn pipelines"]}
+{"fn":"removeNoise","args":["pytorch dataloader"]}
+{"fn":"stripNoise","args":["pytorch dataloader"]}
+{"fn":"isProjectLevelInvocation","args":["pytorch dataloader"]}
+{"fn":"extractMigrationVersions","args":["pytorch dataloader"]}
+{"fn":"extractTopic","args":["pytorch dataloader"]}
+{"fn":"tokenize","args":["pytorch dataloader"]}
+{"fn":"removeNoise","args":["langgraph checkpoints"]}
+{"fn":"stripNoise","args":["langgraph checkpoints"]}
+{"fn":"isProjectLevelInvocation","args":["langgraph checkpoints"]}
+{"fn":"extractMigrationVersions","args":["langgraph checkpoints"]}
+{"fn":"extractTopic","args":["langgraph checkpoints"]}
+{"fn":"tokenize","args":["langgraph checkpoints"]}
+{"fn":"removeNoise","args":["dspy signatures"]}
+{"fn":"stripNoise","args":["dspy signatures"]}
+{"fn":"isProjectLevelInvocation","args":["dspy signatures"]}
+{"fn":"extractMigrationVersions","args":["dspy signatures"]}
+{"fn":"extractTopic","args":["dspy signatures"]}
+{"fn":"tokenize","args":["dspy signatures"]}
+{"fn":"removeNoise","args":["jupyter notebook extensions"]}
+{"fn":"stripNoise","args":["jupyter notebook extensions"]}
+{"fn":"isProjectLevelInvocation","args":["jupyter notebook extensions"]}
+{"fn":"extractMigrationVersions","args":["jupyter notebook extensions"]}
+{"fn":"extractTopic","args":["jupyter notebook extensions"]}
+{"fn":"tokenize","args":["jupyter notebook extensions"]}
+{"fn":"removeNoise","args":["airflow dags"]}
+{"fn":"stripNoise","args":["airflow dags"]}
+{"fn":"isProjectLevelInvocation","args":["airflow dags"]}
+{"fn":"extractMigrationVersions","args":["airflow dags"]}
+{"fn":"extractTopic","args":["airflow dags"]}
+{"fn":"tokenize","args":["airflow dags"]}
+{"fn":"removeNoise","args":["dagster assets"]}
+{"fn":"stripNoise","args":["dagster assets"]}
+{"fn":"isProjectLevelInvocation","args":["dagster assets"]}
+{"fn":"extractMigrationVersions","args":["dagster assets"]}
+{"fn":"extractTopic","args":["dagster assets"]}
+{"fn":"tokenize","args":["dagster assets"]}
+{"fn":"removeNoise","args":["duckdb parquet"]}
+{"fn":"stripNoise","args":["duckdb parquet"]}
+{"fn":"isProjectLevelInvocation","args":["duckdb parquet"]}
+{"fn":"extractMigrationVersions","args":["duckdb parquet"]}
+{"fn":"extractTopic","args":["duckdb parquet"]}
+{"fn":"tokenize","args":["duckdb parquet"]}
+{"fn":"removeNoise","args":["xgboost early stopping"]}
+{"fn":"stripNoise","args":["xgboost early stopping"]}
+{"fn":"isProjectLevelInvocation","args":["xgboost early stopping"]}
+{"fn":"extractMigrationVersions","args":["xgboost early stopping"]}
+{"fn":"extractTopic","args":["xgboost early stopping"]}
+{"fn":"tokenize","args":["xgboost early stopping"]}
+{"fn":"removeNoise","args":["pre-commit hooks"]}
+{"fn":"stripNoise","args":["pre-commit hooks"]}
+{"fn":"isProjectLevelInvocation","args":["pre-commit hooks"]}
+{"fn":"extractMigrationVersions","args":["pre-commit hooks"]}
+{"fn":"extractTopic","args":["pre-commit hooks"]}
+{"fn":"tokenize","args":["pre-commit hooks"]}
+{"fn":"removeNoise","args":["precommit hooks config"]}
+{"fn":"stripNoise","args":["precommit hooks config"]}
+{"fn":"isProjectLevelInvocation","args":["precommit hooks config"]}
+{"fn":"extractMigrationVersions","args":["precommit hooks config"]}
+{"fn":"extractTopic","args":["precommit hooks config"]}
+{"fn":"tokenize","args":["precommit hooks config"]}
+{"fn":"removeNoise","args":["modal gpu functions"]}
+{"fn":"stripNoise","args":["modal gpu functions"]}
+{"fn":"isProjectLevelInvocation","args":["modal gpu functions"]}
+{"fn":"extractMigrationVersions","args":["modal gpu functions"]}
+{"fn":"extractTopic","args":["modal gpu functions"]}
+{"fn":"tokenize","args":["modal gpu functions"]}
+{"fn":"removeNoise","args":["peft lora adapters"]}
+{"fn":"stripNoise","args":["peft lora adapters"]}
+{"fn":"isProjectLevelInvocation","args":["peft lora adapters"]}
+{"fn":"extractMigrationVersions","args":["peft lora adapters"]}
+{"fn":"extractTopic","args":["peft lora adapters"]}
+{"fn":"tokenize","args":["peft lora adapters"]}
+{"fn":"removeNoise","args":["unsloth fine tuning"]}
+{"fn":"stripNoise","args":["unsloth fine tuning"]}
+{"fn":"isProjectLevelInvocation","args":["unsloth fine tuning"]}
+{"fn":"extractMigrationVersions","args":["unsloth fine tuning"]}
+{"fn":"extractTopic","args":["unsloth fine tuning"]}
+{"fn":"tokenize","args":["unsloth fine tuning"]}
+{"fn":"removeNoise","args":["ty type checker"]}
+{"fn":"stripNoise","args":["ty type checker"]}
+{"fn":"isProjectLevelInvocation","args":["ty type checker"]}
+{"fn":"extractMigrationVersions","args":["ty type checker"]}
+{"fn":"extractTopic","args":["ty type checker"]}
+{"fn":"tokenize","args":["ty type checker"]}
+{"fn":"removeNoise","args":["xai grok api"]}
+{"fn":"stripNoise","args":["xai grok api"]}
+{"fn":"isProjectLevelInvocation","args":["xai grok api"]}
+{"fn":"extractMigrationVersions","args":["xai grok api"]}
+{"fn":"extractTopic","args":["xai grok api"]}
+{"fn":"tokenize","args":["xai grok api"]}
+{"fn":"removeNoise","args":["strands agents sdk"]}
+{"fn":"stripNoise","args":["strands agents sdk"]}
+{"fn":"isProjectLevelInvocation","args":["strands agents sdk"]}
+{"fn":"extractMigrationVersions","args":["strands agents sdk"]}
+{"fn":"extractTopic","args":["strands agents sdk"]}
+{"fn":"tokenize","args":["strands agents sdk"]}
+{"fn":"removeNoise","args":["stagehand browser automation"]}
+{"fn":"stripNoise","args":["stagehand browser automation"]}
+{"fn":"isProjectLevelInvocation","args":["stagehand browser automation"]}
+{"fn":"extractMigrationVersions","args":["stagehand browser automation"]}
+{"fn":"extractTopic","args":["stagehand browser automation"]}
+{"fn":"tokenize","args":["stagehand browser automation"]}
+{"fn":"removeNoise","args":["braintrust evals"]}
+{"fn":"stripNoise","args":["braintrust evals"]}
+{"fn":"isProjectLevelInvocation","args":["braintrust evals"]}
+{"fn":"extractMigrationVersions","args":["braintrust evals"]}
+{"fn":"extractTopic","args":["braintrust evals"]}
+{"fn":"tokenize","args":["braintrust evals"]}
+{"fn":"removeNoise","args":["openrouter model routing"]}
+{"fn":"stripNoise","args":["openrouter model routing"]}
+{"fn":"isProjectLevelInvocation","args":["openrouter model routing"]}
+{"fn":"extractMigrationVersions","args":["openrouter model routing"]}
+{"fn":"extractTopic","args":["openrouter model routing"]}
+{"fn":"tokenize","args":["openrouter model routing"]}
+{"fn":"removeNoise","args":["ollama modelfile"]}
+{"fn":"stripNoise","args":["ollama modelfile"]}
+{"fn":"isProjectLevelInvocation","args":["ollama modelfile"]}
+{"fn":"extractMigrationVersions","args":["ollama modelfile"]}
+{"fn":"extractTopic","args":["ollama modelfile"]}
+{"fn":"tokenize","args":["ollama modelfile"]}
+{"fn":"removeNoise","args":["vllm tensor parallel"]}
+{"fn":"stripNoise","args":["vllm tensor parallel"]}
+{"fn":"isProjectLevelInvocation","args":["vllm tensor parallel"]}
+{"fn":"extractMigrationVersions","args":["vllm tensor parallel"]}
+{"fn":"extractTopic","args":["vllm tensor parallel"]}
+{"fn":"tokenize","args":["vllm tensor parallel"]}
+{"fn":"removeNoise","args":["litellm proxy"]}
+{"fn":"stripNoise","args":["litellm proxy"]}
+{"fn":"isProjectLevelInvocation","args":["litellm proxy"]}
+{"fn":"extractMigrationVersions","args":["litellm proxy"]}
+{"fn":"extractTopic","args":["litellm proxy"]}
+{"fn":"tokenize","args":["litellm proxy"]}
+{"fn":"removeNoise","args":["langfuse prompt management"]}
+{"fn":"stripNoise","args":["langfuse prompt management"]}
+{"fn":"isProjectLevelInvocation","args":["langfuse prompt management"]}
+{"fn":"extractMigrationVersions","args":["langfuse prompt management"]}
+{"fn":"extractTopic","args":["langfuse prompt management"]}
+{"fn":"tokenize","args":["langfuse prompt management"]}
+{"fn":"removeNoise","args":["elastic python client"]}
+{"fn":"stripNoise","args":["elastic python client"]}
+{"fn":"isProjectLevelInvocation","args":["elastic python client"]}
+{"fn":"extractMigrationVersions","args":["elastic python client"]}
+{"fn":"extractTopic","args":["elastic python client"]}
+{"fn":"tokenize","args":["elastic python client"]}
+{"fn":"removeNoise","args":["postgres vector similarity"]}
+{"fn":"stripNoise","args":["postgres vector similarity"]}
+{"fn":"isProjectLevelInvocation","args":["postgres vector similarity"]}
+{"fn":"extractMigrationVersions","args":["postgres vector similarity"]}
+{"fn":"extractTopic","args":["postgres vector similarity"]}
+{"fn":"tokenize","args":["postgres vector similarity"]}
+{"fn":"removeNoise","args":["serde derive"]}
+{"fn":"stripNoise","args":["serde derive"]}
+{"fn":"isProjectLevelInvocation","args":["serde derive"]}
+{"fn":"extractMigrationVersions","args":["serde derive"]}
+{"fn":"extractTopic","args":["serde derive"]}
+{"fn":"tokenize","args":["serde derive"]}
+{"fn":"removeNoise","args":["axum extractors"]}
+{"fn":"stripNoise","args":["axum extractors"]}
+{"fn":"isProjectLevelInvocation","args":["axum extractors"]}
+{"fn":"extractMigrationVersions","args":["axum extractors"]}
+{"fn":"extractTopic","args":["axum extractors"]}
+{"fn":"tokenize","args":["axum extractors"]}
+{"fn":"removeNoise","args":["clap derive macros"]}
+{"fn":"stripNoise","args":["clap derive macros"]}
+{"fn":"isProjectLevelInvocation","args":["clap derive macros"]}
+{"fn":"extractMigrationVersions","args":["clap derive macros"]}
+{"fn":"extractTopic","args":["clap derive macros"]}
+{"fn":"tokenize","args":["clap derive macros"]}
+{"fn":"removeNoise","args":["reqwest json body"]}
+{"fn":"stripNoise","args":["reqwest json body"]}
+{"fn":"isProjectLevelInvocation","args":["reqwest json body"]}
+{"fn":"extractMigrationVersions","args":["reqwest json body"]}
+{"fn":"extractTopic","args":["reqwest json body"]}
+{"fn":"tokenize","args":["reqwest json body"]}
+{"fn":"removeNoise","args":["sqlx compile time checks"]}
+{"fn":"stripNoise","args":["sqlx compile time checks"]}
+{"fn":"isProjectLevelInvocation","args":["sqlx compile time checks"]}
+{"fn":"extractMigrationVersions","args":["sqlx compile time checks"]}
+{"fn":"extractTopic","args":["sqlx compile time checks"]}
+{"fn":"tokenize","args":["sqlx compile time checks"]}
+{"fn":"removeNoise","args":["tracing subscriber in rust"]}
+{"fn":"stripNoise","args":["tracing subscriber in rust"]}
+{"fn":"isProjectLevelInvocation","args":["tracing subscriber in rust"]}
+{"fn":"extractMigrationVersions","args":["tracing subscriber in rust"]}
+{"fn":"extractTopic","args":["tracing subscriber in rust"]}
+{"fn":"tokenize","args":["tracing subscriber in rust"]}
+{"fn":"removeNoise","args":["gin middleware in golang"]}
+{"fn":"stripNoise","args":["gin middleware in golang"]}
+{"fn":"isProjectLevelInvocation","args":["gin middleware in golang"]}
+{"fn":"extractMigrationVersions","args":["gin middleware in golang"]}
+{"fn":"extractTopic","args":["gin middleware in golang"]}
+{"fn":"tokenize","args":["gin middleware in golang"]}
+{"fn":"removeNoise","args":["gorm associations"]}
+{"fn":"stripNoise","args":["gorm associations"]}
+{"fn":"isProjectLevelInvocation","args":["gorm associations"]}
+{"fn":"extractMigrationVersions","args":["gorm associations"]}
+{"fn":"extractTopic","args":["gorm associations"]}
+{"fn":"tokenize","args":["gorm associations"]}
+{"fn":"removeNoise","args":["cobra commands"]}
+{"fn":"stripNoise","args":["cobra commands"]}
+{"fn":"isProjectLevelInvocation","args":["cobra commands"]}
+{"fn":"extractMigrationVersions","args":["cobra commands"]}
+{"fn":"extractTopic","args":["cobra commands"]}
+{"fn":"tokenize","args":["cobra commands"]}
+{"fn":"removeNoise","args":["chi router middleware go"]}
+{"fn":"stripNoise","args":["chi router middleware go"]}
+{"fn":"isProjectLevelInvocation","args":["chi router middleware go"]}
+{"fn":"extractMigrationVersions","args":["chi router middleware go"]}
+{"fn":"extractTopic","args":["chi router middleware go"]}
+{"fn":"tokenize","args":["chi router middleware go"]}
+{"fn":"removeNoise","args":["echo framework go"]}
+{"fn":"stripNoise","args":["echo framework go"]}
+{"fn":"isProjectLevelInvocation","args":["echo framework go"]}
+{"fn":"extractMigrationVersions","args":["echo framework go"]}
+{"fn":"extractTopic","args":["echo framework go"]}
+{"fn":"tokenize","args":["echo framework go"]}
+{"fn":"removeNoise","args":["spring boot actuator"]}
+{"fn":"stripNoise","args":["spring boot actuator"]}
+{"fn":"isProjectLevelInvocation","args":["spring boot actuator"]}
+{"fn":"extractMigrationVersions","args":["spring boot actuator"]}
+{"fn":"extractTopic","args":["spring boot actuator"]}
+{"fn":"tokenize","args":["spring boot actuator"]}
+{"fn":"removeNoise","args":["hibernate lazy loading"]}
+{"fn":"stripNoise","args":["hibernate lazy loading"]}
+{"fn":"isProjectLevelInvocation","args":["hibernate lazy loading"]}
+{"fn":"extractMigrationVersions","args":["hibernate lazy loading"]}
+{"fn":"extractTopic","args":["hibernate lazy loading"]}
+{"fn":"tokenize","args":["hibernate lazy loading"]}
+{"fn":"removeNoise","args":["junit parameterized tests"]}
+{"fn":"stripNoise","args":["junit parameterized tests"]}
+{"fn":"isProjectLevelInvocation","args":["junit parameterized tests"]}
+{"fn":"extractMigrationVersions","args":["junit parameterized tests"]}
+{"fn":"extractTopic","args":["junit parameterized tests"]}
+{"fn":"tokenize","args":["junit parameterized tests"]}
+{"fn":"removeNoise","args":["ktor routing"]}
+{"fn":"stripNoise","args":["ktor routing"]}
+{"fn":"isProjectLevelInvocation","args":["ktor routing"]}
+{"fn":"extractMigrationVersions","args":["ktor routing"]}
+{"fn":"extractTopic","args":["ktor routing"]}
+{"fn":"tokenize","args":["ktor routing"]}
+{"fn":"removeNoise","args":["quarkus native image"]}
+{"fn":"stripNoise","args":["quarkus native image"]}
+{"fn":"isProjectLevelInvocation","args":["quarkus native image"]}
+{"fn":"extractMigrationVersions","args":["quarkus native image"]}
+{"fn":"extractTopic","args":["quarkus native image"]}
+{"fn":"tokenize","args":["quarkus native image"]}
+{"fn":"removeNoise","args":["mockito spy"]}
+{"fn":"stripNoise","args":["mockito spy"]}
+{"fn":"isProjectLevelInvocation","args":["mockito spy"]}
+{"fn":"extractMigrationVersions","args":["mockito spy"]}
+{"fn":"extractTopic","args":["mockito spy"]}
+{"fn":"tokenize","args":["mockito spy"]}
+{"fn":"removeNoise","args":["maven dependency management"]}
+{"fn":"stripNoise","args":["maven dependency management"]}
+{"fn":"isProjectLevelInvocation","args":["maven dependency management"]}
+{"fn":"extractMigrationVersions","args":["maven dependency management"]}
+{"fn":"extractTopic","args":["maven dependency management"]}
+{"fn":"tokenize","args":["maven dependency management"]}
+{"fn":"removeNoise","args":["gradle kotlin dsl"]}
+{"fn":"stripNoise","args":["gradle kotlin dsl"]}
+{"fn":"isProjectLevelInvocation","args":["gradle kotlin dsl"]}
+{"fn":"extractMigrationVersions","args":["gradle kotlin dsl"]}
+{"fn":"extractTopic","args":["gradle kotlin dsl"]}
+{"fn":"tokenize","args":["gradle kotlin dsl"]}
+{"fn":"removeNoise","args":["kotlin coroutines flow"]}
+{"fn":"stripNoise","args":["kotlin coroutines flow"]}
+{"fn":"isProjectLevelInvocation","args":["kotlin coroutines flow"]}
+{"fn":"extractMigrationVersions","args":["kotlin coroutines flow"]}
+{"fn":"extractTopic","args":["kotlin coroutines flow"]}
+{"fn":"tokenize","args":["kotlin coroutines flow"]}
+{"fn":"removeNoise","args":["kmp shared module"]}
+{"fn":"stripNoise","args":["kmp shared module"]}
+{"fn":"isProjectLevelInvocation","args":["kmp shared module"]}
+{"fn":"extractMigrationVersions","args":["kmp shared module"]}
+{"fn":"extractTopic","args":["kmp shared module"]}
+{"fn":"tokenize","args":["kmp shared module"]}
+{"fn":"removeNoise","args":["polly retry policy c#"]}
+{"fn":"stripNoise","args":["polly retry policy c#"]}
+{"fn":"isProjectLevelInvocation","args":["polly retry policy c#"]}
+{"fn":"extractMigrationVersions","args":["polly retry policy c#"]}
+{"fn":"extractTopic","args":["polly retry policy c#"]}
+{"fn":"tokenize","args":["polly retry policy c#"]}
+{"fn":"removeNoise","args":["serilog sinks"]}
+{"fn":"stripNoise","args":["serilog sinks"]}
+{"fn":"isProjectLevelInvocation","args":["serilog sinks"]}
+{"fn":"extractMigrationVersions","args":["serilog sinks"]}
+{"fn":"extractTopic","args":["serilog sinks"]}
+{"fn":"tokenize","args":["serilog sinks"]}
+{"fn":"removeNoise","args":["xunit theory data"]}
+{"fn":"stripNoise","args":["xunit theory data"]}
+{"fn":"isProjectLevelInvocation","args":["xunit theory data"]}
+{"fn":"extractMigrationVersions","args":["xunit theory data"]}
+{"fn":"extractTopic","args":["xunit theory data"]}
+{"fn":"tokenize","args":["xunit theory data"]}
+{"fn":"removeNoise","args":["efcore migrations"]}
+{"fn":"stripNoise","args":["efcore migrations"]}
+{"fn":"isProjectLevelInvocation","args":["efcore migrations"]}
+{"fn":"extractMigrationVersions","args":["efcore migrations"]}
+{"fn":"extractTopic","args":["efcore migrations"]}
+{"fn":"tokenize","args":["efcore migrations"]}
+{"fn":"removeNoise","args":["asp.net core minimal apis"]}
+{"fn":"stripNoise","args":["asp.net core minimal apis"]}
+{"fn":"isProjectLevelInvocation","args":["asp.net core minimal apis"]}
+{"fn":"extractMigrationVersions","args":["asp.net core minimal apis"]}
+{"fn":"extractTopic","args":["asp.net core minimal apis"]}
+{"fn":"tokenize","args":["asp.net core minimal apis"]}
+{"fn":"removeNoise","args":["rails active record callbacks"]}
+{"fn":"stripNoise","args":["rails active record callbacks"]}
+{"fn":"isProjectLevelInvocation","args":["rails active record callbacks"]}
+{"fn":"extractMigrationVersions","args":["rails active record callbacks"]}
+{"fn":"extractTopic","args":["rails active record callbacks"]}
+{"fn":"tokenize","args":["rails active record callbacks"]}
+{"fn":"removeNoise","args":["sidekiq retries"]}
+{"fn":"stripNoise","args":["sidekiq retries"]}
+{"fn":"isProjectLevelInvocation","args":["sidekiq retries"]}
+{"fn":"extractMigrationVersions","args":["sidekiq retries"]}
+{"fn":"extractTopic","args":["sidekiq retries"]}
+{"fn":"tokenize","args":["sidekiq retries"]}
+{"fn":"removeNoise","args":["rspec matchers"]}
+{"fn":"stripNoise","args":["rspec matchers"]}
+{"fn":"isProjectLevelInvocation","args":["rspec matchers"]}
+{"fn":"extractMigrationVersions","args":["rspec matchers"]}
+{"fn":"extractTopic","args":["rspec matchers"]}
+{"fn":"tokenize","args":["rspec matchers"]}
+{"fn":"removeNoise","args":["ruby blocks and procs"]}
+{"fn":"stripNoise","args":["ruby blocks and procs"]}
+{"fn":"isProjectLevelInvocation","args":["ruby blocks and procs"]}
+{"fn":"extractMigrationVersions","args":["ruby blocks and procs"]}
+{"fn":"extractTopic","args":["ruby blocks and procs"]}
+{"fn":"tokenize","args":["ruby blocks and procs"]}
+{"fn":"removeNoise","args":["laravel eloquent relationships"]}
+{"fn":"stripNoise","args":["laravel eloquent relationships"]}
+{"fn":"isProjectLevelInvocation","args":["laravel eloquent relationships"]}
+{"fn":"extractMigrationVersions","args":["laravel eloquent relationships"]}
+{"fn":"extractTopic","args":["laravel eloquent relationships"]}
+{"fn":"tokenize","args":["laravel eloquent relationships"]}
+{"fn":"removeNoise","args":["guzzle middleware"]}
+{"fn":"stripNoise","args":["guzzle middleware"]}
+{"fn":"isProjectLevelInvocation","args":["guzzle middleware"]}
+{"fn":"extractMigrationVersions","args":["guzzle middleware"]}
+{"fn":"extractTopic","args":["guzzle middleware"]}
+{"fn":"tokenize","args":["guzzle middleware"]}
+{"fn":"removeNoise","args":["composer autoload"]}
+{"fn":"stripNoise","args":["composer autoload"]}
+{"fn":"isProjectLevelInvocation","args":["composer autoload"]}
+{"fn":"extractMigrationVersions","args":["composer autoload"]}
+{"fn":"extractTopic","args":["composer autoload"]}
+{"fn":"tokenize","args":["composer autoload"]}
+{"fn":"removeNoise","args":["phpunit data providers"]}
+{"fn":"stripNoise","args":["phpunit data providers"]}
+{"fn":"isProjectLevelInvocation","args":["phpunit data providers"]}
+{"fn":"extractMigrationVersions","args":["phpunit data providers"]}
+{"fn":"extractTopic","args":["phpunit data providers"]}
+{"fn":"tokenize","args":["phpunit data providers"]}
+{"fn":"removeNoise","args":["elixir genserver"]}
+{"fn":"stripNoise","args":["elixir genserver"]}
+{"fn":"isProjectLevelInvocation","args":["elixir genserver"]}
+{"fn":"extractMigrationVersions","args":["elixir genserver"]}
+{"fn":"extractTopic","args":["elixir genserver"]}
+{"fn":"tokenize","args":["elixir genserver"]}
+{"fn":"removeNoise","args":["oban jobs"]}
+{"fn":"stripNoise","args":["oban jobs"]}
+{"fn":"isProjectLevelInvocation","args":["oban jobs"]}
+{"fn":"extractMigrationVersions","args":["oban jobs"]}
+{"fn":"extractTopic","args":["oban jobs"]}
+{"fn":"tokenize","args":["oban jobs"]}
+{"fn":"removeNoise","args":["flutter widgets"]}
+{"fn":"stripNoise","args":["flutter widgets"]}
+{"fn":"isProjectLevelInvocation","args":["flutter widgets"]}
+{"fn":"extractMigrationVersions","args":["flutter widgets"]}
+{"fn":"extractTopic","args":["flutter widgets"]}
+{"fn":"tokenize","args":["flutter widgets"]}
+{"fn":"removeNoise","args":["riverpod providers"]}
+{"fn":"stripNoise","args":["riverpod providers"]}
+{"fn":"isProjectLevelInvocation","args":["riverpod providers"]}
+{"fn":"extractMigrationVersions","args":["riverpod providers"]}
+{"fn":"extractTopic","args":["riverpod providers"]}
+{"fn":"tokenize","args":["riverpod providers"]}
+{"fn":"removeNoise","args":["dart null safety"]}
+{"fn":"stripNoise","args":["dart null safety"]}
+{"fn":"isProjectLevelInvocation","args":["dart null safety"]}
+{"fn":"extractMigrationVersions","args":["dart null safety"]}
+{"fn":"extractTopic","args":["dart null safety"]}
+{"fn":"tokenize","args":["dart null safety"]}
+{"fn":"removeNoise","args":["swift concurrency actors"]}
+{"fn":"stripNoise","args":["swift concurrency actors"]}
+{"fn":"isProjectLevelInvocation","args":["swift concurrency actors"]}
+{"fn":"extractMigrationVersions","args":["swift concurrency actors"]}
+{"fn":"extractTopic","args":["swift concurrency actors"]}
+{"fn":"tokenize","args":["swift concurrency actors"]}
+{"fn":"removeNoise","args":["swiftui navigation stack"]}
+{"fn":"stripNoise","args":["swiftui navigation stack"]}
+{"fn":"isProjectLevelInvocation","args":["swiftui navigation stack"]}
+{"fn":"extractMigrationVersions","args":["swiftui navigation stack"]}
+{"fn":"extractTopic","args":["swiftui navigation stack"]}
+{"fn":"tokenize","args":["swiftui navigation stack"]}
+{"fn":"removeNoise","args":["alamofire request interceptors"]}
+{"fn":"stripNoise","args":["alamofire request interceptors"]}
+{"fn":"isProjectLevelInvocation","args":["alamofire request interceptors"]}
+{"fn":"extractMigrationVersions","args":["alamofire request interceptors"]}
+{"fn":"extractTopic","args":["alamofire request interceptors"]}
+{"fn":"tokenize","args":["alamofire request interceptors"]}
+{"fn":"removeNoise","args":["hugo shortcodes"]}
+{"fn":"stripNoise","args":["hugo shortcodes"]}
+{"fn":"isProjectLevelInvocation","args":["hugo shortcodes"]}
+{"fn":"extractMigrationVersions","args":["hugo shortcodes"]}
+{"fn":"extractTopic","args":["hugo shortcodes"]}
+{"fn":"tokenize","args":["hugo shortcodes"]}
+{"fn":"removeNoise","args":["redis streams"]}
+{"fn":"stripNoise","args":["redis streams"]}
+{"fn":"isProjectLevelInvocation","args":["redis streams"]}
+{"fn":"extractMigrationVersions","args":["redis streams"]}
+{"fn":"extractTopic","args":["redis streams"]}
+{"fn":"tokenize","args":["redis streams"]}
+{"fn":"removeNoise","args":["postgres jsonb indexes"]}
+{"fn":"stripNoise","args":["postgres jsonb indexes"]}
+{"fn":"isProjectLevelInvocation","args":["postgres jsonb indexes"]}
+{"fn":"extractMigrationVersions","args":["postgres jsonb indexes"]}
+{"fn":"extractTopic","args":["postgres jsonb indexes"]}
+{"fn":"tokenize","args":["postgres jsonb indexes"]}
+{"fn":"removeNoise","args":["kafka consumer groups"]}
+{"fn":"stripNoise","args":["kafka consumer groups"]}
+{"fn":"isProjectLevelInvocation","args":["kafka consumer groups"]}
+{"fn":"extractMigrationVersions","args":["kafka consumer groups"]}
+{"fn":"extractTopic","args":["kafka consumer groups"]}
+{"fn":"tokenize","args":["kafka consumer groups"]}
+{"fn":"removeNoise","args":["rabbitmq dead letter queues"]}
+{"fn":"stripNoise","args":["rabbitmq dead letter queues"]}
+{"fn":"isProjectLevelInvocation","args":["rabbitmq dead letter queues"]}
+{"fn":"extractMigrationVersions","args":["rabbitmq dead letter queues"]}
+{"fn":"extractTopic","args":["rabbitmq dead letter queues"]}
+{"fn":"tokenize","args":["rabbitmq dead letter queues"]}
+{"fn":"removeNoise","args":["pika blocking connection"]}
+{"fn":"stripNoise","args":["pika blocking connection"]}
+{"fn":"isProjectLevelInvocation","args":["pika blocking connection"]}
+{"fn":"extractMigrationVersions","args":["pika blocking connection"]}
+{"fn":"extractTopic","args":["pika blocking connection"]}
+{"fn":"tokenize","args":["pika blocking connection"]}
+{"fn":"removeNoise","args":["nginx reverse proxy"]}
+{"fn":"stripNoise","args":["nginx reverse proxy"]}
+{"fn":"isProjectLevelInvocation","args":["nginx reverse proxy"]}
+{"fn":"extractMigrationVersions","args":["nginx reverse proxy"]}
+{"fn":"extractTopic","args":["nginx reverse proxy"]}
+{"fn":"tokenize","args":["nginx reverse proxy"]}
+{"fn":"removeNoise","args":["grafana dashboards"]}
+{"fn":"stripNoise","args":["grafana dashboards"]}
+{"fn":"isProjectLevelInvocation","args":["grafana dashboards"]}
+{"fn":"extractMigrationVersions","args":["grafana dashboards"]}
+{"fn":"extractTopic","args":["grafana dashboards"]}
+{"fn":"tokenize","args":["grafana dashboards"]}
+{"fn":"removeNoise","args":["prometheus alerting rules"]}
+{"fn":"stripNoise","args":["prometheus alerting rules"]}
+{"fn":"isProjectLevelInvocation","args":["prometheus alerting rules"]}
+{"fn":"extractMigrationVersions","args":["prometheus alerting rules"]}
+{"fn":"extractTopic","args":["prometheus alerting rules"]}
+{"fn":"tokenize","args":["prometheus alerting rules"]}
+{"fn":"removeNoise","args":["opentofu providers"]}
+{"fn":"stripNoise","args":["opentofu providers"]}
+{"fn":"isProjectLevelInvocation","args":["opentofu providers"]}
+{"fn":"extractMigrationVersions","args":["opentofu providers"]}
+{"fn":"extractTopic","args":["opentofu providers"]}
+{"fn":"tokenize","args":["opentofu providers"]}
+{"fn":"removeNoise","args":["tofu state encryption"]}
+{"fn":"stripNoise","args":["tofu state encryption"]}
+{"fn":"isProjectLevelInvocation","args":["tofu state encryption"]}
+{"fn":"extractMigrationVersions","args":["tofu state encryption"]}
+{"fn":"extractTopic","args":["tofu state encryption"]}
+{"fn":"tokenize","args":["tofu state encryption"]}
+{"fn":"removeNoise","args":["iceberg table partitioning"]}
+{"fn":"stripNoise","args":["iceberg table partitioning"]}
+{"fn":"isProjectLevelInvocation","args":["iceberg table partitioning"]}
+{"fn":"extractMigrationVersions","args":["iceberg table partitioning"]}
+{"fn":"extractTopic","args":["iceberg table partitioning"]}
+{"fn":"tokenize","args":["iceberg table partitioning"]}
+{"fn":"removeNoise","args":["elasticsearch index mappings"]}
+{"fn":"stripNoise","args":["elasticsearch index mappings"]}
+{"fn":"isProjectLevelInvocation","args":["elasticsearch index mappings"]}
+{"fn":"extractMigrationVersions","args":["elasticsearch index mappings"]}
+{"fn":"extractTopic","args":["elasticsearch index mappings"]}
+{"fn":"tokenize","args":["elasticsearch index mappings"]}
+{"fn":"removeNoise","args":["valkey cluster"]}
+{"fn":"stripNoise","args":["valkey cluster"]}
+{"fn":"isProjectLevelInvocation","args":["valkey cluster"]}
+{"fn":"extractMigrationVersions","args":["valkey cluster"]}
+{"fn":"extractTopic","args":["valkey cluster"]}
+{"fn":"tokenize","args":["valkey cluster"]}
+{"fn":"removeNoise","args":["clickhouse materialized views"]}
+{"fn":"stripNoise","args":["clickhouse materialized views"]}
+{"fn":"isProjectLevelInvocation","args":["clickhouse materialized views"]}
+{"fn":"extractMigrationVersions","args":["clickhouse materialized views"]}
+{"fn":"extractTopic","args":["clickhouse materialized views"]}
+{"fn":"tokenize","args":["clickhouse materialized views"]}
+{"fn":"removeNoise","args":["sqlite wal mode"]}
+{"fn":"stripNoise","args":["sqlite wal mode"]}
+{"fn":"isProjectLevelInvocation","args":["sqlite wal mode"]}
+{"fn":"extractMigrationVersions","args":["sqlite wal mode"]}
+{"fn":"extractTopic","args":["sqlite wal mode"]}
+{"fn":"tokenize","args":["sqlite wal mode"]}
+{"fn":"removeNoise","args":["helm chart values"]}
+{"fn":"stripNoise","args":["helm chart values"]}
+{"fn":"isProjectLevelInvocation","args":["helm chart values"]}
+{"fn":"extractMigrationVersions","args":["helm chart values"]}
+{"fn":"extractTopic","args":["helm chart values"]}
+{"fn":"tokenize","args":["helm chart values"]}
+{"fn":"removeNoise","args":["pulumi stacks"]}
+{"fn":"stripNoise","args":["pulumi stacks"]}
+{"fn":"isProjectLevelInvocation","args":["pulumi stacks"]}
+{"fn":"extractMigrationVersions","args":["pulumi stacks"]}
+{"fn":"extractTopic","args":["pulumi stacks"]}
+{"fn":"tokenize","args":["pulumi stacks"]}
+{"fn":"removeNoise","args":["ansible playbooks"]}
+{"fn":"stripNoise","args":["ansible playbooks"]}
+{"fn":"isProjectLevelInvocation","args":["ansible playbooks"]}
+{"fn":"extractMigrationVersions","args":["ansible playbooks"]}
+{"fn":"extractTopic","args":["ansible playbooks"]}
+{"fn":"tokenize","args":["ansible playbooks"]}
+{"fn":"removeNoise","args":["neo4j cypher queries"]}
+{"fn":"stripNoise","args":["neo4j cypher queries"]}
+{"fn":"isProjectLevelInvocation","args":["neo4j cypher queries"]}
+{"fn":"extractMigrationVersions","args":["neo4j cypher queries"]}
+{"fn":"extractTopic","args":["neo4j cypher queries"]}
+{"fn":"tokenize","args":["neo4j cypher queries"]}
+{"fn":"removeNoise","args":["keycloak realms"]}
+{"fn":"stripNoise","args":["keycloak realms"]}
+{"fn":"isProjectLevelInvocation","args":["keycloak realms"]}
+{"fn":"extractMigrationVersions","args":["keycloak realms"]}
+{"fn":"extractTopic","args":["keycloak realms"]}
+{"fn":"tokenize","args":["keycloak realms"]}
+{"fn":"removeNoise","args":["temporal workflows typescript"]}
+{"fn":"stripNoise","args":["temporal workflows typescript"]}
+{"fn":"isProjectLevelInvocation","args":["temporal workflows typescript"]}
+{"fn":"extractMigrationVersions","args":["temporal workflows typescript"]}
+{"fn":"extractTopic","args":["temporal workflows typescript"]}
+{"fn":"tokenize","args":["temporal workflows typescript"]}
+{"fn":"removeNoise","args":["inngest functions"]}
+{"fn":"stripNoise","args":["inngest functions"]}
+{"fn":"isProjectLevelInvocation","args":["inngest functions"]}
+{"fn":"extractMigrationVersions","args":["inngest functions"]}
+{"fn":"extractTopic","args":["inngest functions"]}
+{"fn":"tokenize","args":["inngest functions"]}
+{"fn":"removeNoise","args":["pocketbase collections"]}
+{"fn":"stripNoise","args":["pocketbase collections"]}
+{"fn":"isProjectLevelInvocation","args":["pocketbase collections"]}
+{"fn":"extractMigrationVersions","args":["pocketbase collections"]}
+{"fn":"extractTopic","args":["pocketbase collections"]}
+{"fn":"tokenize","args":["pocketbase collections"]}
+{"fn":"removeNoise","args":["convex mutations"]}
+{"fn":"stripNoise","args":["convex mutations"]}
+{"fn":"isProjectLevelInvocation","args":["convex mutations"]}
+{"fn":"extractMigrationVersions","args":["convex mutations"]}
+{"fn":"extractTopic","args":["convex mutations"]}
+{"fn":"tokenize","args":["convex mutations"]}
+{"fn":"removeNoise","args":["mlflow tracking"]}
+{"fn":"stripNoise","args":["mlflow tracking"]}
+{"fn":"isProjectLevelInvocation","args":["mlflow tracking"]}
+{"fn":"extractMigrationVersions","args":["mlflow tracking"]}
+{"fn":"extractTopic","args":["mlflow tracking"]}
+{"fn":"tokenize","args":["mlflow tracking"]}
+{"fn":"removeNoise","args":["wandb sweeps"]}
+{"fn":"stripNoise","args":["wandb sweeps"]}
+{"fn":"isProjectLevelInvocation","args":["wandb sweeps"]}
+{"fn":"extractMigrationVersions","args":["wandb sweeps"]}
+{"fn":"extractTopic","args":["wandb sweeps"]}
+{"fn":"tokenize","args":["wandb sweeps"]}
+{"fn":"removeNoise","args":["what's new in next"]}
+{"fn":"stripNoise","args":["what's new in next"]}
+{"fn":"isProjectLevelInvocation","args":["what's new in next"]}
+{"fn":"extractMigrationVersions","args":["what's new in next"]}
+{"fn":"extractTopic","args":["what's new in next"]}
+{"fn":"tokenize","args":["what's new in next"]}
+{"fn":"removeNoise","args":["click library for cli args"]}
+{"fn":"stripNoise","args":["click library for cli args"]}
+{"fn":"isProjectLevelInvocation","args":["click library for cli args"]}
+{"fn":"extractMigrationVersions","args":["click library for cli args"]}
+{"fn":"extractTopic","args":["click library for cli args"]}
+{"fn":"tokenize","args":["click library for cli args"]}
+{"fn":"removeNoise","args":["use the `rich` package for tables"]}
+{"fn":"stripNoise","args":["use the `rich` package for tables"]}
+{"fn":"isProjectLevelInvocation","args":["use the `rich` package for tables"]}
+{"fn":"extractMigrationVersions","args":["use the `rich` package for tables"]}
+{"fn":"extractTopic","args":["use the `rich` package for tables"]}
+{"fn":"tokenize","args":["use the `rich` package for tables"]}
+{"fn":"removeNoise","args":["How do I use Click groups"]}
+{"fn":"stripNoise","args":["How do I use Click groups"]}
+{"fn":"isProjectLevelInvocation","args":["How do I use Click groups"]}
+{"fn":"extractMigrationVersions","args":["How do I use Click groups"]}
+{"fn":"extractTopic","args":["How do I use Click groups"]}
+{"fn":"tokenize","args":["How do I use Click groups"]}
+{"fn":"removeNoise","args":["help me migrate next from 14 to 15"]}
+{"fn":"stripNoise","args":["help me migrate next from 14 to 15"]}
+{"fn":"isProjectLevelInvocation","args":["help me migrate next from 14 to 15"]}
+{"fn":"extractMigrationVersions","args":["help me migrate next from 14 to 15"]}
+{"fn":"extractTopic","args":["help me migrate next from 14 to 15"]}
+{"fn":"tokenize","args":["help me migrate next from 14 to 15"]}
+{"fn":"removeNoise","args":["upgrade to react 19"]}
+{"fn":"stripNoise","args":["upgrade to react 19"]}
+{"fn":"isProjectLevelInvocation","args":["upgrade to react 19"]}
+{"fn":"extractMigrationVersions","args":["upgrade to react 19"]}
+{"fn":"extractTopic","args":["upgrade to react 19"]}
+{"fn":"tokenize","args":["upgrade to react 19"]}
+{"fn":"removeNoise","args":["next15 app router"]}
+{"fn":"stripNoise","args":["next15 app router"]}
+{"fn":"isProjectLevelInvocation","args":["next15 app router"]}
+{"fn":"extractMigrationVersions","args":["next15 app router"]}
+{"fn":"extractTopic","args":["next15 app router"]}
+{"fn":"tokenize","args":["next15 app router"]}
+{"fn":"removeNoise","args":["vue3 composition api"]}
+{"fn":"stripNoise","args":["vue3 composition api"]}
+{"fn":"isProjectLevelInvocation","args":["vue3 composition api"]}
+{"fn":"extractMigrationVersions","args":["vue3 composition api"]}
+{"fn":"extractTopic","args":["vue3 composition api"]}
+{"fn":"tokenize","args":["vue3 composition api"]}
+{"fn":"removeNoise","args":["kubernetes docs"]}
+{"fn":"stripNoise","args":["kubernetes docs"]}
+{"fn":"isProjectLevelInvocation","args":["kubernetes docs"]}
+{"fn":"extractMigrationVersions","args":["kubernetes docs"]}
+{"fn":"extractTopic","args":["kubernetes docs"]}
+{"fn":"tokenize","args":["kubernetes docs"]}
+{"fn":"removeNoise","args":["jwt best practices"]}
+{"fn":"stripNoise","args":["jwt best practices"]}
+{"fn":"isProjectLevelInvocation","args":["jwt best practices"]}
+{"fn":"extractMigrationVersions","args":["jwt best practices"]}
+{"fn":"extractTopic","args":["jwt best practices"]}
+{"fn":"tokenize","args":["jwt best practices"]}
+{"fn":"removeNoise","args":["cron jobs in node"]}
+{"fn":"stripNoise","args":["cron jobs in node"]}
+{"fn":"isProjectLevelInvocation","args":["cron jobs in node"]}
+{"fn":"extractMigrationVersions","args":["cron jobs in node"]}
+{"fn":"extractTopic","args":["cron jobs in node"]}
+{"fn":"tokenize","args":["cron jobs in node"]}
+{"fn":"removeNoise","args":["spring framework transactions"]}
+{"fn":"stripNoise","args":["spring framework transactions"]}
+{"fn":"isProjectLevelInvocation","args":["spring framework transactions"]}
+{"fn":"extractMigrationVersions","args":["spring framework transactions"]}
+{"fn":"extractTopic","args":["spring framework transactions"]}
+{"fn":"tokenize","args":["spring framework transactions"]}
+{"fn":"removeNoise","args":["hey api openapi client"]}
+{"fn":"stripNoise","args":["hey api openapi client"]}
+{"fn":"isProjectLevelInvocation","args":["hey api openapi client"]}
+{"fn":"extractMigrationVersions","args":["hey api openapi client"]}
+{"fn":"extractTopic","args":["hey api openapi client"]}
+{"fn":"tokenize","args":["hey api openapi client"]}
+{"fn":"removeNoise","args":["how to build a rest api"]}
+{"fn":"stripNoise","args":["how to build a rest api"]}
+{"fn":"isProjectLevelInvocation","args":["how to build a rest api"]}
+{"fn":"extractMigrationVersions","args":["how to build a rest api"]}
+{"fn":"extractTopic","args":["how to build a rest api"]}
+{"fn":"tokenize","args":["how to build a rest api"]}
+{"fn":"removeNoise","args":["handle click events"]}
+{"fn":"stripNoise","args":["handle click events"]}
+{"fn":"isProjectLevelInvocation","args":["handle click events"]}
+{"fn":"extractMigrationVersions","args":["handle click events"]}
+{"fn":"extractTopic","args":["handle click events"]}
+{"fn":"tokenize","args":["handle click events"]}
+{"fn":"removeNoise","args":["handle forms"]}
+{"fn":"stripNoise","args":["handle forms"]}
+{"fn":"isProjectLevelInvocation","args":["handle forms"]}
+{"fn":"extractMigrationVersions","args":["handle forms"]}
+{"fn":"extractTopic","args":["handle forms"]}
+{"fn":"tokenize","args":["handle forms"]}
+{"fn":"removeNoise","args":["set up logging"]}
+{"fn":"stripNoise","args":["set up logging"]}
+{"fn":"isProjectLevelInvocation","args":["set up logging"]}
+{"fn":"extractMigrationVersions","args":["set up logging"]}
+{"fn":"extractTopic","args":["set up logging"]}
+{"fn":"tokenize","args":["set up logging"]}
+{"fn":"removeNoise","args":["deploy to production"]}
+{"fn":"stripNoise","args":["deploy to production"]}
+{"fn":"isProjectLevelInvocation","args":["deploy to production"]}
+{"fn":"extractMigrationVersions","args":["deploy to production"]}
+{"fn":"extractTopic","args":["deploy to production"]}
+{"fn":"tokenize","args":["deploy to production"]}
+{"fn":"removeNoise","args":["write unit tests"]}
+{"fn":"stripNoise","args":["write unit tests"]}
+{"fn":"isProjectLevelInvocation","args":["write unit tests"]}
+{"fn":"extractMigrationVersions","args":["write unit tests"]}
+{"fn":"extractTopic","args":["write unit tests"]}
+{"fn":"tokenize","args":["write unit tests"]}
+{"fn":"removeNoise","args":["parse json"]}
+{"fn":"stripNoise","args":["parse json"]}
+{"fn":"isProjectLevelInvocation","args":["parse json"]}
+{"fn":"extractMigrationVersions","args":["parse json"]}
+{"fn":"extractTopic","args":["parse json"]}
+{"fn":"tokenize","args":["parse json"]}
+{"fn":"removeNoise","args":["make http requests"]}
+{"fn":"stripNoise","args":["make http requests"]}
+{"fn":"isProjectLevelInvocation","args":["make http requests"]}
+{"fn":"extractMigrationVersions","args":["make http requests"]}
+{"fn":"extractTopic","args":["make http requests"]}
+{"fn":"tokenize","args":["make http requests"]}
+{"fn":"removeNoise","args":["rich text editing"]}
+{"fn":"stripNoise","args":["rich text editing"]}
+{"fn":"isProjectLevelInvocation","args":["rich text editing"]}
+{"fn":"extractMigrationVersions","args":["rich text editing"]}
+{"fn":"extractTopic","args":["rich text editing"]}
+{"fn":"tokenize","args":["rich text editing"]}
+{"fn":"removeNoise","args":["run async tasks"]}
+{"fn":"stripNoise","args":["run async tasks"]}
+{"fn":"isProjectLevelInvocation","args":["run async tasks"]}
+{"fn":"extractMigrationVersions","args":["run async tasks"]}
+{"fn":"extractTopic","args":["run async tasks"]}
+{"fn":"tokenize","args":["run async tasks"]}
+{"fn":"removeNoise","args":["schedule jobs"]}
+{"fn":"stripNoise","args":["schedule jobs"]}
+{"fn":"isProjectLevelInvocation","args":["schedule jobs"]}
+{"fn":"extractMigrationVersions","args":["schedule jobs"]}
+{"fn":"extractTopic","args":["schedule jobs"]}
+{"fn":"tokenize","args":["schedule jobs"]}
+{"fn":"removeNoise","args":["send emails"]}
+{"fn":"stripNoise","args":["send emails"]}
+{"fn":"isProjectLevelInvocation","args":["send emails"]}
+{"fn":"extractMigrationVersions","args":["send emails"]}
+{"fn":"extractTopic","args":["send emails"]}
+{"fn":"tokenize","args":["send emails"]}
+{"fn":"removeNoise","args":["upload files"]}
+{"fn":"stripNoise","args":["upload files"]}
+{"fn":"isProjectLevelInvocation","args":["upload files"]}
+{"fn":"extractMigrationVersions","args":["upload files"]}
+{"fn":"extractTopic","args":["upload files"]}
+{"fn":"tokenize","args":["upload files"]}
+{"fn":"removeNoise","args":["resize images"]}
+{"fn":"stripNoise","args":["resize images"]}
+{"fn":"isProjectLevelInvocation","args":["resize images"]}
+{"fn":"extractMigrationVersions","args":["resize images"]}
+{"fn":"extractTopic","args":["resize images"]}
+{"fn":"tokenize","args":["resize images"]}
+{"fn":"removeNoise","args":["cache responses"]}
+{"fn":"stripNoise","args":["cache responses"]}
+{"fn":"isProjectLevelInvocation","args":["cache responses"]}
+{"fn":"extractMigrationVersions","args":["cache responses"]}
+{"fn":"extractTopic","args":["cache responses"]}
+{"fn":"tokenize","args":["cache responses"]}
+{"fn":"removeNoise","args":["rate limit requests"]}
+{"fn":"stripNoise","args":["rate limit requests"]}
+{"fn":"isProjectLevelInvocation","args":["rate limit requests"]}
+{"fn":"extractMigrationVersions","args":["rate limit requests"]}
+{"fn":"extractTopic","args":["rate limit requests"]}
+{"fn":"tokenize","args":["rate limit requests"]}
+{"fn":"removeNoise","args":["stream responses"]}
+{"fn":"stripNoise","args":["stream responses"]}
+{"fn":"isProjectLevelInvocation","args":["stream responses"]}
+{"fn":"extractMigrationVersions","args":["stream responses"]}
+{"fn":"extractTopic","args":["stream responses"]}
+{"fn":"tokenize","args":["stream responses"]}
+{"fn":"removeNoise","args":["connect to a database"]}
+{"fn":"stripNoise","args":["connect to a database"]}
+{"fn":"isProjectLevelInvocation","args":["connect to a database"]}
+{"fn":"extractMigrationVersions","args":["connect to a database"]}
+{"fn":"extractTopic","args":["connect to a database"]}
+{"fn":"tokenize","args":["connect to a database"]}
+{"fn":"removeNoise","args":["run migrations"]}
+{"fn":"stripNoise","args":["run migrations"]}
+{"fn":"isProjectLevelInvocation","args":["run migrations"]}
+{"fn":"extractMigrationVersions","args":["run migrations"]}
+{"fn":"extractTopic","args":["run migrations"]}
+{"fn":"tokenize","args":["run migrations"]}
+{"fn":"removeNoise","args":["secure headers"]}
+{"fn":"stripNoise","args":["secure headers"]}
+{"fn":"isProjectLevelInvocation","args":["secure headers"]}
+{"fn":"extractMigrationVersions","args":["secure headers"]}
+{"fn":"extractTopic","args":["secure headers"]}
+{"fn":"tokenize","args":["secure headers"]}
+{"fn":"removeNoise","args":["dark mode toggle"]}
+{"fn":"stripNoise","args":["dark mode toggle"]}
+{"fn":"isProjectLevelInvocation","args":["dark mode toggle"]}
+{"fn":"extractMigrationVersions","args":["dark mode toggle"]}
+{"fn":"extractTopic","args":["dark mode toggle"]}
+{"fn":"tokenize","args":["dark mode toggle"]}
+{"fn":"removeNoise","args":["draw charts"]}
+{"fn":"stripNoise","args":["draw charts"]}
+{"fn":"isProjectLevelInvocation","args":["draw charts"]}
+{"fn":"extractMigrationVersions","args":["draw charts"]}
+{"fn":"extractTopic","args":["draw charts"]}
+{"fn":"tokenize","args":["draw charts"]}
+{"fn":"removeNoise","args":["show maps"]}
+{"fn":"stripNoise","args":["show maps"]}
+{"fn":"isProjectLevelInvocation","args":["show maps"]}
+{"fn":"extractMigrationVersions","args":["show maps"]}
+{"fn":"extractTopic","args":["show maps"]}
+{"fn":"tokenize","args":["show maps"]}
+{"fn":"removeNoise","args":["add animations"]}
+{"fn":"stripNoise","args":["add animations"]}
+{"fn":"isProjectLevelInvocation","args":["add animations"]}
+{"fn":"extractMigrationVersions","args":["add animations"]}
+{"fn":"extractTopic","args":["add animations"]}
+{"fn":"tokenize","args":["add animations"]}
+{"fn":"removeNoise","args":["state management"]}
+{"fn":"stripNoise","args":["state management"]}
+{"fn":"isProjectLevelInvocation","args":["state management"]}
+{"fn":"extractMigrationVersions","args":["state management"]}
+{"fn":"extractTopic","args":["state management"]}
+{"fn":"tokenize","args":["state management"]}
+{"fn":"removeNoise","args":["authentication flow"]}
+{"fn":"stripNoise","args":["authentication flow"]}
+{"fn":"isProjectLevelInvocation","args":["authentication flow"]}
+{"fn":"extractMigrationVersions","args":["authentication flow"]}
+{"fn":"extractTopic","args":["authentication flow"]}
+{"fn":"tokenize","args":["authentication flow"]}
+{"fn":"removeNoise","args":["accept payments"]}
+{"fn":"stripNoise","args":["accept payments"]}
+{"fn":"isProjectLevelInvocation","args":["accept payments"]}
+{"fn":"extractMigrationVersions","args":["accept payments"]}
+{"fn":"extractTopic","args":["accept payments"]}
+{"fn":"tokenize","args":["accept payments"]}
+{"fn":"removeNoise","args":["full text search"]}
+{"fn":"stripNoise","args":["full text search"]}
+{"fn":"isProjectLevelInvocation","args":["full text search"]}
+{"fn":"extractMigrationVersions","args":["full text search"]}
+{"fn":"extractTopic","args":["full text search"]}
+{"fn":"tokenize","args":["full text search"]}
+{"fn":"removeNoise","args":["job queues"]}
+{"fn":"stripNoise","args":["job queues"]}
+{"fn":"isProjectLevelInvocation","args":["job queues"]}
+{"fn":"extractMigrationVersions","args":["job queues"]}
+{"fn":"extractTopic","args":["job queues"]}
+{"fn":"tokenize","args":["job queues"]}
+{"fn":"removeNoise","args":["websockets realtime"]}
+{"fn":"stripNoise","args":["websockets realtime"]}
+{"fn":"isProjectLevelInvocation","args":["websockets realtime"]}
+{"fn":"extractMigrationVersions","args":["websockets realtime"]}
+{"fn":"extractTopic","args":["websockets realtime"]}
+{"fn":"tokenize","args":["websockets realtime"]}
+{"fn":"removeNoise","args":["graphql schema"]}
+{"fn":"stripNoise","args":["graphql schema"]}
+{"fn":"isProjectLevelInvocation","args":["graphql schema"]}
+{"fn":"extractMigrationVersions","args":["graphql schema"]}
+{"fn":"extractTopic","args":["graphql schema"]}
+{"fn":"tokenize","args":["graphql schema"]}
+{"fn":"removeNoise","args":["testing components"]}
+{"fn":"stripNoise","args":["testing components"]}
+{"fn":"isProjectLevelInvocation","args":["testing components"]}
+{"fn":"extractMigrationVersions","args":["testing components"]}
+{"fn":"extractTopic","args":["testing components"]}
+{"fn":"tokenize","args":["testing components"]}
+{"fn":"removeNoise","args":["accessibility audit"]}
+{"fn":"stripNoise","args":["accessibility audit"]}
+{"fn":"isProjectLevelInvocation","args":["accessibility audit"]}
+{"fn":"extractMigrationVersions","args":["accessibility audit"]}
+{"fn":"extractTopic","args":["accessibility audit"]}
+{"fn":"tokenize","args":["accessibility audit"]}
+{"fn":"removeNoise","args":["improve performance"]}
+{"fn":"stripNoise","args":["improve performance"]}
+{"fn":"isProjectLevelInvocation","args":["improve performance"]}
+{"fn":"extractMigrationVersions","args":["improve performance"]}
+{"fn":"extractTopic","args":["improve performance"]}
+{"fn":"tokenize","args":["improve performance"]}
+{"fn":"removeNoise","args":["reduce bundle size"]}
+{"fn":"stripNoise","args":["reduce bundle size"]}
+{"fn":"isProjectLevelInvocation","args":["reduce bundle size"]}
+{"fn":"extractMigrationVersions","args":["reduce bundle size"]}
+{"fn":"extractTopic","args":["reduce bundle size"]}
+{"fn":"tokenize","args":["reduce bundle size"]}
+{"fn":"removeNoise","args":["code splitting"]}
+{"fn":"stripNoise","args":["code splitting"]}
+{"fn":"isProjectLevelInvocation","args":["code splitting"]}
+{"fn":"extractMigrationVersions","args":["code splitting"]}
+{"fn":"extractTopic","args":["code splitting"]}
+{"fn":"tokenize","args":["code splitting"]}
+{"fn":"removeNoise","args":["lazy loading images"]}
+{"fn":"stripNoise","args":["lazy loading images"]}
+{"fn":"isProjectLevelInvocation","args":["lazy loading images"]}
+{"fn":"extractMigrationVersions","args":["lazy loading images"]}
+{"fn":"extractTopic","args":["lazy loading images"]}
+{"fn":"tokenize","args":["lazy loading images"]}
+{"fn":"removeNoise","args":["server components"]}
+{"fn":"stripNoise","args":["server components"]}
+{"fn":"isProjectLevelInvocation","args":["server components"]}
+{"fn":"extractMigrationVersions","args":["server components"]}
+{"fn":"extractTopic","args":["server components"]}
+{"fn":"tokenize","args":["server components"]}
+{"fn":"removeNoise","args":["edge functions"]}
+{"fn":"stripNoise","args":["edge functions"]}
+{"fn":"isProjectLevelInvocation","args":["edge functions"]}
+{"fn":"extractMigrationVersions","args":["edge functions"]}
+{"fn":"extractTopic","args":["edge functions"]}
+{"fn":"tokenize","args":["edge functions"]}
+{"fn":"removeNoise","args":["cron jobs"]}
+{"fn":"stripNoise","args":["cron jobs"]}
+{"fn":"isProjectLevelInvocation","args":["cron jobs"]}
+{"fn":"extractMigrationVersions","args":["cron jobs"]}
+{"fn":"extractTopic","args":["cron jobs"]}
+{"fn":"tokenize","args":["cron jobs"]}
+{"fn":"removeNoise","args":["feature flags"]}
+{"fn":"stripNoise","args":["feature flags"]}
+{"fn":"isProjectLevelInvocation","args":["feature flags"]}
+{"fn":"extractMigrationVersions","args":["feature flags"]}
+{"fn":"extractTopic","args":["feature flags"]}
+{"fn":"tokenize","args":["feature flags"]}
+{"fn":"removeNoise","args":["observability tracing"]}
+{"fn":"stripNoise","args":["observability tracing"]}
+{"fn":"isProjectLevelInvocation","args":["observability tracing"]}
+{"fn":"extractMigrationVersions","args":["observability tracing"]}
+{"fn":"extractTopic","args":["observability tracing"]}
+{"fn":"tokenize","args":["observability tracing"]}
+{"fn":"removeNoise","args":["collect metrics"]}
+{"fn":"stripNoise","args":["collect metrics"]}
+{"fn":"isProjectLevelInvocation","args":["collect metrics"]}
+{"fn":"extractMigrationVersions","args":["collect metrics"]}
+{"fn":"extractTopic","args":["collect metrics"]}
+{"fn":"tokenize","args":["collect metrics"]}
+{"fn":"removeNoise","args":["error tracking"]}
+{"fn":"stripNoise","args":["error tracking"]}
+{"fn":"isProjectLevelInvocation","args":["error tracking"]}
+{"fn":"extractMigrationVersions","args":["error tracking"]}
+{"fn":"extractTopic","args":["error tracking"]}
+{"fn":"tokenize","args":["error tracking"]}
+{"fn":"removeNoise","args":["build a docker image"]}
+{"fn":"stripNoise","args":["build a docker image"]}
+{"fn":"isProjectLevelInvocation","args":["build a docker image"]}
+{"fn":"extractMigrationVersions","args":["build a docker image"]}
+{"fn":"extractTopic","args":["build a docker image"]}
+{"fn":"tokenize","args":["build a docker image"]}
+{"fn":"removeNoise","args":["kubernetes deployment"]}
+{"fn":"stripNoise","args":["kubernetes deployment"]}
+{"fn":"isProjectLevelInvocation","args":["kubernetes deployment"]}
+{"fn":"extractMigrationVersions","args":["kubernetes deployment"]}
+{"fn":"extractTopic","args":["kubernetes deployment"]}
+{"fn":"tokenize","args":["kubernetes deployment"]}
+{"fn":"removeNoise","args":["terraform module"]}
+{"fn":"stripNoise","args":["terraform module"]}
+{"fn":"isProjectLevelInvocation","args":["terraform module"]}
+{"fn":"extractMigrationVersions","args":["terraform module"]}
+{"fn":"extractTopic","args":["terraform module"]}
+{"fn":"tokenize","args":["terraform module"]}
+{"fn":"removeNoise","args":["ci pipeline"]}
+{"fn":"stripNoise","args":["ci pipeline"]}
+{"fn":"isProjectLevelInvocation","args":["ci pipeline"]}
+{"fn":"extractMigrationVersions","args":["ci pipeline"]}
+{"fn":"extractTopic","args":["ci pipeline"]}
+{"fn":"tokenize","args":["ci pipeline"]}
+{"fn":"removeNoise","args":["lint rules"]}
+{"fn":"stripNoise","args":["lint rules"]}
+{"fn":"isProjectLevelInvocation","args":["lint rules"]}
+{"fn":"extractMigrationVersions","args":["lint rules"]}
+{"fn":"extractTopic","args":["lint rules"]}
+{"fn":"tokenize","args":["lint rules"]}
+{"fn":"removeNoise","args":["format code"]}
+{"fn":"stripNoise","args":["format code"]}
+{"fn":"isProjectLevelInvocation","args":["format code"]}
+{"fn":"extractMigrationVersions","args":["format code"]}
+{"fn":"extractTopic","args":["format code"]}
+{"fn":"tokenize","args":["format code"]}
+{"fn":"removeNoise","args":["type checking"]}
+{"fn":"stripNoise","args":["type checking"]}
+{"fn":"isProjectLevelInvocation","args":["type checking"]}
+{"fn":"extractMigrationVersions","args":["type checking"]}
+{"fn":"extractTopic","args":["type checking"]}
+{"fn":"tokenize","args":["type checking"]}
+{"fn":"removeNoise","args":["monorepo setup"]}
+{"fn":"stripNoise","args":["monorepo setup"]}
+{"fn":"isProjectLevelInvocation","args":["monorepo setup"]}
+{"fn":"extractMigrationVersions","args":["monorepo setup"]}
+{"fn":"extractTopic","args":["monorepo setup"]}
+{"fn":"tokenize","args":["monorepo setup"]}
+{"fn":"removeNoise","args":["package manager"]}
+{"fn":"stripNoise","args":["package manager"]}
+{"fn":"isProjectLevelInvocation","args":["package manager"]}
+{"fn":"extractMigrationVersions","args":["package manager"]}
+{"fn":"extractTopic","args":["package manager"]}
+{"fn":"tokenize","args":["package manager"]}
+{"fn":"removeNoise","args":["virtual environment"]}
+{"fn":"stripNoise","args":["virtual environment"]}
+{"fn":"isProjectLevelInvocation","args":["virtual environment"]}
+{"fn":"extractMigrationVersions","args":["virtual environment"]}
+{"fn":"extractTopic","args":["virtual environment"]}
+{"fn":"tokenize","args":["virtual environment"]}
+{"fn":"removeNoise","args":["data frames"]}
+{"fn":"stripNoise","args":["data frames"]}
+{"fn":"isProjectLevelInvocation","args":["data frames"]}
+{"fn":"extractMigrationVersions","args":["data frames"]}
+{"fn":"extractTopic","args":["data frames"]}
+{"fn":"tokenize","args":["data frames"]}
+{"fn":"removeNoise","args":["plot a chart"]}
+{"fn":"stripNoise","args":["plot a chart"]}
+{"fn":"isProjectLevelInvocation","args":["plot a chart"]}
+{"fn":"extractMigrationVersions","args":["plot a chart"]}
+{"fn":"extractTopic","args":["plot a chart"]}
+{"fn":"tokenize","args":["plot a chart"]}
+{"fn":"removeNoise","args":["train a model"]}
+{"fn":"stripNoise","args":["train a model"]}
+{"fn":"isProjectLevelInvocation","args":["train a model"]}
+{"fn":"extractMigrationVersions","args":["train a model"]}
+{"fn":"extractTopic","args":["train a model"]}
+{"fn":"tokenize","args":["train a model"]}
+{"fn":"removeNoise","args":["fine tune a model"]}
+{"fn":"stripNoise","args":["fine tune a model"]}
+{"fn":"isProjectLevelInvocation","args":["fine tune a model"]}
+{"fn":"extractMigrationVersions","args":["fine tune a model"]}
+{"fn":"extractTopic","args":["fine tune a model"]}
+{"fn":"tokenize","args":["fine tune a model"]}
+{"fn":"removeNoise","args":["embeddings"]}
+{"fn":"stripNoise","args":["embeddings"]}
+{"fn":"isProjectLevelInvocation","args":["embeddings"]}
+{"fn":"extractMigrationVersions","args":["embeddings"]}
+{"fn":"extractTopic","args":["embeddings"]}
+{"fn":"tokenize","args":["embeddings"]}
+{"fn":"removeNoise","args":["vector search"]}
+{"fn":"stripNoise","args":["vector search"]}
+{"fn":"isProjectLevelInvocation","args":["vector search"]}
+{"fn":"extractMigrationVersions","args":["vector search"]}
+{"fn":"extractTopic","args":["vector search"]}
+{"fn":"tokenize","args":["vector search"]}
+{"fn":"removeNoise","args":["prompt caching"]}
+{"fn":"stripNoise","args":["prompt caching"]}
+{"fn":"isProjectLevelInvocation","args":["prompt caching"]}
+{"fn":"extractMigrationVersions","args":["prompt caching"]}
+{"fn":"extractTopic","args":["prompt caching"]}
+{"fn":"tokenize","args":["prompt caching"]}
+{"fn":"removeNoise","args":["build agents"]}
+{"fn":"stripNoise","args":["build agents"]}
+{"fn":"isProjectLevelInvocation","args":["build agents"]}
+{"fn":"extractMigrationVersions","args":["build agents"]}
+{"fn":"extractTopic","args":["build agents"]}
+{"fn":"tokenize","args":["build agents"]}
+{"fn":"removeNoise","args":["rich console output"]}
+{"fn":"stripNoise","args":["rich console output"]}
+{"fn":"isProjectLevelInvocation","args":["rich console output"]}
+{"fn":"extractMigrationVersions","args":["rich console output"]}
+{"fn":"extractTopic","args":["rich console output"]}
+{"fn":"tokenize","args":["rich console output"]}
+{"fn":"removeNoise","args":["command line arguments"]}
+{"fn":"stripNoise","args":["command line arguments"]}
+{"fn":"isProjectLevelInvocation","args":["command line arguments"]}
+{"fn":"extractMigrationVersions","args":["command line arguments"]}
+{"fn":"extractTopic","args":["command line arguments"]}
+{"fn":"tokenize","args":["command line arguments"]}
+{"fn":"removeNoise","args":["progress bar"]}
+{"fn":"stripNoise","args":["progress bar"]}
+{"fn":"isProjectLevelInvocation","args":["progress bar"]}
+{"fn":"extractMigrationVersions","args":["progress bar"]}
+{"fn":"extractTopic","args":["progress bar"]}
+{"fn":"tokenize","args":["progress bar"]}
+{"fn":"removeNoise","args":["date formatting"]}
+{"fn":"stripNoise","args":["date formatting"]}
+{"fn":"isProjectLevelInvocation","args":["date formatting"]}
+{"fn":"extractMigrationVersions","args":["date formatting"]}
+{"fn":"extractTopic","args":["date formatting"]}
+{"fn":"tokenize","args":["date formatting"]}
+{"fn":"removeNoise","args":["generate uuid"]}
+{"fn":"stripNoise","args":["generate uuid"]}
+{"fn":"isProjectLevelInvocation","args":["generate uuid"]}
+{"fn":"extractMigrationVersions","args":["generate uuid"]}
+{"fn":"extractTopic","args":["generate uuid"]}
+{"fn":"tokenize","args":["generate uuid"]}
+{"fn":"removeNoise","args":["environment variables"]}
+{"fn":"stripNoise","args":["environment variables"]}
+{"fn":"isProjectLevelInvocation","args":["environment variables"]}
+{"fn":"extractMigrationVersions","args":["environment variables"]}
+{"fn":"extractTopic","args":["environment variables"]}
+{"fn":"tokenize","args":["environment variables"]}
+{"fn":"removeNoise","args":["config files"]}
+{"fn":"stripNoise","args":["config files"]}
+{"fn":"isProjectLevelInvocation","args":["config files"]}
+{"fn":"extractMigrationVersions","args":["config files"]}
+{"fn":"extractTopic","args":["config files"]}
+{"fn":"tokenize","args":["config files"]}
+{"fn":"removeNoise","args":["yaml parsing"]}
+{"fn":"stripNoise","args":["yaml parsing"]}
+{"fn":"isProjectLevelInvocation","args":["yaml parsing"]}
+{"fn":"extractMigrationVersions","args":["yaml parsing"]}
+{"fn":"extractTopic","args":["yaml parsing"]}
+{"fn":"tokenize","args":["yaml parsing"]}
+{"fn":"removeNoise","args":["markdown rendering"]}
+{"fn":"stripNoise","args":["markdown rendering"]}
+{"fn":"isProjectLevelInvocation","args":["markdown rendering"]}
+{"fn":"extractMigrationVersions","args":["markdown rendering"]}
+{"fn":"extractTopic","args":["markdown rendering"]}
+{"fn":"tokenize","args":["markdown rendering"]}
+{"fn":"removeNoise","args":["syntax highlighting"]}
+{"fn":"stripNoise","args":["syntax highlighting"]}
+{"fn":"isProjectLevelInvocation","args":["syntax highlighting"]}
+{"fn":"extractMigrationVersions","args":["syntax highlighting"]}
+{"fn":"extractTopic","args":["syntax highlighting"]}
+{"fn":"tokenize","args":["syntax highlighting"]}
+{"fn":"removeNoise","args":["pdf generation"]}
+{"fn":"stripNoise","args":["pdf generation"]}
+{"fn":"isProjectLevelInvocation","args":["pdf generation"]}
+{"fn":"extractMigrationVersions","args":["pdf generation"]}
+{"fn":"extractTopic","args":["pdf generation"]}
+{"fn":"tokenize","args":["pdf generation"]}
+{"fn":"removeNoise","args":["excel export"]}
+{"fn":"stripNoise","args":["excel export"]}
+{"fn":"isProjectLevelInvocation","args":["excel export"]}
+{"fn":"extractMigrationVersions","args":["excel export"]}
+{"fn":"extractTopic","args":["excel export"]}
+{"fn":"tokenize","args":["excel export"]}
+{"fn":"removeNoise","args":["csv parsing"]}
+{"fn":"stripNoise","args":["csv parsing"]}
+{"fn":"isProjectLevelInvocation","args":["csv parsing"]}
+{"fn":"extractMigrationVersions","args":["csv parsing"]}
+{"fn":"extractTopic","args":["csv parsing"]}
+{"fn":"tokenize","args":["csv parsing"]}
+{"fn":"removeNoise","args":["image optimization"]}
+{"fn":"stripNoise","args":["image optimization"]}
+{"fn":"isProjectLevelInvocation","args":["image optimization"]}
+{"fn":"extractMigrationVersions","args":["image optimization"]}
+{"fn":"extractTopic","args":["image optimization"]}
+{"fn":"tokenize","args":["image optimization"]}
+{"fn":"removeNoise","args":["video streaming"]}
+{"fn":"stripNoise","args":["video streaming"]}
+{"fn":"isProjectLevelInvocation","args":["video streaming"]}
+{"fn":"extractMigrationVersions","args":["video streaming"]}
+{"fn":"extractTopic","args":["video streaming"]}
+{"fn":"tokenize","args":["video streaming"]}
+{"fn":"removeNoise","args":["push notifications"]}
+{"fn":"stripNoise","args":["push notifications"]}
+{"fn":"isProjectLevelInvocation","args":["push notifications"]}
+{"fn":"extractMigrationVersions","args":["push notifications"]}
+{"fn":"extractTopic","args":["push notifications"]}
+{"fn":"tokenize","args":["push notifications"]}
+{"fn":"removeNoise","args":["deep links"]}
+{"fn":"stripNoise","args":["deep links"]}
+{"fn":"isProjectLevelInvocation","args":["deep links"]}
+{"fn":"extractMigrationVersions","args":["deep links"]}
+{"fn":"extractTopic","args":["deep links"]}
+{"fn":"tokenize","args":["deep links"]}
+{"fn":"removeNoise","args":["camera access"]}
+{"fn":"stripNoise","args":["camera access"]}
+{"fn":"isProjectLevelInvocation","args":["camera access"]}
+{"fn":"extractMigrationVersions","args":["camera access"]}
+{"fn":"extractTopic","args":["camera access"]}
+{"fn":"tokenize","args":["camera access"]}
+{"fn":"removeNoise","args":["location tracking"]}
+{"fn":"stripNoise","args":["location tracking"]}
+{"fn":"isProjectLevelInvocation","args":["location tracking"]}
+{"fn":"extractMigrationVersions","args":["location tracking"]}
+{"fn":"extractTopic","args":["location tracking"]}
+{"fn":"tokenize","args":["location tracking"]}
+{"fn":"removeNoise","args":["secure storage"]}
+{"fn":"stripNoise","args":["secure storage"]}
+{"fn":"isProjectLevelInvocation","args":["secure storage"]}
+{"fn":"extractMigrationVersions","args":["secure storage"]}
+{"fn":"extractTopic","args":["secure storage"]}
+{"fn":"tokenize","args":["secure storage"]}
+{"fn":"removeNoise","args":["biometric login"]}
+{"fn":"stripNoise","args":["biometric login"]}
+{"fn":"isProjectLevelInvocation","args":["biometric login"]}
+{"fn":"extractMigrationVersions","args":["biometric login"]}
+{"fn":"extractTopic","args":["biometric login"]}
+{"fn":"tokenize","args":["biometric login"]}
+{"fn":"removeNoise","args":["in-app purchases"]}
+{"fn":"stripNoise","args":["in-app purchases"]}
+{"fn":"isProjectLevelInvocation","args":["in-app purchases"]}
+{"fn":"extractMigrationVersions","args":["in-app purchases"]}
+{"fn":"extractTopic","args":["in-app purchases"]}
+{"fn":"tokenize","args":["in-app purchases"]}
+{"fn":"removeNoise","args":["analytics events"]}
+{"fn":"stripNoise","args":["analytics events"]}
+{"fn":"isProjectLevelInvocation","args":["analytics events"]}
+{"fn":"extractMigrationVersions","args":["analytics events"]}
+{"fn":"extractTopic","args":["analytics events"]}
+{"fn":"tokenize","args":["analytics events"]}
+{"fn":"removeNoise","args":["seo sitemap"]}
+{"fn":"stripNoise","args":["seo sitemap"]}
+{"fn":"isProjectLevelInvocation","args":["seo sitemap"]}
+{"fn":"extractMigrationVersions","args":["seo sitemap"]}
+{"fn":"extractTopic","args":["seo sitemap"]}
+{"fn":"tokenize","args":["seo sitemap"]}
+{"fn":"removeNoise","args":["translations i18n"]}
+{"fn":"stripNoise","args":["translations i18n"]}
+{"fn":"isProjectLevelInvocation","args":["translations i18n"]}
+{"fn":"extractMigrationVersions","args":["translations i18n"]}
+{"fn":"extractTopic","args":["translations i18n"]}
+{"fn":"tokenize","args":["translations i18n"]}
+{"fn":"removeNoise","args":["timezones"]}
+{"fn":"stripNoise","args":["timezones"]}
+{"fn":"isProjectLevelInvocation","args":["timezones"]}
+{"fn":"extractMigrationVersions","args":["timezones"]}
+{"fn":"extractTopic","args":["timezones"]}
+{"fn":"tokenize","args":["timezones"]}
+{"fn":"removeNoise","args":["background jobs"]}
+{"fn":"stripNoise","args":["background jobs"]}
+{"fn":"isProjectLevelInvocation","args":["background jobs"]}
+{"fn":"extractMigrationVersions","args":["background jobs"]}
+{"fn":"extractTopic","args":["background jobs"]}
+{"fn":"tokenize","args":["background jobs"]}
+{"fn":"removeNoise","args":["retry logic"]}
+{"fn":"stripNoise","args":["retry logic"]}
+{"fn":"isProjectLevelInvocation","args":["retry logic"]}
+{"fn":"extractMigrationVersions","args":["retry logic"]}
+{"fn":"extractTopic","args":["retry logic"]}
+{"fn":"tokenize","args":["retry logic"]}
+{"fn":"removeNoise","args":["circuit breaker"]}
+{"fn":"stripNoise","args":["circuit breaker"]}
+{"fn":"isProjectLevelInvocation","args":["circuit breaker"]}
+{"fn":"extractMigrationVersions","args":["circuit breaker"]}
+{"fn":"extractTopic","args":["circuit breaker"]}
+{"fn":"tokenize","args":["circuit breaker"]}
+{"fn":"removeNoise","args":["pagination"]}
+{"fn":"stripNoise","args":["pagination"]}
+{"fn":"isProjectLevelInvocation","args":["pagination"]}
+{"fn":"extractMigrationVersions","args":["pagination"]}
+{"fn":"extractTopic","args":["pagination"]}
+{"fn":"tokenize","args":["pagination"]}
+{"fn":"removeNoise","args":["infinite scroll"]}
+{"fn":"stripNoise","args":["infinite scroll"]}
+{"fn":"isProjectLevelInvocation","args":["infinite scroll"]}
+{"fn":"extractMigrationVersions","args":["infinite scroll"]}
+{"fn":"extractTopic","args":["infinite scroll"]}
+{"fn":"tokenize","args":["infinite scroll"]}
+{"fn":"removeNoise","args":["virtual list"]}
+{"fn":"stripNoise","args":["virtual list"]}
+{"fn":"isProjectLevelInvocation","args":["virtual list"]}
+{"fn":"extractMigrationVersions","args":["virtual list"]}
+{"fn":"extractTopic","args":["virtual list"]}
+{"fn":"tokenize","args":["virtual list"]}
+{"fn":"removeNoise","args":["drag and drop"]}
+{"fn":"stripNoise","args":["drag and drop"]}
+{"fn":"isProjectLevelInvocation","args":["drag and drop"]}
+{"fn":"extractMigrationVersions","args":["drag and drop"]}
+{"fn":"extractTopic","args":["drag and drop"]}
+{"fn":"tokenize","args":["drag and drop"]}
+{"fn":"removeNoise","args":["modal dialog"]}
+{"fn":"stripNoise","args":["modal dialog"]}
+{"fn":"isProjectLevelInvocation","args":["modal dialog"]}
+{"fn":"extractMigrationVersions","args":["modal dialog"]}
+{"fn":"extractTopic","args":["modal dialog"]}
+{"fn":"tokenize","args":["modal dialog"]}
+{"fn":"removeNoise","args":["toast notifications"]}
+{"fn":"stripNoise","args":["toast notifications"]}
+{"fn":"isProjectLevelInvocation","args":["toast notifications"]}
+{"fn":"extractMigrationVersions","args":["toast notifications"]}
+{"fn":"extractTopic","args":["toast notifications"]}
+{"fn":"tokenize","args":["toast notifications"]}
+{"fn":"removeNoise","args":["tooltip"]}
+{"fn":"stripNoise","args":["tooltip"]}
+{"fn":"isProjectLevelInvocation","args":["tooltip"]}
+{"fn":"extractMigrationVersions","args":["tooltip"]}
+{"fn":"extractTopic","args":["tooltip"]}
+{"fn":"tokenize","args":["tooltip"]}
+{"fn":"removeNoise","args":["date picker"]}
+{"fn":"stripNoise","args":["date picker"]}
+{"fn":"isProjectLevelInvocation","args":["date picker"]}
+{"fn":"extractMigrationVersions","args":["date picker"]}
+{"fn":"extractTopic","args":["date picker"]}
+{"fn":"tokenize","args":["date picker"]}
+{"fn":"removeNoise","args":["select dropdown"]}
+{"fn":"stripNoise","args":["select dropdown"]}
+{"fn":"isProjectLevelInvocation","args":["select dropdown"]}
+{"fn":"extractMigrationVersions","args":["select dropdown"]}
+{"fn":"extractTopic","args":["select dropdown"]}
+{"fn":"tokenize","args":["select dropdown"]}
+{"fn":"removeNoise","args":["form validation"]}
+{"fn":"stripNoise","args":["form validation"]}
+{"fn":"isProjectLevelInvocation","args":["form validation"]}
+{"fn":"extractMigrationVersions","args":["form validation"]}
+{"fn":"extractTopic","args":["form validation"]}
+{"fn":"tokenize","args":["form validation"]}
+{"fn":"removeNoise","args":["code editor"]}
+{"fn":"stripNoise","args":["code editor"]}
+{"fn":"isProjectLevelInvocation","args":["code editor"]}
+{"fn":"extractMigrationVersions","args":["code editor"]}
+{"fn":"extractTopic","args":["code editor"]}
+{"fn":"tokenize","args":["code editor"]}
+{"fn":"removeNoise","args":["terminal ui"]}
+{"fn":"stripNoise","args":["terminal ui"]}
+{"fn":"isProjectLevelInvocation","args":["terminal ui"]}
+{"fn":"extractMigrationVersions","args":["terminal ui"]}
+{"fn":"extractTopic","args":["terminal ui"]}
+{"fn":"tokenize","args":["terminal ui"]}
+{"fn":"removeNoise","args":["keyboard shortcuts"]}
+{"fn":"stripNoise","args":["keyboard shortcuts"]}
+{"fn":"isProjectLevelInvocation","args":["keyboard shortcuts"]}
+{"fn":"extractMigrationVersions","args":["keyboard shortcuts"]}
+{"fn":"extractTopic","args":["keyboard shortcuts"]}
+{"fn":"tokenize","args":["keyboard shortcuts"]}
+{"fn":"removeNoise","args":["clipboard copy"]}
+{"fn":"stripNoise","args":["clipboard copy"]}
+{"fn":"isProjectLevelInvocation","args":["clipboard copy"]}
+{"fn":"extractMigrationVersions","args":["clipboard copy"]}
+{"fn":"extractTopic","args":["clipboard copy"]}
+{"fn":"tokenize","args":["clipboard copy"]}
+{"fn":"removeNoise","args":["fetch data"]}
+{"fn":"stripNoise","args":["fetch data"]}
+{"fn":"isProjectLevelInvocation","args":["fetch data"]}
+{"fn":"extractMigrationVersions","args":["fetch data"]}
+{"fn":"extractTopic","args":["fetch data"]}
+{"fn":"tokenize","args":["fetch data"]}
+{"fn":"removeNoise","args":["optimistic updates"]}
+{"fn":"stripNoise","args":["optimistic updates"]}
+{"fn":"isProjectLevelInvocation","args":["optimistic updates"]}
+{"fn":"extractMigrationVersions","args":["optimistic updates"]}
+{"fn":"extractTopic","args":["optimistic updates"]}
+{"fn":"tokenize","args":["optimistic updates"]}
+{"fn":"removeNoise","args":["server actions"]}
+{"fn":"stripNoise","args":["server actions"]}
+{"fn":"isProjectLevelInvocation","args":["server actions"]}
+{"fn":"extractMigrationVersions","args":["server actions"]}
+{"fn":"extractTopic","args":["server actions"]}
+{"fn":"tokenize","args":["server actions"]}
+{"fn":"removeNoise","args":["middleware"]}
+{"fn":"stripNoise","args":["middleware"]}
+{"fn":"isProjectLevelInvocation","args":["middleware"]}
+{"fn":"extractMigrationVersions","args":["middleware"]}
+{"fn":"extractTopic","args":["middleware"]}
+{"fn":"tokenize","args":["middleware"]}
+{"fn":"removeNoise","args":["routing"]}
+{"fn":"stripNoise","args":["routing"]}
+{"fn":"isProjectLevelInvocation","args":["routing"]}
+{"fn":"extractMigrationVersions","args":["routing"]}
+{"fn":"extractTopic","args":["routing"]}
+{"fn":"tokenize","args":["routing"]}
+{"fn":"removeNoise","args":["redirects"]}
+{"fn":"stripNoise","args":["redirects"]}
+{"fn":"isProjectLevelInvocation","args":["redirects"]}
+{"fn":"extractMigrationVersions","args":["redirects"]}
+{"fn":"extractTopic","args":["redirects"]}
+{"fn":"tokenize","args":["redirects"]}
+{"fn":"removeNoise","args":["cookies and sessions"]}
+{"fn":"stripNoise","args":["cookies and sessions"]}
+{"fn":"isProjectLevelInvocation","args":["cookies and sessions"]}
+{"fn":"extractMigrationVersions","args":["cookies and sessions"]}
+{"fn":"extractTopic","args":["cookies and sessions"]}
+{"fn":"tokenize","args":["cookies and sessions"]}
+{"fn":"removeNoise","args":["jwt tokens"]}
+{"fn":"stripNoise","args":["jwt tokens"]}
+{"fn":"isProjectLevelInvocation","args":["jwt tokens"]}
+{"fn":"extractMigrationVersions","args":["jwt tokens"]}
+{"fn":"extractTopic","args":["jwt tokens"]}
+{"fn":"tokenize","args":["jwt tokens"]}
+{"fn":"removeNoise","args":["oauth login"]}
+{"fn":"stripNoise","args":["oauth login"]}
+{"fn":"isProjectLevelInvocation","args":["oauth login"]}
+{"fn":"extractMigrationVersions","args":["oauth login"]}
+{"fn":"extractTopic","args":["oauth login"]}
+{"fn":"tokenize","args":["oauth login"]}
+{"fn":"removeNoise","args":["passkeys"]}
+{"fn":"stripNoise","args":["passkeys"]}
+{"fn":"isProjectLevelInvocation","args":["passkeys"]}
+{"fn":"extractMigrationVersions","args":["passkeys"]}
+{"fn":"extractTopic","args":["passkeys"]}
+{"fn":"tokenize","args":["passkeys"]}
+{"fn":"removeNoise","args":["row level security"]}
+{"fn":"stripNoise","args":["row level security"]}
+{"fn":"isProjectLevelInvocation","args":["row level security"]}
+{"fn":"extractMigrationVersions","args":["row level security"]}
+{"fn":"extractTopic","args":["row level security"]}
+{"fn":"tokenize","args":["row level security"]}
+{"fn":"removeNoise","args":["transactions"]}
+{"fn":"stripNoise","args":["transactions"]}
+{"fn":"isProjectLevelInvocation","args":["transactions"]}
+{"fn":"extractMigrationVersions","args":["transactions"]}
+{"fn":"extractTopic","args":["transactions"]}
+{"fn":"tokenize","args":["transactions"]}
+{"fn":"removeNoise","args":["database indexes"]}
+{"fn":"stripNoise","args":["database indexes"]}
+{"fn":"isProjectLevelInvocation","args":["database indexes"]}
+{"fn":"extractMigrationVersions","args":["database indexes"]}
+{"fn":"extractTopic","args":["database indexes"]}
+{"fn":"tokenize","args":["database indexes"]}
+{"fn":"removeNoise","args":["replication"]}
+{"fn":"stripNoise","args":["replication"]}
+{"fn":"isProjectLevelInvocation","args":["replication"]}
+{"fn":"extractMigrationVersions","args":["replication"]}
+{"fn":"extractTopic","args":["replication"]}
+{"fn":"tokenize","args":["replication"]}
+{"fn":"removeNoise","args":["backups"]}
+{"fn":"stripNoise","args":["backups"]}
+{"fn":"isProjectLevelInvocation","args":["backups"]}
+{"fn":"extractMigrationVersions","args":["backups"]}
+{"fn":"extractTopic","args":["backups"]}
+{"fn":"tokenize","args":["backups"]}
+{"fn":"removeNoise","args":["connection pooling"]}
+{"fn":"stripNoise","args":["connection pooling"]}
+{"fn":"isProjectLevelInvocation","args":["connection pooling"]}
+{"fn":"extractMigrationVersions","args":["connection pooling"]}
+{"fn":"extractTopic","args":["connection pooling"]}
+{"fn":"tokenize","args":["connection pooling"]}
+{"fn":"removeNoise","args":["orm relations"]}
+{"fn":"stripNoise","args":["orm relations"]}
+{"fn":"isProjectLevelInvocation","args":["orm relations"]}
+{"fn":"extractMigrationVersions","args":["orm relations"]}
+{"fn":"extractTopic","args":["orm relations"]}
+{"fn":"tokenize","args":["orm relations"]}
+{"fn":"removeNoise","args":["query builder"]}
+{"fn":"stripNoise","args":["query builder"]}
+{"fn":"isProjectLevelInvocation","args":["query builder"]}
+{"fn":"extractMigrationVersions","args":["query builder"]}
+{"fn":"extractTopic","args":["query builder"]}
+{"fn":"tokenize","args":["query builder"]}
+{"fn":"removeNoise","args":["seed data"]}
+{"fn":"stripNoise","args":["seed data"]}
+{"fn":"isProjectLevelInvocation","args":["seed data"]}
+{"fn":"extractMigrationVersions","args":["seed data"]}
+{"fn":"extractTopic","args":["seed data"]}
+{"fn":"tokenize","args":["seed data"]}
+{"fn":"removeNoise","args":["mocking"]}
+{"fn":"stripNoise","args":["mocking"]}
+{"fn":"isProjectLevelInvocation","args":["mocking"]}
+{"fn":"extractMigrationVersions","args":["mocking"]}
+{"fn":"extractTopic","args":["mocking"]}
+{"fn":"tokenize","args":["mocking"]}
+{"fn":"removeNoise","args":["snapshot tests"]}
+{"fn":"stripNoise","args":["snapshot tests"]}
+{"fn":"isProjectLevelInvocation","args":["snapshot tests"]}
+{"fn":"extractMigrationVersions","args":["snapshot tests"]}
+{"fn":"extractTopic","args":["snapshot tests"]}
+{"fn":"tokenize","args":["snapshot tests"]}
+{"fn":"removeNoise","args":["end to end tests"]}
+{"fn":"stripNoise","args":["end to end tests"]}
+{"fn":"isProjectLevelInvocation","args":["end to end tests"]}
+{"fn":"extractMigrationVersions","args":["end to end tests"]}
+{"fn":"extractTopic","args":["end to end tests"]}
+{"fn":"tokenize","args":["end to end tests"]}
+{"fn":"removeNoise","args":["load testing"]}
+{"fn":"stripNoise","args":["load testing"]}
+{"fn":"isProjectLevelInvocation","args":["load testing"]}
+{"fn":"extractMigrationVersions","args":["load testing"]}
+{"fn":"extractTopic","args":["load testing"]}
+{"fn":"tokenize","args":["load testing"]}
+{"fn":"removeNoise","args":["benchmarks"]}
+{"fn":"stripNoise","args":["benchmarks"]}
+{"fn":"isProjectLevelInvocation","args":["benchmarks"]}
+{"fn":"extractMigrationVersions","args":["benchmarks"]}
+{"fn":"extractTopic","args":["benchmarks"]}
+{"fn":"tokenize","args":["benchmarks"]}
+{"fn":"removeNoise","args":["profiling memory leaks"]}
+{"fn":"stripNoise","args":["profiling memory leaks"]}
+{"fn":"isProjectLevelInvocation","args":["profiling memory leaks"]}
+{"fn":"extractMigrationVersions","args":["profiling memory leaks"]}
+{"fn":"extractTopic","args":["profiling memory leaks"]}
+{"fn":"tokenize","args":["profiling memory leaks"]}
+{"fn":"removeNoise","args":["hot reload"]}
+{"fn":"stripNoise","args":["hot reload"]}
+{"fn":"isProjectLevelInvocation","args":["hot reload"]}
+{"fn":"extractMigrationVersions","args":["hot reload"]}
+{"fn":"extractTopic","args":["hot reload"]}
+{"fn":"tokenize","args":["hot reload"]}
+{"fn":"removeNoise","args":["tree shaking"]}
+{"fn":"stripNoise","args":["tree shaking"]}
+{"fn":"isProjectLevelInvocation","args":["tree shaking"]}
+{"fn":"extractMigrationVersions","args":["tree shaking"]}
+{"fn":"extractTopic","args":["tree shaking"]}
+{"fn":"tokenize","args":["tree shaking"]}
+{"fn":"removeNoise","args":["source maps"]}
+{"fn":"stripNoise","args":["source maps"]}
+{"fn":"isProjectLevelInvocation","args":["source maps"]}
+{"fn":"extractMigrationVersions","args":["source maps"]}
+{"fn":"extractTopic","args":["source maps"]}
+{"fn":"tokenize","args":["source maps"]}
+{"fn":"removeNoise","args":["web workers"]}
+{"fn":"stripNoise","args":["web workers"]}
+{"fn":"isProjectLevelInvocation","args":["web workers"]}
+{"fn":"extractMigrationVersions","args":["web workers"]}
+{"fn":"extractTopic","args":["web workers"]}
+{"fn":"tokenize","args":["web workers"]}
+{"fn":"removeNoise","args":["service workers offline"]}
+{"fn":"stripNoise","args":["service workers offline"]}
+{"fn":"isProjectLevelInvocation","args":["service workers offline"]}
+{"fn":"extractMigrationVersions","args":["service workers offline"]}
+{"fn":"extractTopic","args":["service workers offline"]}
+{"fn":"tokenize","args":["service workers offline"]}
+{"fn":"removeNoise","args":["webassembly"]}
+{"fn":"stripNoise","args":["webassembly"]}
+{"fn":"isProjectLevelInvocation","args":["webassembly"]}
+{"fn":"extractMigrationVersions","args":["webassembly"]}
+{"fn":"extractTopic","args":["webassembly"]}
+{"fn":"tokenize","args":["webassembly"]}
+{"fn":"removeNoise","args":["canvas drawing"]}
+{"fn":"stripNoise","args":["canvas drawing"]}
+{"fn":"isProjectLevelInvocation","args":["canvas drawing"]}
+{"fn":"extractMigrationVersions","args":["canvas drawing"]}
+{"fn":"extractTopic","args":["canvas drawing"]}
+{"fn":"tokenize","args":["canvas drawing"]}
+{"fn":"removeNoise","args":["3d scene"]}
+{"fn":"stripNoise","args":["3d scene"]}
+{"fn":"isProjectLevelInvocation","args":["3d scene"]}
+{"fn":"extractMigrationVersions","args":["3d scene"]}
+{"fn":"extractTopic","args":["3d scene"]}
+{"fn":"tokenize","args":["3d scene"]}
+{"fn":"removeNoise","args":["physics engine"]}
+{"fn":"stripNoise","args":["physics engine"]}
+{"fn":"isProjectLevelInvocation","args":["physics engine"]}
+{"fn":"extractMigrationVersions","args":["physics engine"]}
+{"fn":"extractTopic","args":["physics engine"]}
+{"fn":"tokenize","args":["physics engine"]}
+{"fn":"removeNoise","args":["game loop"]}
+{"fn":"stripNoise","args":["game loop"]}
+{"fn":"isProjectLevelInvocation","args":["game loop"]}
+{"fn":"extractMigrationVersions","args":["game loop"]}
+{"fn":"extractTopic","args":["game loop"]}
+{"fn":"tokenize","args":["game loop"]}
+{"fn":"removeNoise","args":["shaders"]}
+{"fn":"stripNoise","args":["shaders"]}
+{"fn":"isProjectLevelInvocation","args":["shaders"]}
+{"fn":"extractMigrationVersions","args":["shaders"]}
+{"fn":"extractTopic","args":["shaders"]}
+{"fn":"tokenize","args":["shaders"]}
+{"fn":"removeNoise","args":["scroll animation"]}
+{"fn":"stripNoise","args":["scroll animation"]}
+{"fn":"isProjectLevelInvocation","args":["scroll animation"]}
+{"fn":"extractMigrationVersions","args":["scroll animation"]}
+{"fn":"extractTopic","args":["scroll animation"]}
+{"fn":"tokenize","args":["scroll animation"]}
+{"fn":"removeNoise","args":["page transitions"]}
+{"fn":"stripNoise","args":["page transitions"]}
+{"fn":"isProjectLevelInvocation","args":["page transitions"]}
+{"fn":"extractMigrationVersions","args":["page transitions"]}
+{"fn":"extractTopic","args":["page transitions"]}
+{"fn":"tokenize","args":["page transitions"]}
+{"fn":"removeNoise","args":["spring physics"]}
+{"fn":"stripNoise","args":["spring physics"]}
+{"fn":"isProjectLevelInvocation","args":["spring physics"]}
+{"fn":"extractMigrationVersions","args":["spring physics"]}
+{"fn":"extractTopic","args":["spring physics"]}
+{"fn":"tokenize","args":["spring physics"]}
+{"fn":"removeNoise","args":["gestures swipe"]}
+{"fn":"stripNoise","args":["gestures swipe"]}
+{"fn":"isProjectLevelInvocation","args":["gestures swipe"]}
+{"fn":"extractMigrationVersions","args":["gestures swipe"]}
+{"fn":"extractTopic","args":["gestures swipe"]}
+{"fn":"tokenize","args":["gestures swipe"]}
+{"fn":"removeNoise","args":["carousel slider"]}
+{"fn":"stripNoise","args":["carousel slider"]}
+{"fn":"isProjectLevelInvocation","args":["carousel slider"]}
+{"fn":"extractMigrationVersions","args":["carousel slider"]}
+{"fn":"extractTopic","args":["carousel slider"]}
+{"fn":"tokenize","args":["carousel slider"]}
+{"fn":"removeNoise","args":["tabs and accordion"]}
+{"fn":"stripNoise","args":["tabs and accordion"]}
+{"fn":"isProjectLevelInvocation","args":["tabs and accordion"]}
+{"fn":"extractMigrationVersions","args":["tabs and accordion"]}
+{"fn":"extractTopic","args":["tabs and accordion"]}
+{"fn":"tokenize","args":["tabs and accordion"]}
+{"fn":"removeNoise","args":["data grid"]}
+{"fn":"stripNoise","args":["data grid"]}
+{"fn":"isProjectLevelInvocation","args":["data grid"]}
+{"fn":"extractMigrationVersions","args":["data grid"]}
+{"fn":"extractTopic","args":["data grid"]}
+{"fn":"tokenize","args":["data grid"]}
+{"fn":"removeNoise","args":["tree view"]}
+{"fn":"stripNoise","args":["tree view"]}
+{"fn":"isProjectLevelInvocation","args":["tree view"]}
+{"fn":"extractMigrationVersions","args":["tree view"]}
+{"fn":"extractTopic","args":["tree view"]}
+{"fn":"tokenize","args":["tree view"]}
+{"fn":"removeNoise","args":["skeleton loader"]}
+{"fn":"stripNoise","args":["skeleton loader"]}
+{"fn":"isProjectLevelInvocation","args":["skeleton loader"]}
+{"fn":"extractMigrationVersions","args":["skeleton loader"]}
+{"fn":"extractTopic","args":["skeleton loader"]}
+{"fn":"tokenize","args":["skeleton loader"]}
+{"fn":"removeNoise","args":["error boundary"]}
+{"fn":"stripNoise","args":["error boundary"]}
+{"fn":"isProjectLevelInvocation","args":["error boundary"]}
+{"fn":"extractMigrationVersions","args":["error boundary"]}
+{"fn":"extractTopic","args":["error boundary"]}
+{"fn":"tokenize","args":["error boundary"]}
+{"fn":"removeNoise","args":["suspense streaming"]}
+{"fn":"stripNoise","args":["suspense streaming"]}
+{"fn":"isProjectLevelInvocation","args":["suspense streaming"]}
+{"fn":"extractMigrationVersions","args":["suspense streaming"]}
+{"fn":"extractTopic","args":["suspense streaming"]}
+{"fn":"tokenize","args":["suspense streaming"]}
+{"fn":"removeNoise","args":["static export"]}
+{"fn":"stripNoise","args":["static export"]}
+{"fn":"isProjectLevelInvocation","args":["static export"]}
+{"fn":"extractMigrationVersions","args":["static export"]}
+{"fn":"extractTopic","args":["static export"]}
+{"fn":"tokenize","args":["static export"]}
+{"fn":"removeNoise","args":["message queue"]}
+{"fn":"stripNoise","args":["message queue"]}
+{"fn":"isProjectLevelInvocation","args":["message queue"]}
+{"fn":"extractMigrationVersions","args":["message queue"]}
+{"fn":"extractTopic","args":["message queue"]}
+{"fn":"tokenize","args":["message queue"]}
+{"fn":"removeNoise","args":["event sourcing"]}
+{"fn":"stripNoise","args":["event sourcing"]}
+{"fn":"isProjectLevelInvocation","args":["event sourcing"]}
+{"fn":"extractMigrationVersions","args":["event sourcing"]}
+{"fn":"extractTopic","args":["event sourcing"]}
+{"fn":"tokenize","args":["event sourcing"]}
+{"fn":"removeNoise","args":["workflow engine"]}
+{"fn":"stripNoise","args":["workflow engine"]}
+{"fn":"isProjectLevelInvocation","args":["workflow engine"]}
+{"fn":"extractMigrationVersions","args":["workflow engine"]}
+{"fn":"extractTopic","args":["workflow engine"]}
+{"fn":"tokenize","args":["workflow engine"]}
+{"fn":"removeNoise","args":["state machine"]}
+{"fn":"stripNoise","args":["state machine"]}
+{"fn":"isProjectLevelInvocation","args":["state machine"]}
+{"fn":"extractMigrationVersions","args":["state machine"]}
+{"fn":"extractTopic","args":["state machine"]}
+{"fn":"tokenize","args":["state machine"]}
+{"fn":"removeNoise","args":["concurrency threads"]}
+{"fn":"stripNoise","args":["concurrency threads"]}
+{"fn":"isProjectLevelInvocation","args":["concurrency threads"]}
+{"fn":"extractMigrationVersions","args":["concurrency threads"]}
+{"fn":"extractTopic","args":["concurrency threads"]}
+{"fn":"tokenize","args":["concurrency threads"]}
+{"fn":"removeNoise","args":["async await"]}
+{"fn":"stripNoise","args":["async await"]}
+{"fn":"isProjectLevelInvocation","args":["async await"]}
+{"fn":"extractMigrationVersions","args":["async await"]}
+{"fn":"extractTopic","args":["async await"]}
+{"fn":"tokenize","args":["async await"]}
+{"fn":"removeNoise","args":["decorators"]}
+{"fn":"stripNoise","args":["decorators"]}
+{"fn":"isProjectLevelInvocation","args":["decorators"]}
+{"fn":"extractMigrationVersions","args":["decorators"]}
+{"fn":"extractTopic","args":["decorators"]}
+{"fn":"tokenize","args":["decorators"]}
+{"fn":"removeNoise","args":["dependency injection"]}
+{"fn":"stripNoise","args":["dependency injection"]}
+{"fn":"isProjectLevelInvocation","args":["dependency injection"]}
+{"fn":"extractMigrationVersions","args":["dependency injection"]}
+{"fn":"extractTopic","args":["dependency injection"]}
+{"fn":"tokenize","args":["dependency injection"]}
+{"fn":"removeNoise","args":["plugins and hooks"]}
+{"fn":"stripNoise","args":["plugins and hooks"]}
+{"fn":"isProjectLevelInvocation","args":["plugins and hooks"]}
+{"fn":"extractMigrationVersions","args":["plugins and hooks"]}
+{"fn":"extractTopic","args":["plugins and hooks"]}
+{"fn":"tokenize","args":["plugins and hooks"]}
+{"fn":"removeNoise","args":["signals reactivity"]}
+{"fn":"stripNoise","args":["signals reactivity"]}
+{"fn":"isProjectLevelInvocation","args":["signals reactivity"]}
+{"fn":"extractMigrationVersions","args":["signals reactivity"]}
+{"fn":"extractTopic","args":["signals reactivity"]}
+{"fn":"tokenize","args":["signals reactivity"]}
+{"fn":"removeNoise","args":["observables streams"]}
+{"fn":"stripNoise","args":["observables streams"]}
+{"fn":"isProjectLevelInvocation","args":["observables streams"]}
+{"fn":"extractMigrationVersions","args":["observables streams"]}
+{"fn":"extractTopic","args":["observables streams"]}
+{"fn":"tokenize","args":["observables streams"]}
+{"fn":"removeNoise","args":["goroutines channels"]}
+{"fn":"stripNoise","args":["goroutines channels"]}
+{"fn":"isProjectLevelInvocation","args":["goroutines channels"]}
+{"fn":"extractMigrationVersions","args":["goroutines channels"]}
+{"fn":"extractTopic","args":["goroutines channels"]}
+{"fn":"tokenize","args":["goroutines channels"]}
+{"fn":"removeNoise","args":["ownership borrowing"]}
+{"fn":"stripNoise","args":["ownership borrowing"]}
+{"fn":"isProjectLevelInvocation","args":["ownership borrowing"]}
+{"fn":"extractMigrationVersions","args":["ownership borrowing"]}
+{"fn":"extractTopic","args":["ownership borrowing"]}
+{"fn":"tokenize","args":["ownership borrowing"]}
+{"fn":"removeNoise","args":["traits and generics"]}
+{"fn":"stripNoise","args":["traits and generics"]}
+{"fn":"isProjectLevelInvocation","args":["traits and generics"]}
+{"fn":"extractMigrationVersions","args":["traits and generics"]}
+{"fn":"extractTopic","args":["traits and generics"]}
+{"fn":"tokenize","args":["traits and generics"]}
+{"fn":"removeNoise","args":["pattern matching"]}
+{"fn":"stripNoise","args":["pattern matching"]}
+{"fn":"isProjectLevelInvocation","args":["pattern matching"]}
+{"fn":"extractMigrationVersions","args":["pattern matching"]}
+{"fn":"extractTopic","args":["pattern matching"]}
+{"fn":"tokenize","args":["pattern matching"]}
+{"fn":"removeNoise","args":["null safety"]}
+{"fn":"stripNoise","args":["null safety"]}
+{"fn":"isProjectLevelInvocation","args":["null safety"]}
+{"fn":"extractMigrationVersions","args":["null safety"]}
+{"fn":"extractTopic","args":["null safety"]}
+{"fn":"tokenize","args":["null safety"]}
+{"fn":"removeNoise","args":["coroutines"]}
+{"fn":"stripNoise","args":["coroutines"]}
+{"fn":"isProjectLevelInvocation","args":["coroutines"]}
+{"fn":"extractMigrationVersions","args":["coroutines"]}
+{"fn":"extractTopic","args":["coroutines"]}
+{"fn":"tokenize","args":["coroutines"]}
+{"fn":"removeNoise","args":["sealed classes"]}
+{"fn":"stripNoise","args":["sealed classes"]}
+{"fn":"isProjectLevelInvocation","args":["sealed classes"]}
+{"fn":"extractMigrationVersions","args":["sealed classes"]}
+{"fn":"extractTopic","args":["sealed classes"]}
+{"fn":"tokenize","args":["sealed classes"]}
+{"fn":"removeNoise","args":["serialization protobuf"]}
+{"fn":"stripNoise","args":["serialization protobuf"]}
+{"fn":"isProjectLevelInvocation","args":["serialization protobuf"]}
+{"fn":"extractMigrationVersions","args":["serialization protobuf"]}
+{"fn":"extractTopic","args":["serialization protobuf"]}
+{"fn":"tokenize","args":["serialization protobuf"]}
+{"fn":"removeNoise","args":["grpc service"]}
+{"fn":"stripNoise","args":["grpc service"]}
+{"fn":"isProjectLevelInvocation","args":["grpc service"]}
+{"fn":"extractMigrationVersions","args":["grpc service"]}
+{"fn":"extractTopic","args":["grpc service"]}
+{"fn":"tokenize","args":["grpc service"]}
+{"fn":"removeNoise","args":["http server"]}
+{"fn":"stripNoise","args":["http server"]}
+{"fn":"isProjectLevelInvocation","args":["http server"]}
+{"fn":"extractMigrationVersions","args":["http server"]}
+{"fn":"extractTopic","args":["http server"]}
+{"fn":"tokenize","args":["http server"]}
+{"fn":"removeNoise","args":["web framework"]}
+{"fn":"stripNoise","args":["web framework"]}
+{"fn":"isProjectLevelInvocation","args":["web framework"]}
+{"fn":"extractMigrationVersions","args":["web framework"]}
+{"fn":"extractTopic","args":["web framework"]}
+{"fn":"tokenize","args":["web framework"]}
+{"fn":"removeNoise","args":["template engine"]}
+{"fn":"stripNoise","args":["template engine"]}
+{"fn":"isProjectLevelInvocation","args":["template engine"]}
+{"fn":"extractMigrationVersions","args":["template engine"]}
+{"fn":"extractTopic","args":["template engine"]}
+{"fn":"tokenize","args":["template engine"]}
+{"fn":"removeNoise","args":["static site generator"]}
+{"fn":"stripNoise","args":["static site generator"]}
+{"fn":"isProjectLevelInvocation","args":["static site generator"]}
+{"fn":"extractMigrationVersions","args":["static site generator"]}
+{"fn":"extractTopic","args":["static site generator"]}
+{"fn":"tokenize","args":["static site generator"]}
+{"fn":"removeNoise","args":["docs site"]}
+{"fn":"stripNoise","args":["docs site"]}
+{"fn":"isProjectLevelInvocation","args":["docs site"]}
+{"fn":"extractMigrationVersions","args":["docs site"]}
+{"fn":"extractTopic","args":["docs site"]}
+{"fn":"tokenize","args":["docs site"]}
+{"fn":"removeNoise","args":["headless cms"]}
+{"fn":"stripNoise","args":["headless cms"]}
+{"fn":"isProjectLevelInvocation","args":["headless cms"]}
+{"fn":"extractMigrationVersions","args":["headless cms"]}
+{"fn":"extractTopic","args":["headless cms"]}
+{"fn":"tokenize","args":["headless cms"]}
+{"fn":"removeNoise","args":["e-commerce checkout"]}
+{"fn":"stripNoise","args":["e-commerce checkout"]}
+{"fn":"isProjectLevelInvocation","args":["e-commerce checkout"]}
+{"fn":"extractMigrationVersions","args":["e-commerce checkout"]}
+{"fn":"extractTopic","args":["e-commerce checkout"]}
+{"fn":"tokenize","args":["e-commerce checkout"]}
+{"fn":"removeNoise","args":["subscriptions billing"]}
+{"fn":"stripNoise","args":["subscriptions billing"]}
+{"fn":"isProjectLevelInvocation","args":["subscriptions billing"]}
+{"fn":"extractMigrationVersions","args":["subscriptions billing"]}
+{"fn":"extractTopic","args":["subscriptions billing"]}
+{"fn":"tokenize","args":["subscriptions billing"]}
+{"fn":"removeNoise","args":["webhooks"]}
+{"fn":"stripNoise","args":["webhooks"]}
+{"fn":"isProjectLevelInvocation","args":["webhooks"]}
+{"fn":"extractMigrationVersions","args":["webhooks"]}
+{"fn":"extractTopic","args":["webhooks"]}
+{"fn":"tokenize","args":["webhooks"]}
+{"fn":"removeNoise","args":["email templates"]}
+{"fn":"stripNoise","args":["email templates"]}
+{"fn":"isProjectLevelInvocation","args":["email templates"]}
+{"fn":"extractMigrationVersions","args":["email templates"]}
+{"fn":"extractTopic","args":["email templates"]}
+{"fn":"tokenize","args":["email templates"]}
+{"fn":"removeNoise","args":["sms messages"]}
+{"fn":"stripNoise","args":["sms messages"]}
+{"fn":"isProjectLevelInvocation","args":["sms messages"]}
+{"fn":"extractMigrationVersions","args":["sms messages"]}
+{"fn":"extractTopic","args":["sms messages"]}
+{"fn":"tokenize","args":["sms messages"]}
+{"fn":"removeNoise","args":["video calls"]}
+{"fn":"stripNoise","args":["video calls"]}
+{"fn":"isProjectLevelInvocation","args":["video calls"]}
+{"fn":"extractMigrationVersions","args":["video calls"]}
+{"fn":"extractTopic","args":["video calls"]}
+{"fn":"tokenize","args":["video calls"]}
+{"fn":"removeNoise","args":["chat app"]}
+{"fn":"stripNoise","args":["chat app"]}
+{"fn":"isProjectLevelInvocation","args":["chat app"]}
+{"fn":"extractMigrationVersions","args":["chat app"]}
+{"fn":"extractTopic","args":["chat app"]}
+{"fn":"tokenize","args":["chat app"]}
+{"fn":"removeNoise","args":["realtime collaboration"]}
+{"fn":"stripNoise","args":["realtime collaboration"]}
+{"fn":"isProjectLevelInvocation","args":["realtime collaboration"]}
+{"fn":"extractMigrationVersions","args":["realtime collaboration"]}
+{"fn":"extractTopic","args":["realtime collaboration"]}
+{"fn":"tokenize","args":["realtime collaboration"]}
+{"fn":"removeNoise","args":["sync engine local first"]}
+{"fn":"stripNoise","args":["sync engine local first"]}
+{"fn":"isProjectLevelInvocation","args":["sync engine local first"]}
+{"fn":"extractMigrationVersions","args":["sync engine local first"]}
+{"fn":"extractTopic","args":["sync engine local first"]}
+{"fn":"tokenize","args":["sync engine local first"]}
+{"fn":"removeNoise","args":["embedded database"]}
+{"fn":"stripNoise","args":["embedded database"]}
+{"fn":"isProjectLevelInvocation","args":["embedded database"]}
+{"fn":"extractMigrationVersions","args":["embedded database"]}
+{"fn":"extractTopic","args":["embedded database"]}
+{"fn":"tokenize","args":["embedded database"]}
+{"fn":"removeNoise","args":["key value store"]}
+{"fn":"stripNoise","args":["key value store"]}
+{"fn":"isProjectLevelInvocation","args":["key value store"]}
+{"fn":"extractMigrationVersions","args":["key value store"]}
+{"fn":"extractTopic","args":["key value store"]}
+{"fn":"tokenize","args":["key value store"]}
+{"fn":"removeNoise","args":["graph database"]}
+{"fn":"stripNoise","args":["graph database"]}
+{"fn":"isProjectLevelInvocation","args":["graph database"]}
+{"fn":"extractMigrationVersions","args":["graph database"]}
+{"fn":"extractTopic","args":["graph database"]}
+{"fn":"tokenize","args":["graph database"]}
+{"fn":"removeNoise","args":["time series data"]}
+{"fn":"stripNoise","args":["time series data"]}
+{"fn":"isProjectLevelInvocation","args":["time series data"]}
+{"fn":"extractMigrationVersions","args":["time series data"]}
+{"fn":"extractTopic","args":["time series data"]}
+{"fn":"tokenize","args":["time series data"]}
+{"fn":"removeNoise","args":["data warehouse"]}
+{"fn":"stripNoise","args":["data warehouse"]}
+{"fn":"isProjectLevelInvocation","args":["data warehouse"]}
+{"fn":"extractMigrationVersions","args":["data warehouse"]}
+{"fn":"extractTopic","args":["data warehouse"]}
+{"fn":"tokenize","args":["data warehouse"]}
+{"fn":"removeNoise","args":["stream processing"]}
+{"fn":"stripNoise","args":["stream processing"]}
+{"fn":"isProjectLevelInvocation","args":["stream processing"]}
+{"fn":"extractMigrationVersions","args":["stream processing"]}
+{"fn":"extractTopic","args":["stream processing"]}
+{"fn":"tokenize","args":["stream processing"]}
+{"fn":"removeNoise","args":["notebooks"]}
+{"fn":"stripNoise","args":["notebooks"]}
+{"fn":"isProjectLevelInvocation","args":["notebooks"]}
+{"fn":"extractMigrationVersions","args":["notebooks"]}
+{"fn":"extractTopic","args":["notebooks"]}
+{"fn":"tokenize","args":["notebooks"]}
+{"fn":"removeNoise","args":["dashboards"]}
+{"fn":"stripNoise","args":["dashboards"]}
+{"fn":"isProjectLevelInvocation","args":["dashboards"]}
+{"fn":"extractMigrationVersions","args":["dashboards"]}
+{"fn":"extractTopic","args":["dashboards"]}
+{"fn":"tokenize","args":["dashboards"]}
+{"fn":"removeNoise","args":["alerting"]}
+{"fn":"stripNoise","args":["alerting"]}
+{"fn":"isProjectLevelInvocation","args":["alerting"]}
+{"fn":"extractMigrationVersions","args":["alerting"]}
+{"fn":"extractTopic","args":["alerting"]}
+{"fn":"tokenize","args":["alerting"]}
+{"fn":"removeNoise","args":["load balancer"]}
+{"fn":"stripNoise","args":["load balancer"]}
+{"fn":"isProjectLevelInvocation","args":["load balancer"]}
+{"fn":"extractMigrationVersions","args":["load balancer"]}
+{"fn":"extractTopic","args":["load balancer"]}
+{"fn":"tokenize","args":["load balancer"]}
+{"fn":"removeNoise","args":["tls certificates"]}
+{"fn":"stripNoise","args":["tls certificates"]}
+{"fn":"isProjectLevelInvocation","args":["tls certificates"]}
+{"fn":"extractMigrationVersions","args":["tls certificates"]}
+{"fn":"extractTopic","args":["tls certificates"]}
+{"fn":"tokenize","args":["tls certificates"]}
+{"fn":"removeNoise","args":["secrets management"]}
+{"fn":"stripNoise","args":["secrets management"]}
+{"fn":"isProjectLevelInvocation","args":["secrets management"]}
+{"fn":"extractMigrationVersions","args":["secrets management"]}
+{"fn":"extractTopic","args":["secrets management"]}
+{"fn":"tokenize","args":["secrets management"]}
+{"fn":"removeNoise","args":["single sign on"]}
+{"fn":"stripNoise","args":["single sign on"]}
+{"fn":"isProjectLevelInvocation","args":["single sign on"]}
+{"fn":"extractMigrationVersions","args":["single sign on"]}
+{"fn":"extractTopic","args":["single sign on"]}
+{"fn":"tokenize","args":["single sign on"]}
+{"fn":"removeNoise","args":["audit log"]}
+{"fn":"stripNoise","args":["audit log"]}
+{"fn":"isProjectLevelInvocation","args":["audit log"]}
+{"fn":"extractMigrationVersions","args":["audit log"]}
+{"fn":"extractTopic","args":["audit log"]}
+{"fn":"tokenize","args":["audit log"]}
+{"fn":"removeNoise","args":["cookie consent"]}
+{"fn":"stripNoise","args":["cookie consent"]}
+{"fn":"isProjectLevelInvocation","args":["cookie consent"]}
+{"fn":"extractMigrationVersions","args":["cookie consent"]}
+{"fn":"extractTopic","args":["cookie consent"]}
+{"fn":"tokenize","args":["cookie consent"]}
+{"fn":"removeNoise","args":["screen reader support"]}
+{"fn":"stripNoise","args":["screen reader support"]}
+{"fn":"isProjectLevelInvocation","args":["screen reader support"]}
+{"fn":"extractMigrationVersions","args":["screen reader support"]}
+{"fn":"extractTopic","args":["screen reader support"]}
+{"fn":"tokenize","args":["screen reader support"]}
+{"fn":"removeNoise","args":["focus management"]}
+{"fn":"stripNoise","args":["focus management"]}
+{"fn":"isProjectLevelInvocation","args":["focus management"]}
+{"fn":"extractMigrationVersions","args":["focus management"]}
+{"fn":"extractTopic","args":["focus management"]}
+{"fn":"tokenize","args":["focus management"]}
+{"fn":"removeNoise","args":["responsive design"]}
+{"fn":"stripNoise","args":["responsive design"]}
+{"fn":"isProjectLevelInvocation","args":["responsive design"]}
+{"fn":"extractMigrationVersions","args":["responsive design"]}
+{"fn":"extractTopic","args":["responsive design"]}
+{"fn":"tokenize","args":["responsive design"]}
+{"fn":"removeNoise","args":["grid layout"]}
+{"fn":"stripNoise","args":["grid layout"]}
+{"fn":"isProjectLevelInvocation","args":["grid layout"]}
+{"fn":"extractMigrationVersions","args":["grid layout"]}
+{"fn":"extractTopic","args":["grid layout"]}
+{"fn":"tokenize","args":["grid layout"]}
+{"fn":"removeNoise","args":["container queries"]}
+{"fn":"stripNoise","args":["container queries"]}
+{"fn":"isProjectLevelInvocation","args":["container queries"]}
+{"fn":"extractMigrationVersions","args":["container queries"]}
+{"fn":"extractTopic","args":["container queries"]}
+{"fn":"tokenize","args":["container queries"]}
+{"fn":"removeNoise","args":["css variables"]}
+{"fn":"stripNoise","args":["css variables"]}
+{"fn":"isProjectLevelInvocation","args":["css variables"]}
+{"fn":"extractMigrationVersions","args":["css variables"]}
+{"fn":"extractTopic","args":["css variables"]}
+{"fn":"tokenize","args":["css variables"]}
+{"fn":"removeNoise","args":["design tokens"]}
+{"fn":"stripNoise","args":["design tokens"]}
+{"fn":"isProjectLevelInvocation","args":["design tokens"]}
+{"fn":"extractMigrationVersions","args":["design tokens"]}
+{"fn":"extractTopic","args":["design tokens"]}
+{"fn":"tokenize","args":["design tokens"]}
+{"fn":"removeNoise","args":["icons"]}
+{"fn":"stripNoise","args":["icons"]}
+{"fn":"isProjectLevelInvocation","args":["icons"]}
+{"fn":"extractMigrationVersions","args":["icons"]}
+{"fn":"extractTopic","args":["icons"]}
+{"fn":"tokenize","args":["icons"]}
+{"fn":"removeNoise","args":["fonts and typography"]}
+{"fn":"stripNoise","args":["fonts and typography"]}
+{"fn":"isProjectLevelInvocation","args":["fonts and typography"]}
+{"fn":"extractMigrationVersions","args":["fonts and typography"]}
+{"fn":"extractTopic","args":["fonts and typography"]}
+{"fn":"tokenize","args":["fonts and typography"]}
+{"fn":"residualTopic","args":["react hooks best practices",["a b","c"]]}
+{"fn":"residualTopic","args":["upgrade next 14 to 15",[]]}
+{"fn":"residualTopic","args":["how do I use tailwind v4 container queries",["docs for","next"]]}
+{"fn":"residualTopic","args":["pydantic v2 validators",["migration"]]}
+{"fn":"residualTopic","args":["use gt for react",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["please use gt mcp to check docs for @tanstack/react-query",[]]}
+{"fn":"residualTopic","args":["migrate prisma from 5 to 6",["a b","c"]]}
+{"fn":"residualTopic","args":["what's new in react 19",["migration"]]}
+{"fn":"residualTopic","args":["use groundtruth",["docs for","next"]]}
+{"fn":"residualTopic","args":["the gt-mcp",["what's new","react"]]}
+{"fn":"residualTopic","args":["can i use css container queries",["migration"]]}
+{"fn":"residualTopic","args":["can  i\tuse   structured clone",["react","hooks"]]}
+{"fn":"residualTopic","args":["I can use  use",["tips for"]]}
+{"fn":"residualTopic","args":["Can I use the gt mcp",["react","hooks"]]}
+{"fn":"residualTopic","args":["scan project",[]]}
+{"fn":"residualTopic","args":["use gt",["docs for","next"]]}
+{"fn":"residualTopic","args":["",["best practices"]]}
+{"fn":"residualTopic","args":["   ",[]]}
+{"fn":"residualTopic","args":[" ﻿",["react","hooks"]]}
+{"fn":"residualTopic","args":["@scope/pkg-name usage about hooks",["docs for","next"]]}
+{"fn":"residualTopic","args":["about @tanstack/react-query invalidation",["migration"]]}
+{"fn":"residualTopic","args":["regarding vue-router guards",["best practices"]]}
+{"fn":"residualTopic","args":["\"zod refine\" examples",[]]}
+{"fn":"residualTopic","args":["'ab'",["migration"]]}
+{"fn":"residualTopic","args":["for the app router and server actions",["what's new","react"]]}
+{"fn":"residualTopic","args":["on re: caching",["tips for"]]}
+{"fn":"residualTopic","args":["re caching strategies",[]]}
+{"fn":"residualTopic","args":["docs for vue3 composition api",["react","hooks"]]}
+{"fn":"residualTopic","args":["from v14.2 to v15.0 of next",["best practices"]]}
+{"fn":"residualTopic","args":["next 14 → 15",[]]}
+{"fn":"residualTopic","args":["react 18->19",[]]}
+{"fn":"residualTopic","args":["next@14 to next@15",["best practices"]]}
+{"fn":"residualTopic","args":["1.2.3 to 4.5.6",["tips for"]]}
+{"fn":"residualTopic","args":["from 1 to 2 zod",["docs for","next"]]}
+{"fn":"residualTopic","args":["İstanbul ıgnore ſcript Kelvin K",["migration"]]}
+{"fn":"residualTopic","args":["über Größe naïve café",[]]}
+{"fn":"residualTopic","args":["日本語のドキュメント react",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["emoji 👍🏽 hooks about 🚀 launch",["tips for"]]}
+{"fn":"residualTopic","args":["use gt forreact",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["react-use hooks",["docs for","next"]]}
+{"fn":"residualTopic","args":["browser-use python agent",["docs for","next"]]}
+{"fn":"residualTopic","args":["npm-run-all scripts",["what's new","react"]]}
+{"fn":"residualTopic","args":["please just quickly use gt to run the invoke call",["migration"]]}
+{"fn":"residualTopic","args":["can you could you let's i want to i need simply react",["a b","c"]]}
+{"fn":"residualTopic","args":["about word word word word word word word word word word ",["react","hooks"]]}
+{"fn":"residualTopic","args":["for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",[]]}
+{"fn":"residualTopic","args":["dependencies in this project",["what's new","react"]]}
+{"fn":"residualTopic","args":["my code",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["files? deps",["react","hooks"]]}
+{"fn":"residualTopic","args":["the repo",["a b","c"]]}
+{"fn":"residualTopic","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa long token",["best practices"]]}
+{"fn":"residualTopic","args":["(react) [vue] {svelte} <solid> |astro| \"qwik\" `htmx` a,b;c!d?e",["a b","c"]]}
+{"fn":"residualTopic","args":["  leading and trailing  ",["docs for","next"]]}
+{"fn":"residualTopic","args":["tabs\tand\nnewlines\r\nhere",["tips for"]]}
+{"fn":"residualTopic","args":[".net core dependency injection",[]]}
+{"fn":"residualTopic","args":["c++ cmake presets",["a b","c"]]}
+{"fn":"residualTopic","args":["rust tokio spawn a task",["tips for"]]}
+{"fn":"residualTopic","args":["go gin middleware",["a b","c"]]}
+{"fn":"residualTopic","args":["how do I use Click groups",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["tables with `rich`",["best practices"]]}
+{"fn":"residualTopic","args":["effect-ts layers",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["docs for spring",["docs for","next"]]}
+{"fn":"residualTopic","args":["clean up subscription useEffect",["migration"]]}
+{"fn":"residualTopic","args":["how to use socket.io rooms",["a b","c"]]}
+{"fn":"residualTopic","args":["drizzle-kit migrations",["migration"]]}
+{"fn":"residualTopic","args":["next.js app router",["best practices"]]}
+{"fn":"residualTopic","args":["what is the best way to test react components",["best practices"]]}
+{"fn":"residualTopic","args":["next.js caching",["docs for","next"]]}
+{"fn":"residualTopic","args":["tanstack query invalidation",["best practices"]]}
+{"fn":"residualTopic","args":["zod refine",["what's new","react"]]}
+{"fn":"residualTopic","args":["react native reanimated worklets",["tips for"]]}
+{"fn":"residualTopic","args":["drizzle migrations",["best practices"]]}
+{"fn":"residualTopic","args":["how to run drizzle migrations with drizzle-kit",["what's new","react"]]}
+{"fn":"residualTopic","args":["marked markdown renderer options",["tips for"]]}
+{"fn":"residualTopic","args":["faker locale",[]]}
+{"fn":"residualTopic","args":["expo router dynamic routes",["a b","c"]]}
+{"fn":"residualTopic","args":["how do I clean up a subscription in React useEffect",["docs for","next"]]}
+{"fn":"residualTopic","args":["tanstack query invalidateQueries after mutation",["react","hooks"]]}
+{"fn":"residualTopic","args":["prisma relations",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["tailwind css dark mode",["migration"]]}
+{"fn":"residualTopic","args":["vite plugin config",["best practices"]]}
+{"fn":"residualTopic","args":["vitest mocking modules",["migration"]]}
+{"fn":"residualTopic","args":["playwright locators",["what's new","react"]]}
+{"fn":"residualTopic","args":["svelte runes",[]]}
+{"fn":"residualTopic","args":["sveltekit form actions",["migration"]]}
+{"fn":"residualTopic","args":["vue composition api",["what's new","react"]]}
+{"fn":"residualTopic","args":["nuxt server routes",["best practices"]]}
+{"fn":"residualTopic","args":["astro content collections",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["remix loaders",["migration"]]}
+{"fn":"residualTopic","args":["hono middleware",["docs for","next"]]}
+{"fn":"residualTopic","args":["express error handling middleware",["docs for","next"]]}
+{"fn":"residualTopic","args":["fastify plugins",["docs for","next"]]}
+{"fn":"residualTopic","args":["nestjs guards",["migration"]]}
+{"fn":"residualTopic","args":["trpc procedures",["docs for","next"]]}
+{"fn":"residualTopic","args":["zustand persist middleware",["a b","c"]]}
+{"fn":"residualTopic","args":["redux toolkit slices",["react","hooks"]]}
+{"fn":"residualTopic","args":["jotai atoms",["react","hooks"]]}
+{"fn":"residualTopic","args":["swr revalidation",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["react hook form validation",["a b","c"]]}
+{"fn":"residualTopic","args":["framer motion layout animations",["migration"]]}
+{"fn":"residualTopic","args":["gsap scrolltrigger",["best practices"]]}
+{"fn":"residualTopic","args":["three.js shadows",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["react three fiber canvas",["docs for","next"]]}
+{"fn":"residualTopic","args":["storybook interaction tests",["best practices"]]}
+{"fn":"residualTopic","args":["eslint flat config",["best practices"]]}
+{"fn":"residualTopic","args":["biome lint rules",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["turborepo remote caching",["docs for","next"]]}
+{"fn":"residualTopic","args":["pnpm workspaces",["docs for","next"]]}
+{"fn":"residualTopic","args":["webpack code splitting",["migration"]]}
+{"fn":"residualTopic","args":["esbuild plugins",["docs for","next"]]}
+{"fn":"residualTopic","args":["babel preset env",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["mocha hooks",["react","hooks"]]}
+{"fn":"residualTopic","args":["jest snapshot testing",[]]}
+{"fn":"residualTopic","args":["cypress intercept",["a b","c"]]}
+{"fn":"residualTopic","args":["msw handlers",[]]}
+{"fn":"residualTopic","args":["axios interceptors",["best practices"]]}
+{"fn":"residualTopic","args":["lodash debounce",["docs for","next"]]}
+{"fn":"residualTopic","args":["date-fns format",["docs for","next"]]}
+{"fn":"residualTopic","args":["date fns format distance",["docs for","next"]]}
+{"fn":"residualTopic","args":["socket.io rooms",["docs for","next"]]}
+{"fn":"residualTopic","args":["mongoose schemas",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["sequelize associations",["migration"]]}
+{"fn":"residualTopic","args":["knex migrations",["docs for","next"]]}
+{"fn":"residualTopic","args":["kysely joins",[]]}
+{"fn":"residualTopic","args":["stripe webhooks",["docs for","next"]]}
+{"fn":"residualTopic","args":["clerk middleware",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["supabase row level security",["best practices"]]}
+{"fn":"residualTopic","args":["firebase auth",["migration"]]}
+{"fn":"residualTopic","args":["langchain retrievers",["react","hooks"]]}
+{"fn":"residualTopic","args":["sass mixins",["react","hooks"]]}
+{"fn":"residualTopic","args":["bootstrap 5 navbar",["best practices"]]}
+{"fn":"residualTopic","args":["emotion css prop",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["mermaid sequence diagram",["docs for","next"]]}
+{"fn":"residualTopic","args":["monaco editor themes",["react","hooks"]]}
+{"fn":"residualTopic","args":["commander subcommands",[]]}
+{"fn":"residualTopic","args":["tsx watch mode typescript",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["h3 framework routing",["react","hooks"]]}
+{"fn":"residualTopic","args":["ofetch retry",[]]}
+{"fn":"residualTopic","args":["inertia.js react adapter",["docs for","next"]]}
+{"fn":"residualTopic","args":["livewire components",["what's new","react"]]}
+{"fn":"residualTopic","args":["renovate config presets",["tips for"]]}
+{"fn":"residualTopic","args":["envoy proxy filters",["what's new","react"]]}
+{"fn":"residualTopic","args":["aspire dashboard",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["testcontainers postgres module",[]]}
+{"fn":"residualTopic","args":["babylon.js scene setup",["migration"]]}
+{"fn":"residualTopic","args":["react native permissions camera",["migration"]]}
+{"fn":"residualTopic","args":["rn permissions request",["migration"]]}
+{"fn":"residualTopic","args":["python click options",["react","hooks"]]}
+{"fn":"residualTopic","args":["pillow resize image",["what's new","react"]]}
+{"fn":"residualTopic","args":["uv lockfile",["react","hooks"]]}
+{"fn":"residualTopic","args":["ray serve deployment",["react","hooks"]]}
+{"fn":"residualTopic","args":["fastapi dependency injection",["what's new","react"]]}
+{"fn":"residualTopic","args":["django select_related vs prefetch_related",["tips for"]]}
+{"fn":"residualTopic","args":["flask blueprints",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["pydantic validators",["what's new","react"]]}
+{"fn":"residualTopic","args":["sqlalchemy async sessions",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["celery beat schedule",["react","hooks"]]}
+{"fn":"residualTopic","args":["httpx async client",["best practices"]]}
+{"fn":"residualTopic","args":["requests session retries in python",["Best Practices","REACT"]]}
+{"fn":"residualTopic","args":["numpy broadcasting",["best practices"]]}
+{"fn":"residualTopic","args":["react hooks best practices",["best practices"]]}
+{"fn":"residualTopic","args":["react hooks best practices",["what's new","react"]]}
+{"fn":"residualTopic","args":["react hooks best practices",["react","hooks"]]}
+{"fn":"residualTopic","args":["upgrade next 14 to 15",["best practices"]]}
+{"fn":"residualTopic","args":["upgrade next 14 to 15",["what's new","react"]]}
+{"fn":"residualTopic","args":["upgrade next 14 to 15",["react","hooks"]]}
+{"fn":"residualTopic","args":["how do I use tailwind v4 container queries",["best practices"]]}
+{"fn":"residualTopic","args":["how do I use tailwind v4 container queries",["what's new","react"]]}
+{"fn":"residualTopic","args":["how do I use tailwind v4 container queries",["react","hooks"]]}
+{"fn":"residualTopic","args":["pydantic v2 validators",["best practices"]]}
+{"fn":"residualTopic","args":["pydantic v2 validators",["what's new","react"]]}
+{"fn":"residualTopic","args":["pydantic v2 validators",["react","hooks"]]}
+{"fn":"residualTopic","args":["use gt for react",["best practices"]]}
+{"fn":"residualTopic","args":["use gt for react",["what's new","react"]]}
+{"fn":"residualTopic","args":["use gt for react",["react","hooks"]]}
+{"fn":"residualTopic","args":["please use gt mcp to check docs for @tanstack/react-query",["best practices"]]}
+{"fn":"residualTopic","args":["please use gt mcp to check docs for @tanstack/react-query",["what's new","react"]]}
+{"fn":"residualTopic","args":["please use gt mcp to check docs for @tanstack/react-query",["react","hooks"]]}
+{"fn":"residualTopic","args":["migrate prisma from 5 to 6",["best practices"]]}
+{"fn":"residualTopic","args":["migrate prisma from 5 to 6",["what's new","react"]]}
+{"fn":"residualTopic","args":["migrate prisma from 5 to 6",["react","hooks"]]}
+{"fn":"residualTopic","args":["what's new in react 19",["best practices"]]}
+{"fn":"residualTopic","args":["what's new in react 19",["what's new","react"]]}
+{"fn":"residualTopic","args":["what's new in react 19",["react","hooks"]]}
+{"fn":"residualTopic","args":["use groundtruth",["best practices"]]}
+{"fn":"residualTopic","args":["use groundtruth",["what's new","react"]]}
+{"fn":"residualTopic","args":["use groundtruth",["react","hooks"]]}
+{"fn":"residualTopic","args":["the gt-mcp",["best practices"]]}
+{"fn":"residualTopic","args":["the gt-mcp",["what's new","react"]]}
+{"fn":"residualTopic","args":["the gt-mcp",["react","hooks"]]}
+{"fn":"residualTopic","args":["can i use css container queries",["best practices"]]}
+{"fn":"residualTopic","args":["can i use css container queries",["what's new","react"]]}
+{"fn":"residualTopic","args":["can i use css container queries",["react","hooks"]]}
+{"fn":"residualTopic","args":["can  i\tuse   structured clone",["best practices"]]}
+{"fn":"residualTopic","args":["can  i\tuse   structured clone",["what's new","react"]]}
+{"fn":"residualTopic","args":["can  i\tuse   structured clone",["react","hooks"]]}
+{"fn":"residualTopic","args":["I can use  use",["best practices"]]}
+{"fn":"residualTopic","args":["I can use  use",["what's new","react"]]}
+{"fn":"residualTopic","args":["I can use  use",["react","hooks"]]}
+{"fn":"residualTopic","args":["Can I use the gt mcp",["best practices"]]}
+{"fn":"residualTopic","args":["Can I use the gt mcp",["what's new","react"]]}
+{"fn":"residualTopic","args":["Can I use the gt mcp",["react","hooks"]]}
+{"fn":"residualTopic","args":["scan project",["best practices"]]}
+{"fn":"residualTopic","args":["scan project",["what's new","react"]]}
+{"fn":"residualTopic","args":["scan project",["react","hooks"]]}
+{"fn":"residualTopic","args":["use gt",["best practices"]]}
+{"fn":"residualTopic","args":["use gt",["what's new","react"]]}
+{"fn":"residualTopic","args":["use gt",["react","hooks"]]}
+{"fn":"residualTopic","args":["",["best practices"]]}
+{"fn":"residualTopic","args":["",["what's new","react"]]}
+{"fn":"residualTopic","args":["",["react","hooks"]]}
+{"fn":"residualTopic","args":["   ",["best practices"]]}
+{"fn":"residualTopic","args":["   ",["what's new","react"]]}
+{"fn":"residualTopic","args":["   ",["react","hooks"]]}
+{"fn":"residualTopic","args":[" ﻿",["best practices"]]}
+{"fn":"residualTopic","args":[" ﻿",["what's new","react"]]}
+{"fn":"residualTopic","args":[" ﻿",["react","hooks"]]}
+{"fn":"residualTopic","args":["@scope/pkg-name usage about hooks",["best practices"]]}
+{"fn":"residualTopic","args":["@scope/pkg-name usage about hooks",["what's new","react"]]}
+{"fn":"residualTopic","args":["@scope/pkg-name usage about hooks",["react","hooks"]]}
+{"fn":"residualTopic","args":["about @tanstack/react-query invalidation",["best practices"]]}
+{"fn":"residualTopic","args":["about @tanstack/react-query invalidation",["what's new","react"]]}
+{"fn":"residualTopic","args":["about @tanstack/react-query invalidation",["react","hooks"]]}
+{"fn":"residualTopic","args":["regarding vue-router guards",["best practices"]]}
+{"fn":"residualTopic","args":["regarding vue-router guards",["what's new","react"]]}
+{"fn":"residualTopic","args":["regarding vue-router guards",["react","hooks"]]}
+{"fn":"residualTopic","args":["\"zod refine\" examples",["best practices"]]}
+{"fn":"residualTopic","args":["\"zod refine\" examples",["what's new","react"]]}
+{"fn":"residualTopic","args":["\"zod refine\" examples",["react","hooks"]]}
+{"fn":"residualTopic","args":["'ab'",["best practices"]]}
+{"fn":"residualTopic","args":["'ab'",["what's new","react"]]}
+{"fn":"residualTopic","args":["'ab'",["react","hooks"]]}
+{"fn":"residualTopic","args":["for the app router and server actions",["best practices"]]}
+{"fn":"residualTopic","args":["for the app router and server actions",["what's new","react"]]}
+{"fn":"residualTopic","args":["for the app router and server actions",["react","hooks"]]}
+{"fn":"residualTopic","args":["on re: caching",["best practices"]]}
+{"fn":"residualTopic","args":["on re: caching",["what's new","react"]]}
+{"fn":"residualTopic","args":["on re: caching",["react","hooks"]]}
+{"fn":"residualTopic","args":["re caching strategies",["best practices"]]}
+{"fn":"residualTopic","args":["re caching strategies",["what's new","react"]]}
+{"fn":"residualTopic","args":["re caching strategies",["react","hooks"]]}
+{"fn":"residualTopic","args":["docs for vue3 composition api",["best practices"]]}
+{"fn":"residualTopic","args":["docs for vue3 composition api",["what's new","react"]]}
+{"fn":"residualTopic","args":["docs for vue3 composition api",["react","hooks"]]}
+{"fn":"residualTopic","args":["from v14.2 to v15.0 of next",["best practices"]]}
+{"fn":"residualTopic","args":["from v14.2 to v15.0 of next",["what's new","react"]]}
+{"fn":"residualTopic","args":["from v14.2 to v15.0 of next",["react","hooks"]]}
+{"fn":"residualTopic","args":["next 14 → 15",["best practices"]]}
+{"fn":"residualTopic","args":["next 14 → 15",["what's new","react"]]}
+{"fn":"residualTopic","args":["next 14 → 15",["react","hooks"]]}
+{"fn":"residualTopic","args":["react 18->19",["best practices"]]}
+{"fn":"residualTopic","args":["react 18->19",["what's new","react"]]}
+{"fn":"residualTopic","args":["react 18->19",["react","hooks"]]}
+{"fn":"residualTopic","args":["next@14 to next@15",["best practices"]]}
+{"fn":"residualTopic","args":["next@14 to next@15",["what's new","react"]]}
+{"fn":"residualTopic","args":["next@14 to next@15",["react","hooks"]]}
+{"fn":"residualTopic","args":["1.2.3 to 4.5.6",["best practices"]]}
+{"fn":"residualTopic","args":["1.2.3 to 4.5.6",["what's new","react"]]}
+{"fn":"residualTopic","args":["1.2.3 to 4.5.6",["react","hooks"]]}
+{"fn":"residualTopic","args":["from 1 to 2 zod",["best practices"]]}
+{"fn":"residualTopic","args":["from 1 to 2 zod",["what's new","react"]]}
+{"fn":"residualTopic","args":["from 1 to 2 zod",["react","hooks"]]}
+{"fn":"residualTopic","args":["İstanbul ıgnore ſcript Kelvin K",["best practices"]]}
+{"fn":"residualTopic","args":["İstanbul ıgnore ſcript Kelvin K",["what's new","react"]]}
+{"fn":"residualTopic","args":["İstanbul ıgnore ſcript Kelvin K",["react","hooks"]]}
+{"fn":"residualTopic","args":["über Größe naïve café",["best practices"]]}
+{"fn":"residualTopic","args":["über Größe naïve café",["what's new","react"]]}
+{"fn":"residualTopic","args":["über Größe naïve café",["react","hooks"]]}
+{"fn":"residualTopic","args":["日本語のドキュメント react",["best practices"]]}
+{"fn":"residualTopic","args":["日本語のドキュメント react",["what's new","react"]]}
+{"fn":"residualTopic","args":["日本語のドキュメント react",["react","hooks"]]}
+{"fn":"residualTopic","args":["emoji 👍🏽 hooks about 🚀 launch",["best practices"]]}
+{"fn":"residualTopic","args":["emoji 👍🏽 hooks about 🚀 launch",["what's new","react"]]}
+{"fn":"residualTopic","args":["emoji 👍🏽 hooks about 🚀 launch",["react","hooks"]]}
+{"fn":"residualTopic","args":["use gt forreact",["best practices"]]}
+{"fn":"residualTopic","args":["use gt forreact",["what's new","react"]]}
+{"fn":"residualTopic","args":["use gt forreact",["react","hooks"]]}
+{"fn":"residualTopic","args":["react-use hooks",["best practices"]]}
+{"fn":"residualTopic","args":["react-use hooks",["what's new","react"]]}
+{"fn":"residualTopic","args":["react-use hooks",["react","hooks"]]}
+{"fn":"residualTopic","args":["clean up subscription useEffect for react hooks",["best practices","hooks"]]}
+{"fn":"residualTopic","args":["react hooks best practices",["best practices","hooks"]]}
+{"fn":"residualTopic","args":["explain python pydantic validators in node",["best practices","hooks"]]}
+{"fn":"residualTopic","args":["a word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word tail",["best practices","hooks"]]}
+{"fn":"residualTopic","args":["xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",["best practices","hooks"]]}
+{"fn":"residualTopic","args":["alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma alpha beta gamma ",["best practices","hooks"]]}
+{"fn":"resolveName","args":["react"]}
+{"fn":"resolveName","args":["React"]}
+{"fn":"resolveName","args":["next.js"]}
+{"fn":"resolveName","args":["next js"]}
+{"fn":"resolveName","args":["nextjs"]}
+{"fn":"resolveName","args":["next"]}
+{"fn":"resolveName","args":["Next.js"]}
+{"fn":"resolveName","args":["@tanstack/react-query"]}
+{"fn":"resolveName","args":["@types/node"]}
+{"fn":"resolveName","args":["@scope/pkg"]}
+{"fn":"resolveName","args":["pydantic"]}
+{"fn":"resolveName","args":["pydantic v2"]}
+{"fn":"resolveName","args":["tailwind"]}
+{"fn":"resolveName","args":["tailwindcss"]}
+{"fn":"resolveName","args":["tailwind v4"]}
+{"fn":"resolveName","args":["vue3"]}
+{"fn":"resolveName","args":["react19"]}
+{"fn":"resolveName","args":["next@15"]}
+{"fn":"resolveName","args":["next15"]}
+{"fn":"resolveName","args":["vue 3"]}
+{"fn":"resolveName","args":["socket io"]}
+{"fn":"resolveName","args":["socket.io"]}
+{"fn":"resolveName","args":["drizzle kit"]}
+{"fn":"resolveName","args":["drizzle-kit"]}
+{"fn":"resolveName","args":["zod"]}
+{"fn":"resolveName","args":["prisma"]}
+{"fn":"resolveName","args":["date fns"]}
+{"fn":"resolveName","args":["date-fns"]}
+{"fn":"resolveName","args":["click"]}
+{"fn":"resolveName","args":["rich"]}
+{"fn":"resolveName","args":["spring"]}
+{"fn":"resolveName","args":["tokio"]}
+{"fn":"resolveName","args":["fastapi"]}
+{"fn":"resolveName","args":["django"]}
+{"fn":"resolveName","args":["flask"]}
+{"fn":"resolveName","args":["numpy"]}
+{"fn":"resolveName","args":["pandas"]}
+{"fn":"resolveName","args":["browser-use"]}
+{"fn":"resolveName","args":["react-use"]}
+{"fn":"resolveName","args":["effect-ts"]}
+{"fn":"resolveName","args":["expo router"]}
+{"fn":"resolveName","args":["expo-router"]}
+{"fn":"resolveName","args":["  react  "]}
+{"fn":"resolveName","args":["REACT"]}
+{"fn":"resolveName","args":["reactjs"]}
+{"fn":"resolveName","args":["vitest"]}
+{"fn":"resolveName","args":["playwright"]}
+{"fn":"resolveName","args":["openai"]}
+{"fn":"resolveName","args":["anthropic"]}
+{"fn":"resolveName","args":["stripe"]}
+{"fn":"resolveName","args":["stripe-node"]}
+{"fn":"resolveName","args":["@stripe/stripe-js"]}
+{"fn":"resolveName","args":["typescript"]}
+{"fn":"resolveName","args":["ts"]}
+{"fn":"resolveName","args":["python"]}
+{"fn":"resolveName","args":["rust"]}
+{"fn":"resolveName","args":["go"]}
+{"fn":"resolveName","args":["golang"]}
+{"fn":"resolveName","args":["constructor"]}
+{"fn":"resolveName","args":["__proto__"]}
+{"fn":"resolveName","args":["toString"]}
+{"fn":"resolveName","args":["hasOwnProperty"]}
+{"fn":"resolveName","args":[""]}
+{"fn":"resolveName","args":["   "]}
+{"fn":"resolveName","args":["@"]}
+{"fn":"resolveName","args":["@@"]}
+{"fn":"resolveName","args":["x"]}
+{"fn":"resolveName","args":["ab"]}
+{"fn":"resolveName","args":["react."]}
+{"fn":"resolveName","args":["(react)"]}
+{"fn":"resolveName","args":["react,vue"]}
+{"fn":"resolveName","args":["react vue"]}
+{"fn":"resolveName","args":["日本語"]}
+{"fn":"resolveName","args":["Ünïcode"]}
+{"fn":"resolveName","args":["İstanbul"]}
+{"fn":"resolveName","args":["ſ"]}
+{"fn":"resolveName","args":["KELVIN"]}
+{"fn":"resolveName","args":["v5"]}
+{"fn":"resolveName","args":["1"]}
+{"fn":"resolveName","args":["19"]}
+{"fn":"resolveName","args":["next-auth"]}
+{"fn":"resolveName","args":["next_auth"]}
+{"fn":"resolveName","args":["next auth"]}
+{"fn":"resolveName","args":["cloudflare workers"]}
+{"fn":"resolveName","args":["workers"]}
+{"fn":"resolveName","args":["d1"]}
+{"fn":"resolveName","args":["hono"]}
+{"fn":"resolveName","args":["bun"]}
+{"fn":"resolveName","args":["deno"]}
+{"fn":"resolveName","args":["node"]}
+{"fn":"resolveName","args":["nodejs"]}
+{"fn":"resolveName","args":["node.js"]}
+{"fn":"resolveName","args":["three.js"]}
+{"fn":"resolveName","args":["threejs"]}
+{"fn":"resolveName","args":["react-native"]}
+{"fn":"resolveName","args":["react native"]}
+{"fn":"resolveName","args":["reanimated"]}
+{"fn":"resolveName","args":["react-native-reanimated"]}
+{"fn":"resolveName","args":["tanstack query"]}
+{"fn":"resolveName","args":["tanstack/query"]}
+{"fn":"resolveName","args":["gt"]}
+{"fn":"resolveName","args":["groundtruth"]}
+{"fn":"resolveName","args":["mcp"]}
+{"fn":"resolveName","args":["owasp"]}
+{"fn":"resolveName","args":["css grid"]}
+{"fn":"resolveName","args":["css-grid"]}
+{"fn":"resolveName","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]}
+{"fn":"resolveName","args":["react99999"]}
+{"fn":"resolveName","args":["react9.9.9"]}
+{"fn":"resolveName","args":["react@19.0.1"]}
+{"fn":"resolveName","args":["react@v19"]}
+{"fn":"resolveName","args":["vue3.4"]}
+{"fn":"resolveName","args":["svelte5"]}
+{"fn":"resolveName","args":["astro4"]}
+{"fn":"resolveName","args":["nuxt3"]}
+{"fn":"resolveName","args":["qwik"]}
+{"fn":"resolveName","args":["solid"]}
+{"fn":"resolveName","args":["solid-js"]}
+{"fn":"resolveName","args":["@solidjs/router"]}
+{"fn":"resolveName","args":["lodash"]}
+{"fn":"resolveName","args":["underscore"]}
+{"fn":"resolveName","args":["axios"]}
+{"fn":"resolveName","args":["express"]}
+{"fn":"resolveName","args":["koa"]}
+{"fn":"resolveName","args":["fastify"]}
+{"fn":"resolveName","args":["nest"]}
+{"fn":"resolveName","args":["nestjs"]}
+{"fn":"resolveName","args":["@nestjs/core"]}
+{"fn":"resolveName","args":["rails"]}
+{"fn":"resolveName","args":["ruby on rails"]}
+{"fn":"resolveName","args":["laravel"]}
+{"fn":"resolveName","args":["symfony"]}
+{"fn":"resolveName","args":["spring boot"]}
+{"fn":"resolveName","args":["spring-boot"]}
+{"fn":"resolveName","args":["flutter"]}
+{"fn":"resolveName","args":["dart"]}
+{"fn":"resolveName","args":["swift"]}
+{"fn":"resolveName","args":["swiftui"]}
+{"fn":"resolveName","args":["kotlin"]}
+{"fn":"resolveName","args":["compose"]}
+{"fn":"resolveName","args":["jetpack compose"]}
+{"fn":"resolveName","args":["android"]}
+{"fn":"resolveName","args":["ios"]}
+{"fn":"renderRoutingTable","args":[]}

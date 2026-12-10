@@ -1,0 +1,858 @@
+{
+  "unit": "src/tools/",
+  "files": 249,
+  "fingerprint": "803a48fedefd0c1f",
+  "file_sha256": {
+    "src/config.ts": "3d6d2346cc0fbc29fcbca99a835af37762255fc510ca0bd9e8f03c75846e9e2d",
+    "src/constants.ts": "22e8be8324e4aeae87b45a393f7c2ae772dd66231b051d369a75c46152838466",
+    "src/server/register-tools.ts": "a1ddca65557e6a9d49aa9fa3f04766376bf047481af8fcb6d409ebbc7aa5e8d3",
+    "src/services/best-practices/discovery.ts": "dc8f8d45af20aa9f2c1f28776b72484f44cff8c33b0b7ce97d1d4de8da6aecfe",
+    "src/services/best-practices/escalate.ts": "012b1c60d3a67aaad4e3b4588a3c69078fe2681bc2b5f785469f8d20cb38c7af",
+    "src/services/best-practices/fetch.ts": "b48f5d64f3153fb9c1d00d92349d25065212650fdd503496ae4ae72bb5f1b657",
+    "src/services/best-practices/race.ts": "a414e2d6548e4e26a2eee3772d6a50ac6eb8fe61a9d138d59b95c17fca723fcb",
+    "src/services/best-practices/target.ts": "2d4105633c01da8c09f41225710e2c489090c7637d45ce26952d9721b2c82fbe",
+    "src/services/cache.ts": "16ebd74c9db92325cc34bdf4b82d19844d1b2ef9d92b0f92dd412dcc3fe891cb",
+    "src/services/changelog-sources.ts": "9b4d5c9dab90672db6cbf4f4ec28bf087c8ede500de73a4f53ee0a2d19edc6a2",
+    "src/services/circuit-breaker.ts": "88cecd6c9c699029af16edf53e5d2cb28c7d8e17f709088d7a17891987cbcf5d",
+    "src/services/compat-sources.ts": "ac0bb48b2b338f22384e1955de0d28518a565d036ca9d6022b6ec500d4d34286",
+    "src/services/content-guards.ts": "4c5bd55e1bc50da59564627ecb10533a0b0ac5d10356cca71f480a833723db46",
+    "src/services/deep-fetch-pages.ts": "900b2bd88dc39d236765c15b2f57aa7da6b11d9024919e0f559a6d7e53cff5c4",
+    "src/services/deep-fetch.ts": "80d9a398b5284881d6833b4e5612481662b81699ed6264988441cc59d7a78188",
+    "src/services/disk-cache.ts": "e2198bc2f7d7dbcb3d837f40973574341fb809515d2679a6b480ec2dc9a7250f",
+    "src/services/doc-fetch-cache.ts": "41664c4503c06d16b6e76887a45d27ad261a44a89db4c3abcd34835783409a35",
+    "src/services/doc-fetch-sources.ts": "86c4c34d8e0efa67f770acfd275b6eedeac85e63ac1d71e2ae19fc696b976c7d",
+    "src/services/doc-fetch.ts": "c0fef3393e4bf52aff7d5dca690369992428f57c6175d96bec0eb90ee45448d4",
+    "src/services/fetcher.ts": "5ce65c58f123f56c9128b7afb56b58220771049bb697a76c8eabe514db88ebd8",
+    "src/services/github-url.ts": "405f53c15420ea9b83479b47d67329da652ecc6f722af6a23ef7bf2b46954950",
+    "src/services/github.ts": "173590fd794c6275ad183753240a27ebef280f3b9c4f187693124955983c8047",
+    "src/services/http/body.ts": "51c2feebaf34c197c8a9465aab41eb524eea860c54b2741bdd3dce0e7bf0acee",
+    "src/services/http/dispatcher.ts": "110862f0dd8613a121c9ad86fdf269a3ff91e96693ce29ea324eb34b002c22ec",
+    "src/services/http/jina.ts": "f21c86b91f982ec67cc6633869634a66e1024e5c5fc99ab7546531206f48a527",
+    "src/services/http/markdown.ts": "169a17f06e941bc893ceefe2658da0c52692708f879156c0d5cc43b4e063b99f",
+    "src/services/http/negative-cache.ts": "aafcc41a4ea4bf92ab8d34d98f85ced835f5ce20dd993060b3a85c09b50bfbb2",
+    "src/services/http/request.ts": "3c9488fd01b06718bf025b46f678e24f87a3c49a52eb000902016f18cec15210",
+    "src/services/http/semaphore.ts": "1315462c91e073fe5c92429c557fe48dba21e903a9bcfed59feaa7481ccaf48b",
+    "src/services/http/single-flight.ts": "f4e2e13e1922e332cd91274c039cf87430a4c6ec61c1dcd560752b16424e785d",
+    "src/services/http/ssrf.ts": "1c0f3bfe52fd48790043cc448d18c4dd1c8277e488fe6c5f19ad6b87ee962dc0",
+    "src/services/http/swr.ts": "a10e8bea8d3b62e2ea489edb1ac0c6e9111d12036f7d63b351111fd0832dc65c",
+    "src/services/http/try-fetch.ts": "b5f521b257a0824f7ca8c3a663b36e9f63f0492cec1f25c70dcbc5c9b59b36a7",
+    "src/services/intent-router.ts": "6d2efd02da04bc3fe83e31c3a32c5ac2ba2a265156bfafab3b519fe7d6592c11",
+    "src/services/intent/corroborate.ts": "dab1d8cba8d97a6d9daeb51621070d6be011b88992cbd7dbd41d4f594b41ff1e",
+    "src/services/intent/detect.ts": "a0cbba851651e87ce41e294890bf6663148ddcdcd699e924a2ada6130451335a",
+    "src/services/intent/library-detect.ts": "86b4d3513381c9c1a4ff501b359c6420675bb60c9db24814b4b31158ca051baa",
+    "src/services/intent/routing-table.ts": "8768eb4b67b732b6600cda6fd109b420244982f5c504d198d724da11e6eba497",
+    "src/services/intent/verb-routes.ts": "03c1e0bb8569cb89cb4c68244dac26327492703dc42a99e0011d5508e3cff55c",
+    "src/services/links.ts": "2dd5d9ff65a49da325f1257884eb8748b042b2f20d6cd40d37f27c8f3016fa1c",
+    "src/services/llms-index.ts": "51e09040ec1a01fe48a94b7e790a2110f4d55e5461fc19ba5c999ee8a6726271",
+    "src/services/lru-cache.ts": "8bc3a79117e92095a9558557d86687e37160b236c3787c1e48f82c4e4badb87c",
+    "src/services/mdn-bcd.ts": "6705db125a9f075ecfd0e004ff122219dde8c70306bd358a603a332d830872d8",
+    "src/services/metrics.ts": "924294826f6d6f8176a52ee1eedc9b70e37606c510c778572a1eea1e578759e1",
+    "src/services/migration-sources.ts": "cbed0c4ab135601574dc295cc4681744140db9947a2eed75a530944372eca834",
+    "src/services/packages.ts": "7754f621494bc3953790f1566931d373b45b81d75f069629959ed0baa52f453a",
+    "src/services/resolve.ts": "a2fd9e88f4c9c3ff3d687f67893f91fde3fdf06884ae442be305a49da5199d37",
+    "src/services/resolve/llms-probe.ts": "944a1c9a3f0de47f4a7570bfdd904dddbc69b73b71d60d81cce593095b2d53d9",
+    "src/services/resolve/registries.ts": "f624f4df44339e48e8bb03528699e536e377d154a717fe50007b79baa47d19c5",
+    "src/services/resolve/search.ts": "f1d6dadbe6c06b559c5dd7fd80cf8dbd1e6f2334c04429c906634b10ba07f9bd",
+    "src/services/search/candidates.ts": "e2827b91b93069861effe42834f451d542b7cb3b6cde05d4177aed8b2355d830",
+    "src/services/search/collect.ts": "15b884acf0dc66c9b3db91550ee12af55d1019b1eec443516a1c19dd056e9570",
+    "src/services/search/engines.ts": "e2738f32405f902ef3bf24408cd417cb60b8ee5f76e87713eab626ca48b56b7f",
+    "src/services/search/fetch-topic.ts": "93a7285b4d7349552ffd1184c4d4baab948b542b9381d92f9d4e4eb77cc8f447",
+    "src/services/search/registry-match.ts": "9e7a79e9c2416650c41153d7e2cbc04f43c7944178699998d0f4c2eefc0b3c6f",
+    "src/services/search/remember.ts": "126fc9f39dd3cd00da1af832a741b25e28abb85a064e4f63203995a24a45edd7",
+    "src/services/search/topic-match.ts": "7efa8431b11fee8c53d95df00b93cc237c84c3f2759da2645a3cc3baf6390273",
+    "src/services/search/url-rank.ts": "3ec954e710d2dd9243d26a114d2d37a4921b55928aa4e99330a42051f8507106",
+    "src/services/sitemap.ts": "e7c62b81095403413d27d7f39075db8bbcba3d738df38f0f58376b1f504934ba",
+    "src/services/snippet-store.ts": "986b197ffa17fc41ddfe59c7195539f7aa86f6e7a4f4fbd0940b5efb2be2eeff",
+    "src/services/snippets/build-index.ts": "43814d5337eecbebc1b06ba8daf61b55d9ea203f610054c97957f8d0496026de",
+    "src/services/telemetry-outcomes.ts": "93f3af6cf6992514c746cc3fb89fa041ed040d0b1fb6114ab97ebee0338f7c81",
+    "src/services/telemetry.ts": "102f800ea37c8c97354c6a1e242371f1cf4b3f314af14be14b0e65d390942057",
+    "src/sources/audit-fix-urls.ts": "20717bef8b9609ce69d4612b497111c209fd5debd4d5af3fece0f1458af651d6",
+    "src/sources/audit-patterns.ts": "22448967f62a27a77de758e4b0217b780e9d8d2b2ec8087a1eecb1fe91e8cdb8",
+    "src/sources/best-practice-urls.ts": "4124eda54ff6b6aaa8ed7f9aa915ac08ffc21eae62b9b0c0ed319f18570da422",
+    "src/sources/doc-url-patterns.ts": "870a9534eb6fb08bca9b24bc2d675355911d440270273beac9ef05dd124cdec6",
+    "src/sources/intent-hints.ts": "bed4e19553a95fdf26e9cf8729842d64bd84ac6053b65d81280f41b7748b29d8",
+    "src/sources/migration-paths.ts": "f5238925cec36720fcf2a51cd90e2ccb884e7a323e228480b767e9d6f3a7a279",
+    "src/sources/nav-patterns.ts": "8703c98fc159e2acba746377c78d33decc2e52f416dffc59ed7bb118129c4d3f",
+    "src/sources/registry.ts": "e9818590ffa222f8f3526f126ab93aaeb6996bc31f399a127dffc311f7fd6afe",
+    "src/sources/routing-rationale.ts": "3bf3041909f6ec322a503afff95f20da8560369e421f237db2f80ba686221a3d",
+    "src/sources/skip-deps.ts": "6037f03221ba66ef7aaf2e7edc8663f8999675a49948a3815c79ca0d291a92d2",
+    "src/sources/topic-synonyms.ts": "1af0adc5a69d7c6457a991e074ccdda6125f8164dcd72e972bed9db7df5a5624",
+    "src/sources/topic-urls.ts": "6f2ffad7c5806af16a01c54fb9f0e8247f147904ef58e3344967e488c3ebe842",
+    "src/tools/__snapshots__/schemas.test.ts.snap": "c279b01fb5d385d57c453b85c69d1ca2bd21d57e2ae959671d0e565934c3a403",
+    "src/tools/audit-fixes.test.ts": "89fbf9729062b88087f5758ca7929484d07f7b1fc3791fe962500506f98fd92b",
+    "src/tools/audit-fixes.ts": "53604c00f7d813a568b08d539a0928cc84a19706dcaa13e1d495014b4d2532b1",
+    "src/tools/audit-handler-gt-audit-handler-category-filtering.test.ts": "334bca9244a8615ce34e706cbdf8b70d18f2b403a92500c5c8aff32ba84e8516",
+    "src/tools/audit-handler-gt-audit-handler-comment-line-skipping.test.ts": "3a1addde41aaebc0cb2ab434cfbe8d2b50b04f97f825fe719ab844fa1ce135f7",
+    "src/tools/audit-handler-gt-audit-handler-fetchbestpractice-with-regi-falls-back-to-fetchgithubreleases-when-fetch.test.ts": "b712b56681cefe26c8e399d054fa89b5b74c22d8dc03b8dca075fc6bdda2e3e6",
+    "src/tools/audit-handler-gt-audit-handler-fetchbestpractice-with-regi.test.ts": "13a8bab22efc80ba475ef0a375c6405b3718e2f9c333e97011359afa75554e62",
+    "src/tools/audit-handler-gt-audit-handler-issues-found-filesscanned-reflects-actual-scanned-count.test.ts": "40e6e7e1087f7c141b42fefaf9ad7cdc9a6253161cfa709dd1c026f0f4e3c58a",
+    "src/tools/audit-handler-gt-audit-handler-issues-found.test.ts": "78c6b42f15e34a8976a9c92bc0bcd1fe1cb5898f99d557fc38a35d85047ec8ee",
+    "src/tools/audit-handler-gt-audit-handler-no-issues-found.test.ts": "6e9017a0fed48f55effe2d6deb1232e6f07633f2b7ec4cbe367bf409acdee15f",
+    "src/tools/audit-handler-gt-audit-handler-overflow-display-10-files-p.test.ts": "b6a956fea1ebc448b7c1290ea46d3aecdd1ec6bb05221bfcbca3dc88413985c8",
+    "src/tools/audit-handler-gt-audit-handler-report-header.test.ts": "3cf816b1eb7b82ffd88adf9d1a8299cd4b1ade56ebe6ac3a2ffefc16e1e5ea81",
+    "src/tools/audit-handler.test.ts": "3518686e56a98fe86c928f51bfcb6d5aec425ae5fd8b8377168333d9ddc240be",
+    "src/tools/audit-python-audit-patterns-print-in-production.test.ts": "3a2d3c60abf977e1a4dfc710e089350df8e5156704d826cf155edc8a557bf4ae",
+    "src/tools/audit-python-audit-patterns.test.ts": "d5e525e0fc3a2ebb4ef49445c2098807961920a93ecab4b1cecba45d33138245",
+    "src/tools/audit-report.ts": "f59e984b792559dc1e8768d53646b3c7faae3e56c8c59a57477fe1c09523fb30",
+    "src/tools/audit-scan-notebook.test.ts": "ffb4316fc16aea597be9087a02a4482b72c291570b55122a0ffdb64cf016873b",
+    "src/tools/audit-scan.test.ts": "ea624faaa979277166c3765ec3bf53dd62613a1afb951b598bc40417bf274961",
+    "src/tools/audit-scan.ts": "21741f482ac09df2130d837f7a42d65262530a5509a9114d31217bff72405d97",
+    "src/tools/audit-security-audit-patterns.test.ts": "60bfacdb65d01a782c58fdcadbede3d09d717940e9812652499e77b6792775f1",
+    "src/tools/audit-seo-audit-patterns.test.ts": "f1f7027025f102f0be7d6f7b9f9c7dba6c4e4584c2a07d5fec2c99524a333367",
+    "src/tools/audit-testing-audit-patterns.test.ts": "7f220a24bb413c94d89fa86e5d75204b2cc97d99398bd48fd37bc3c1d0fdcdef",
+    "src/tools/audit.test.ts": "10cba2b9485e76959199369c8e1169bebbb1eab2e9f82f750d6bb44965b9a404",
+    "src/tools/audit.ts": "87531aed03b54abbe8039f922aaceac4def9878b1b71f02c91e2210e4d67ffd9",
+    "src/tools/auto-scan-cap.test.ts": "41317f8a020b0c13c26b160139f876bcb961a19dca849b4af443d22fc05c5054",
+    "src/tools/auto-scan-cargo-toml.test.ts": "a2347a23c8af5401ba80da11e24ad3162a4424c566765b599bd05f8b812634a7",
+    "src/tools/auto-scan-composer-json.test.ts": "e6e8309b3383c6313b3e535099ef9782c5fec4f5fdff48141027a34c294eda35",
+    "src/tools/auto-scan-fetch.ts": "3a890de6813f4ed8deab9254ffa34cf971689b5476d0e4d9b5b5c21c67834ee2",
+    "src/tools/auto-scan-handler-gt-auto-scan-handler-lockfile-version-detection.test.ts": "e9c35cdd7d03573b21d2499497e136708b5550ac7fb488e6428be8e8aa15d91c",
+    "src/tools/auto-scan-handler-gt-auto-scan-handler-package-json-scanning.test.ts": "a1d79f84bf755a575b0bbd87879c17c21b1220d36cf612348afd4990f7395a85",
+    "src/tools/auto-scan-handler-gt-auto-scan-handler-requirements-txt-scanning.test.ts": "54d66fba2d1900dbd26d999429b651f185d9913cb1806003d8df6e1ab8ae37f4",
+    "src/tools/auto-scan-handler-gt-auto-scan-handler-response-format.test.ts": "5229fe02004d2c1b0a3dc7a0a5423ae78c3ce87ebcb9362eb66de228343ec19c",
+    "src/tools/auto-scan-handler-gt-auto-scan-handler.test.ts": "d698147310f9ab83e083c48c0d2184a368492efcb22c8726d5f5d6a76e879316",
+    "src/tools/auto-scan-handler.test.ts": "3d0f8acccffa1ebbdabc122faaef4d871f7ea03948ff162e6fd1b226e56a1050",
+    "src/tools/auto-scan-notebook.test.ts": "cb68a90986efafb4324daf1833cd5396ee5bd53a47e2ef9576b73ab97d4ebae9",
+    "src/tools/auto-scan-pyproject-toml.test.ts": "43240181a04cf97fea7e1c1408df5cec2a3fcae13c5fec868401e18ab8c3911f",
+    "src/tools/auto-scan-report.ts": "e25363d868459d336c54956010672d6a56e7a337953684b6c6e49e6dcc411546",
+    "src/tools/auto-scan.test.ts": "076c4c230f2c58a85ab0943b91765db6a28922b2c237178c506e4dd830f2de64",
+    "src/tools/auto-scan.ts": "2f25bf6eef5c91eec7bb846421dfdb5621a9d759de613ea1c4dcf2ff2af5ed07",
+    "src/tools/batch-resolve.test.ts": "f7e9634a97928888e3bec73d304dc6339db74784bebd79ce69931834c58e3566",
+    "src/tools/batch-resolve.ts": "39a9ac209e15571cbc830990f90e3aefe4a5b6d278503c633a15ccd0960255d2",
+    "src/tools/best-practices-gt-best-practices-handler-github-fallback-chain.test.ts": "d6484b7d3de5b76179e3269a588670daea307c32f1ae982d2aa9c12b2e68a8a0",
+    "src/tools/best-practices-gt-best-practices-handler-known-best-practices-urls-raceurls-path.test.ts": "8662ed92ef0d90974bb2b840bb8843513bcc004f61b6f082a390e71939f9ebf9",
+    "src/tools/best-practices-gt-best-practices-handler-response-format-stores-combined-effectivetopic-in-structured.test.ts": "fef154a4a31af3610ed54e0eb9a0c365346b51db84b73743ea873792e865e911",
+    "src/tools/best-practices-gt-best-practices-handler-response-format-strips-leading-v-from-version-in-effectiveto.test.ts": "3bece2c4772e299c932ed04a4c7ccb77ba782fea0869367bd925fdf185c5a29c",
+    "src/tools/best-practices-gt-best-practices-handler-response-format.test.ts": "448f384091b20a49ba12297af6bb59672f7756011ffd0856dc8d1c44d94da756",
+    "src/tools/best-practices-gt-best-practices-handler-topic-relevance-gate-fix-7.test.ts": "1c855660fc32af3d4f939ade9a7497aade2695b61334c4718f4beafd84fff46a",
+    "src/tools/best-practices-gt-best-practices-handler.test.ts": "b467cfd5896384b03753f1a01adc75568d6b2c2f1c5bd4d06349059ab1d78648",
+    "src/tools/best-practices-keys.test.ts": "c0d6b9c9ef03e798b311a74e4de4bfb7b315701960b922c1a0b6ee1e8f08e817",
+    "src/tools/best-practices-raceurls-topic-first-ranking.test.ts": "b6cba4948d5a663fc1f7860b00fa3feaf13ff19eca3a25dde71233828a032af9",
+    "src/tools/best-practices-report.test.ts": "5484a538bb5434134893c0b0a691af3898f8b634c28d6972e0f7c44ea393ccfc",
+    "src/tools/best-practices-report.ts": "60ed2b31e7698ee138df89280bdbc513ac409c211d89f4a7348e6054dd9e9451",
+    "src/tools/best-practices-url-patterns.test.ts": "28785cf199dd11d5f86c46cd565518581582a2a9a4d83b0d2cab6bb3773e481d",
+    "src/tools/best-practices.test.ts": "5b2098b7d33b07a414f4f313e92a3b1bce67bcfdcd1eb2500c7a729dffc174bd",
+    "src/tools/best-practices.ts": "37348bf8c356daaeb4a355aa53d90beaf9c499d94592d5cc7d96594cfc2e2a23",
+    "src/tools/changelog-gt-changelog-handler-cache-writing.test.ts": "b90db21c335e778eda79fed66013c7208054949c05c35c9b23f44990ed5c46e1",
+    "src/tools/changelog-gt-changelog-handler-jina-fallback.test.ts": "d6e40c321607afaf5b88a9afd05759f4670329382d270d23a1d7b7b8ec76b0b8",
+    "src/tools/changelog-gt-changelog-handler.test.ts": "a43daf56180d7fb44d6e23654ded9853c3a992b6e07c097f89a5e60b821e0a88",
+    "src/tools/changelog-miss-cache.test.ts": "5a7def7e06100d61c0784bc3a6f8b658fa7a36df45a5aae10d8dc38c6ea4b1bf",
+    "src/tools/changelog.test.ts": "cd6651225b04c7326ec6dd79b22995fb5dc167c7164e8c90e3563bfe000254ff",
+    "src/tools/changelog.ts": "6c470a254ed06018b38618ca81264a95035b7cfbfe706eda506eb7b27c13a7d4",
+    "src/tools/compare-gt-compare-handler-library-not-found.test.ts": "eab8240ce3e200bbb7973f865a844172d456215b21367ff713ce82689480f22f",
+    "src/tools/compare-gt-compare-handler-response-format.test.ts": "1d23905d7fd7ae83535659d7d137bde41bbfa44ece5d5cfa30f475f29539c498",
+    "src/tools/compare-gt-compare-handler.test.ts": "cdfad166ac7ee1c7562aade8537220ead83e60ed654984c9b9fc4b3cea80da19",
+    "src/tools/compare-peer-topic.test.ts": "612de1a9d76b3ff0a91b750aa98e7435455728b8e956649d3faa7b5a3a3db020",
+    "src/tools/compare.test.ts": "a92368e657a80ecf9ba665b02a4207553ea4a3c4e333267ba0cdfa50361b664a",
+    "src/tools/compare.ts": "a3a9059869ba89ed3cfe36a9c6264d7511d8316fdebde390693ca614d63d4d0d",
+    "src/tools/compat-gt-compat-handler-caches-result.test.ts": "030bb101e27d842da745a031acbe8d140fa202a7577eabbc4ef0e8a520959438",
+    "src/tools/compat-gt-compat-handler.test.ts": "40c0ece9faefadda951c75a4876c23c0b26d775a39e3a05164e34ce478f9e4c8",
+    "src/tools/compat.test.ts": "39a1a93b4d62b49658054ff01d6567d71a384e0b33fc07d0028878bd34c0263f",
+    "src/tools/compat.ts": "29f87c6c80a19ec49c76eb6216102b46640a796d378e6f36d195331492162092",
+    "src/tools/descriptions.test.ts": "b8dbabb569201ce34b17a16c08cedeec7995e57886676b0f3c8dc98ba1cd6e61",
+    "src/tools/dispatch.test.ts": "3ec272bb413561b50358da76d894a56fee3abef45c97b02c395dd9abd5eb69da",
+    "src/tools/dispatch.ts": "a4b303cceb77e8d4abb5b2070384b7ac8a2d13fd613fe15944e482b966cd5c7a",
+    "src/tools/docs-evidence-gate-never-generic-guarantee-returns-an-honest-miss-when-the-topic-is-onl.test.ts": "0359f7bff9db51c7b0d06ab9910e97523aaa2f5ddaef6e0baa11e56af801b3ce",
+    "src/tools/docs-evidence-gate-never-generic-guarantee.test.ts": "6cbc4fe11f91a63b24d281de6026e4cebf7ba7beafbf6d714976637a2bd60e62",
+    "src/tools/docs-fetch.ts": "1e145a4e89cb6bf931d4ba1e189fa714f07d9cf7d0537133bcfef5103e154141",
+    "src/tools/docs-gt-get-docs-handler-deep-fetch-integration.test.ts": "edd52b872fedab93fb24e4621cfd34acd401fc347bc7e305c2f1e6459a5eec27",
+    "src/tools/docs-gt-get-docs-handler-display-name-extraction.test.ts": "209db4962e8d8913753ddaaf4128b0ca055ab1bff39cef35769a94f1b7d86ade",
+    "src/tools/docs-gt-get-docs-handler-fetch-error-handling.test.ts": "5645a920919c61442c0d3d2e5949890478d8d1eae55d3857ec4cfd062e3bdadb",
+    "src/tools/docs-gt-get-docs-handler-response-building.test.ts": "7ed37c18553f2c6913c62a716eadd46279352a5d71885b7d835111ca6475f344",
+    "src/tools/docs-gt-get-docs-handler-url-resolution-paths-no-registry-match.test.ts": "2d821b8e7cbc0c43eff80742d124318abadcc7960981b18cf0d02c323d48eef0",
+    "src/tools/docs-gt-get-docs-handler-version-param-falls-through-to-fetchdocs-when-both-version.test.ts": "dbc6bcd8970708a53b41d94c2759434bf5560467100cba3b2ed0798decb3e7ae",
+    "src/tools/docs-gt-get-docs-handler-version-param.test.ts": "9f93ead0e9e492f792b6e8e4555853c001dbbb009ad93fc5d70a425df4e6a834",
+    "src/tools/docs-gt-get-docs-handler.test.ts": "5817c69a246e61c2e315ba2bc805d7a4a36c07a42504b45fc24af964e92f638a",
+    "src/tools/docs-project-path.test.ts": "47f006bdc36a0d0558f9441854e33aae6f7fcd230a223a4452b40df26afefd54",
+    "src/tools/docs-report.test.ts": "afc87537b58481abda4e6ee35af6a473d47ed5d729c7b373aee3628f45291250",
+    "src/tools/docs-report.ts": "b551ab015dfeb181d5469e5f30134398bbeb3d7a977cdee6fb6eb7a64ef46bf4",
+    "src/tools/docs-resolve.test.ts": "aedebd15adc563a072a6d562e13957f96addb3d51a5112fc7e8b818bda9e782f",
+    "src/tools/docs-resolve.ts": "5d4417b771bca592178eb6462b70438ac97fb3a9594ec5a7c4c9366d80e0d611",
+    "src/tools/docs.ssrf.test.ts": "2928f302eb12724cd46499598f7b0d692bcd3ec992c1a335b53725ee115b1069",
+    "src/tools/docs.test.ts": "2147a27afe70d412a3cdbcf9ff0fdbdc633536bcf9ddad839bec0626d58e09a8",
+    "src/tools/docs.ts": "4cd6ff41295b35ea1d4757d4e723496c31a04a55df042d48c932ec382582c473",
+    "src/tools/examples-cache.test.ts": "47b268b075debb23958431fb57ef1ffc01919034f2083742500627828702be64",
+    "src/tools/examples-fallback.test.ts": "90492eab1faff4d8fc36550cdfe1fff305a22bec555b20e6b884b398a6980891",
+    "src/tools/examples-fallback.ts": "f855569406689d36fcbccb52737e83dc70d3ae67c0e82e309a1a0c3466c34373",
+    "src/tools/examples-gt-examples-docs-fallback-github-code-search.test.ts": "0fd4101fe46eb76d4cc672fe0eeefae0e281b8ec499d7c9c73c52874b3535d3c",
+    "src/tools/examples-gt-examples-handler-includes-authorization-header-when-gt-github.test.ts": "ba423cfb5399b0879c12035f40b22fecd7c3c006d0effd4b961a9e1c760ec0b9",
+    "src/tools/examples-gt-examples-handler.test.ts": "1938bfb456e9fe44805f0e34e70b43b01557f8cc9c1ac0af575bd20c60351c41",
+    "src/tools/examples-render.test.ts": "a279f2eea35fbfb0a4e113557b77e8d71c01a491775a7e31902b293b6740d0f1",
+    "src/tools/examples-render.ts": "3679b20dd14f90e097eff27a031783323e5169fa9cc640cc2f215e97f908b4c5",
+    "src/tools/examples.test.ts": "051f2651d2003cadb3d5ca086f1c8422a377dd5a6d72e8eb7aa0d9852147190e",
+    "src/tools/examples.ts": "160ed20c0ffaaa4d66f2b46682f067264e81b25e1ec4d992afe709ed750b5e5e",
+    "src/tools/migration-header.test.ts": "30ce16db719174f82a151ed2b9758928cf6c8c6de97af235bb28de65c39427da",
+    "src/tools/migration-web-search-escalation-releases-alone-are-not.test.ts": "efa9a14b5df0e45e29d5420cfdbf1736b9c6964a82d28a0da9e342f0dcbc9be7",
+    "src/tools/migration.test.ts": "0a4df31af50b61d46bc8c98abac56903f1bc2ca89ff38046733cb7d892bc8719",
+    "src/tools/migration.ts": "8f5f1b95add47c482d34785e211840271a9f9cdd74da8b095b01e0538d5eebdb",
+    "src/tools/resolve-format.test.ts": "7a21785547234cf2743db3869a8892ea345df2d0430be272da71e6a7c5a0425a",
+    "src/tools/resolve-format.ts": "61c425071f797a478f742bddeb17e754f4f7753dba8010786f128664038d18f1",
+    "src/tools/resolve-gt-resolve-library-handler-corr-004-crates-go-dedup-guard.test.ts": "0236c9b403888fa75969d0ff14fe652f349e37023307e0c71e058304c4e75523",
+    "src/tools/resolve-gt-resolve-library-handler-crates-io-fallback.test.ts": "096e0d471e4b30489682d9a5a5702a3eaed0911132f1388dab7081de38328be1",
+    "src/tools/resolve-gt-resolve-library-handler-fuzzy-search-fallback.test.ts": "0b9daf2aef441651e8b287958434dff93d8a77559023db932b0cb9af8d576363",
+    "src/tools/resolve-gt-resolve-library-handler-go-pkg-go-dev-fallback.test.ts": "2eb9ad0929c71b4261f44b1a1aab78a57183a8c6e2f3f6c8381fa3a9cbd000a4",
+    "src/tools/resolve-gt-resolve-library-handler-no-results.test.ts": "d2af9cbae45735f3d2b998c5dcb149792be3b3cf2d13e320c657e0ce8fb5bb15",
+    "src/tools/resolve-gt-resolve-library-handler-npm-fallback-extracts-github-url-from-string-repository-f.test.ts": "1f9a163344e2e6db61313efe6d5fccfdfc1a6816ecfd07294b1cb889fbc9a1db",
+    "src/tools/resolve-gt-resolve-library-handler-npm-fallback-handles-network-errors-during-llms-txt-probi.test.ts": "46cc41a2def911f29c65b7f3882847605e26839ccae174a0b1ef5b4e48d07e99",
+    "src/tools/resolve-gt-resolve-library-handler-npm-fallback.test.ts": "c5c302964f1821787ac74a920ff557e6049cfd834cfe5749783d4420c93bbf6a",
+    "src/tools/resolve-gt-resolve-library-handler-pypi-fallback.test.ts": "b1bccaca9fd79108921077fb076e752b99c520a8bd8d32a510851b1fdc0f0779",
+    "src/tools/resolve-gt-resolve-library-handler.test.ts": "90db0f1fba2a9a43945e39628997202c12533a12d93a7da4cc098d886aaf8d0e",
+    "src/tools/resolve.test.ts": "a911f656a307ea8e7f2e63863db1938c52ba413d8d4d7da3082a4f989bda9bbb",
+    "src/tools/resolve.ts": "ae5f04bcfb3c85edbe38d3153d6eb5ab2cfea94f054151bda7b36e5c98dc236b",
+    "src/tools/schemas.test.ts": "e2c310ead371008a73847f36f8d39ec1b96785e3f7d830b6c9d5a912897f840e",
+    "src/tools/search-findtopicurls.test.ts": "c33aef80187f78ac394509b93d155e666d21766e6a86a35b9cce54fddeea741c",
+    "src/tools/search-gt-search-handler-mdn-fallback-source.test.ts": "776d0bffff04b5a428f07aadc302ff440b1d51f51ebfb67542014ce5cad95b6f",
+    "src/tools/search-gt-search-handler-no-results.test.ts": "92504bcd793d187535dc9b44099c51f8bc43dfac8f1d1b496fd707cc4c22d85f",
+    "src/tools/search-gt-search-handler-registry-path-only-uses-first-registry-match-breaks-after.test.ts": "47584c33026310ac5824bf33fc39e1503f2162b77c83ebd3256b5368cbd371d0",
+    "src/tools/search-gt-search-handler-registry-path.test.ts": "af2e670d64e714c9094b402e1ccfa7dc843bc98979c2045a0e39de8cbe8cba7d",
+    "src/tools/search-gt-search-handler-topic-map-path.test.ts": "cb00150dc8e81772e4a2099c389ac119ed24a80cfbdda096ddcbee0cfc05f9f8",
+    "src/tools/search-gt-search-handler-web-search-fallback.test.ts": "7ab5cc7d11afe8b7dd7b079903a6e9bb8892597391f8c7ae32955802a36b331b",
+    "src/tools/search-gt-search-handler.test.ts": "1344932e3904814dd29e462c408540e55aec5b6d3b0e69496130f94f267151eb",
+    "src/tools/search-isauthoritativeurl.test.ts": "91de2e116fcc0bd080aaec84141a4c1b5744d5c6814f869440e93e9a434a72bf",
+    "src/tools/search-result-cache.test.ts": "78156c17bc6bfe77957a677fdd2c566683d7a839b8d427d0d046cb9641a699cc",
+    "src/tools/search.test.ts": "29b4166208f51ce6de22427e50ccabea65ca123e1f91b74fea763c175653c002",
+    "src/tools/search.ts": "c208857966d837058a068aaa5f4cd488f0790d6cd5ebe7f2d3c968d5df3144b9",
+    "src/tools/snippets-report.test.ts": "3e6fcd032887fc4d575101fa910c1de55c3062f37d47c780814c1419f5d1ef2e",
+    "src/tools/snippets-report.ts": "dac7726ba79299c2fa394def1d91167ada737b7fd6c22c0f5e94cc6f1f6611c6",
+    "src/tools/snippets-resolve.ts": "a2bd29784639befb75ba9b0cd74cbac70d1c851ad733da68c0b7d27015e35f6c",
+    "src/tools/snippets.test.ts": "a93ffd0eca013f93e8853f2825502e33685b15a5c5945c5096b0b563d97cc00c",
+    "src/tools/snippets.ts": "fa76fbd0c9b14bc7e3dca69f0fe939fdbcfc9dde519ae4570be33d524ef40c4a",
+    "src/utils/bm25.ts": "f49e914936d3b679012e604e7e3ff7dbdb1ba6d4ae36fa493b9a4152c5d38d8e",
+    "src/utils/comment-map.ts": "29ab5244efd404c525c753ad7639e2da197b8a2475c52ce341c7fe7da7cd2a97",
+    "src/utils/decode-entities.ts": "8b20a3e8fdc12dd3c304ed89e1d4a96342cbe81da1a08274604116ddbcefc6a9",
+    "src/utils/deps/manifest.ts": "1481337a8423b7ca717f9b4387d0594ab3abe5b35b1297a0029fa5997c48fadc",
+    "src/utils/deps/parsers-js.ts": "7503b562696f5d38d8e160559ee2832fad5428c0a7a75a9351180c9c68cc4e0d",
+    "src/utils/deps/parsers-native.ts": "f371c201a5dd581132e99f5db8c86e776f09540f92056ccecff4a0c4d26a902d",
+    "src/utils/deps/parsers-notebook.ts": "cb53b0a96076bed36cacb05815c7ca68671327630b916c70226f99254f9646aa",
+    "src/utils/deps/parsers-python.ts": "767f96df8103150cf10f78895640e2e1bff21b0d2066f98fdb7f793ef091b9d6",
+    "src/utils/evidence.ts": "7d81e7ccba4df68b2aa3a63e6d8bb64eb00ba87492dcab1c55c1cf777de6202a",
+    "src/utils/evidence/match.ts": "27ce3eb9d4778b93b943f04d91cadc2c4af41fe40f4b94b3d36c9d106855e43d",
+    "src/utils/evidence/render.ts": "b54930fb9f22ff2dff385a312b2a636f3bad3d4e3168705819434f469c772211",
+    "src/utils/extract.ts": "42b8d735f7ebea1deb55cee41e0424d9480195aee3230377da37173b59cd8f42",
+    "src/utils/guard.ts": "b50f50cd0b837fa8d8caa74bff7d06709a55e48d9d6ef9e129bc2a567a7d5357",
+    "src/utils/html-to-md.ts": "11fe844defef8b784a084396a8674f6abde6ea42fd49e95253b839b00e6ea801",
+    "src/utils/html/clean.ts": "9125e7eb79400f24aa5ca5f40c650a8c7163529cfe842a8cbe0e10d670202664",
+    "src/utils/html/links.ts": "3525e8a6d12dd2618112167240d438c85f9d44c5e475ae918bb7259f7824c840",
+    "src/utils/html/table.ts": "0fb2c32fa6f5c9c85a4d2a56c433cbcc7c1f7cc48dadfe94aaf2e970f977a268",
+    "src/utils/injection-scan.ts": "e0a22d3f35e438c61433a65fa6e7c3ffdd6407c7e897ea11de08cc27c025aa1a",
+    "src/utils/lockfile.ts": "9fcb49a864a8de517c274561e7ea609a579de61318c16dfc0a0aa6c54d09f86f",
+    "src/utils/logger.ts": "ed3ca137a785431b32ad55f911d54b1966b0d9e67790c52e1d3a8e42aea1c50f",
+    "src/utils/notebook.ts": "b7f0dfe11179377793517f347cfb8f608806c61c02c4336eb39685ca416af7b4",
+    "src/utils/quality.ts": "3df62784f9ffe41809910f58f75135daececaeae96652214084c16e2b4a8606c",
+    "src/utils/release-filter.ts": "7bb4ac76930d028e6956ec224726591736cd619e44ba2efcc1d5585422477545",
+    "src/utils/replace-stable.ts": "107c54b890e3637828d1f5bf0bbc186803f446d372edf706ebb9f5f9da0034e4",
+    "src/utils/sanitize.ts": "80a0b19eff39e2b07cfcdf410b8953c00e71dabdb3c314f3821b99a9941874ca",
+    "src/utils/sections.ts": "b3dec46121a1c20d043a2d04e0c18c9622761139473e81f157c268b1e5bb32fd",
+    "src/utils/snippet-extract.ts": "40d756a88f39626550b69c6376107dbc6267090bfbd27d9c364c07afd09802cd",
+    "src/utils/snippets/extract.ts": "af8ee3f3efd9d5dccf7bdbcdae20bb5935c10c737caae2ea92e27ea36713cb27",
+    "src/utils/snippets/rank.ts": "0cc2dec7fb636d2534a29e5fba97091cfaf017dbc829dc3d1bdcdbcba808caf2",
+    "src/utils/tokenize.ts": "936bd4a79ee15a94dd6d4311c17c94478ba0e8b818631fb7ff3f3a2d8fab7fa5",
+    "src/utils/url-host.ts": "356c584eb8d14c2320413f10b4aef8e7b700be7a67d0e7bb53bc30a65112fd87",
+    "src/utils/url-join.ts": "b0775d9b31adffb1bb7ea51e8fc4493b462efcbbd03163e0b0f7817672ef6f74",
+    "src/utils/version-band.ts": "5d687fc637f06c907deb433e99f702c4800dd4acb1fc4807dcab32d372e0056f",
+    "src/utils/version-check.ts": "8199c97c2899550cee2b05f01f4ce487364b4cdb9e6c81f101e8c7fe286af2cc",
+    "src/utils/watermark.ts": "0627eb010fdd7d72bf603c60972f460ca47149e902d507d3ffa6698ee7ec1f05"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 5133,
+  "cases_hash": "68fb66cea468008e",
+  "coverage": {
+    "lines": 18947,
+    "reached": 15998,
+    "files": [
+      {
+        "file": "src/config.ts",
+        "lines": 63,
+        "reached": 55,
+        "missed": "26-27, 34, 36-38, 45-46"
+      },
+      {
+        "file": "src/constants.ts",
+        "lines": 90,
+        "reached": 88,
+        "missed": "26-27"
+      },
+      {
+        "file": "src/services/cache.ts",
+        "lines": 11,
+        "reached": 11,
+        "missed": ""
+      },
+      {
+        "file": "src/services/circuit-breaker.ts",
+        "lines": 109,
+        "reached": 51,
+        "missed": "22-30, 41-42, 52-55, 59-64, 68-75, 84-88, 99-100, 103-104, 107-108, 111-128"
+      },
+      {
+        "file": "src/services/content-guards.ts",
+        "lines": 145,
+        "reached": 29,
+        "missed": "12-30, 33-53, 57-69, 72-74, 78-90, 94-105, 109-122, 126-127, 129-131, 133-135, 137-138, 140-141, 149-157"
+      },
+      {
+        "file": "src/services/deep-fetch-pages.ts",
+        "lines": 131,
+        "reached": 42,
+        "missed": "25-26, 37-58, 61-75, 86-101, 103-109, 113-122, 125-141"
+      },
+      {
+        "file": "src/services/deep-fetch.ts",
+        "lines": 126,
+        "reached": 72,
+        "missed": "18, 49-58, 62-76, 81-86, 98-113, 128-133"
+      },
+      {
+        "file": "src/services/disk-cache.ts",
+        "lines": 166,
+        "reached": 88,
+        "missed": "42-43, 60-63, 65-66, 68-70, 72-75, 87-89, 115-121, 124-138, 140-165, 168-179"
+      },
+      {
+        "file": "src/services/doc-fetch-cache.ts",
+        "lines": 37,
+        "reached": 24,
+        "missed": "14-15, 20-22, 25-31, 40"
+      },
+      {
+        "file": "src/services/doc-fetch-sources.ts",
+        "lines": 49,
+        "reached": 44,
+        "missed": "27, 31-34"
+      },
+      {
+        "file": "src/services/doc-fetch.ts",
+        "lines": 75,
+        "reached": 65,
+        "missed": "37, 61-63, 75-80"
+      },
+      {
+        "file": "src/services/fetcher.ts",
+        "lines": 29,
+        "reached": 29,
+        "missed": ""
+      },
+      {
+        "file": "src/services/github-url.ts",
+        "lines": 36,
+        "reached": 26,
+        "missed": "16-22, 32, 34, 37"
+      },
+      {
+        "file": "src/services/github.ts",
+        "lines": 161,
+        "reached": 53,
+        "missed": "23-32, 47, 61, 65-75, 82-84, 86, 88-89, 91-109, 111, 113-118, 120-128, 130-135, 139-141, 143, 145-146, 148-158, 160-174, 176-179, 181-182"
+      },
+      {
+        "file": "src/services/http/body.ts",
+        "lines": 41,
+        "reached": 12,
+        "missed": "5-6, 16-40, 44-45"
+      },
+      {
+        "file": "src/services/http/dispatcher.ts",
+        "lines": 40,
+        "reached": 30,
+        "missed": "16, 20-28"
+      },
+      {
+        "file": "src/services/http/jina.ts",
+        "lines": 84,
+        "reached": 53,
+        "missed": "51, 53-82"
+      },
+      {
+        "file": "src/services/http/markdown.ts",
+        "lines": 110,
+        "reached": 86,
+        "missed": "26-30, 36-43, 52-54, 63-65, 106-110"
+      },
+      {
+        "file": "src/services/http/negative-cache.ts",
+        "lines": 89,
+        "reached": 63,
+        "missed": "18-19, 33-37, 40-47, 54-55, 70-71, 95-97, 101-104"
+      },
+      {
+        "file": "src/services/http/request.ts",
+        "lines": 152,
+        "reached": 91,
+        "missed": "33-34, 45-48, 52-55, 61-65, 87-89, 106, 108-109, 116-130, 132-156"
+      },
+      {
+        "file": "src/services/http/semaphore.ts",
+        "lines": 83,
+        "reached": 54,
+        "missed": "25-38, 45-47, 53-55, 57-59, 78-79, 84-87"
+      },
+      {
+        "file": "src/services/http/single-flight.ts",
+        "lines": 22,
+        "reached": 22,
+        "missed": ""
+      },
+      {
+        "file": "src/services/http/ssrf.ts",
+        "lines": 74,
+        "reached": 2,
+        "missed": "4-32, 34-76"
+      },
+      {
+        "file": "src/services/http/swr.ts",
+        "lines": 45,
+        "reached": 38,
+        "missed": "21-22, 24-28"
+      },
+      {
+        "file": "src/services/http/try-fetch.ts",
+        "lines": 113,
+        "reached": 64,
+        "missed": "34-36, 48-91, 102-103"
+      },
+      {
+        "file": "src/services/links.ts",
+        "lines": 165,
+        "reached": 113,
+        "missed": "56-57, 67-80, 99-106, 108-114, 120-124, 126-129, 131-138, 140-143"
+      },
+      {
+        "file": "src/services/llms-index.ts",
+        "lines": 162,
+        "reached": 46,
+        "missed": "14-17, 32-48, 50, 52-61, 63-71, 78-92, 102-107, 119-160, 162-168, 170-174"
+      },
+      {
+        "file": "src/services/lru-cache.ts",
+        "lines": 61,
+        "reached": 44,
+        "missed": "28-30, 45-46, 51-53, 55-58, 60-62, 67-68"
+      },
+      {
+        "file": "src/services/packages.ts",
+        "lines": 71,
+        "reached": 30,
+        "missed": "11-18, 24-33, 37-38, 54-56, 58-65, 67-74, 77-78"
+      },
+      {
+        "file": "src/services/resolve/llms-probe.ts",
+        "lines": 102,
+        "reached": 37,
+        "missed": "39-54, 56-64, 70-72, 74-85, 88-103, 105-113"
+      },
+      {
+        "file": "src/services/sitemap.ts",
+        "lines": 70,
+        "reached": 59,
+        "missed": "21, 51-60"
+      },
+      {
+        "file": "src/services/snippets/build-index.ts",
+        "lines": 130,
+        "reached": 7,
+        "missed": "8-10, 13-21, 23-33, 35-44, 46, 48-49, 51-64, 66-92, 94-110, 112-132, 134-141"
+      },
+      {
+        "file": "src/sources/audit-fix-urls.ts",
+        "lines": 105,
+        "reached": 105,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/audit-patterns.ts",
+        "lines": 1399,
+        "reached": 1192,
+        "missed": "128-132, 157-161, 205-207, 219-223, 237-241, 264-267, 342-344, 379-380, 392-397, 420-421, 443-446, 520-525, 537-541, 564-567, 581-584, 596-599, 611-612, 634-638, 650-652, 664-667, 681-684, 707-710, 732-735, 747-750, 786-789, 801-803, 826-828, 842-852, 875-876, 918-920, 932-933, 966-968, 981-982, 993, 1004, 1017, 1028, 1039, 1052-1054, 1065, 1076, 1089, 1100, 1111, 1124-1126, 1137-1139, 1150, 1163, 1174, 1185-1188, 1201, 1212, 1223-1224, 1235-1242, 1255-1256, 1267-1272, 1283, 1296, 1307, 1318, 1331-1334, 1347-1355, 1366, 1377-1380, 1391-1394, 1405, 1416-1419"
+      },
+      {
+        "file": "src/sources/doc-url-patterns.ts",
+        "lines": 43,
+        "reached": 43,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/nav-patterns.ts",
+        "lines": 80,
+        "reached": 80,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10674,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/topic-synonyms.ts",
+        "lines": 76,
+        "reached": 76,
+        "missed": ""
+      },
+      {
+        "file": "src/tools/audit-fixes.ts",
+        "lines": 101,
+        "reached": 49,
+        "missed": "13-20, 26-43, 45-46, 48-58, 67-78, 86"
+      },
+      {
+        "file": "src/tools/audit-report.ts",
+        "lines": 105,
+        "reached": 104,
+        "missed": "46"
+      },
+      {
+        "file": "src/tools/audit-scan.ts",
+        "lines": 140,
+        "reached": 73,
+        "missed": "30-39, 41-49, 51-62, 68-85, 119-121, 125-139"
+      },
+      {
+        "file": "src/tools/auto-scan-fetch.ts",
+        "lines": 86,
+        "reached": 68,
+        "missed": "27-32, 51-62"
+      },
+      {
+        "file": "src/tools/auto-scan-report.ts",
+        "lines": 63,
+        "reached": 63,
+        "missed": ""
+      },
+      {
+        "file": "src/tools/best-practices-report.ts",
+        "lines": 99,
+        "reached": 99,
+        "missed": ""
+      },
+      {
+        "file": "src/tools/docs-fetch.ts",
+        "lines": 120,
+        "reached": 90,
+        "missed": "73, 84-93, 95, 114-127, 129-132"
+      },
+      {
+        "file": "src/tools/docs-report.ts",
+        "lines": 152,
+        "reached": 139,
+        "missed": "88-100"
+      },
+      {
+        "file": "src/tools/docs-resolve.ts",
+        "lines": 81,
+        "reached": 66,
+        "missed": "57-63, 66-69, 72-75"
+      },
+      {
+        "file": "src/tools/examples-fallback.ts",
+        "lines": 81,
+        "reached": 60,
+        "missed": "26-32, 38-39, 65-76"
+      },
+      {
+        "file": "src/tools/examples-render.ts",
+        "lines": 71,
+        "reached": 71,
+        "missed": ""
+      },
+      {
+        "file": "src/tools/resolve-format.ts",
+        "lines": 52,
+        "reached": 51,
+        "missed": "56"
+      },
+      {
+        "file": "src/tools/snippets-report.ts",
+        "lines": 116,
+        "reached": 116,
+        "missed": ""
+      },
+      {
+        "file": "src/tools/snippets-resolve.ts",
+        "lines": 53,
+        "reached": 29,
+        "missed": "25-33, 40-43, 46-49, 52-58"
+      },
+      {
+        "file": "src/utils/bm25.ts",
+        "lines": 98,
+        "reached": 19,
+        "missed": "16-22, 24-25, 27-34, 36, 38-39, 41-46, 48-51, 53-57, 59-75, 77-78, 80-81, 88-93, 95-105, 107-112"
+      },
+      {
+        "file": "src/utils/comment-map.ts",
+        "lines": 56,
+        "reached": 41,
+        "missed": "14-15, 19, 35-42, 44-47"
+      },
+      {
+        "file": "src/utils/decode-entities.ts",
+        "lines": 143,
+        "reached": 86,
+        "missed": "61-86, 95-108, 119-128, 142-148"
+      },
+      {
+        "file": "src/utils/evidence/match.ts",
+        "lines": 129,
+        "reached": 75,
+        "missed": "84-100, 102-105, 107-113, 115-117, 119-126, 128-134, 136-138, 140-142, 144-145"
+      },
+      {
+        "file": "src/utils/evidence/render.ts",
+        "lines": 103,
+        "reached": 101,
+        "missed": "102-103"
+      },
+      {
+        "file": "src/utils/evidence.ts",
+        "lines": 9,
+        "reached": 9,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/extract.ts",
+        "lines": 119,
+        "reached": 19,
+        "missed": "16-20, 22-27, 29-32, 34-36, 38-41, 43, 45-47, 49-52, 54-55, 57-60, 62-66, 68-74, 76-84, 86-101, 103-108, 110-112, 114-121, 129-138"
+      },
+      {
+        "file": "src/utils/guard.ts",
+        "lines": 159,
+        "reached": 110,
+        "missed": "27-36, 38-41, 43-45, 47-48, 71-73, 94-95, 99-100, 117-125, 146-159"
+      },
+      {
+        "file": "src/utils/html/clean.ts",
+        "lines": 112,
+        "reached": 20,
+        "missed": "11-16, 19-50, 54-57, 59-65, 67-68, 77-90, 94-106, 108-116, 118-120, 122-123"
+      },
+      {
+        "file": "src/utils/html/links.ts",
+        "lines": 39,
+        "reached": 21,
+        "missed": "6-7, 21-24, 32-43"
+      },
+      {
+        "file": "src/utils/html/table.ts",
+        "lines": 32,
+        "reached": 2,
+        "missed": "4, 6-19, 21, 23-25, 27-30, 32-36, 38-39"
+      },
+      {
+        "file": "src/utils/html-to-md.ts",
+        "lines": 159,
+        "reached": 49,
+        "missed": "23-29, 32-36, 43-46, 48-54, 56-58, 60-61, 63-67, 69-77, 79-80, 82-83, 85-87, 89-92, 94-97, 99-103, 105-107, 109-110, 112-113, 115-119, 121-122, 132-134, 138-139, 147-151, 160-163, 170, 172-173, 175-180, 182-183, 185-186, 188-192, 194-195"
+      },
+      {
+        "file": "src/utils/injection-scan.ts",
+        "lines": 122,
+        "reached": 107,
+        "missed": "30, 90-93, 100-102, 109-112, 117-119"
+      },
+      {
+        "file": "src/utils/logger.ts",
+        "lines": 46,
+        "reached": 23,
+        "missed": "29-51"
+      },
+      {
+        "file": "src/utils/notebook.ts",
+        "lines": 82,
+        "reached": 29,
+        "missed": "23-25, 28-32, 35-45, 53-61, 63-73, 80-93"
+      },
+      {
+        "file": "src/utils/quality.ts",
+        "lines": 107,
+        "reached": 103,
+        "missed": "75-78"
+      },
+      {
+        "file": "src/utils/replace-stable.ts",
+        "lines": 12,
+        "reached": 5,
+        "missed": "6-12"
+      },
+      {
+        "file": "src/utils/sanitize.ts",
+        "lines": 133,
+        "reached": 120,
+        "missed": "63-67, 79-85, 91"
+      },
+      {
+        "file": "src/utils/sections.ts",
+        "lines": 86,
+        "reached": 11,
+        "missed": "14-22, 25-28, 30-50, 52-59, 61-63, 65-77, 79-88, 90-94, 96-97"
+      },
+      {
+        "file": "src/utils/snippet-extract.ts",
+        "lines": 2,
+        "reached": 2,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/snippets/extract.ts",
+        "lines": 161,
+        "reached": 31,
+        "missed": "30-32, 34-40, 42-45, 47-55, 57-63, 71-76, 78-85, 87-89, 91-95, 97-98, 100-137, 139-145, 147-157, 159-165, 167-168, 170-180"
+      },
+      {
+        "file": "src/utils/snippets/rank.ts",
+        "lines": 88,
+        "reached": 30,
+        "missed": "5-19, 21-43, 50-57, 59-60, 62-65, 67-69, 71-73"
+      },
+      {
+        "file": "src/utils/tokenize.ts",
+        "lines": 56,
+        "reached": 45,
+        "missed": "16-17, 21-26, 51-53"
+      },
+      {
+        "file": "src/utils/url-join.ts",
+        "lines": 73,
+        "reached": 57,
+        "missed": "36-37, 52-53, 64, 70-80"
+      },
+      {
+        "file": "src/utils/version-band.ts",
+        "lines": 92,
+        "reached": 23,
+        "missed": "8-14, 17-28, 45-51, 53-56, 58-77, 79-92, 94-98"
+      },
+      {
+        "file": "src/utils/version-check.ts",
+        "lines": 56,
+        "reached": 11,
+        "missed": "8-30, 33-40, 43-49, 54-55, 58-60, 63-64"
+      },
+      {
+        "file": "src/utils/watermark.ts",
+        "lines": 134,
+        "reached": 73,
+        "missed": "47-65, 68-76, 88-90, 92-95, 112-119, 121-123, 125-126, 128-131, 133-138, 146-148"
+      }
+    ]
+  },
+  "generated": 5133,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "src/config.ts",
+    "src/constants.ts",
+    "src/services/cache.ts",
+    "src/services/circuit-breaker.ts",
+    "src/services/content-guards.ts",
+    "src/services/deep-fetch-pages.ts",
+    "src/services/deep-fetch.ts",
+    "src/services/disk-cache.ts",
+    "src/services/doc-fetch-cache.ts",
+    "src/services/doc-fetch-sources.ts",
+    "src/services/doc-fetch.ts",
+    "src/services/fetcher.ts",
+    "src/services/github-url.ts",
+    "src/services/github.ts",
+    "src/services/http/body.ts",
+    "src/services/http/dispatcher.ts",
+    "src/services/http/jina.ts",
+    "src/services/http/markdown.ts",
+    "src/services/http/negative-cache.ts",
+    "src/services/http/request.ts",
+    "src/services/http/semaphore.ts",
+    "src/services/http/single-flight.ts",
+    "src/services/http/ssrf.ts",
+    "src/services/http/swr.ts",
+    "src/services/http/try-fetch.ts",
+    "src/services/links.ts",
+    "src/services/llms-index.ts",
+    "src/services/lru-cache.ts",
+    "src/services/packages.ts",
+    "src/services/resolve/llms-probe.ts",
+    "src/services/sitemap.ts",
+    "src/services/snippets/build-index.ts",
+    "src/sources/audit-fix-urls.ts",
+    "src/sources/audit-patterns.ts",
+    "src/sources/doc-url-patterns.ts",
+    "src/sources/nav-patterns.ts",
+    "src/sources/registry.ts",
+    "src/sources/topic-synonyms.ts",
+    "src/tools/audit-fixes.ts",
+    "src/tools/audit-report.ts",
+    "src/tools/audit-scan.ts",
+    "src/tools/auto-scan-fetch.ts",
+    "src/tools/auto-scan-report.ts",
+    "src/tools/best-practices-report.ts",
+    "src/tools/docs-fetch.ts",
+    "src/tools/docs-report.ts",
+    "src/tools/docs-resolve.ts",
+    "src/tools/examples-fallback.ts",
+    "src/tools/examples-render.ts",
+    "src/tools/resolve-format.ts",
+    "src/tools/snippets-report.ts",
+    "src/tools/snippets-resolve.ts",
+    "src/utils/bm25.ts",
+    "src/utils/comment-map.ts",
+    "src/utils/decode-entities.ts",
+    "src/utils/evidence/match.ts",
+    "src/utils/evidence/render.ts",
+    "src/utils/evidence.ts",
+    "src/utils/extract.ts",
+    "src/utils/guard.ts",
+    "src/utils/html/clean.ts",
+    "src/utils/html/links.ts",
+    "src/utils/html/table.ts",
+    "src/utils/html-to-md.ts",
+    "src/utils/injection-scan.ts",
+    "src/utils/logger.ts",
+    "src/utils/notebook.ts",
+    "src/utils/quality.ts",
+    "src/utils/replace-stable.ts",
+    "src/utils/sanitize.ts",
+    "src/utils/sections.ts",
+    "src/utils/snippet-extract.ts",
+    "src/utils/snippets/extract.ts",
+    "src/utils/snippets/rank.ts",
+    "src/utils/tokenize.ts",
+    "src/utils/url-join.ts",
+    "src/utils/version-band.ts",
+    "src/utils/version-check.ts",
+    "src/utils/watermark.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/tools-rs",
+      "--messages"
+    ],
+    "cwd": "../.."
+  }
+}

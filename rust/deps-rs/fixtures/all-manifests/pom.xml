@@ -1,0 +1,2 @@
+<project><dependencies><dependency><groupId>org.springframework</groupId><artifactId>spring-core</artifactId><version>6</version></dependency><dependency>
+<artifactId> junit </artifactId></dependency></dependencies></project>

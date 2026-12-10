@@ -1,0 +1,678 @@
+{
+ "docs": [
+  {
+   "docsUrl": "https://pandas.pydata.org/docs",
+   "llmsTxtUrl": null,
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://pandas.pydata.org/docs",
+   "sourceType": "direct",
+   "content": {
+    "len": 1481,
+    "hash": "f1bdd90a1d42f8d1",
+    "lone": false
+   },
+   "contentHash": "f1bdd90a1d42f8d1",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://requests.readthedocs.io/en/latest/",
+   "llmsTxtUrl": null,
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://requests.readthedocs.io/en/latest/",
+   "sourceType": "direct",
+   "content": {
+    "len": 14323,
+    "hash": "9c3402ff8b6b71a2",
+    "lone": false
+   },
+   "contentHash": "9c3402ff8b6b71a2",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://nextjs.org/docs",
+   "llmsTxtUrl": "https://nextjs.org/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://nextjs.org/docs/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 52903,
+    "hash": "43a25853d8ad6921",
+    "lone": false
+   },
+   "contentHash": "43a25853d8ad6921",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://www.prisma.io/docs",
+   "llmsTxtUrl": "https://www.prisma.io/docs/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://www.prisma.io/docs/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 9194,
+    "hash": "7b4880938aedcab5",
+    "lone": false
+   },
+   "contentHash": "7b4880938aedcab5",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://zod.dev",
+   "llmsTxtUrl": "https://zod.dev/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://zod.dev/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 22103,
+    "hash": "f202081cfd47160c",
+    "lone": false
+   },
+   "contentHash": "f202081cfd47160c",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://fastapi.tiangolo.com",
+   "llmsTxtUrl": null,
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://fastapi.tiangolo.com",
+   "sourceType": "direct",
+   "content": {
+    "len": 17651,
+    "hash": "354459fe02cb9d0b",
+    "lone": false
+   },
+   "contentHash": "354459fe02cb9d0b",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://orm.drizzle.team/docs",
+   "llmsTxtUrl": "https://orm.drizzle.team/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://orm.drizzle.team/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 33273,
+    "hash": "133d6205e0bae7dd",
+    "lone": false
+   },
+   "contentHash": "133d6205e0bae7dd",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://react.dev",
+   "llmsTxtUrl": "https://react.dev/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": null,
+   "url": "https://react.dev/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 14639,
+    "hash": "2974ac5a486f7b9b",
+    "lone": false
+   },
+   "contentHash": "2974ac5a486f7b9b",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://hono.dev/docs",
+   "llmsTxtUrl": "https://hono.dev/llms.txt",
+   "llmsFullTxtUrl": "https://hono.dev/llms-full.txt",
+   "topic": null,
+   "url": "https://hono.dev/llms-full.txt",
+   "sourceType": "llms-full-txt",
+   "content": {
+    "len": 184828,
+    "hash": "85d34451dbbe72fe",
+    "lone": false
+   },
+   "contentHash": "85d34451dbbe72fe",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://hono.dev/docs",
+   "llmsTxtUrl": "https://hono.dev/llms.txt",
+   "llmsFullTxtUrl": "https://hono.dev/llms-full.txt",
+   "topic": "routing",
+   "url": "https://hono.dev/llms-full.txt",
+   "sourceType": "llms-full-txt",
+   "content": {
+    "len": 184828,
+    "hash": "85d34451dbbe72fe",
+    "lone": false
+   },
+   "contentHash": "85d34451dbbe72fe",
+   "stamped": true
+  },
+  {
+   "docsUrl": "https://zod.dev",
+   "llmsTxtUrl": "https://zod.dev/llms.txt",
+   "llmsFullTxtUrl": null,
+   "topic": "refinements",
+   "url": "https://zod.dev/llms.txt",
+   "sourceType": "llms-txt",
+   "content": {
+    "len": 22103,
+    "hash": "f202081cfd47160c",
+    "lone": false
+   },
+   "contentHash": "f202081cfd47160c",
+   "stamped": true
+  }
+ ],
+ "github": [
+  {
+   "url": "https://github.com/colinhacks/zod",
+   "path": "README.md",
+   "result": {
+    "url": "https://github.com/colinhacks/zod",
+    "sourceType": "github-readme",
+    "content": {
+     "len": 7226,
+     "hash": "792f52b6f9a06c7f",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  },
+  {
+   "url": "https://github.com/vercel/next.js",
+   "path": "UPGRADING.md",
+   "result": {
+    "url": "https://github.com/vercel/next.js",
+    "sourceType": "github-readme",
+    "content": {
+     "len": 218,
+     "hash": "799e8a9623366541",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  }
+ ],
+ "releases": [
+  {
+   "url": "https://github.com/vitejs/vite",
+   "text": "## Recent Releases\n\n### v8.4.1\n_Published: 2026-12-02_\n### Features\n\n* **css:** declare style module sizes to Rolldown ([#24230](https://github.com/vitejs/vite/issues/24230)) ([b7462b4](https://github.com/vitejs/vite/commit/b7462b45d30e0059334324febcc4ff01d7ccd190))\n* **types:** expose `ResolvedEnvironmentOptions` ([#24285](https://github.com/vitejs/vite/issues/24285)) ([e0954f2](https://github.com/vitejs/vite/commit/e0954f2a6aa2c93562e53f84df5b9838d23ceb3d))\n\n### Bug Fixes\n\n* **deps:** update @polka/compression to 1.0.0-next.28 ([#24267](https://github.com/vitejs/vite/issues/24267)) ([14c7399](https://github.com/vitejs/vite/commit/14c73999a67cf498c028ef169f3f5345ddb4ec6c))\n* **deps:** update all non-major dependencies ([#24252](https://github.com/vitejs/vite/issues/24252)) ([781d558](https://github.com/vitejs/vite/commit/781d55843e9a51d324a844b66c6e485d14a9a22c))\n* **deps:** update rolldown-related dependencies ([#24191](https://github.com/vitejs/vite/issues/24191)) ([bd60bef](https://github.com/vitejs/vite/commit/bd60bef4932adf497c477fcb208f30fbcb58dc69))\n* **dev:** set `external: false` by default for `this.resolve` ([#24246](https://github.com/vitejs/vite/issues/24246)) ([a19c577](https://github.com/vitejs/vite/commit/a19c5779496c953a14c2631333ce6342c65323c2))\n* fallback to non-wasm es-module-lexer if wasm simd is not available ([#24234](https://github.com/vitejs/vite/issues/24234)) ([fe22a73](https://github.com/vitejs/vite/commit/fe22a738265a85ca063572b4159a4d4b7c2c125b))\n* merge environment level configs properly in `mergeConfig` ([#24229](https://github.com/vitejs/vite/issues/24229)) ([10889fa](https://github.com/vitejs/vite/commit/10889fad8973de24900212c2c487de433aa66763))\n* treat `bun` as a runtime builtin, not a node builtin ([#24228](https://github.com/vitejs/vite/issues/24228)) ([6761388](https://github.com/vitejs/vite/commit/6761388d0d19d2389ad13470053f1915649b833f))\n\n### Performance Improvements\n\n* **build:** avoid the descriptor round-trip when injecting the `ssr` flag ([#24239](https://github.com/vitejs/\n\n### v8.4.0\n_Published: 2026-11-26_\n### Features\n\n* add plugin name to hook errors ([#24107](https://github.com/vitejs/vite/issues/24107)) ([40475e5](https://github.com/vitejs/vite/commit/40475e51e785e470b09a67b23d66487649b32226))\n* add plugin name to module hook errors ([#24151](https://github.com/vitejs/vite/issues/24151)) ([e1e1ac8](https://github.com/vitejs/vite/commit/e1e1ac831a5f8e5259287796858a854eb2326312))\n* add `environment.addSafeModule` ([#23974](https://github.com/vitejs/vite/issues/23974)) ([e0fe98a](https://github.com/vitejs/vite/commit/e0fe98a050db0fcfa04c24a09b7d8f72dbbf68e1))\n* add `server.fs.strict: 'extended'` ([#23972](https://github.com/vitejs/vite/issues/23972)) ([e4babd7](https://github.com/vitejs/vite/commit/e4babd7262256a3c5c383109eb7f7d489760faf5))\n* **build:** include worker chunks in manifest ([#23699](https://github.com/vitejs/vite/issues/23699)) ([bc6e03c](https://github.com/vitejs/vite/commit/bc6e03c1d7eb5c2a7e202cd25d9ca1512cd06f6f))\n* **build:** support retrying failed CSS preloads ([#23710](https://github.com/vitejs/vite/issues/23710)) ([2155e12](https://github.com/vitejs/vite/commit/2155e125cac5792785a485759ecc0e8af18f0438))\n* **cli:** omit `-0` suffix from the first profile file name ([#23490](https://github.com/vitejs/vite/issues/23490)) ([c64ba40](https://github.com/vitejs/vite/commit/c64ba40bc5951eebc266aea4609277e566db3c3c))\n* **css:** skip emitting empty CSS files ([#24059](https://github.com/vitejs/vite/issues/24059)) ([c5be55f](https://github.com/vitejs/vite/commit/c5be55f571e418992fd39f34267ec4929e79d014))\n* **css:** support subpath imports in CSS `url()` ([#23869](https://github.com/vitejs/vite/issues/23869)) ([c110663](https://github.com/vitejs/vite/commit/c110663facf21a8cee199d1c668908e919d6218e))\n* **environment:** expose build manifest on build environment ([#23292](https://github.com/vitejs/vite/issues/23292)) ([4db9844](https://github.com/vitejs/vite/commit/4db98449a802abd67a6975fb4fdf260fa8f82979))\n* migrate to `dev.sourcemap.css` from `\n\n### create-vite@9.4.0\n_Published: 2026-11-26_\n### Features\n\n* **create-vite:** add devtools option ([#23833](https://github.com/vitejs/vite/issues/23833)) ([f0a0b5a](https://github.com/vitejs/vite/commit/f0a0b5a42b62289b172632a0103ce2dda78c0829))\n* **create-vite:** support Vite+ (vp) package manager ([#22788](https://github.com/vitejs/vite/issues/22788)) ([4d21dc4](https://github.com/vitejs/vite/commit/4d21dc4ebcabecc13a35d73ef7dcac704cdbc817))\n* **create-vite:** use Solid 2 in solid templates ([#24130](https://github.com/vitejs/vite/issues/24130)) ([3dfda24](https://github.com/vitejs/vite/commit/3dfda249604d6b6e13911debe2cc0cf5e4c334f4))\n\n### Bug Fixes\n\n* **deps:** update all non-major dependencies ([#24027](https://github.com/vitejs/vite/issues/24027)) ([a13aa04](https://github.com/vitejs/vite/commit/a13aa045d1cf2a28e9a5dd2bcb008236f4eaf19a))\n* **deps:** update all non-major dependencies ([#24103](https://github.com/vitejs/vite/issues/24103)) ([c11a671](https://github.com/vitejs/vite/commit/c11a671c2af3a0fa8db8345e684798a91fa105d7))\n* **deps:** update all non-major dependencies ([#24190](https://github.com/vitejs/vite/issues/24190)) ([87d8a5a](https://github.com/vitejs/vite/commit/87d8a5a96f048ae3bbcd2d19e0449d176e636107))\n* **deps:** update rolldown-related dependencies ([#24028](https://github.com/vitejs/vite/issues/24028)) ([a1b813b](https://github.com/vitejs/vite/commit/a1b813be91d48b0a978aaacab875b274770d7bf4))\n\n### Documentation\n\n* **create-vite:** recommend `tsrs` instead of `oxlint-tsgolint` ([#24201](https://github.com/vitejs/vite/issues/24201)) ([39452c4](https://github.com/vitejs/vite/commit/39452c4f7fc8924f7b8e3c4716f602189bdf80ca))\n\n### Miscellaneous Chores\n\n* **deps:** update dependency @types/node to v26 ([#24029](https://github.com/vitejs/vite/issues/24029)) ([dd780cd](https://github.com/vitejs/vite/commit/dd780cd761221a0c5fa4810335f0190ecb9c7294))\n* enable more lint rules ([#24035](https://github.com/vitejs/vite/issues/24035)) ([72f86e5](https://github.com/vitejs/vite/commit/72f86e57dab05e876\n"
+  },
+  {
+   "url": "https://github.com/vercel/next.js",
+   "text": "## Recent Releases\n\n### v16.5.0\n_Published: 2026-12-02_\n### Core Changes\n\n- Add more metadata to agent upgrade telemetry: #99925\n- perf: reduce build tree view allocations: #99930\n- fix: classify collapsed generated paths from child routes: #99864\n- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879\n- Reland experimental custom webpack support: #99234\n- Don't parse error message lines as stack frames in the server error inspector: #99888\n- Turbopack: Remove webp feature flag, always build with webp enabled: #99964\n- Gate upgrade reminder rules with agentUpgrade: #99990\n- Enable network access for Codex upgrades: #100074\n- Make it possible to disable `turbopackGc`: #100067\n- fix: use EntryKeySide in EntryKey side field: #100053\n- fix: use removePathPrefix instead of regex: #100063\n- Fix root params detection on Windows: #100065\n- Durable use cache: exclude context for path and code hashes: #99898\n- Ensure `workStore.page` is unnormalized for generateStaticParams: #99881\n- fix(codemod): find bundled docs via workspace packages in agents-md: #100017\n- fix(codemod): make agents-md docs root relative to the output file: #100016\n- docs: link ensureStatic TypeScript hints to its API reference: #100033\n- fix: scope managed agent-feedback wording so it limits feedback, not verification: #100020\n- Keep dev code frames sized to the terminal after a resize: #99916\n- docs: make agent feedback command work in npm workspaces: #100135\n- test: install local Next.js sibling packages in CNA tests: #100062\n- Don't blame the Pages Router for next/headers imported through a Client Component: #100087\n- Resolve relative imports in `next.config.ts` from the config directory: #99743\n- Upgrade React from `b618bbb4-20261007` to `07dde64d-20261013`: #100194\n- Remove staticInfo.rsc: #100172\n- fix(analyze): use route summaries as the analyzer route index: #100081\n- Reload on missed Turbopack startup CSS updates: #99963\n- Remove unused getParams matcher cache: #100078\n- fix: mark HTTP fetch failures as \n"
+  },
+  {
+   "url": "https://github.com/react/react",
+   "text": "## Recent Releases\n\n### v19.3.1\n_Published: 2026-10-14_\n## React Server Components\n\n- Improve transport protocol ([#37845](https://github.com/facebook/react/pull/37845) by @unstubbable and @eps1lon)\n\n### v19.2.9\n_Published: 2026-10-14_\n## React Server Components\n\n- Improve transport protocol ([#37844](https://github.com/facebook/react/pull/37844) by @unstubbable and @eps1lon)\n\n### v19.1.10\n_Published: 2026-10-14_\n## React Server Components\n\n- Improve transport protocol ([#37843](https://github.com/facebook/react/pull/37843) by @unstubbable and @eps1lon)\n"
+  }
+ ],
+ "pages": {
+  "urls": [
+   "https://zod.dev/v4/changelog",
+   "https://nextjs.org/docs/app/guides/upgrading/version-16",
+   "https://nextjs.org/docs/app/getting-started/caching",
+   "https://react.dev/reference/react/useEffectEvent.md",
+   "https://zod.dev/v4?id=refinements-live-inside-schemas",
+   "https://react.dev/learn.md",
+   "https://react.dev/reference/react/useEffect.md",
+   "https://nextjs.org/docs/app/guides",
+   "https://nextjs.org/docs/app/guides/authentication",
+   "https://nextjs.org/docs/app/guides/production-checklist",
+   "https://orm.drizzle.team/docs/overview",
+   "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+   "https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html",
+   "https://web.dev/articles/optimize-cls",
+   "https://peps.python.org/pep-0008/",
+   "https://zod.dev/api?id=refinements",
+   "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+   "https://nextjs.org/docs/app/guides/caching",
+   "https://zod.dev/v4/changelog?id=refine",
+   "https://zod.dev/codecs?id=refinements",
+   "https://requests.readthedocs.io/en/latest/dev/contributing/",
+   "https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html",
+   "https://www.prisma.io/docs/getting-started"
+  ],
+  "all": [
+   {
+    "url": "https://zod.dev/v4/changelog",
+    "content": {
+     "len": 22291,
+     "hash": "506b645ebd20d1ff",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+    "content": {
+     "len": 45128,
+     "hash": "08177e25ebbe6379",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/getting-started/caching",
+    "content": {
+     "len": 32014,
+     "hash": "e584f4c87d388a6d",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://react.dev/reference/react/useEffectEvent.md",
+    "content": {
+     "len": 15909,
+     "hash": "ea30be2c466b70a0",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://zod.dev/v4?id=refinements-live-inside-schemas",
+    "content": {
+     "len": 25675,
+     "hash": "3cc029725a4d56e0",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://react.dev/learn.md",
+    "content": {
+     "len": 15568,
+     "hash": "0b7448a6034b2220",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://react.dev/reference/react/useEffect.md",
+    "content": {
+     "len": 62972,
+     "hash": "4863933672692bf9",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides",
+    "content": {
+     "len": 11266,
+     "hash": "d165fe562751a7c0",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides/authentication",
+    "content": {
+     "len": 47804,
+     "hash": "6771c3509faeb79f",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides/production-checklist",
+    "content": {
+     "len": 11027,
+     "hash": "5ba3b4ecd90c4bf7",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://orm.drizzle.team/docs/overview",
+    "content": {
+     "len": 7022,
+     "hash": "817245a2fcb6a39c",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+    "content": {
+     "len": 59186,
+     "hash": "50e3124439f65cec",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html",
+    "content": {
+     "len": 6040,
+     "hash": "61833881e2200fd6",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://web.dev/articles/optimize-cls",
+    "content": {
+     "len": 29527,
+     "hash": "10c9d6322f7d50c4",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://peps.python.org/pep-0008/",
+    "content": {
+     "len": 45614,
+     "hash": "6b2d895128646c32",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://zod.dev/api?id=refinements",
+    "content": {
+     "len": 69578,
+     "hash": "a266be981aaf6a13",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
+    "content": {
+     "len": 12841,
+     "hash": "6beffe61fc4c617c",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides/caching",
+    "content": {
+     "len": 16499,
+     "hash": "766b3d7499a4b0bd",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://zod.dev/v4/changelog?id=refine",
+    "content": {
+     "len": 22291,
+     "hash": "506b645ebd20d1ff",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://zod.dev/codecs?id=refinements",
+    "content": {
+     "len": 16323,
+     "hash": "593a1ca260dba48f",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://requests.readthedocs.io/en/latest/dev/contributing/",
+    "content": {
+     "len": 7789,
+     "hash": "8642878fbdd6c988",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html",
+    "content": {
+     "len": 33490,
+     "hash": "be60f8e6d838c9d0",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://www.prisma.io/docs/getting-started",
+    "content": {
+     "len": 5785,
+     "hash": "b9046c7b0dadc418",
+     "lone": false
+    }
+   }
+  ],
+  "firstFive": [
+   {
+    "url": "https://zod.dev/v4/changelog",
+    "content": {
+     "len": 22291,
+     "hash": "506b645ebd20d1ff",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+    "content": {
+     "len": 45128,
+     "hash": "08177e25ebbe6379",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://nextjs.org/docs/app/getting-started/caching",
+    "content": {
+     "len": 32014,
+     "hash": "e584f4c87d388a6d",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://react.dev/reference/react/useEffectEvent.md",
+    "content": {
+     "len": 15909,
+     "hash": "ea30be2c466b70a0",
+     "lone": false
+    }
+   },
+   {
+    "url": "https://zod.dev/v4?id=refinements-live-inside-schemas",
+    "content": {
+     "len": 25675,
+     "hash": "3cc029725a4d56e0",
+     "lone": false
+    }
+   }
+  ],
+  "assembled": {
+   "len": 115086,
+   "hash": "8153d693cc67812f",
+   "lone": false
+  }
+ },
+ "first": [
+  {
+   "url": "https://zod.dev/v4/changelog",
+   "result": {
+    "url": "https://zod.dev/v4/changelog",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 22291,
+     "hash": "506b645ebd20d1ff",
+     "lone": false
+    }
+   },
+   "tooShort": true
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+   "result": {
+    "url": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 45128,
+     "hash": "08177e25ebbe6379",
+     "lone": false
+    }
+   },
+   "tooShort": true
+  },
+  {
+   "url": "https://nextjs.org/docs/app/getting-started/caching",
+   "result": {
+    "url": "https://nextjs.org/docs/app/getting-started/caching",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 32014,
+     "hash": "e584f4c87d388a6d",
+     "lone": false
+    }
+   },
+   "tooShort": true
+  }
+ ],
+ "deep": [
+  {
+   "docsUrl": "https://zod.dev",
+   "llmsTxtUrl": "https://zod.dev/llms.txt",
+   "topic": "refinements",
+   "ms": 7,
+   "initial": {
+    "url": "https://zod.dev/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 22103,
+     "hash": "f202081cfd47160c",
+     "lone": false
+    },
+    "contentHash": "f202081cfd47160c",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://zod.dev/api?id=refinements",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 110027,
+     "hash": "8c5418aa2a3d9d03",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  },
+  {
+   "docsUrl": "https://nextjs.org/docs",
+   "llmsTxtUrl": "https://nextjs.org/llms.txt",
+   "topic": "caching",
+   "ms": 0,
+   "initial": {
+    "url": "https://nextjs.org/docs/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 52903,
+     "hash": "43a25853d8ad6921",
+     "lone": false
+    },
+    "contentHash": "43a25853d8ad6921",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://nextjs.org/docs/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 52903,
+     "hash": "43a25853d8ad6921",
+     "lone": false
+    },
+    "hasHash": true
+   }
+  },
+  {
+   "docsUrl": "https://react.dev",
+   "llmsTxtUrl": "https://react.dev/llms.txt",
+   "topic": "useEffect",
+   "ms": 3,
+   "initial": {
+    "url": "https://react.dev/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 14639,
+     "hash": "2974ac5a486f7b9b",
+     "lone": false
+    },
+    "contentHash": "2974ac5a486f7b9b",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://react.dev/reference/react/useEffect.md",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 76070,
+     "hash": "e4b3f67508564375",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  },
+  {
+   "docsUrl": "https://www.prisma.io/docs",
+   "llmsTxtUrl": "https://www.prisma.io/docs/llms.txt",
+   "topic": "getting started",
+   "ms": 751,
+   "initial": {
+    "url": "https://www.prisma.io/docs/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 9194,
+     "hash": "7b4880938aedcab5",
+     "lone": false
+    },
+    "contentHash": "7b4880938aedcab5",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://www.prisma.io/docs/getting-started",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 5840,
+     "hash": "775ad3beaf870211",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  },
+  {
+   "docsUrl": "https://orm.drizzle.team/docs",
+   "llmsTxtUrl": "https://orm.drizzle.team/llms.txt",
+   "topic": "overview",
+   "ms": 753,
+   "initial": {
+    "url": "https://orm.drizzle.team/llms.txt",
+    "sourceType": "llms-txt",
+    "content": {
+     "len": 33273,
+     "hash": "133d6205e0bae7dd",
+     "lone": false
+    },
+    "contentHash": "133d6205e0bae7dd",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://orm.drizzle.team/docs/overview",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 7045,
+     "hash": "800611f426bc87af",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  },
+  {
+   "docsUrl": "https://requests.readthedocs.io/en/latest/",
+   "llmsTxtUrl": null,
+   "topic": "contributing",
+   "ms": 1,
+   "initial": {
+    "url": "https://requests.readthedocs.io/en/latest/",
+    "sourceType": "direct",
+    "content": {
+     "len": 14323,
+     "hash": "9c3402ff8b6b71a2",
+     "lone": false
+    },
+    "contentHash": "9c3402ff8b6b71a2",
+    "stamped": true
+   },
+   "result": {
+    "url": "https://requests.readthedocs.io/en/latest/dev/contributing/",
+    "sourceType": "deep-fetch",
+    "content": {
+     "len": 7861,
+     "hash": "f6884cc2c5262f20",
+     "lone": false
+    },
+    "hasHash": false
+   }
+  }
+ ]
+}

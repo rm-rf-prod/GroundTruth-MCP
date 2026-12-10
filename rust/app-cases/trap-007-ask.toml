@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["ask", "héllo wörld"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,220 @@
+{"name":"app-audit-missing-dir","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/none"}}
+{"name":"app-audit-py","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/py-app"}}
+{"name":"app-audit-ts","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app"}}
+{"name":"app-example-004-audit","tool":"gt_audit","args":{"projectPath":"."},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-example-005-scan","tool":"gt_auto_scan","args":{"projectPath":"."},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-scan-py","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/py-app"}}
+{"name":"app-scan-ts","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/ts-app"}}
+{"name":"app-trap-004-audit","tool":"gt_audit","args":{"projectPath":"héllo wörld"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-005-scan","tool":"gt_auto_scan","args":{"projectPath":"héllo wörld"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-032-audit","tool":"gt_audit","args":{"projectPath":"héllo wörld"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-033-audit","tool":"gt_audit","args":{"projectPath":"héllo wörld"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-034-audit","tool":"gt_audit","args":{"projectPath":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-035-scan","tool":"gt_auto_scan","args":{"projectPath":"héllo wörld"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-036-scan","tool":"gt_auto_scan","args":{"projectPath":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-060-audit","tool":"gt_audit","args":{"projectPath":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-061-scan","tool":"gt_auto_scan","args":{"projectPath":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-088-audit","tool":"gt_audit","args":{"projectPath":"👍🏽 thumbs"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-089-audit","tool":"gt_audit","args":{"projectPath":"日本語"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-090-audit","tool":"gt_audit","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-091-scan","tool":"gt_auto_scan","args":{"projectPath":"日本語"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-092-scan","tool":"gt_auto_scan","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-110-audit","tool":"gt_audit","args":{"projectPath":"日本語"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-111-scan","tool":"gt_auto_scan","args":{"projectPath":"日本語"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-138-audit","tool":"gt_audit","args":{"projectPath":"日本語"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-139-audit","tool":"gt_audit","args":{"projectPath":"é"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-140-audit","tool":"gt_audit","args":{"projectPath":"İstanbul"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-141-scan","tool":"gt_auto_scan","args":{"projectPath":"é"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-142-scan","tool":"gt_auto_scan","args":{"projectPath":"İstanbul"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-158-audit","tool":"gt_audit","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-159-scan","tool":"gt_auto_scan","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-186-audit","tool":"gt_audit","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-187-audit","tool":"gt_audit","args":{"projectPath":"straße"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-188-audit","tool":"gt_audit","args":{"projectPath":"ılık ırmak"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-189-scan","tool":"gt_auto_scan","args":{"projectPath":"straße"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-190-scan","tool":"gt_auto_scan","args":{"projectPath":"ılık ırmak"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-206-audit","tool":"gt_audit","args":{"projectPath":"é"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-207-scan","tool":"gt_auto_scan","args":{"projectPath":"é"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-234-audit","tool":"gt_audit","args":{"projectPath":"é"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-235-audit","tool":"gt_audit","args":{"projectPath":"👨‍👩‍👧 family"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-236-audit","tool":"gt_audit","args":{"projectPath":"a b"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-237-scan","tool":"gt_auto_scan","args":{"projectPath":"👨‍👩‍👧 family"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-238-scan","tool":"gt_auto_scan","args":{"projectPath":"a b"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-252-audit","tool":"gt_audit","args":{"projectPath":"İstanbul"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-253-scan","tool":"gt_auto_scan","args":{"projectPath":"İstanbul"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-274-audit","tool":"gt_audit","args":{"projectPath":"İstanbul"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-288-audit","tool":"gt_audit","args":{"projectPath":"straße"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"app-trap-289-scan","tool":"gt_auto_scan","args":{"projectPath":"straße"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}
+{"name":"audit-sites-a-all","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-layout","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["layout"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-performance","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["performance"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-accessibility","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["accessibility"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-security","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["security"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-react","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["react"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-nextjs","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["nextjs"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-typescript","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["typescript"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-node","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["node"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-python","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["python"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-vue","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["vue"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-svelte","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["svelte"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-angular","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["angular"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-testing","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["testing"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-mobile","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["mobile"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-api","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["api"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-css","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["css"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-seo","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["seo"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-i18n","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["i18n"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-pair","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","categories":["security","react"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-all","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-layout","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["layout"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-performance","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["performance"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-accessibility","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["accessibility"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-security","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["security"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-react","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["react"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-nextjs","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["nextjs"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-typescript","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["typescript"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-node","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["node"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-python","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["python"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-vue","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["vue"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-svelte","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["svelte"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-angular","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["angular"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-testing","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["testing"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-mobile","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["mobile"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-api","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["api"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-css","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["css"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-seo","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["seo"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-i18n","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["i18n"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-b-pair","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-b","categories":["security","react"],"maxFiles":200,"tokens":1000}}
+{"name":"audit-sites-a-small","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/sites-a","maxFiles":5,"tokens":8000}}
+{"name":"audit-real-cli","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-cli","tokens":1000}}
+{"name":"audit-real-cli-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-cli","maxFiles":200,"categories":["all"],"tokens":2000}}
+{"name":"audit-real-utils","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-utils","tokens":1000}}
+{"name":"audit-real-utils-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-utils","maxFiles":200,"categories":["all"],"tokens":2000}}
+{"name":"audit-real-tools","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-tools","tokens":1000}}
+{"name":"audit-real-tools-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-tools","maxFiles":200,"categories":["all"],"tokens":2000}}
+{"name":"audit-real-scripts","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-scripts","tokens":1000}}
+{"name":"audit-real-scripts-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-scripts","maxFiles":200,"categories":["all"],"tokens":2000}}
+{"name":"audit-many-1","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/many","maxFiles":1,"tokens":1000}}
+{"name":"audit-many-2","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/many","maxFiles":2,"tokens":1000}}
+{"name":"audit-many-7","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/many","maxFiles":7,"tokens":1000}}
+{"name":"audit-many-30","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/many","maxFiles":30,"tokens":1000}}
+{"name":"audit-many-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/many","maxFiles":200,"tokens":1000}}
+{"name":"audit-order","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order","tokens":1000}}
+{"name":"audit-order-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-skipdirs","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/skipdirs","tokens":1000}}
+{"name":"audit-skipdirs-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/skipdirs","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-deep","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/deep","tokens":1000}}
+{"name":"audit-deep-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/deep","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-overflow","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/overflow","tokens":1000}}
+{"name":"audit-overflow-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/overflow","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-clean","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean","tokens":1000}}
+{"name":"audit-clean-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-empty","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/empty","tokens":1000}}
+{"name":"audit-empty-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/empty","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-comments","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/comments","tokens":1000}}
+{"name":"audit-comments-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/comments","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-linked","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/linked","tokens":1000}}
+{"name":"audit-linked-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/linked","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-encoding","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/encoding","tokens":1000}}
+{"name":"audit-encoding-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/encoding","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-styles","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/styles","tokens":1000}}
+{"name":"audit-styles-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/styles","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-nb","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/nb","tokens":1000}}
+{"name":"audit-nb-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/nb","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-app-cwd","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd","tokens":1000}}
+{"name":"audit-app-cwd-200","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd","maxFiles":200,"categories":["all"],"tokens":1000}}
+{"name":"audit-order-ts-only","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order","categories":["typescript"],"tokens":1000}}
+{"name":"audit-nb-python","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/nb","categories":["python"],"tokens":1000}}
+{"name":"audit-nb-nothing","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/nb","categories":["seo"],"tokens":1000}}
+{"name":"audit-order-none","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order","categories":[],"tokens":1000}}
+{"name":"audit-ts-app-1000","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","tokens":1000}}
+{"name":"audit-ts-app-2000","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","tokens":2000}}
+{"name":"audit-ts-app-4000","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","tokens":4000}}
+{"name":"audit-ts-app-8000","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","tokens":8000}}
+{"name":"audit-py-app-4000","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/py-app"}}
+{"name":"audit-ts-app-defaults","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app"}}
+{"name":"audit-real-cli-defaults","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-cli"}}
+{"name":"audit-page-category-react","tool":"gt_audit","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","categories":["react","nextjs"],"tokens":1500}}
+{"name":"audit-path-etc","tool":"gt_audit","args":{"projectPath":"/etc","tokens":1000}}
+{"name":"scan-path-etc","tool":"gt_auto_scan","args":{"projectPath":"/etc"}}
+{"name":"audit-path-proc","tool":"gt_audit","args":{"projectPath":"/proc/self","tokens":1000}}
+{"name":"scan-path-proc","tool":"gt_auto_scan","args":{"projectPath":"/proc/self"}}
+{"name":"audit-path-root","tool":"gt_audit","args":{"projectPath":"/root/x","tokens":1000}}
+{"name":"scan-path-root","tool":"gt_auto_scan","args":{"projectPath":"/root/x"}}
+{"name":"audit-path-var-log","tool":"gt_audit","args":{"projectPath":"/var/log/x","tokens":1000}}
+{"name":"scan-path-var-log","tool":"gt_auto_scan","args":{"projectPath":"/var/log/x"}}
+{"name":"audit-path-hidden","tool":"gt_audit","args":{"projectPath":"/tmp/gt-no-such-dir/.hidden/x","tokens":1000}}
+{"name":"scan-path-hidden","tool":"gt_auto_scan","args":{"projectPath":"/tmp/gt-no-such-dir/.hidden/x"}}
+{"name":"audit-path-evil-link","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/evil-link","tokens":1000}}
+{"name":"scan-path-evil-link","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/evil-link"}}
+{"name":"audit-path-evil-inside","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/linked/evil","tokens":1000}}
+{"name":"scan-path-evil-inside","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/linked/evil"}}
+{"name":"audit-path-missing","tool":"gt_audit","args":{"projectPath":"/tmp/gt-no-such-dir-zz","tokens":1000}}
+{"name":"scan-path-missing","tool":"gt_auto_scan","args":{"projectPath":"/tmp/gt-no-such-dir-zz"}}
+{"name":"audit-path-file","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean/index.ts","tokens":1000}}
+{"name":"scan-path-file","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean/index.ts"}}
+{"name":"audit-path-dotdot","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order/../clean","tokens":1000}}
+{"name":"scan-path-dotdot","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order/../clean"}}
+{"name":"audit-path-trailing-slash","tool":"gt_audit","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean/","tokens":1000}}
+{"name":"scan-path-trailing-slash","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean/"}}
+{"name":"audit-path-allowed-dot","tool":"gt_audit","args":{"projectPath":"/tmp/gt-no-such-dir/.github","tokens":1000}}
+{"name":"scan-path-allowed-dot","tool":"gt_auto_scan","args":{"projectPath":"/tmp/gt-no-such-dir/.github"}}
+{"name":"audit-path-omitted","tool":"gt_audit","args":{"tokens":1000},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean"}
+{"name":"scan-path-omitted","tool":"gt_auto_scan","args":{},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean"}
+{"name":"audit-path-empty-string","tool":"gt_audit","args":{"projectPath":"","tokens":1000},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/order"}
+{"name":"scan-path-empty-string","tool":"gt_auto_scan","args":{"projectPath":""},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/order"}
+{"name":"audit-path-dot","tool":"gt_audit","args":{"projectPath":".","tokens":1000},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/comments"}
+{"name":"scan-path-dot","tool":"gt_auto_scan","args":{"projectPath":"."},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/comments"}
+{"name":"audit-path-relative","tool":"gt_audit","args":{"projectPath":"styles","tokens":1000},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/order/.."}
+{"name":"scan-path-relative","tool":"gt_auto_scan","args":{"projectPath":"styles"},"cwd":"{RUST}/gt-tools-audit/tests/fixtures/projects/order/.."}
+{"name":"scan-scan-js-many","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-many"}}
+{"name":"scan-scan-js-cached","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached"}}
+{"name":"scan-scan-js-unmatched","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-unmatched"}}
+{"name":"scan-scan-js-skipped","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-skipped"}}
+{"name":"scan-scan-js-bad","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-bad"}}
+{"name":"scan-scan-js-empty","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-empty"}}
+{"name":"scan-scan-js-many-unmatched","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-many-unmatched"}}
+{"name":"scan-scan-lock-npm","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-npm"}}
+{"name":"scan-scan-lock-npm-v1","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-npm-v1"}}
+{"name":"scan-scan-lock-pnpm","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-pnpm"}}
+{"name":"scan-scan-lock-yarn","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-yarn"}}
+{"name":"scan-scan-lock-cargo","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-cargo"}}
+{"name":"scan-scan-lock-poetry","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-poetry"}}
+{"name":"scan-scan-lock-uv","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-uv"}}
+{"name":"scan-scan-lock-go","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-go"}}
+{"name":"scan-scan-py","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-py"}}
+{"name":"scan-scan-rust","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-rust"}}
+{"name":"scan-scan-go","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-go"}}
+{"name":"scan-scan-php","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-php"}}
+{"name":"scan-scan-ruby","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-ruby"}}
+{"name":"scan-scan-java","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-java"}}
+{"name":"scan-scan-gradle","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-gradle"}}
+{"name":"scan-scan-dart","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-dart"}}
+{"name":"scan-scan-deno","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-deno"}}
+{"name":"scan-scan-notebook","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-notebook"}}
+{"name":"scan-scan-multi","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-multi"}}
+{"name":"scan-scan-js-many-security","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-many","topic":"security"}}
+{"name":"scan-scan-js-many-topic-long","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-many","topic":"caching strategies for data fetching and revalidation xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"scan-scan-js-cached-security","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","topic":"security"}}
+{"name":"scan-scan-js-cached-topic-long","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","topic":"caching strategies for data fetching and revalidation xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"scan-scan-lock-npm-security","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-npm","topic":"security"}}
+{"name":"scan-scan-lock-npm-topic-long","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-npm","topic":"caching strategies for data fetching and revalidation xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"scan-scan-py-security","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-py","topic":"security"}}
+{"name":"scan-scan-py-topic-long","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-py","topic":"caching strategies for data fetching and revalidation xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"scan-scan-multi-security","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-multi","topic":"security"}}
+{"name":"scan-scan-multi-topic-long","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-multi","topic":"caching strategies for data fetching and revalidation xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"scan-js-cached-empty-topic","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","topic":""}}
+{"name":"scan-js-cached-1000","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","tokensPerLib":1000}}
+{"name":"scan-js-cached-4000","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","tokensPerLib":4000,"topic":"routing"}}
+{"name":"scan-js-cached-min","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-js-cached","tokensPerLib":500}}
+{"name":"scan-lock-npm-4000","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/scan-lock-npm","tokensPerLib":4000,"topic":"refinements"}}
+{"name":"scan-ts-app","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/ts-app"}}
+{"name":"scan-py-app","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/py-app"}}
+{"name":"scan-ts-app-topic","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/ts-app","topic":"server actions","tokensPerLib":2000}}
+{"name":"scan-py-app-topic","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/fixtures/projects/py-app","topic":"async","tokensPerLib":1000}}
+{"name":"scan-noscan-order","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/order"}}
+{"name":"scan-noscan-empty","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/empty"}}
+{"name":"scan-noscan-clean","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/clean"}}
+{"name":"scan-noscan-real-cli","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/real-cli"}}
+{"name":"scan-noscan-app-cwd","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/app-cwd"}}
+{"name":"scan-noscan-nb","tool":"gt_auto_scan","args":{"projectPath":"{RUST}/gt-tools-audit/tests/fixtures/projects/nb"}}

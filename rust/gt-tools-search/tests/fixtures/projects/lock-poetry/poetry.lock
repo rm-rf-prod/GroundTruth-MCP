@@ -1,0 +1,7 @@
+[[package]]
+name = "fastapi"
+version = "0.115.0"
+
+[[package]]
+name = "requests"
+version = "2.32.3"

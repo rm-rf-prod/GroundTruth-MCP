@@ -1,0 +1,21 @@
+[request]
+method = "DELETE"
+path = "/mcp"
+
+[request.headers]
+host = "127.0.0.1"
+
+[response]
+status = 405
+optional_headers = []
+
+[response.headers]
+allow = "POST"
+content-security-policy = "default-src 'none'; frame-ancestors 'none'"
+content-type = "application/json"
+cross-origin-opener-policy = "same-origin"
+cross-origin-resource-policy = "same-origin"
+referrer-policy = "no-referrer"
+x-content-type-options = "nosniff"
+x-dns-prefetch-control = "off"
+x-frame-options = "DENY"

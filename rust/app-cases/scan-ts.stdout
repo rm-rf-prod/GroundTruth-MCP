@@ -1,0 +1,101 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Project Dependency Scan
+> Path: [CWD]/rust/fixtures/projects/ts-app
+> Topic: latest best practices
+> Found 3 dependencies across 1 file(s)
+> Matched 3 to registry, fetched best practices for 3
+
+**Files scanned:**
+- package.json (4 deps)
+
+
+
+
+---
+## Next.js
+> Source: https://nextjs.org/docs/app/guides
+
+## (overview)
+---
+title: Guides
+description: Learn how to implement common patterns and real-world use cases using Next.js
+url: "https://nextjs.org/docs/app/guides"
+docs_index: /docs/llms.txt
+lastUpdated: 2025-06-11
+---
+
+> For an index of all documentation, see [/docs/llms.txt](/docs/llms.txt).
+
+- [Adopting Partial Prefetching](/docs/app/guides/adopting-partial-prefetching): Learn how to enable Partial Prefetching and what changes for \`\\`.
+- [AI Coding Agents](/docs/app/guides/ai-agents): Learn how Next.js helps AI coding agents use current framework guidance, inspect applications, verify changes, and report issues.
+- [Analytics](/docs/app/guides/analytics): Measure and track page performance using Next.js Speed Insights
+- [Authentication with Cache Components](/docs/app/guides/authentication-with-cache-components): Learn how to read the user session, show authenticated UI without slowing down the page, and cache data derived from the session when Cache Components is enabled.
+- [Authentication](/docs/app/guides/authentication): Learn how to implement authentication in your Next.js application.
+- [Backend for Frontend](/docs/app/guides/backend-for-frontend): Learn how to use Next.js as a backend framework
+- [Background Jobs](/docs/app/guides/background-jobs): Learn when to use \`after\` for best-effort work, and how to use Workflow SDK for durable background jobs and long-running tasks in Next.js.
+- [Building](/docs/app/guides/building): Learn what happens when you run next build and how to read the build output.
+- [Caching (Previous Model)](/docs/app/guides/caching-without-cache-components): Learn how to cache and revalidate data using fetch options, unstable\_cache, and route segment configs for projects not using Cache Components.
+- [CDN Caching](/docs/app/guides/cdn-caching): Learn how CDN caching works with Next.js, including what works today, cache variability,
+
+---
+
+## React
+> Source: https://react.dev/llms.txt
+
+## React Documentation
+
+> The library for web and native user interfaces.
+
+
+
+---
+
+## Zod
+> Source: https://zod.dev/v4/changelog
+
+## Migration guide
+Copy markdown
+This migration guide aims to list the breaking changes in Zod 4 in order of highest to lowest impact. To learn more about the performance enhancements and new features of Zod 4, read the [introductory post](/v4).
+
+```
+npm install zod@^4.0.0
+```
+
+Many of Zod's behaviors and APIs have been made more intuitive and cohesive. The breaking changes described in this document often represent major quality-of-life improvements for Zod users. I strongly recommend reading this guide thoroughly.
+
+
+**Note** — Zod 3 exported a number of undocumented quasi-internal utility types and functions that are not considered part of the public API. Changes to those are not documented here.
+
+
+**Unofficial codemod** — A community-maintained codemod [`zod-v3-to-v4`](https://github.com/nicoespeon/zod-v3-to-v4) is available.
+
+
+
+---
+## deprecates .merge()
+
+
+The `.merge()` method on `ZodObject` has been deprecated in favor of `.extend()`. The `.extend()` method provides the same functionality, avoids ambiguity around strictness inheritance, and has better TypeScript performance.
+
+```
+// .merge (deprecated)
+const ExtendedSchema = BaseSchema.merge(AdditionalSchema);
+ 
+// .extend (recommended)
+const ExtendedSchema = BaseSchema.extend(AdditionalSchema.shape);
+ 
+// or use destructuring (best tsc performance)
+const ExtendedSchema = z.object({
+  ...BaseSchema.shape,
+  ...AdditionalSchema.shape,
+});
+```
+
+**Note**: For even better TypeScript performance, consider using object destructuring instead of `.extend()`. See the [API documentation](/api?id=extend) for more details.
+
+
+
+
+---
+

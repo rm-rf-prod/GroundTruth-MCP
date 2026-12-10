@@ -1,0 +1,3 @@
+useEffect(() => {
+  axios.get('/api');
+}, []);

@@ -1,0 +1,1357 @@
+{"fn":"extractTopic","args":["what's new in react 19"]}
+{"fn":"extractTopic","args":["what's new in react"]}
+{"fn":"removeNoise","args":["how to build a rest api"]}
+{"fn":"removeNoise","args":["what's new in react 19"]}
+{"fn":"removeNoise","args":["handle click events"]}
+{"fn":"removeNoise","args":["handle forms"]}
+{"fn":"removeNoise","args":["set up logging"]}
+{"fn":"removeNoise","args":["deploy to production"]}
+{"fn":"removeNoise","args":["write unit tests"]}
+{"fn":"removeNoise","args":["parse json"]}
+{"fn":"removeNoise","args":["make http requests"]}
+{"fn":"removeNoise","args":["rich text editing"]}
+{"fn":"removeNoise","args":["run async tasks"]}
+{"fn":"removeNoise","args":["schedule jobs"]}
+{"fn":"removeNoise","args":["send emails"]}
+{"fn":"removeNoise","args":["upload files"]}
+{"fn":"removeNoise","args":["resize images"]}
+{"fn":"removeNoise","args":["cache responses"]}
+{"fn":"removeNoise","args":["rate limit requests"]}
+{"fn":"removeNoise","args":["stream responses"]}
+{"fn":"removeNoise","args":["connect to a database"]}
+{"fn":"removeNoise","args":["run migrations"]}
+{"fn":"removeNoise","args":["secure headers"]}
+{"fn":"removeNoise","args":["dark mode toggle"]}
+{"fn":"removeNoise","args":["draw charts"]}
+{"fn":"removeNoise","args":["show maps"]}
+{"fn":"removeNoise","args":["add animations"]}
+{"fn":"removeNoise","args":["state management"]}
+{"fn":"removeNoise","args":["authentication flow"]}
+{"fn":"removeNoise","args":["accept payments"]}
+{"fn":"removeNoise","args":["full text search"]}
+{"fn":"removeNoise","args":["job queues"]}
+{"fn":"removeNoise","args":["websockets realtime"]}
+{"fn":"removeNoise","args":["graphql schema"]}
+{"fn":"removeNoise","args":["testing components"]}
+{"fn":"removeNoise","args":["accessibility audit"]}
+{"fn":"removeNoise","args":["improve performance"]}
+{"fn":"removeNoise","args":["reduce bundle size"]}
+{"fn":"removeNoise","args":["code splitting"]}
+{"fn":"removeNoise","args":["lazy loading images"]}
+{"fn":"removeNoise","args":["server components"]}
+{"fn":"removeNoise","args":["edge functions"]}
+{"fn":"removeNoise","args":["cron jobs"]}
+{"fn":"removeNoise","args":["feature flags"]}
+{"fn":"removeNoise","args":["observability tracing"]}
+{"fn":"removeNoise","args":["collect metrics"]}
+{"fn":"removeNoise","args":["error tracking"]}
+{"fn":"removeNoise","args":["build a docker image"]}
+{"fn":"removeNoise","args":["kubernetes deployment"]}
+{"fn":"removeNoise","args":["terraform module"]}
+{"fn":"removeNoise","args":["ci pipeline"]}
+{"fn":"removeNoise","args":["lint rules"]}
+{"fn":"removeNoise","args":["format code"]}
+{"fn":"removeNoise","args":["type checking"]}
+{"fn":"removeNoise","args":["monorepo setup"]}
+{"fn":"removeNoise","args":["package manager"]}
+{"fn":"removeNoise","args":["virtual environment"]}
+{"fn":"removeNoise","args":["data frames"]}
+{"fn":"removeNoise","args":["plot a chart"]}
+{"fn":"removeNoise","args":["train a model"]}
+{"fn":"removeNoise","args":["fine tune a model"]}
+{"fn":"removeNoise","args":["embeddings"]}
+{"fn":"removeNoise","args":["vector search"]}
+{"fn":"removeNoise","args":["prompt caching"]}
+{"fn":"removeNoise","args":["build agents"]}
+{"fn":"removeNoise","args":["rich console output"]}
+{"fn":"removeNoise","args":["command line arguments"]}
+{"fn":"removeNoise","args":["what's new in react"]}
+{"fn":"removeNoise","args":["progress bar"]}
+{"fn":"removeNoise","args":["date formatting"]}
+{"fn":"removeNoise","args":["generate uuid"]}
+{"fn":"removeNoise","args":["environment variables"]}
+{"fn":"removeNoise","args":["config files"]}
+{"fn":"removeNoise","args":["yaml parsing"]}
+{"fn":"removeNoise","args":["markdown rendering"]}
+{"fn":"removeNoise","args":["syntax highlighting"]}
+{"fn":"removeNoise","args":["pdf generation"]}
+{"fn":"removeNoise","args":["excel export"]}
+{"fn":"removeNoise","args":["csv parsing"]}
+{"fn":"removeNoise","args":["image optimization"]}
+{"fn":"removeNoise","args":["video streaming"]}
+{"fn":"removeNoise","args":["push notifications"]}
+{"fn":"removeNoise","args":["deep links"]}
+{"fn":"removeNoise","args":["camera access"]}
+{"fn":"removeNoise","args":["location tracking"]}
+{"fn":"removeNoise","args":["secure storage"]}
+{"fn":"removeNoise","args":["biometric login"]}
+{"fn":"removeNoise","args":["in-app purchases"]}
+{"fn":"removeNoise","args":["analytics events"]}
+{"fn":"removeNoise","args":["seo sitemap"]}
+{"fn":"removeNoise","args":["translations i18n"]}
+{"fn":"removeNoise","args":["timezones"]}
+{"fn":"removeNoise","args":["background jobs"]}
+{"fn":"removeNoise","args":["retry logic"]}
+{"fn":"removeNoise","args":["circuit breaker"]}
+{"fn":"removeNoise","args":["pagination"]}
+{"fn":"removeNoise","args":["infinite scroll"]}
+{"fn":"removeNoise","args":["virtual list"]}
+{"fn":"removeNoise","args":["drag and drop"]}
+{"fn":"removeNoise","args":["modal dialog"]}
+{"fn":"removeNoise","args":["toast notifications"]}
+{"fn":"removeNoise","args":["tooltip"]}
+{"fn":"removeNoise","args":["date picker"]}
+{"fn":"removeNoise","args":["select dropdown"]}
+{"fn":"removeNoise","args":["form validation"]}
+{"fn":"removeNoise","args":["code editor"]}
+{"fn":"removeNoise","args":["terminal ui"]}
+{"fn":"removeNoise","args":["keyboard shortcuts"]}
+{"fn":"removeNoise","args":["clipboard copy"]}
+{"fn":"removeNoise","args":["fetch data"]}
+{"fn":"removeNoise","args":["optimistic updates"]}
+{"fn":"removeNoise","args":["server actions"]}
+{"fn":"removeNoise","args":["middleware"]}
+{"fn":"removeNoise","args":["routing"]}
+{"fn":"removeNoise","args":["redirects"]}
+{"fn":"removeNoise","args":["cookies and sessions"]}
+{"fn":"removeNoise","args":["jwt tokens"]}
+{"fn":"removeNoise","args":["oauth login"]}
+{"fn":"removeNoise","args":["passkeys"]}
+{"fn":"removeNoise","args":["row level security"]}
+{"fn":"removeNoise","args":["transactions"]}
+{"fn":"removeNoise","args":["database indexes"]}
+{"fn":"removeNoise","args":["replication"]}
+{"fn":"removeNoise","args":["backups"]}
+{"fn":"removeNoise","args":["connection pooling"]}
+{"fn":"removeNoise","args":["orm relations"]}
+{"fn":"removeNoise","args":["query builder"]}
+{"fn":"removeNoise","args":["seed data"]}
+{"fn":"removeNoise","args":["mocking"]}
+{"fn":"removeNoise","args":["snapshot tests"]}
+{"fn":"removeNoise","args":["end to end tests"]}
+{"fn":"removeNoise","args":["load testing"]}
+{"fn":"removeNoise","args":["benchmarks"]}
+{"fn":"removeNoise","args":["profiling memory leaks"]}
+{"fn":"removeNoise","args":["hot reload"]}
+{"fn":"removeNoise","args":["tree shaking"]}
+{"fn":"removeNoise","args":["source maps"]}
+{"fn":"removeNoise","args":["web workers"]}
+{"fn":"removeNoise","args":["service workers offline"]}
+{"fn":"removeNoise","args":["webassembly"]}
+{"fn":"removeNoise","args":["canvas drawing"]}
+{"fn":"removeNoise","args":["3d scene"]}
+{"fn":"removeNoise","args":["physics engine"]}
+{"fn":"removeNoise","args":["game loop"]}
+{"fn":"removeNoise","args":["shaders"]}
+{"fn":"removeNoise","args":["scroll animation"]}
+{"fn":"removeNoise","args":["page transitions"]}
+{"fn":"removeNoise","args":["spring physics"]}
+{"fn":"removeNoise","args":["gestures swipe"]}
+{"fn":"removeNoise","args":["carousel slider"]}
+{"fn":"removeNoise","args":["tabs and accordion"]}
+{"fn":"removeNoise","args":["data grid"]}
+{"fn":"removeNoise","args":["tree view"]}
+{"fn":"removeNoise","args":["skeleton loader"]}
+{"fn":"removeNoise","args":["error boundary"]}
+{"fn":"removeNoise","args":["suspense streaming"]}
+{"fn":"removeNoise","args":["static export"]}
+{"fn":"removeNoise","args":["message queue"]}
+{"fn":"removeNoise","args":["event sourcing"]}
+{"fn":"removeNoise","args":["workflow engine"]}
+{"fn":"removeNoise","args":["state machine"]}
+{"fn":"removeNoise","args":["concurrency threads"]}
+{"fn":"removeNoise","args":["async await"]}
+{"fn":"removeNoise","args":["decorators"]}
+{"fn":"removeNoise","args":["dependency injection"]}
+{"fn":"removeNoise","args":["plugins and hooks"]}
+{"fn":"removeNoise","args":["signals reactivity"]}
+{"fn":"removeNoise","args":["observables streams"]}
+{"fn":"removeNoise","args":["goroutines channels"]}
+{"fn":"removeNoise","args":["ownership borrowing"]}
+{"fn":"removeNoise","args":["traits and generics"]}
+{"fn":"removeNoise","args":["pattern matching"]}
+{"fn":"removeNoise","args":["null safety"]}
+{"fn":"removeNoise","args":["coroutines"]}
+{"fn":"removeNoise","args":["sealed classes"]}
+{"fn":"removeNoise","args":["serialization protobuf"]}
+{"fn":"removeNoise","args":["grpc service"]}
+{"fn":"removeNoise","args":["http server"]}
+{"fn":"removeNoise","args":["web framework"]}
+{"fn":"removeNoise","args":["template engine"]}
+{"fn":"removeNoise","args":["static site generator"]}
+{"fn":"removeNoise","args":["docs site"]}
+{"fn":"removeNoise","args":["headless cms"]}
+{"fn":"removeNoise","args":["e-commerce checkout"]}
+{"fn":"removeNoise","args":["subscriptions billing"]}
+{"fn":"removeNoise","args":["webhooks"]}
+{"fn":"removeNoise","args":["email templates"]}
+{"fn":"removeNoise","args":["sms messages"]}
+{"fn":"removeNoise","args":["video calls"]}
+{"fn":"removeNoise","args":["chat app"]}
+{"fn":"removeNoise","args":["realtime collaboration"]}
+{"fn":"removeNoise","args":["sync engine local first"]}
+{"fn":"removeNoise","args":["embedded database"]}
+{"fn":"removeNoise","args":["key value store"]}
+{"fn":"removeNoise","args":["graph database"]}
+{"fn":"removeNoise","args":["time series data"]}
+{"fn":"removeNoise","args":["data warehouse"]}
+{"fn":"removeNoise","args":["stream processing"]}
+{"fn":"removeNoise","args":["notebooks"]}
+{"fn":"removeNoise","args":["dashboards"]}
+{"fn":"removeNoise","args":["alerting"]}
+{"fn":"removeNoise","args":["load balancer"]}
+{"fn":"removeNoise","args":["tls certificates"]}
+{"fn":"removeNoise","args":["secrets management"]}
+{"fn":"removeNoise","args":["single sign on"]}
+{"fn":"removeNoise","args":["audit log"]}
+{"fn":"removeNoise","args":["cookie consent"]}
+{"fn":"removeNoise","args":["screen reader support"]}
+{"fn":"removeNoise","args":["focus management"]}
+{"fn":"removeNoise","args":["responsive design"]}
+{"fn":"removeNoise","args":["grid layout"]}
+{"fn":"removeNoise","args":["container queries"]}
+{"fn":"removeNoise","args":["css variables"]}
+{"fn":"removeNoise","args":["design tokens"]}
+{"fn":"removeNoise","args":["icons"]}
+{"fn":"removeNoise","args":["fonts and typography"]}
+{"fn":"removeNoise","args":["next.js caching"]}
+{"fn":"removeNoise","args":["tanstack query invalidation"]}
+{"fn":"removeNoise","args":["zod refine"]}
+{"fn":"removeNoise","args":["react native reanimated worklets"]}
+{"fn":"removeNoise","args":["drizzle migrations"]}
+{"fn":"removeNoise","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"removeNoise","args":["marked markdown renderer options"]}
+{"fn":"removeNoise","args":["faker locale"]}
+{"fn":"removeNoise","args":["expo router dynamic routes"]}
+{"fn":"removeNoise","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"removeNoise","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"removeNoise","args":["prisma relations"]}
+{"fn":"removeNoise","args":["tailwind css dark mode"]}
+{"fn":"removeNoise","args":["vite plugin config"]}
+{"fn":"removeNoise","args":["vitest mocking modules"]}
+{"fn":"removeNoise","args":["playwright locators"]}
+{"fn":"removeNoise","args":["svelte runes"]}
+{"fn":"removeNoise","args":["sveltekit form actions"]}
+{"fn":"removeNoise","args":["vue composition api"]}
+{"fn":"removeNoise","args":["nuxt server routes"]}
+{"fn":"removeNoise","args":["astro content collections"]}
+{"fn":"removeNoise","args":["remix loaders"]}
+{"fn":"removeNoise","args":["hono middleware"]}
+{"fn":"removeNoise","args":["express error handling middleware"]}
+{"fn":"removeNoise","args":["fastify plugins"]}
+{"fn":"removeNoise","args":["nestjs guards"]}
+{"fn":"removeNoise","args":["trpc procedures"]}
+{"fn":"removeNoise","args":["zustand persist middleware"]}
+{"fn":"removeNoise","args":["redux toolkit slices"]}
+{"fn":"removeNoise","args":["jotai atoms"]}
+{"fn":"removeNoise","args":["swr revalidation"]}
+{"fn":"removeNoise","args":["react hook form validation"]}
+{"fn":"removeNoise","args":["framer motion layout animations"]}
+{"fn":"removeNoise","args":["gsap scrolltrigger"]}
+{"fn":"removeNoise","args":["three.js shadows"]}
+{"fn":"removeNoise","args":["react three fiber canvas"]}
+{"fn":"removeNoise","args":["storybook interaction tests"]}
+{"fn":"removeNoise","args":["eslint flat config"]}
+{"fn":"removeNoise","args":["biome lint rules"]}
+{"fn":"removeNoise","args":["turborepo remote caching"]}
+{"fn":"removeNoise","args":["pnpm workspaces"]}
+{"fn":"removeNoise","args":["webpack code splitting"]}
+{"fn":"removeNoise","args":["esbuild plugins"]}
+{"fn":"removeNoise","args":["babel preset env"]}
+{"fn":"removeNoise","args":["mocha hooks"]}
+{"fn":"removeNoise","args":["jest snapshot testing"]}
+{"fn":"removeNoise","args":["cypress intercept"]}
+{"fn":"removeNoise","args":["msw handlers"]}
+{"fn":"removeNoise","args":["axios interceptors"]}
+{"fn":"removeNoise","args":["lodash debounce"]}
+{"fn":"removeNoise","args":["date-fns format"]}
+{"fn":"removeNoise","args":["date fns format distance"]}
+{"fn":"removeNoise","args":["socket.io rooms"]}
+{"fn":"removeNoise","args":["mongoose schemas"]}
+{"fn":"removeNoise","args":["sequelize associations"]}
+{"fn":"removeNoise","args":["knex migrations"]}
+{"fn":"removeNoise","args":["kysely joins"]}
+{"fn":"removeNoise","args":["stripe webhooks"]}
+{"fn":"removeNoise","args":["clerk middleware"]}
+{"fn":"removeNoise","args":["supabase row level security"]}
+{"fn":"removeNoise","args":["firebase auth"]}
+{"fn":"removeNoise","args":["langchain retrievers"]}
+{"fn":"removeNoise","args":["sass mixins"]}
+{"fn":"removeNoise","args":["bootstrap 5 navbar"]}
+{"fn":"removeNoise","args":["emotion css prop"]}
+{"fn":"removeNoise","args":["mermaid sequence diagram"]}
+{"fn":"removeNoise","args":["monaco editor themes"]}
+{"fn":"removeNoise","args":["commander subcommands"]}
+{"fn":"removeNoise","args":["tsx watch mode typescript"]}
+{"fn":"removeNoise","args":["h3 framework routing"]}
+{"fn":"removeNoise","args":["ofetch retry"]}
+{"fn":"removeNoise","args":["inertia.js react adapter"]}
+{"fn":"removeNoise","args":["livewire components"]}
+{"fn":"removeNoise","args":["renovate config presets"]}
+{"fn":"removeNoise","args":["envoy proxy filters"]}
+{"fn":"removeNoise","args":["aspire dashboard"]}
+{"fn":"removeNoise","args":["testcontainers postgres module"]}
+{"fn":"removeNoise","args":["babylon.js scene setup"]}
+{"fn":"removeNoise","args":["react native permissions camera"]}
+{"fn":"removeNoise","args":["rn permissions request"]}
+{"fn":"removeNoise","args":["python click options"]}
+{"fn":"removeNoise","args":["pillow resize image"]}
+{"fn":"removeNoise","args":["uv lockfile"]}
+{"fn":"removeNoise","args":["ray serve deployment"]}
+{"fn":"removeNoise","args":["fastapi dependency injection"]}
+{"fn":"removeNoise","args":["django select_related vs prefetch_related"]}
+{"fn":"removeNoise","args":["flask blueprints"]}
+{"fn":"removeNoise","args":["pydantic validators"]}
+{"fn":"removeNoise","args":["sqlalchemy async sessions"]}
+{"fn":"removeNoise","args":["celery beat schedule"]}
+{"fn":"removeNoise","args":["httpx async client"]}
+{"fn":"removeNoise","args":["requests session retries in python"]}
+{"fn":"removeNoise","args":["numpy broadcasting"]}
+{"fn":"removeNoise","args":["pandas groupby"]}
+{"fn":"removeNoise","args":["polars lazy frames"]}
+{"fn":"removeNoise","args":["pytest fixtures"]}
+{"fn":"removeNoise","args":["ruff lint rules"]}
+{"fn":"removeNoise","args":["mypy strict mode"]}
+{"fn":"removeNoise","args":["poetry lock file"]}
+{"fn":"removeNoise","args":["rich progress bar in python"]}
+{"fn":"removeNoise","args":["textual widgets"]}
+{"fn":"removeNoise","args":["spacy named entity recognition"]}
+{"fn":"removeNoise","args":["hypothesis property based testing"]}
+{"fn":"removeNoise","args":["scrapy spiders"]}
+{"fn":"removeNoise","args":["streamlit session state"]}
+{"fn":"removeNoise","args":["matplotlib subplots"]}
+{"fn":"removeNoise","args":["scikit-learn pipelines"]}
+{"fn":"removeNoise","args":["pytorch dataloader"]}
+{"fn":"removeNoise","args":["langgraph checkpoints"]}
+{"fn":"removeNoise","args":["dspy signatures"]}
+{"fn":"removeNoise","args":["jupyter notebook extensions"]}
+{"fn":"removeNoise","args":["airflow dags"]}
+{"fn":"removeNoise","args":["dagster assets"]}
+{"fn":"removeNoise","args":["duckdb parquet"]}
+{"fn":"removeNoise","args":["xgboost early stopping"]}
+{"fn":"removeNoise","args":["pre-commit hooks"]}
+{"fn":"removeNoise","args":["precommit hooks config"]}
+{"fn":"removeNoise","args":["modal gpu functions"]}
+{"fn":"removeNoise","args":["browser-use python agent"]}
+{"fn":"removeNoise","args":["peft lora adapters"]}
+{"fn":"removeNoise","args":["unsloth fine tuning"]}
+{"fn":"removeNoise","args":["ty type checker"]}
+{"fn":"removeNoise","args":["xai grok api"]}
+{"fn":"removeNoise","args":["strands agents sdk"]}
+{"fn":"removeNoise","args":["stagehand browser automation"]}
+{"fn":"removeNoise","args":["braintrust evals"]}
+{"fn":"removeNoise","args":["openrouter model routing"]}
+{"fn":"removeNoise","args":["ollama modelfile"]}
+{"fn":"removeNoise","args":["vllm tensor parallel"]}
+{"fn":"removeNoise","args":["litellm proxy"]}
+{"fn":"removeNoise","args":["langfuse prompt management"]}
+{"fn":"removeNoise","args":["elastic python client"]}
+{"fn":"removeNoise","args":["postgres vector similarity"]}
+{"fn":"removeNoise","args":["rust tokio spawn a task"]}
+{"fn":"removeNoise","args":["serde derive"]}
+{"fn":"removeNoise","args":["axum extractors"]}
+{"fn":"removeNoise","args":["clap derive macros"]}
+{"fn":"removeNoise","args":["reqwest json body"]}
+{"fn":"removeNoise","args":["sqlx compile time checks"]}
+{"fn":"removeNoise","args":["tracing subscriber in rust"]}
+{"fn":"removeNoise","args":["gin middleware in golang"]}
+{"fn":"removeNoise","args":["gorm associations"]}
+{"fn":"removeNoise","args":["cobra commands"]}
+{"fn":"removeNoise","args":["chi router middleware go"]}
+{"fn":"removeNoise","args":["echo framework go"]}
+{"fn":"removeNoise","args":["spring boot actuator"]}
+{"fn":"removeNoise","args":["hibernate lazy loading"]}
+{"fn":"removeNoise","args":["junit parameterized tests"]}
+{"fn":"removeNoise","args":["ktor routing"]}
+{"fn":"removeNoise","args":["quarkus native image"]}
+{"fn":"removeNoise","args":["mockito spy"]}
+{"fn":"removeNoise","args":["maven dependency management"]}
+{"fn":"removeNoise","args":["gradle kotlin dsl"]}
+{"fn":"removeNoise","args":["kotlin coroutines flow"]}
+{"fn":"removeNoise","args":["kmp shared module"]}
+{"fn":"removeNoise","args":["polly retry policy c#"]}
+{"fn":"removeNoise","args":["serilog sinks"]}
+{"fn":"removeNoise","args":["xunit theory data"]}
+{"fn":"removeNoise","args":["efcore migrations"]}
+{"fn":"removeNoise","args":["asp.net core minimal apis"]}
+{"fn":"removeNoise","args":["rails active record callbacks"]}
+{"fn":"removeNoise","args":["sidekiq retries"]}
+{"fn":"removeNoise","args":["rspec matchers"]}
+{"fn":"removeNoise","args":["ruby blocks and procs"]}
+{"fn":"removeNoise","args":["laravel eloquent relationships"]}
+{"fn":"removeNoise","args":["guzzle middleware"]}
+{"fn":"removeNoise","args":["composer autoload"]}
+{"fn":"removeNoise","args":["phpunit data providers"]}
+{"fn":"removeNoise","args":["elixir genserver"]}
+{"fn":"removeNoise","args":["oban jobs"]}
+{"fn":"removeNoise","args":["flutter widgets"]}
+{"fn":"removeNoise","args":["riverpod providers"]}
+{"fn":"removeNoise","args":["dart null safety"]}
+{"fn":"removeNoise","args":["swift concurrency actors"]}
+{"fn":"removeNoise","args":["swiftui navigation stack"]}
+{"fn":"removeNoise","args":["alamofire request interceptors"]}
+{"fn":"removeNoise","args":["hugo shortcodes"]}
+{"fn":"removeNoise","args":["redis streams"]}
+{"fn":"removeNoise","args":["postgres jsonb indexes"]}
+{"fn":"removeNoise","args":["kafka consumer groups"]}
+{"fn":"removeNoise","args":["rabbitmq dead letter queues"]}
+{"fn":"removeNoise","args":["pika blocking connection"]}
+{"fn":"removeNoise","args":["nginx reverse proxy"]}
+{"fn":"removeNoise","args":["grafana dashboards"]}
+{"fn":"removeNoise","args":["prometheus alerting rules"]}
+{"fn":"removeNoise","args":["opentofu providers"]}
+{"fn":"removeNoise","args":["tofu state encryption"]}
+{"fn":"removeNoise","args":["iceberg table partitioning"]}
+{"fn":"removeNoise","args":["elasticsearch index mappings"]}
+{"fn":"removeNoise","args":["valkey cluster"]}
+{"fn":"removeNoise","args":["clickhouse materialized views"]}
+{"fn":"removeNoise","args":["sqlite wal mode"]}
+{"fn":"removeNoise","args":["helm chart values"]}
+{"fn":"removeNoise","args":["pulumi stacks"]}
+{"fn":"removeNoise","args":["ansible playbooks"]}
+{"fn":"removeNoise","args":["neo4j cypher queries"]}
+{"fn":"removeNoise","args":["keycloak realms"]}
+{"fn":"removeNoise","args":["temporal workflows typescript"]}
+{"fn":"removeNoise","args":["inngest functions"]}
+{"fn":"removeNoise","args":["pocketbase collections"]}
+{"fn":"removeNoise","args":["convex mutations"]}
+{"fn":"removeNoise","args":["mlflow tracking"]}
+{"fn":"removeNoise","args":["wandb sweeps"]}
+{"fn":"removeNoise","args":["what's new in next"]}
+{"fn":"removeNoise","args":["docs for spring"]}
+{"fn":"removeNoise","args":["click library for cli args"]}
+{"fn":"removeNoise","args":["use the `rich` package for tables"]}
+{"fn":"removeNoise","args":["How do I use Click groups"]}
+{"fn":"removeNoise","args":["help me migrate next from 14 to 15"]}
+{"fn":"removeNoise","args":["upgrade to react 19"]}
+{"fn":"removeNoise","args":["next15 app router"]}
+{"fn":"removeNoise","args":["vue3 composition api"]}
+{"fn":"removeNoise","args":["kubernetes docs"]}
+{"fn":"removeNoise","args":["jwt best practices"]}
+{"fn":"removeNoise","args":["cron jobs in node"]}
+{"fn":"removeNoise","args":["spring framework transactions"]}
+{"fn":"removeNoise","args":["hey api openapi client"]}
+{"fn":"removeNoise","args":["warm up"]}
+{"fn":"removeNoise","args":["click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click cl"]}
+{"fn":"removeNoise","args":["rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text "]}
+{"fn":"removeNoise","args":["Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Cl"]}
+{"fn":"removeNoise","args":["next steps for the deploy"]}
+{"fn":"removeNoise","args":["click options in python"]}
+{"fn":"removeNoise","args":["click handlers in typescript"]}
+{"fn":"removeNoise","args":["tables with `rich`"]}
+{"fn":"removeNoise","args":["Click events are not firing"]}
+{"fn":"removeNoise","args":["the click library for cli args"]}
+{"fn":"removeNoise","args":["effect-ts layers"]}
+{"fn":"removeNoise","args":["groundtruth this project"]}
+{"fn":"removeNoise","args":["zod with react"]}
+{"fn":"removeNoise","args":["prisma with postgresql"]}
+{"fn":"removeNoise","args":["jest mocks in react"]}
+{"fn":"removeNoise","args":["drizzle with postgres"]}
+{"fn":"removeNoise","args":["next js app router"]}
+{"fn":"removeNoise","args":["react constructor toString __proto__"]}
+{"fn":"renderRoutingTable","args":[]}
+{"fn":"residualTopic","args":["what's new in react 19",["react","what's new","new in"]]}
+{"fn":"residualTopic","args":["what's new in react",["react","what's new","new in"]]}
+{"fn":"stripNoise","args":["how to build a rest api"]}
+{"fn":"stripNoise","args":["what's new in react 19"]}
+{"fn":"stripNoise","args":["handle click events"]}
+{"fn":"stripNoise","args":["handle forms"]}
+{"fn":"stripNoise","args":["set up logging"]}
+{"fn":"stripNoise","args":["deploy to production"]}
+{"fn":"stripNoise","args":["write unit tests"]}
+{"fn":"stripNoise","args":["parse json"]}
+{"fn":"stripNoise","args":["make http requests"]}
+{"fn":"stripNoise","args":["rich text editing"]}
+{"fn":"stripNoise","args":["run async tasks"]}
+{"fn":"stripNoise","args":["schedule jobs"]}
+{"fn":"stripNoise","args":["send emails"]}
+{"fn":"stripNoise","args":["upload files"]}
+{"fn":"stripNoise","args":["resize images"]}
+{"fn":"stripNoise","args":["cache responses"]}
+{"fn":"stripNoise","args":["rate limit requests"]}
+{"fn":"stripNoise","args":["stream responses"]}
+{"fn":"stripNoise","args":["connect to a database"]}
+{"fn":"stripNoise","args":["run migrations"]}
+{"fn":"stripNoise","args":["secure headers"]}
+{"fn":"stripNoise","args":["dark mode toggle"]}
+{"fn":"stripNoise","args":["draw charts"]}
+{"fn":"stripNoise","args":["show maps"]}
+{"fn":"stripNoise","args":["add animations"]}
+{"fn":"stripNoise","args":["state management"]}
+{"fn":"stripNoise","args":["authentication flow"]}
+{"fn":"stripNoise","args":["accept payments"]}
+{"fn":"stripNoise","args":["full text search"]}
+{"fn":"stripNoise","args":["job queues"]}
+{"fn":"stripNoise","args":["websockets realtime"]}
+{"fn":"stripNoise","args":["graphql schema"]}
+{"fn":"stripNoise","args":["testing components"]}
+{"fn":"stripNoise","args":["accessibility audit"]}
+{"fn":"stripNoise","args":["improve performance"]}
+{"fn":"stripNoise","args":["reduce bundle size"]}
+{"fn":"stripNoise","args":["code splitting"]}
+{"fn":"stripNoise","args":["lazy loading images"]}
+{"fn":"stripNoise","args":["server components"]}
+{"fn":"stripNoise","args":["edge functions"]}
+{"fn":"stripNoise","args":["cron jobs"]}
+{"fn":"stripNoise","args":["feature flags"]}
+{"fn":"stripNoise","args":["observability tracing"]}
+{"fn":"stripNoise","args":["collect metrics"]}
+{"fn":"stripNoise","args":["error tracking"]}
+{"fn":"stripNoise","args":["build a docker image"]}
+{"fn":"stripNoise","args":["kubernetes deployment"]}
+{"fn":"stripNoise","args":["terraform module"]}
+{"fn":"stripNoise","args":["ci pipeline"]}
+{"fn":"stripNoise","args":["lint rules"]}
+{"fn":"stripNoise","args":["format code"]}
+{"fn":"stripNoise","args":["type checking"]}
+{"fn":"stripNoise","args":["monorepo setup"]}
+{"fn":"stripNoise","args":["package manager"]}
+{"fn":"stripNoise","args":["virtual environment"]}
+{"fn":"stripNoise","args":["data frames"]}
+{"fn":"stripNoise","args":["plot a chart"]}
+{"fn":"stripNoise","args":["train a model"]}
+{"fn":"stripNoise","args":["fine tune a model"]}
+{"fn":"stripNoise","args":["embeddings"]}
+{"fn":"stripNoise","args":["vector search"]}
+{"fn":"stripNoise","args":["prompt caching"]}
+{"fn":"stripNoise","args":["build agents"]}
+{"fn":"stripNoise","args":["rich console output"]}
+{"fn":"stripNoise","args":["what's new in react"]}
+{"fn":"stripNoise","args":["command line arguments"]}
+{"fn":"stripNoise","args":["progress bar"]}
+{"fn":"stripNoise","args":["date formatting"]}
+{"fn":"stripNoise","args":["generate uuid"]}
+{"fn":"stripNoise","args":["environment variables"]}
+{"fn":"stripNoise","args":["config files"]}
+{"fn":"stripNoise","args":["yaml parsing"]}
+{"fn":"stripNoise","args":["markdown rendering"]}
+{"fn":"stripNoise","args":["syntax highlighting"]}
+{"fn":"stripNoise","args":["pdf generation"]}
+{"fn":"stripNoise","args":["excel export"]}
+{"fn":"stripNoise","args":["csv parsing"]}
+{"fn":"stripNoise","args":["image optimization"]}
+{"fn":"stripNoise","args":["video streaming"]}
+{"fn":"stripNoise","args":["push notifications"]}
+{"fn":"stripNoise","args":["deep links"]}
+{"fn":"stripNoise","args":["camera access"]}
+{"fn":"stripNoise","args":["location tracking"]}
+{"fn":"stripNoise","args":["secure storage"]}
+{"fn":"stripNoise","args":["biometric login"]}
+{"fn":"stripNoise","args":["in-app purchases"]}
+{"fn":"stripNoise","args":["analytics events"]}
+{"fn":"stripNoise","args":["seo sitemap"]}
+{"fn":"stripNoise","args":["translations i18n"]}
+{"fn":"stripNoise","args":["timezones"]}
+{"fn":"stripNoise","args":["background jobs"]}
+{"fn":"stripNoise","args":["retry logic"]}
+{"fn":"stripNoise","args":["circuit breaker"]}
+{"fn":"stripNoise","args":["pagination"]}
+{"fn":"stripNoise","args":["infinite scroll"]}
+{"fn":"stripNoise","args":["virtual list"]}
+{"fn":"stripNoise","args":["drag and drop"]}
+{"fn":"stripNoise","args":["modal dialog"]}
+{"fn":"stripNoise","args":["toast notifications"]}
+{"fn":"stripNoise","args":["tooltip"]}
+{"fn":"stripNoise","args":["date picker"]}
+{"fn":"stripNoise","args":["select dropdown"]}
+{"fn":"stripNoise","args":["form validation"]}
+{"fn":"stripNoise","args":["code editor"]}
+{"fn":"stripNoise","args":["terminal ui"]}
+{"fn":"stripNoise","args":["keyboard shortcuts"]}
+{"fn":"stripNoise","args":["clipboard copy"]}
+{"fn":"stripNoise","args":["fetch data"]}
+{"fn":"stripNoise","args":["optimistic updates"]}
+{"fn":"stripNoise","args":["server actions"]}
+{"fn":"stripNoise","args":["middleware"]}
+{"fn":"stripNoise","args":["routing"]}
+{"fn":"stripNoise","args":["redirects"]}
+{"fn":"stripNoise","args":["cookies and sessions"]}
+{"fn":"stripNoise","args":["jwt tokens"]}
+{"fn":"stripNoise","args":["oauth login"]}
+{"fn":"stripNoise","args":["passkeys"]}
+{"fn":"stripNoise","args":["row level security"]}
+{"fn":"stripNoise","args":["transactions"]}
+{"fn":"stripNoise","args":["database indexes"]}
+{"fn":"stripNoise","args":["replication"]}
+{"fn":"stripNoise","args":["backups"]}
+{"fn":"stripNoise","args":["connection pooling"]}
+{"fn":"stripNoise","args":["orm relations"]}
+{"fn":"stripNoise","args":["query builder"]}
+{"fn":"stripNoise","args":["seed data"]}
+{"fn":"stripNoise","args":["mocking"]}
+{"fn":"stripNoise","args":["snapshot tests"]}
+{"fn":"stripNoise","args":["end to end tests"]}
+{"fn":"stripNoise","args":["load testing"]}
+{"fn":"stripNoise","args":["benchmarks"]}
+{"fn":"stripNoise","args":["profiling memory leaks"]}
+{"fn":"stripNoise","args":["hot reload"]}
+{"fn":"stripNoise","args":["tree shaking"]}
+{"fn":"stripNoise","args":["source maps"]}
+{"fn":"stripNoise","args":["web workers"]}
+{"fn":"stripNoise","args":["service workers offline"]}
+{"fn":"stripNoise","args":["webassembly"]}
+{"fn":"stripNoise","args":["canvas drawing"]}
+{"fn":"stripNoise","args":["3d scene"]}
+{"fn":"stripNoise","args":["physics engine"]}
+{"fn":"stripNoise","args":["game loop"]}
+{"fn":"stripNoise","args":["shaders"]}
+{"fn":"stripNoise","args":["scroll animation"]}
+{"fn":"stripNoise","args":["page transitions"]}
+{"fn":"stripNoise","args":["spring physics"]}
+{"fn":"stripNoise","args":["gestures swipe"]}
+{"fn":"stripNoise","args":["carousel slider"]}
+{"fn":"stripNoise","args":["tabs and accordion"]}
+{"fn":"stripNoise","args":["data grid"]}
+{"fn":"stripNoise","args":["tree view"]}
+{"fn":"stripNoise","args":["skeleton loader"]}
+{"fn":"stripNoise","args":["error boundary"]}
+{"fn":"stripNoise","args":["suspense streaming"]}
+{"fn":"stripNoise","args":["static export"]}
+{"fn":"stripNoise","args":["message queue"]}
+{"fn":"stripNoise","args":["event sourcing"]}
+{"fn":"stripNoise","args":["workflow engine"]}
+{"fn":"stripNoise","args":["state machine"]}
+{"fn":"stripNoise","args":["concurrency threads"]}
+{"fn":"stripNoise","args":["async await"]}
+{"fn":"stripNoise","args":["decorators"]}
+{"fn":"stripNoise","args":["dependency injection"]}
+{"fn":"stripNoise","args":["plugins and hooks"]}
+{"fn":"stripNoise","args":["signals reactivity"]}
+{"fn":"stripNoise","args":["observables streams"]}
+{"fn":"stripNoise","args":["goroutines channels"]}
+{"fn":"stripNoise","args":["ownership borrowing"]}
+{"fn":"stripNoise","args":["traits and generics"]}
+{"fn":"stripNoise","args":["pattern matching"]}
+{"fn":"stripNoise","args":["null safety"]}
+{"fn":"stripNoise","args":["coroutines"]}
+{"fn":"stripNoise","args":["sealed classes"]}
+{"fn":"stripNoise","args":["serialization protobuf"]}
+{"fn":"stripNoise","args":["grpc service"]}
+{"fn":"stripNoise","args":["http server"]}
+{"fn":"stripNoise","args":["web framework"]}
+{"fn":"stripNoise","args":["template engine"]}
+{"fn":"stripNoise","args":["static site generator"]}
+{"fn":"stripNoise","args":["docs site"]}
+{"fn":"stripNoise","args":["headless cms"]}
+{"fn":"stripNoise","args":["e-commerce checkout"]}
+{"fn":"stripNoise","args":["subscriptions billing"]}
+{"fn":"stripNoise","args":["webhooks"]}
+{"fn":"stripNoise","args":["email templates"]}
+{"fn":"stripNoise","args":["sms messages"]}
+{"fn":"stripNoise","args":["video calls"]}
+{"fn":"stripNoise","args":["chat app"]}
+{"fn":"stripNoise","args":["realtime collaboration"]}
+{"fn":"stripNoise","args":["sync engine local first"]}
+{"fn":"stripNoise","args":["embedded database"]}
+{"fn":"stripNoise","args":["key value store"]}
+{"fn":"stripNoise","args":["graph database"]}
+{"fn":"stripNoise","args":["time series data"]}
+{"fn":"stripNoise","args":["data warehouse"]}
+{"fn":"stripNoise","args":["stream processing"]}
+{"fn":"stripNoise","args":["notebooks"]}
+{"fn":"stripNoise","args":["dashboards"]}
+{"fn":"stripNoise","args":["alerting"]}
+{"fn":"stripNoise","args":["load balancer"]}
+{"fn":"stripNoise","args":["tls certificates"]}
+{"fn":"stripNoise","args":["secrets management"]}
+{"fn":"stripNoise","args":["single sign on"]}
+{"fn":"stripNoise","args":["audit log"]}
+{"fn":"stripNoise","args":["cookie consent"]}
+{"fn":"stripNoise","args":["screen reader support"]}
+{"fn":"stripNoise","args":["focus management"]}
+{"fn":"stripNoise","args":["responsive design"]}
+{"fn":"stripNoise","args":["grid layout"]}
+{"fn":"stripNoise","args":["container queries"]}
+{"fn":"stripNoise","args":["css variables"]}
+{"fn":"stripNoise","args":["design tokens"]}
+{"fn":"stripNoise","args":["icons"]}
+{"fn":"stripNoise","args":["fonts and typography"]}
+{"fn":"stripNoise","args":["next.js caching"]}
+{"fn":"stripNoise","args":["tanstack query invalidation"]}
+{"fn":"stripNoise","args":["zod refine"]}
+{"fn":"stripNoise","args":["react native reanimated worklets"]}
+{"fn":"stripNoise","args":["drizzle migrations"]}
+{"fn":"stripNoise","args":["how to run drizzle migrations with drizzle-kit"]}
+{"fn":"stripNoise","args":["marked markdown renderer options"]}
+{"fn":"stripNoise","args":["faker locale"]}
+{"fn":"stripNoise","args":["expo router dynamic routes"]}
+{"fn":"stripNoise","args":["how do I clean up a subscription in React useEffect"]}
+{"fn":"stripNoise","args":["tanstack query invalidateQueries after mutation"]}
+{"fn":"stripNoise","args":["prisma relations"]}
+{"fn":"stripNoise","args":["tailwind css dark mode"]}
+{"fn":"stripNoise","args":["vite plugin config"]}
+{"fn":"stripNoise","args":["vitest mocking modules"]}
+{"fn":"stripNoise","args":["playwright locators"]}
+{"fn":"stripNoise","args":["svelte runes"]}
+{"fn":"stripNoise","args":["sveltekit form actions"]}
+{"fn":"stripNoise","args":["vue composition api"]}
+{"fn":"stripNoise","args":["nuxt server routes"]}
+{"fn":"stripNoise","args":["astro content collections"]}
+{"fn":"stripNoise","args":["remix loaders"]}
+{"fn":"stripNoise","args":["hono middleware"]}
+{"fn":"stripNoise","args":["express error handling middleware"]}
+{"fn":"stripNoise","args":["fastify plugins"]}
+{"fn":"stripNoise","args":["nestjs guards"]}
+{"fn":"stripNoise","args":["trpc procedures"]}
+{"fn":"stripNoise","args":["zustand persist middleware"]}
+{"fn":"stripNoise","args":["redux toolkit slices"]}
+{"fn":"stripNoise","args":["jotai atoms"]}
+{"fn":"stripNoise","args":["swr revalidation"]}
+{"fn":"stripNoise","args":["react hook form validation"]}
+{"fn":"stripNoise","args":["framer motion layout animations"]}
+{"fn":"stripNoise","args":["gsap scrolltrigger"]}
+{"fn":"stripNoise","args":["three.js shadows"]}
+{"fn":"stripNoise","args":["react three fiber canvas"]}
+{"fn":"stripNoise","args":["storybook interaction tests"]}
+{"fn":"stripNoise","args":["eslint flat config"]}
+{"fn":"stripNoise","args":["biome lint rules"]}
+{"fn":"stripNoise","args":["turborepo remote caching"]}
+{"fn":"stripNoise","args":["pnpm workspaces"]}
+{"fn":"stripNoise","args":["webpack code splitting"]}
+{"fn":"stripNoise","args":["esbuild plugins"]}
+{"fn":"stripNoise","args":["babel preset env"]}
+{"fn":"stripNoise","args":["mocha hooks"]}
+{"fn":"stripNoise","args":["jest snapshot testing"]}
+{"fn":"stripNoise","args":["cypress intercept"]}
+{"fn":"stripNoise","args":["msw handlers"]}
+{"fn":"stripNoise","args":["axios interceptors"]}
+{"fn":"stripNoise","args":["lodash debounce"]}
+{"fn":"stripNoise","args":["date-fns format"]}
+{"fn":"stripNoise","args":["date fns format distance"]}
+{"fn":"stripNoise","args":["socket.io rooms"]}
+{"fn":"stripNoise","args":["mongoose schemas"]}
+{"fn":"stripNoise","args":["sequelize associations"]}
+{"fn":"stripNoise","args":["knex migrations"]}
+{"fn":"stripNoise","args":["kysely joins"]}
+{"fn":"stripNoise","args":["stripe webhooks"]}
+{"fn":"stripNoise","args":["clerk middleware"]}
+{"fn":"stripNoise","args":["supabase row level security"]}
+{"fn":"stripNoise","args":["firebase auth"]}
+{"fn":"stripNoise","args":["langchain retrievers"]}
+{"fn":"stripNoise","args":["sass mixins"]}
+{"fn":"stripNoise","args":["bootstrap 5 navbar"]}
+{"fn":"stripNoise","args":["emotion css prop"]}
+{"fn":"stripNoise","args":["mermaid sequence diagram"]}
+{"fn":"stripNoise","args":["monaco editor themes"]}
+{"fn":"stripNoise","args":["commander subcommands"]}
+{"fn":"stripNoise","args":["tsx watch mode typescript"]}
+{"fn":"stripNoise","args":["h3 framework routing"]}
+{"fn":"stripNoise","args":["ofetch retry"]}
+{"fn":"stripNoise","args":["inertia.js react adapter"]}
+{"fn":"stripNoise","args":["livewire components"]}
+{"fn":"stripNoise","args":["renovate config presets"]}
+{"fn":"stripNoise","args":["envoy proxy filters"]}
+{"fn":"stripNoise","args":["aspire dashboard"]}
+{"fn":"stripNoise","args":["testcontainers postgres module"]}
+{"fn":"stripNoise","args":["babylon.js scene setup"]}
+{"fn":"stripNoise","args":["react native permissions camera"]}
+{"fn":"stripNoise","args":["rn permissions request"]}
+{"fn":"stripNoise","args":["python click options"]}
+{"fn":"stripNoise","args":["pillow resize image"]}
+{"fn":"stripNoise","args":["uv lockfile"]}
+{"fn":"stripNoise","args":["ray serve deployment"]}
+{"fn":"stripNoise","args":["fastapi dependency injection"]}
+{"fn":"stripNoise","args":["django select_related vs prefetch_related"]}
+{"fn":"stripNoise","args":["flask blueprints"]}
+{"fn":"stripNoise","args":["pydantic validators"]}
+{"fn":"stripNoise","args":["sqlalchemy async sessions"]}
+{"fn":"stripNoise","args":["celery beat schedule"]}
+{"fn":"stripNoise","args":["httpx async client"]}
+{"fn":"stripNoise","args":["requests session retries in python"]}
+{"fn":"stripNoise","args":["numpy broadcasting"]}
+{"fn":"stripNoise","args":["pandas groupby"]}
+{"fn":"stripNoise","args":["polars lazy frames"]}
+{"fn":"stripNoise","args":["pytest fixtures"]}
+{"fn":"stripNoise","args":["ruff lint rules"]}
+{"fn":"stripNoise","args":["mypy strict mode"]}
+{"fn":"stripNoise","args":["poetry lock file"]}
+{"fn":"stripNoise","args":["rich progress bar in python"]}
+{"fn":"stripNoise","args":["textual widgets"]}
+{"fn":"stripNoise","args":["spacy named entity recognition"]}
+{"fn":"stripNoise","args":["hypothesis property based testing"]}
+{"fn":"stripNoise","args":["scrapy spiders"]}
+{"fn":"stripNoise","args":["streamlit session state"]}
+{"fn":"stripNoise","args":["matplotlib subplots"]}
+{"fn":"stripNoise","args":["scikit-learn pipelines"]}
+{"fn":"stripNoise","args":["pytorch dataloader"]}
+{"fn":"stripNoise","args":["langgraph checkpoints"]}
+{"fn":"stripNoise","args":["dspy signatures"]}
+{"fn":"stripNoise","args":["jupyter notebook extensions"]}
+{"fn":"stripNoise","args":["airflow dags"]}
+{"fn":"stripNoise","args":["dagster assets"]}
+{"fn":"stripNoise","args":["duckdb parquet"]}
+{"fn":"stripNoise","args":["xgboost early stopping"]}
+{"fn":"stripNoise","args":["pre-commit hooks"]}
+{"fn":"stripNoise","args":["precommit hooks config"]}
+{"fn":"stripNoise","args":["modal gpu functions"]}
+{"fn":"stripNoise","args":["browser-use python agent"]}
+{"fn":"stripNoise","args":["peft lora adapters"]}
+{"fn":"stripNoise","args":["unsloth fine tuning"]}
+{"fn":"stripNoise","args":["ty type checker"]}
+{"fn":"stripNoise","args":["xai grok api"]}
+{"fn":"stripNoise","args":["strands agents sdk"]}
+{"fn":"stripNoise","args":["stagehand browser automation"]}
+{"fn":"stripNoise","args":["braintrust evals"]}
+{"fn":"stripNoise","args":["openrouter model routing"]}
+{"fn":"stripNoise","args":["ollama modelfile"]}
+{"fn":"stripNoise","args":["vllm tensor parallel"]}
+{"fn":"stripNoise","args":["litellm proxy"]}
+{"fn":"stripNoise","args":["langfuse prompt management"]}
+{"fn":"stripNoise","args":["elastic python client"]}
+{"fn":"stripNoise","args":["postgres vector similarity"]}
+{"fn":"stripNoise","args":["rust tokio spawn a task"]}
+{"fn":"stripNoise","args":["serde derive"]}
+{"fn":"stripNoise","args":["axum extractors"]}
+{"fn":"stripNoise","args":["clap derive macros"]}
+{"fn":"stripNoise","args":["reqwest json body"]}
+{"fn":"stripNoise","args":["sqlx compile time checks"]}
+{"fn":"stripNoise","args":["tracing subscriber in rust"]}
+{"fn":"stripNoise","args":["gin middleware in golang"]}
+{"fn":"stripNoise","args":["gorm associations"]}
+{"fn":"stripNoise","args":["cobra commands"]}
+{"fn":"stripNoise","args":["chi router middleware go"]}
+{"fn":"stripNoise","args":["echo framework go"]}
+{"fn":"stripNoise","args":["spring boot actuator"]}
+{"fn":"stripNoise","args":["hibernate lazy loading"]}
+{"fn":"stripNoise","args":["junit parameterized tests"]}
+{"fn":"stripNoise","args":["ktor routing"]}
+{"fn":"stripNoise","args":["quarkus native image"]}
+{"fn":"stripNoise","args":["mockito spy"]}
+{"fn":"stripNoise","args":["maven dependency management"]}
+{"fn":"stripNoise","args":["gradle kotlin dsl"]}
+{"fn":"stripNoise","args":["kotlin coroutines flow"]}
+{"fn":"stripNoise","args":["kmp shared module"]}
+{"fn":"stripNoise","args":["polly retry policy c#"]}
+{"fn":"stripNoise","args":["serilog sinks"]}
+{"fn":"stripNoise","args":["xunit theory data"]}
+{"fn":"stripNoise","args":["efcore migrations"]}
+{"fn":"stripNoise","args":["asp.net core minimal apis"]}
+{"fn":"stripNoise","args":["rails active record callbacks"]}
+{"fn":"stripNoise","args":["sidekiq retries"]}
+{"fn":"stripNoise","args":["rspec matchers"]}
+{"fn":"stripNoise","args":["ruby blocks and procs"]}
+{"fn":"stripNoise","args":["laravel eloquent relationships"]}
+{"fn":"stripNoise","args":["guzzle middleware"]}
+{"fn":"stripNoise","args":["composer autoload"]}
+{"fn":"stripNoise","args":["phpunit data providers"]}
+{"fn":"stripNoise","args":["elixir genserver"]}
+{"fn":"stripNoise","args":["oban jobs"]}
+{"fn":"stripNoise","args":["flutter widgets"]}
+{"fn":"stripNoise","args":["riverpod providers"]}
+{"fn":"stripNoise","args":["dart null safety"]}
+{"fn":"stripNoise","args":["swift concurrency actors"]}
+{"fn":"stripNoise","args":["swiftui navigation stack"]}
+{"fn":"stripNoise","args":["alamofire request interceptors"]}
+{"fn":"stripNoise","args":["hugo shortcodes"]}
+{"fn":"stripNoise","args":["redis streams"]}
+{"fn":"stripNoise","args":["postgres jsonb indexes"]}
+{"fn":"stripNoise","args":["kafka consumer groups"]}
+{"fn":"stripNoise","args":["rabbitmq dead letter queues"]}
+{"fn":"stripNoise","args":["pika blocking connection"]}
+{"fn":"stripNoise","args":["nginx reverse proxy"]}
+{"fn":"stripNoise","args":["grafana dashboards"]}
+{"fn":"stripNoise","args":["prometheus alerting rules"]}
+{"fn":"stripNoise","args":["opentofu providers"]}
+{"fn":"stripNoise","args":["tofu state encryption"]}
+{"fn":"stripNoise","args":["iceberg table partitioning"]}
+{"fn":"stripNoise","args":["elasticsearch index mappings"]}
+{"fn":"stripNoise","args":["valkey cluster"]}
+{"fn":"stripNoise","args":["clickhouse materialized views"]}
+{"fn":"stripNoise","args":["sqlite wal mode"]}
+{"fn":"stripNoise","args":["helm chart values"]}
+{"fn":"stripNoise","args":["pulumi stacks"]}
+{"fn":"stripNoise","args":["ansible playbooks"]}
+{"fn":"stripNoise","args":["neo4j cypher queries"]}
+{"fn":"stripNoise","args":["keycloak realms"]}
+{"fn":"stripNoise","args":["temporal workflows typescript"]}
+{"fn":"stripNoise","args":["inngest functions"]}
+{"fn":"stripNoise","args":["pocketbase collections"]}
+{"fn":"stripNoise","args":["convex mutations"]}
+{"fn":"stripNoise","args":["mlflow tracking"]}
+{"fn":"stripNoise","args":["wandb sweeps"]}
+{"fn":"stripNoise","args":["what's new in next"]}
+{"fn":"stripNoise","args":["docs for spring"]}
+{"fn":"stripNoise","args":["click library for cli args"]}
+{"fn":"stripNoise","args":["use the `rich` package for tables"]}
+{"fn":"stripNoise","args":["How do I use Click groups"]}
+{"fn":"stripNoise","args":["help me migrate next from 14 to 15"]}
+{"fn":"stripNoise","args":["upgrade to react 19"]}
+{"fn":"stripNoise","args":["next15 app router"]}
+{"fn":"stripNoise","args":["vue3 composition api"]}
+{"fn":"stripNoise","args":["kubernetes docs"]}
+{"fn":"stripNoise","args":["jwt best practices"]}
+{"fn":"stripNoise","args":["cron jobs in node"]}
+{"fn":"stripNoise","args":["spring framework transactions"]}
+{"fn":"stripNoise","args":["hey api openapi client"]}
+{"fn":"stripNoise","args":["warm up"]}
+{"fn":"stripNoise","args":["click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click cl"]}
+{"fn":"stripNoise","args":["rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text "]}
+{"fn":"stripNoise","args":["Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Click Cl"]}
+{"fn":"stripNoise","args":["next steps for the deploy"]}
+{"fn":"stripNoise","args":["click options in python"]}
+{"fn":"stripNoise","args":["click handlers in typescript"]}
+{"fn":"stripNoise","args":["tables with `rich`"]}
+{"fn":"stripNoise","args":["Click events are not firing"]}
+{"fn":"stripNoise","args":["the click library for cli args"]}
+{"fn":"stripNoise","args":["effect-ts layers"]}
+{"fn":"stripNoise","args":["groundtruth this project"]}
+{"fn":"stripNoise","args":["zod with react"]}
+{"fn":"stripNoise","args":["prisma with postgresql"]}
+{"fn":"stripNoise","args":["jest mocks in react"]}
+{"fn":"stripNoise","args":["drizzle with postgres"]}
+{"fn":"stripNoise","args":["next js app router"]}
+{"fn":"stripNoise","args":["react constructor toString __proto__"]}
+{"fn":"tokenize","args":["how to build a rest api"]}
+{"fn":"tokenize","args":["what's new in react 19"]}
+{"fn":"tokenize","args":["handle click events"]}
+{"fn":"tokenize","args":["handle forms"]}
+{"fn":"tokenize","args":["set up logging"]}
+{"fn":"tokenize","args":["deploy to production"]}
+{"fn":"tokenize","args":["write unit tests"]}
+{"fn":"tokenize","args":["parse json"]}
+{"fn":"tokenize","args":["make http requests"]}
+{"fn":"tokenize","args":["rich text editing"]}
+{"fn":"tokenize","args":["async tasks"]}
+{"fn":"tokenize","args":["schedule jobs"]}
+{"fn":"tokenize","args":["send emails"]}
+{"fn":"tokenize","args":["upload files"]}
+{"fn":"tokenize","args":["resize images"]}
+{"fn":"tokenize","args":["cache responses"]}
+{"fn":"tokenize","args":["rate limit requests"]}
+{"fn":"tokenize","args":["stream responses"]}
+{"fn":"tokenize","args":["connect to a database"]}
+{"fn":"tokenize","args":["migrations"]}
+{"fn":"tokenize","args":["secure headers"]}
+{"fn":"tokenize","args":["dark mode toggle"]}
+{"fn":"tokenize","args":["draw charts"]}
+{"fn":"tokenize","args":["show maps"]}
+{"fn":"tokenize","args":["add animations"]}
+{"fn":"tokenize","args":["state management"]}
+{"fn":"tokenize","args":["authentication flow"]}
+{"fn":"tokenize","args":["accept payments"]}
+{"fn":"tokenize","args":["full text search"]}
+{"fn":"tokenize","args":["job queues"]}
+{"fn":"tokenize","args":["websockets realtime"]}
+{"fn":"tokenize","args":["graphql schema"]}
+{"fn":"tokenize","args":["testing components"]}
+{"fn":"tokenize","args":["accessibility audit"]}
+{"fn":"tokenize","args":["improve performance"]}
+{"fn":"tokenize","args":["reduce bundle size"]}
+{"fn":"tokenize","args":["code splitting"]}
+{"fn":"tokenize","args":["react"]}
+{"fn":"tokenize","args":["lazy loading images"]}
+{"fn":"tokenize","args":["what's new"]}
+{"fn":"tokenize","args":["new in"]}
+{"fn":"tokenize","args":["server components"]}
+{"fn":"tokenize","args":["edge functions"]}
+{"fn":"tokenize","args":["cron jobs"]}
+{"fn":"tokenize","args":["feature flags"]}
+{"fn":"tokenize","args":["observability tracing"]}
+{"fn":"tokenize","args":["collect metrics"]}
+{"fn":"tokenize","args":["error tracking"]}
+{"fn":"tokenize","args":["build a docker image"]}
+{"fn":"tokenize","args":["kubernetes deployment"]}
+{"fn":"tokenize","args":["terraform module"]}
+{"fn":"tokenize","args":["ci pipeline"]}
+{"fn":"tokenize","args":["lint rules"]}
+{"fn":"tokenize","args":["format code"]}
+{"fn":"tokenize","args":["type checking"]}
+{"fn":"tokenize","args":["monorepo setup"]}
+{"fn":"tokenize","args":["package manager"]}
+{"fn":"tokenize","args":["virtual environment"]}
+{"fn":"tokenize","args":["data frames"]}
+{"fn":"tokenize","args":["plot a chart"]}
+{"fn":"tokenize","args":["train a model"]}
+{"fn":"tokenize","args":["fine tune a model"]}
+{"fn":"tokenize","args":["embeddings"]}
+{"fn":"tokenize","args":["vector search"]}
+{"fn":"tokenize","args":["prompt caching"]}
+{"fn":"tokenize","args":["build agents"]}
+{"fn":"tokenize","args":["rich console output"]}
+{"fn":"tokenize","args":["command line arguments"]}
+{"fn":"tokenize","args":["progress bar"]}
+{"fn":"tokenize","args":["date formatting"]}
+{"fn":"tokenize","args":["generate uuid"]}
+{"fn":"tokenize","args":["environment variables"]}
+{"fn":"tokenize","args":["config files"]}
+{"fn":"tokenize","args":["yaml parsing"]}
+{"fn":"tokenize","args":["markdown rendering"]}
+{"fn":"tokenize","args":["syntax highlighting"]}
+{"fn":"tokenize","args":["pdf generation"]}
+{"fn":"tokenize","args":["excel export"]}
+{"fn":"tokenize","args":["csv parsing"]}
+{"fn":"tokenize","args":["image optimization"]}
+{"fn":"tokenize","args":["video streaming"]}
+{"fn":"tokenize","args":["push notifications"]}
+{"fn":"tokenize","args":["deep links"]}
+{"fn":"tokenize","args":["what's new in react"]}
+{"fn":"tokenize","args":["camera access"]}
+{"fn":"tokenize","args":["location tracking"]}
+{"fn":"tokenize","args":["secure storage"]}
+{"fn":"tokenize","args":["biometric login"]}
+{"fn":"tokenize","args":["in-app purchases"]}
+{"fn":"tokenize","args":["analytics events"]}
+{"fn":"tokenize","args":["seo sitemap"]}
+{"fn":"tokenize","args":["translations i18n"]}
+{"fn":"tokenize","args":["timezones"]}
+{"fn":"tokenize","args":["background jobs"]}
+{"fn":"tokenize","args":["retry logic"]}
+{"fn":"tokenize","args":["circuit breaker"]}
+{"fn":"tokenize","args":["pagination"]}
+{"fn":"tokenize","args":["infinite scroll"]}
+{"fn":"tokenize","args":["virtual list"]}
+{"fn":"tokenize","args":["drag and drop"]}
+{"fn":"tokenize","args":["modal dialog"]}
+{"fn":"tokenize","args":["toast notifications"]}
+{"fn":"tokenize","args":["tooltip"]}
+{"fn":"tokenize","args":["date picker"]}
+{"fn":"tokenize","args":["select dropdown"]}
+{"fn":"tokenize","args":["form validation"]}
+{"fn":"tokenize","args":["code editor"]}
+{"fn":"tokenize","args":["terminal ui"]}
+{"fn":"tokenize","args":["keyboard shortcuts"]}
+{"fn":"tokenize","args":["clipboard copy"]}
+{"fn":"tokenize","args":["fetch data"]}
+{"fn":"tokenize","args":["optimistic updates"]}
+{"fn":"tokenize","args":["server actions"]}
+{"fn":"tokenize","args":["middleware"]}
+{"fn":"tokenize","args":["routing"]}
+{"fn":"tokenize","args":["redirects"]}
+{"fn":"tokenize","args":["cookies and sessions"]}
+{"fn":"tokenize","args":["jwt tokens"]}
+{"fn":"tokenize","args":["oauth login"]}
+{"fn":"tokenize","args":["passkeys"]}
+{"fn":"tokenize","args":["row level security"]}
+{"fn":"tokenize","args":["transactions"]}
+{"fn":"tokenize","args":["database indexes"]}
+{"fn":"tokenize","args":["replication"]}
+{"fn":"tokenize","args":["backups"]}
+{"fn":"tokenize","args":["connection pooling"]}
+{"fn":"tokenize","args":["orm relations"]}
+{"fn":"tokenize","args":["query builder"]}
+{"fn":"tokenize","args":["seed data"]}
+{"fn":"tokenize","args":["mocking"]}
+{"fn":"tokenize","args":["snapshot tests"]}
+{"fn":"tokenize","args":["end to end tests"]}
+{"fn":"tokenize","args":["load testing"]}
+{"fn":"tokenize","args":["benchmarks"]}
+{"fn":"tokenize","args":["profiling memory leaks"]}
+{"fn":"tokenize","args":["hot reload"]}
+{"fn":"tokenize","args":["tree shaking"]}
+{"fn":"tokenize","args":["source maps"]}
+{"fn":"tokenize","args":["web workers"]}
+{"fn":"tokenize","args":["service workers offline"]}
+{"fn":"tokenize","args":["webassembly"]}
+{"fn":"tokenize","args":["canvas drawing"]}
+{"fn":"tokenize","args":["3d scene"]}
+{"fn":"tokenize","args":["physics engine"]}
+{"fn":"tokenize","args":["game loop"]}
+{"fn":"tokenize","args":["shaders"]}
+{"fn":"tokenize","args":["scroll animation"]}
+{"fn":"tokenize","args":["page transitions"]}
+{"fn":"tokenize","args":["spring physics"]}
+{"fn":"tokenize","args":["gestures swipe"]}
+{"fn":"tokenize","args":["carousel slider"]}
+{"fn":"tokenize","args":["tabs and accordion"]}
+{"fn":"tokenize","args":["data grid"]}
+{"fn":"tokenize","args":["tree view"]}
+{"fn":"tokenize","args":["skeleton loader"]}
+{"fn":"tokenize","args":["error boundary"]}
+{"fn":"tokenize","args":["suspense streaming"]}
+{"fn":"tokenize","args":["static export"]}
+{"fn":"tokenize","args":["message queue"]}
+{"fn":"tokenize","args":["event sourcing"]}
+{"fn":"tokenize","args":["workflow engine"]}
+{"fn":"tokenize","args":["state machine"]}
+{"fn":"tokenize","args":["concurrency threads"]}
+{"fn":"tokenize","args":["async await"]}
+{"fn":"tokenize","args":["decorators"]}
+{"fn":"tokenize","args":["dependency injection"]}
+{"fn":"tokenize","args":["plugins and hooks"]}
+{"fn":"tokenize","args":["signals reactivity"]}
+{"fn":"tokenize","args":["observables streams"]}
+{"fn":"tokenize","args":["goroutines channels"]}
+{"fn":"tokenize","args":["ownership borrowing"]}
+{"fn":"tokenize","args":["traits and generics"]}
+{"fn":"tokenize","args":["pattern matching"]}
+{"fn":"tokenize","args":["null safety"]}
+{"fn":"tokenize","args":["coroutines"]}
+{"fn":"tokenize","args":["sealed classes"]}
+{"fn":"tokenize","args":["serialization protobuf"]}
+{"fn":"tokenize","args":["grpc service"]}
+{"fn":"tokenize","args":["http server"]}
+{"fn":"tokenize","args":["web framework"]}
+{"fn":"tokenize","args":["template engine"]}
+{"fn":"tokenize","args":["static site generator"]}
+{"fn":"tokenize","args":["docs site"]}
+{"fn":"tokenize","args":["headless cms"]}
+{"fn":"tokenize","args":["e-commerce checkout"]}
+{"fn":"tokenize","args":["subscriptions billing"]}
+{"fn":"tokenize","args":["webhooks"]}
+{"fn":"tokenize","args":["email templates"]}
+{"fn":"tokenize","args":["sms messages"]}
+{"fn":"tokenize","args":["video calls"]}
+{"fn":"tokenize","args":["chat app"]}
+{"fn":"tokenize","args":["realtime collaboration"]}
+{"fn":"tokenize","args":["sync engine local first"]}
+{"fn":"tokenize","args":["embedded database"]}
+{"fn":"tokenize","args":["key value store"]}
+{"fn":"tokenize","args":["graph database"]}
+{"fn":"tokenize","args":["time series data"]}
+{"fn":"tokenize","args":["data warehouse"]}
+{"fn":"tokenize","args":["stream processing"]}
+{"fn":"tokenize","args":["notebooks"]}
+{"fn":"tokenize","args":["dashboards"]}
+{"fn":"tokenize","args":["alerting"]}
+{"fn":"tokenize","args":["load balancer"]}
+{"fn":"tokenize","args":["tls certificates"]}
+{"fn":"tokenize","args":["secrets management"]}
+{"fn":"tokenize","args":["single sign on"]}
+{"fn":"tokenize","args":["audit log"]}
+{"fn":"tokenize","args":["cookie consent"]}
+{"fn":"tokenize","args":["screen reader support"]}
+{"fn":"tokenize","args":["focus management"]}
+{"fn":"tokenize","args":["responsive design"]}
+{"fn":"tokenize","args":["grid layout"]}
+{"fn":"tokenize","args":["container queries"]}
+{"fn":"tokenize","args":["css variables"]}
+{"fn":"tokenize","args":["design tokens"]}
+{"fn":"tokenize","args":["icons"]}
+{"fn":"tokenize","args":["fonts and typography"]}
+{"fn":"tokenize","args":["run async tasks"]}
+{"fn":"tokenize","args":["run migrations"]}
+{"fn":"tokenize","args":["next.js caching"]}
+{"fn":"tokenize","args":["tanstack query invalidation"]}
+{"fn":"tokenize","args":["zod refine"]}
+{"fn":"tokenize","args":["react native reanimated worklets"]}
+{"fn":"tokenize","args":["drizzle migrations"]}
+{"fn":"tokenize","args":["how to drizzle migrations with drizzle-kit"]}
+{"fn":"tokenize","args":["marked markdown renderer options"]}
+{"fn":"tokenize","args":["faker locale"]}
+{"fn":"tokenize","args":["expo router dynamic routes"]}
+{"fn":"tokenize","args":["how do i clean up a subscription in react useeffect"]}
+{"fn":"tokenize","args":["tanstack query invalidatequeries after mutation"]}
+{"fn":"tokenize","args":["prisma relations"]}
+{"fn":"tokenize","args":["tailwind css dark mode"]}
+{"fn":"tokenize","args":["vite plugin config"]}
+{"fn":"tokenize","args":["vitest mocking modules"]}
+{"fn":"tokenize","args":["playwright locators"]}
+{"fn":"tokenize","args":["svelte runes"]}
+{"fn":"tokenize","args":["sveltekit form actions"]}
+{"fn":"tokenize","args":["vue composition api"]}
+{"fn":"tokenize","args":["nuxt server routes"]}
+{"fn":"tokenize","args":["astro content collections"]}
+{"fn":"tokenize","args":["remix loaders"]}
+{"fn":"tokenize","args":["hono middleware"]}
+{"fn":"tokenize","args":["express error handling middleware"]}
+{"fn":"tokenize","args":["fastify plugins"]}
+{"fn":"tokenize","args":["nestjs guards"]}
+{"fn":"tokenize","args":["trpc procedures"]}
+{"fn":"tokenize","args":["zustand persist middleware"]}
+{"fn":"tokenize","args":["redux toolkit slices"]}
+{"fn":"tokenize","args":["jotai atoms"]}
+{"fn":"tokenize","args":["swr revalidation"]}
+{"fn":"tokenize","args":["react hook form validation"]}
+{"fn":"tokenize","args":["framer motion layout animations"]}
+{"fn":"tokenize","args":["gsap scrolltrigger"]}
+{"fn":"tokenize","args":["three.js shadows"]}
+{"fn":"tokenize","args":["react three fiber canvas"]}
+{"fn":"tokenize","args":["storybook interaction tests"]}
+{"fn":"tokenize","args":["eslint flat config"]}
+{"fn":"tokenize","args":["biome lint rules"]}
+{"fn":"tokenize","args":["turborepo remote caching"]}
+{"fn":"tokenize","args":["pnpm workspaces"]}
+{"fn":"tokenize","args":["webpack code splitting"]}
+{"fn":"tokenize","args":["esbuild plugins"]}
+{"fn":"tokenize","args":["babel preset env"]}
+{"fn":"tokenize","args":["mocha hooks"]}
+{"fn":"tokenize","args":["jest snapshot testing"]}
+{"fn":"tokenize","args":["cypress intercept"]}
+{"fn":"tokenize","args":["msw handlers"]}
+{"fn":"tokenize","args":["axios interceptors"]}
+{"fn":"tokenize","args":["lodash debounce"]}
+{"fn":"tokenize","args":["date-fns format"]}
+{"fn":"tokenize","args":["date fns format distance"]}
+{"fn":"tokenize","args":["socket.io rooms"]}
+{"fn":"tokenize","args":["mongoose schemas"]}
+{"fn":"tokenize","args":["sequelize associations"]}
+{"fn":"tokenize","args":["knex migrations"]}
+{"fn":"tokenize","args":["kysely joins"]}
+{"fn":"tokenize","args":["stripe webhooks"]}
+{"fn":"tokenize","args":["clerk middleware"]}
+{"fn":"tokenize","args":["supabase row level security"]}
+{"fn":"tokenize","args":["firebase auth"]}
+{"fn":"tokenize","args":["langchain retrievers"]}
+{"fn":"tokenize","args":["sass mixins"]}
+{"fn":"tokenize","args":["bootstrap 5 navbar"]}
+{"fn":"tokenize","args":["emotion css prop"]}
+{"fn":"tokenize","args":["mermaid sequence diagram"]}
+{"fn":"tokenize","args":["monaco editor themes"]}
+{"fn":"tokenize","args":["commander subcommands"]}
+{"fn":"tokenize","args":["tsx watch mode typescript"]}
+{"fn":"tokenize","args":["h3 framework routing"]}
+{"fn":"tokenize","args":["ofetch retry"]}
+{"fn":"tokenize","args":["inertia.js react adapter"]}
+{"fn":"tokenize","args":["livewire components"]}
+{"fn":"tokenize","args":["renovate config presets"]}
+{"fn":"tokenize","args":["envoy proxy filters"]}
+{"fn":"tokenize","args":["aspire dashboard"]}
+{"fn":"tokenize","args":["testcontainers postgres module"]}
+{"fn":"tokenize","args":["babylon.js scene setup"]}
+{"fn":"tokenize","args":["react native permissions camera"]}
+{"fn":"tokenize","args":["rn permissions request"]}
+{"fn":"tokenize","args":["python click options"]}
+{"fn":"tokenize","args":["pillow resize image"]}
+{"fn":"tokenize","args":["uv lockfile"]}
+{"fn":"tokenize","args":["ray serve deployment"]}
+{"fn":"tokenize","args":["fastapi dependency injection"]}
+{"fn":"tokenize","args":["django select_related vs prefetch_related"]}
+{"fn":"tokenize","args":["flask blueprints"]}
+{"fn":"tokenize","args":["pydantic validators"]}
+{"fn":"tokenize","args":["sqlalchemy async sessions"]}
+{"fn":"tokenize","args":["celery beat schedule"]}
+{"fn":"tokenize","args":["httpx async client"]}
+{"fn":"tokenize","args":["requests session retries in python"]}
+{"fn":"tokenize","args":["numpy broadcasting"]}
+{"fn":"tokenize","args":["pandas groupby"]}
+{"fn":"tokenize","args":["polars lazy frames"]}
+{"fn":"tokenize","args":["pytest fixtures"]}
+{"fn":"tokenize","args":["ruff lint rules"]}
+{"fn":"tokenize","args":["mypy strict mode"]}
+{"fn":"tokenize","args":["poetry lock file"]}
+{"fn":"tokenize","args":["rich progress bar in python"]}
+{"fn":"tokenize","args":["textual widgets"]}
+{"fn":"tokenize","args":["spacy named entity recognition"]}
+{"fn":"tokenize","args":["hypothesis property based testing"]}
+{"fn":"tokenize","args":["scrapy spiders"]}
+{"fn":"tokenize","args":["streamlit session state"]}
+{"fn":"tokenize","args":["matplotlib subplots"]}
+{"fn":"tokenize","args":["scikit-learn pipelines"]}
+{"fn":"tokenize","args":["pytorch dataloader"]}
+{"fn":"tokenize","args":["langgraph checkpoints"]}
+{"fn":"tokenize","args":["dspy signatures"]}
+{"fn":"tokenize","args":["jupyter notebook extensions"]}
+{"fn":"tokenize","args":["airflow dags"]}
+{"fn":"tokenize","args":["dagster assets"]}
+{"fn":"tokenize","args":["duckdb parquet"]}
+{"fn":"tokenize","args":["xgboost early stopping"]}
+{"fn":"tokenize","args":["pre-commit hooks"]}
+{"fn":"tokenize","args":["precommit hooks config"]}
+{"fn":"tokenize","args":["modal gpu functions"]}
+{"fn":"tokenize","args":["browser-use python agent"]}
+{"fn":"tokenize","args":["peft lora adapters"]}
+{"fn":"tokenize","args":["unsloth fine tuning"]}
+{"fn":"tokenize","args":["ty type checker"]}
+{"fn":"tokenize","args":["xai grok api"]}
+{"fn":"tokenize","args":["strands agents sdk"]}
+{"fn":"tokenize","args":["stagehand browser automation"]}
+{"fn":"tokenize","args":["braintrust evals"]}
+{"fn":"tokenize","args":["openrouter model routing"]}
+{"fn":"tokenize","args":["ollama modelfile"]}
+{"fn":"tokenize","args":["vllm tensor parallel"]}
+{"fn":"tokenize","args":["litellm proxy"]}
+{"fn":"tokenize","args":["langfuse prompt management"]}
+{"fn":"tokenize","args":["elastic python client"]}
+{"fn":"tokenize","args":["postgres vector similarity"]}
+{"fn":"tokenize","args":["rust tokio spawn a task"]}
+{"fn":"tokenize","args":["serde derive"]}
+{"fn":"tokenize","args":["axum extractors"]}
+{"fn":"tokenize","args":["clap derive macros"]}
+{"fn":"tokenize","args":["reqwest json body"]}
+{"fn":"tokenize","args":["sqlx compile time checks"]}
+{"fn":"tokenize","args":["tracing subscriber in rust"]}
+{"fn":"tokenize","args":["gin middleware in golang"]}
+{"fn":"tokenize","args":["gorm associations"]}
+{"fn":"tokenize","args":["cobra commands"]}
+{"fn":"tokenize","args":["chi router middleware go"]}
+{"fn":"tokenize","args":["echo framework go"]}
+{"fn":"tokenize","args":["spring boot actuator"]}
+{"fn":"tokenize","args":["hibernate lazy loading"]}
+{"fn":"tokenize","args":["junit parameterized tests"]}
+{"fn":"tokenize","args":["ktor routing"]}
+{"fn":"tokenize","args":["quarkus native image"]}
+{"fn":"tokenize","args":["mockito spy"]}
+{"fn":"tokenize","args":["maven dependency management"]}
+{"fn":"tokenize","args":["gradle kotlin dsl"]}
+{"fn":"tokenize","args":["kotlin coroutines flow"]}
+{"fn":"tokenize","args":["kmp shared module"]}
+{"fn":"tokenize","args":["polly retry policy c#"]}
+{"fn":"tokenize","args":["serilog sinks"]}
+{"fn":"tokenize","args":["xunit theory data"]}
+{"fn":"tokenize","args":["efcore migrations"]}
+{"fn":"tokenize","args":["asp.net core minimal apis"]}
+{"fn":"tokenize","args":["rails active record callbacks"]}
+{"fn":"tokenize","args":["sidekiq retries"]}
+{"fn":"tokenize","args":["rspec matchers"]}
+{"fn":"tokenize","args":["ruby blocks and procs"]}
+{"fn":"tokenize","args":["laravel eloquent relationships"]}
+{"fn":"tokenize","args":["guzzle middleware"]}
+{"fn":"tokenize","args":["composer autoload"]}
+{"fn":"tokenize","args":["phpunit data providers"]}
+{"fn":"tokenize","args":["elixir genserver"]}
+{"fn":"tokenize","args":["oban jobs"]}
+{"fn":"tokenize","args":["flutter widgets"]}
+{"fn":"tokenize","args":["riverpod providers"]}
+{"fn":"tokenize","args":["dart null safety"]}
+{"fn":"tokenize","args":["swift concurrency actors"]}
+{"fn":"tokenize","args":["swiftui navigation stack"]}
+{"fn":"tokenize","args":["alamofire request interceptors"]}
+{"fn":"tokenize","args":["hugo shortcodes"]}
+{"fn":"tokenize","args":["redis streams"]}
+{"fn":"tokenize","args":["postgres jsonb indexes"]}
+{"fn":"tokenize","args":["kafka consumer groups"]}
+{"fn":"tokenize","args":["rabbitmq dead letter queues"]}
+{"fn":"tokenize","args":["pika blocking connection"]}
+{"fn":"tokenize","args":["nginx reverse proxy"]}
+{"fn":"tokenize","args":["grafana dashboards"]}
+{"fn":"tokenize","args":["prometheus alerting rules"]}
+{"fn":"tokenize","args":["opentofu providers"]}
+{"fn":"tokenize","args":["tofu state encryption"]}
+{"fn":"tokenize","args":["iceberg table partitioning"]}
+{"fn":"tokenize","args":["elasticsearch index mappings"]}
+{"fn":"tokenize","args":["valkey cluster"]}
+{"fn":"tokenize","args":["clickhouse materialized views"]}
+{"fn":"tokenize","args":["sqlite wal mode"]}
+{"fn":"tokenize","args":["helm chart values"]}
+{"fn":"tokenize","args":["pulumi stacks"]}
+{"fn":"tokenize","args":["ansible playbooks"]}
+{"fn":"tokenize","args":["neo4j cypher queries"]}
+{"fn":"tokenize","args":["keycloak realms"]}
+{"fn":"tokenize","args":["temporal workflows typescript"]}
+{"fn":"tokenize","args":["inngest functions"]}
+{"fn":"tokenize","args":["pocketbase collections"]}
+{"fn":"tokenize","args":["convex mutations"]}
+{"fn":"tokenize","args":["mlflow tracking"]}
+{"fn":"tokenize","args":["wandb sweeps"]}
+{"fn":"tokenize","args":["what's new in next"]}
+{"fn":"tokenize","args":["docs for spring"]}
+{"fn":"tokenize","args":["click library for cli args"]}
+{"fn":"tokenize","args":["the `rich` package for tables"]}
+{"fn":"tokenize","args":["how do i click groups"]}
+{"fn":"tokenize","args":["help me migrate next from 14 to 15"]}
+{"fn":"tokenize","args":["upgrade to react 19"]}
+{"fn":"tokenize","args":["next15 app router"]}
+{"fn":"tokenize","args":["vue3 composition api"]}
+{"fn":"tokenize","args":["kubernetes docs"]}
+{"fn":"tokenize","args":["jwt best practices"]}
+{"fn":"tokenize","args":["cron jobs in node"]}
+{"fn":"tokenize","args":["spring framework transactions"]}
+{"fn":"tokenize","args":["hey api openapi client"]}
+{"fn":"tokenize","args":["warm up"]}
+{"fn":"tokenize","args":["click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click click cl"]}
+{"fn":"tokenize","args":["rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text rich text"]}
+{"fn":"tokenize","args":["next steps for the deploy"]}
+{"fn":"tokenize","args":["click options in python"]}
+{"fn":"tokenize","args":["click handlers in typescript"]}
+{"fn":"tokenize","args":["tables with `rich`"]}
+{"fn":"tokenize","args":["click events are not firing"]}
+{"fn":"tokenize","args":["the click library for cli args"]}
+{"fn":"tokenize","args":["effect-ts layers"]}
+{"fn":"tokenize","args":["this project"]}
+{"fn":"tokenize","args":["zod with react"]}
+{"fn":"tokenize","args":["prisma with postgresql"]}
+{"fn":"tokenize","args":["jest mocks in react"]}
+{"fn":"tokenize","args":["drizzle with postgres"]}
+{"fn":"tokenize","args":["next js app router"]}
+{"fn":"tokenize","args":["date fns format"]}
+{"fn":"tokenize","args":["react constructor tostring __proto__"]}

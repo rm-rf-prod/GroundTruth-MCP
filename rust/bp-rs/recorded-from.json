@@ -1,0 +1,592 @@
+{
+  "unit": "src/services/best-practices/",
+  "files": 70,
+  "fingerprint": "21d8f0f0c21d18bc",
+  "file_sha256": {
+    "src/config.ts": "3d6d2346cc0fbc29fcbca99a835af37762255fc510ca0bd9e8f03c75846e9e2d",
+    "src/constants.ts": "22e8be8324e4aeae87b45a393f7c2ae772dd66231b051d369a75c46152838466",
+    "src/services/best-practices/discovery.ts": "dc8f8d45af20aa9f2c1f28776b72484f44cff8c33b0b7ce97d1d4de8da6aecfe",
+    "src/services/best-practices/escalate.test.ts": "5addb2e34ee54915ed36fdc8229e0f47070e058c5c568fe26fc36761b731a780",
+    "src/services/best-practices/escalate.ts": "012b1c60d3a67aaad4e3b4588a3c69078fe2681bc2b5f785469f8d20cb38c7af",
+    "src/services/best-practices/fetch.test.ts": "d976692cc168c33a932c2bbbf508277993e25ea303b78ba499712852f10a8601",
+    "src/services/best-practices/fetch.ts": "b48f5d64f3153fb9c1d00d92349d25065212650fdd503496ae4ae72bb5f1b657",
+    "src/services/best-practices/race.test.ts": "32635a07dccbafa5589ef58ca88b510b06dbd212c438042d4fa910777d40dcbd",
+    "src/services/best-practices/race.ts": "a414e2d6548e4e26a2eee3772d6a50ac6eb8fe61a9d138d59b95c17fca723fcb",
+    "src/services/best-practices/target.test.ts": "05bfba5c5946de2989878cfaf073162cf62fb8e74b9d72b047c6e81bc757efd1",
+    "src/services/best-practices/target.ts": "2d4105633c01da8c09f41225710e2c489090c7637d45ce26952d9721b2c82fbe",
+    "src/services/cache.ts": "16ebd74c9db92325cc34bdf4b82d19844d1b2ef9d92b0f92dd412dcc3fe891cb",
+    "src/services/circuit-breaker.ts": "88cecd6c9c699029af16edf53e5d2cb28c7d8e17f709088d7a17891987cbcf5d",
+    "src/services/content-guards.ts": "4c5bd55e1bc50da59564627ecb10533a0b0ac5d10356cca71f480a833723db46",
+    "src/services/deep-fetch-pages.ts": "900b2bd88dc39d236765c15b2f57aa7da6b11d9024919e0f559a6d7e53cff5c4",
+    "src/services/deep-fetch.ts": "80d9a398b5284881d6833b4e5612481662b81699ed6264988441cc59d7a78188",
+    "src/services/disk-cache.ts": "e2198bc2f7d7dbcb3d837f40973574341fb809515d2679a6b480ec2dc9a7250f",
+    "src/services/doc-fetch-cache.ts": "41664c4503c06d16b6e76887a45d27ad261a44a89db4c3abcd34835783409a35",
+    "src/services/doc-fetch-sources.ts": "86c4c34d8e0efa67f770acfd275b6eedeac85e63ac1d71e2ae19fc696b976c7d",
+    "src/services/doc-fetch.ts": "c0fef3393e4bf52aff7d5dca690369992428f57c6175d96bec0eb90ee45448d4",
+    "src/services/fetcher.ts": "5ce65c58f123f56c9128b7afb56b58220771049bb697a76c8eabe514db88ebd8",
+    "src/services/github-url.ts": "405f53c15420ea9b83479b47d67329da652ecc6f722af6a23ef7bf2b46954950",
+    "src/services/github.ts": "173590fd794c6275ad183753240a27ebef280f3b9c4f187693124955983c8047",
+    "src/services/http/body.ts": "51c2feebaf34c197c8a9465aab41eb524eea860c54b2741bdd3dce0e7bf0acee",
+    "src/services/http/dispatcher.ts": "110862f0dd8613a121c9ad86fdf269a3ff91e96693ce29ea324eb34b002c22ec",
+    "src/services/http/jina.ts": "f21c86b91f982ec67cc6633869634a66e1024e5c5fc99ab7546531206f48a527",
+    "src/services/http/markdown.ts": "169a17f06e941bc893ceefe2658da0c52692708f879156c0d5cc43b4e063b99f",
+    "src/services/http/negative-cache.ts": "aafcc41a4ea4bf92ab8d34d98f85ced835f5ce20dd993060b3a85c09b50bfbb2",
+    "src/services/http/request.ts": "3c9488fd01b06718bf025b46f678e24f87a3c49a52eb000902016f18cec15210",
+    "src/services/http/semaphore.ts": "1315462c91e073fe5c92429c557fe48dba21e903a9bcfed59feaa7481ccaf48b",
+    "src/services/http/single-flight.ts": "f4e2e13e1922e332cd91274c039cf87430a4c6ec61c1dcd560752b16424e785d",
+    "src/services/http/ssrf.ts": "1c0f3bfe52fd48790043cc448d18c4dd1c8277e488fe6c5f19ad6b87ee962dc0",
+    "src/services/http/swr.ts": "a10e8bea8d3b62e2ea489edb1ac0c6e9111d12036f7d63b351111fd0832dc65c",
+    "src/services/http/try-fetch.ts": "b5f521b257a0824f7ca8c3a663b36e9f63f0492cec1f25c70dcbc5c9b59b36a7",
+    "src/services/links.ts": "2dd5d9ff65a49da325f1257884eb8748b042b2f20d6cd40d37f27c8f3016fa1c",
+    "src/services/llms-index.ts": "51e09040ec1a01fe48a94b7e790a2110f4d55e5461fc19ba5c999ee8a6726271",
+    "src/services/lru-cache.ts": "8bc3a79117e92095a9558557d86687e37160b236c3787c1e48f82c4e4badb87c",
+    "src/services/packages.ts": "7754f621494bc3953790f1566931d373b45b81d75f069629959ed0baa52f453a",
+    "src/services/resolve.ts": "a2fd9e88f4c9c3ff3d687f67893f91fde3fdf06884ae442be305a49da5199d37",
+    "src/services/resolve/llms-probe.ts": "944a1c9a3f0de47f4a7570bfdd904dddbc69b73b71d60d81cce593095b2d53d9",
+    "src/services/resolve/registries.ts": "f624f4df44339e48e8bb03528699e536e377d154a717fe50007b79baa47d19c5",
+    "src/services/resolve/search.ts": "f1d6dadbe6c06b559c5dd7fd80cf8dbd1e6f2334c04429c906634b10ba07f9bd",
+    "src/services/sitemap.ts": "e7c62b81095403413d27d7f39075db8bbcba3d738df38f0f58376b1f504934ba",
+    "src/sources/best-practice-urls.ts": "4124eda54ff6b6aaa8ed7f9aa915ac08ffc21eae62b9b0c0ed319f18570da422",
+    "src/sources/doc-url-patterns.ts": "870a9534eb6fb08bca9b24bc2d675355911d440270273beac9ef05dd124cdec6",
+    "src/sources/nav-patterns.ts": "8703c98fc159e2acba746377c78d33decc2e52f416dffc59ed7bb118129c4d3f",
+    "src/sources/registry.ts": "e9818590ffa222f8f3526f126ab93aaeb6996bc31f399a127dffc311f7fd6afe",
+    "src/sources/topic-synonyms.ts": "1af0adc5a69d7c6457a991e074ccdda6125f8164dcd72e972bed9db7df5a5624",
+    "src/utils/bm25.ts": "f49e914936d3b679012e604e7e3ff7dbdb1ba6d4ae36fa493b9a4152c5d38d8e",
+    "src/utils/decode-entities.ts": "8b20a3e8fdc12dd3c304ed89e1d4a96342cbe81da1a08274604116ddbcefc6a9",
+    "src/utils/evidence.ts": "7d81e7ccba4df68b2aa3a63e6d8bb64eb00ba87492dcab1c55c1cf777de6202a",
+    "src/utils/evidence/match.ts": "27ce3eb9d4778b93b943f04d91cadc2c4af41fe40f4b94b3d36c9d106855e43d",
+    "src/utils/evidence/render.ts": "b54930fb9f22ff2dff385a312b2a636f3bad3d4e3168705819434f469c772211",
+    "src/utils/extract.ts": "42b8d735f7ebea1deb55cee41e0424d9480195aee3230377da37173b59cd8f42",
+    "src/utils/guard.ts": "b50f50cd0b837fa8d8caa74bff7d06709a55e48d9d6ef9e129bc2a567a7d5357",
+    "src/utils/html-to-md.ts": "11fe844defef8b784a084396a8674f6abde6ea42fd49e95253b839b00e6ea801",
+    "src/utils/html/clean.ts": "9125e7eb79400f24aa5ca5f40c650a8c7163529cfe842a8cbe0e10d670202664",
+    "src/utils/html/links.ts": "3525e8a6d12dd2618112167240d438c85f9d44c5e475ae918bb7259f7824c840",
+    "src/utils/html/table.ts": "0fb2c32fa6f5c9c85a4d2a56c433cbcc7c1f7cc48dadfe94aaf2e970f977a268",
+    "src/utils/injection-scan.ts": "e0a22d3f35e438c61433a65fa6e7c3ffdd6407c7e897ea11de08cc27c025aa1a",
+    "src/utils/logger.ts": "ed3ca137a785431b32ad55f911d54b1966b0d9e67790c52e1d3a8e42aea1c50f",
+    "src/utils/replace-stable.ts": "107c54b890e3637828d1f5bf0bbc186803f446d372edf706ebb9f5f9da0034e4",
+    "src/utils/sanitize.ts": "80a0b19eff39e2b07cfcdf410b8953c00e71dabdb3c314f3821b99a9941874ca",
+    "src/utils/sections.ts": "b3dec46121a1c20d043a2d04e0c18c9622761139473e81f157c268b1e5bb32fd",
+    "src/utils/tokenize.ts": "936bd4a79ee15a94dd6d4311c17c94478ba0e8b818631fb7ff3f3a2d8fab7fa5",
+    "src/utils/url-host.ts": "356c584eb8d14c2320413f10b4aef8e7b700be7a67d0e7bb53bc30a65112fd87",
+    "src/utils/url-join.ts": "b0775d9b31adffb1bb7ea51e8fc4493b462efcbbd03163e0b0f7817672ef6f74",
+    "src/utils/version-band.ts": "5d687fc637f06c907deb433e99f702c4800dd4acb1fc4807dcab32d372e0056f",
+    "src/utils/version-check.ts": "8199c97c2899550cee2b05f01f4ce487364b4cdb9e6c81f101e8c7fe286af2cc",
+    "src/utils/watermark.ts": "0627eb010fdd7d72bf603c60972f460ca47149e902d507d3ffa6698ee7ec1f05"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "C.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 771,
+  "cases_hash": "da0656242bed5d6b",
+  "coverage": {
+    "lines": 17343,
+    "reached": 15625,
+    "files": [
+      {
+        "file": "src/config.ts",
+        "lines": 63,
+        "reached": 55,
+        "missed": "26-27, 34, 36-38, 45-46"
+      },
+      {
+        "file": "src/constants.ts",
+        "lines": 90,
+        "reached": 88,
+        "missed": "26-27"
+      },
+      {
+        "file": "src/services/best-practices/discovery.ts",
+        "lines": 80,
+        "reached": 61,
+        "missed": "20, 54-57, 59-66, 75-77, 81-83"
+      },
+      {
+        "file": "src/services/best-practices/escalate.ts",
+        "lines": 71,
+        "reached": 71,
+        "missed": ""
+      },
+      {
+        "file": "src/services/best-practices/fetch.ts",
+        "lines": 138,
+        "reached": 132,
+        "missed": "114-116, 143-145"
+      },
+      {
+        "file": "src/services/best-practices/race.ts",
+        "lines": 85,
+        "reached": 85,
+        "missed": ""
+      },
+      {
+        "file": "src/services/best-practices/target.ts",
+        "lines": 46,
+        "reached": 46,
+        "missed": ""
+      },
+      {
+        "file": "src/services/cache.ts",
+        "lines": 11,
+        "reached": 11,
+        "missed": ""
+      },
+      {
+        "file": "src/services/circuit-breaker.ts",
+        "lines": 109,
+        "reached": 51,
+        "missed": "22-30, 41-42, 52-55, 59-64, 68-75, 84-88, 99-100, 103-104, 107-108, 111-128"
+      },
+      {
+        "file": "src/services/content-guards.ts",
+        "lines": 145,
+        "reached": 29,
+        "missed": "12-30, 33-53, 57-69, 72-74, 78-90, 94-105, 109-122, 126-127, 129-131, 133-135, 137-138, 140-141, 149-157"
+      },
+      {
+        "file": "src/services/deep-fetch-pages.ts",
+        "lines": 131,
+        "reached": 118,
+        "missed": "88-100"
+      },
+      {
+        "file": "src/services/deep-fetch.ts",
+        "lines": 126,
+        "reached": 92,
+        "missed": "16-19, 69-74, 84-85, 98-113, 128-133"
+      },
+      {
+        "file": "src/services/disk-cache.ts",
+        "lines": 166,
+        "reached": 66,
+        "missed": "42-43, 65-66, 72-75, 78-84, 87-89, 92-103, 106-122, 124-138, 140-165, 168-179"
+      },
+      {
+        "file": "src/services/doc-fetch-cache.ts",
+        "lines": 37,
+        "reached": 30,
+        "missed": "25-31"
+      },
+      {
+        "file": "src/services/doc-fetch-sources.ts",
+        "lines": 49,
+        "reached": 44,
+        "missed": "27, 31-34"
+      },
+      {
+        "file": "src/services/doc-fetch.ts",
+        "lines": 75,
+        "reached": 65,
+        "missed": "37, 61-63, 75-80"
+      },
+      {
+        "file": "src/services/fetcher.ts",
+        "lines": 29,
+        "reached": 29,
+        "missed": ""
+      },
+      {
+        "file": "src/services/github-url.ts",
+        "lines": 36,
+        "reached": 33,
+        "missed": "32, 34, 37"
+      },
+      {
+        "file": "src/services/github.ts",
+        "lines": 161,
+        "reached": 104,
+        "missed": "26-27, 30-31, 61, 67-69, 82-84, 86, 88-89, 91-109, 111, 113-118, 120-128, 130-135, 170-171"
+      },
+      {
+        "file": "src/services/http/body.ts",
+        "lines": 41,
+        "reached": 12,
+        "missed": "5-6, 16-40, 44-45"
+      },
+      {
+        "file": "src/services/http/dispatcher.ts",
+        "lines": 40,
+        "reached": 30,
+        "missed": "16, 20-28"
+      },
+      {
+        "file": "src/services/http/jina.ts",
+        "lines": 84,
+        "reached": 53,
+        "missed": "51, 53-82"
+      },
+      {
+        "file": "src/services/http/markdown.ts",
+        "lines": 110,
+        "reached": 86,
+        "missed": "26-30, 36-43, 52-54, 63-65, 106-110"
+      },
+      {
+        "file": "src/services/http/negative-cache.ts",
+        "lines": 89,
+        "reached": 65,
+        "missed": "33-37, 40-47, 54-55, 70-71, 95-97, 101-104"
+      },
+      {
+        "file": "src/services/http/request.ts",
+        "lines": 152,
+        "reached": 96,
+        "missed": "45-48, 54, 61-65, 87-89, 106, 108-109, 116-130, 132-156"
+      },
+      {
+        "file": "src/services/http/semaphore.ts",
+        "lines": 83,
+        "reached": 65,
+        "missed": "32-34, 45-47, 53-55, 57-59, 78-79, 84-87"
+      },
+      {
+        "file": "src/services/http/single-flight.ts",
+        "lines": 22,
+        "reached": 22,
+        "missed": ""
+      },
+      {
+        "file": "src/services/http/ssrf.ts",
+        "lines": 74,
+        "reached": 2,
+        "missed": "4-32, 34-76"
+      },
+      {
+        "file": "src/services/http/swr.ts",
+        "lines": 45,
+        "reached": 40,
+        "missed": "24-28"
+      },
+      {
+        "file": "src/services/http/try-fetch.ts",
+        "lines": 113,
+        "reached": 66,
+        "missed": "34-36, 48-91"
+      },
+      {
+        "file": "src/services/links.ts",
+        "lines": 165,
+        "reached": 159,
+        "missed": "27-28, 56-57, 105-106"
+      },
+      {
+        "file": "src/services/llms-index.ts",
+        "lines": 162,
+        "reached": 109,
+        "missed": "39-45, 88-89, 119-160, 166-167"
+      },
+      {
+        "file": "src/services/lru-cache.ts",
+        "lines": 61,
+        "reached": 44,
+        "missed": "28-30, 45-46, 51-53, 55-58, 60-62, 67-68"
+      },
+      {
+        "file": "src/services/packages.ts",
+        "lines": 71,
+        "reached": 44,
+        "missed": "13-17, 28-30, 54-56, 58-65, 67-74"
+      },
+      {
+        "file": "src/services/resolve/llms-probe.ts",
+        "lines": 102,
+        "reached": 88,
+        "missed": "45-49, 58-59, 62-63, 81-83, 110-111"
+      },
+      {
+        "file": "src/services/resolve/registries.ts",
+        "lines": 169,
+        "reached": 124,
+        "missed": "23-33, 42-43, 46-47, 77, 80-81, 84-87, 93-95, 102, 122-126, 129, 159-167, 178-180, 182"
+      },
+      {
+        "file": "src/services/resolve/search.ts",
+        "lines": 84,
+        "reached": 72,
+        "missed": "18-21, 23, 27, 65-68, 70, 74"
+      },
+      {
+        "file": "src/services/resolve.ts",
+        "lines": 94,
+        "reached": 87,
+        "missed": "42-43, 52, 54, 59-60, 103"
+      },
+      {
+        "file": "src/services/sitemap.ts",
+        "lines": 70,
+        "reached": 43,
+        "missed": "21, 46-60, 62-68, 70-73"
+      },
+      {
+        "file": "src/sources/best-practice-urls.ts",
+        "lines": 1071,
+        "reached": 1071,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/doc-url-patterns.ts",
+        "lines": 43,
+        "reached": 43,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/nav-patterns.ts",
+        "lines": 80,
+        "reached": 80,
+        "missed": ""
+      },
+      {
+        "file": "src/sources/registry.ts",
+        "lines": 10674,
+        "reached": 10641,
+        "missed": "10811-10812, 10814-10816, 10818-10820, 10822-10827, 10829-10830, 10832-10835, 10837-10849"
+      },
+      {
+        "file": "src/sources/topic-synonyms.ts",
+        "lines": 76,
+        "reached": 76,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/bm25.ts",
+        "lines": 98,
+        "reached": 98,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/decode-entities.ts",
+        "lines": 143,
+        "reached": 88,
+        "missed": "62-85, 95-108, 119-128, 142-148"
+      },
+      {
+        "file": "src/utils/evidence/match.ts",
+        "lines": 129,
+        "reached": 128,
+        "missed": "125"
+      },
+      {
+        "file": "src/utils/evidence/render.ts",
+        "lines": 103,
+        "reached": 23,
+        "missed": "15-26, 28-52, 56-60, 64-69, 78-90, 92-99, 101-103, 105-110, 112-113"
+      },
+      {
+        "file": "src/utils/evidence.ts",
+        "lines": 9,
+        "reached": 9,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/extract.ts",
+        "lines": 119,
+        "reached": 107,
+        "missed": "40-41, 129-138"
+      },
+      {
+        "file": "src/utils/guard.ts",
+        "lines": 159,
+        "reached": 107,
+        "missed": "27-36, 38-41, 43-45, 47-48, 71-73, 94-95, 99-100, 117-125, 137-139, 146-159"
+      },
+      {
+        "file": "src/utils/html/clean.ts",
+        "lines": 112,
+        "reached": 20,
+        "missed": "11-16, 19-50, 54-57, 59-65, 67-68, 77-90, 94-106, 108-116, 118-120, 122-123"
+      },
+      {
+        "file": "src/utils/html/links.ts",
+        "lines": 39,
+        "reached": 21,
+        "missed": "6-7, 21-24, 32-43"
+      },
+      {
+        "file": "src/utils/html/table.ts",
+        "lines": 32,
+        "reached": 2,
+        "missed": "4, 6-19, 21, 23-25, 27-30, 32-36, 38-39"
+      },
+      {
+        "file": "src/utils/html-to-md.ts",
+        "lines": 159,
+        "reached": 49,
+        "missed": "23-29, 32-36, 43-46, 48-54, 56-58, 60-61, 63-67, 69-77, 79-80, 82-83, 85-87, 89-92, 94-97, 99-103, 105-107, 109-110, 112-113, 115-119, 121-122, 132-134, 138-139, 147-151, 160-163, 170, 172-173, 175-180, 182-183, 185-186, 188-192, 194-195"
+      },
+      {
+        "file": "src/utils/injection-scan.ts",
+        "lines": 122,
+        "reached": 108,
+        "missed": "90-93, 100-102, 109-112, 117-119"
+      },
+      {
+        "file": "src/utils/logger.ts",
+        "lines": 46,
+        "reached": 23,
+        "missed": "29-51"
+      },
+      {
+        "file": "src/utils/replace-stable.ts",
+        "lines": 12,
+        "reached": 5,
+        "missed": "6-12"
+      },
+      {
+        "file": "src/utils/sanitize.ts",
+        "lines": 133,
+        "reached": 127,
+        "missed": "81-83, 91, 154-155"
+      },
+      {
+        "file": "src/utils/sections.ts",
+        "lines": 86,
+        "reached": 50,
+        "missed": "55-59, 61-63, 65-77, 79-88, 90-94"
+      },
+      {
+        "file": "src/utils/tokenize.ts",
+        "lines": 56,
+        "reached": 56,
+        "missed": ""
+      },
+      {
+        "file": "src/utils/url-host.ts",
+        "lines": 8,
+        "reached": 2,
+        "missed": "3-8"
+      },
+      {
+        "file": "src/utils/url-join.ts",
+        "lines": 73,
+        "reached": 71,
+        "missed": "36-37"
+      },
+      {
+        "file": "src/utils/version-band.ts",
+        "lines": 92,
+        "reached": 23,
+        "missed": "8-14, 17-28, 45-51, 53-56, 58-77, 79-92, 94-98"
+      },
+      {
+        "file": "src/utils/version-check.ts",
+        "lines": 56,
+        "reached": 11,
+        "missed": "8-30, 33-40, 43-49, 54-55, 58-60, 63-64"
+      },
+      {
+        "file": "src/utils/watermark.ts",
+        "lines": 134,
+        "reached": 69,
+        "missed": "47-65, 68-76, 85-90, 92-96, 112-119, 121-123, 125-126, 128-131, 133-138, 146-148"
+      }
+    ]
+  },
+  "generated": 771,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "src/config.ts",
+    "src/constants.ts",
+    "src/services/best-practices/discovery.ts",
+    "src/services/best-practices/escalate.ts",
+    "src/services/best-practices/fetch.ts",
+    "src/services/best-practices/race.ts",
+    "src/services/best-practices/target.ts",
+    "src/services/cache.ts",
+    "src/services/circuit-breaker.ts",
+    "src/services/content-guards.ts",
+    "src/services/deep-fetch-pages.ts",
+    "src/services/deep-fetch.ts",
+    "src/services/disk-cache.ts",
+    "src/services/doc-fetch-cache.ts",
+    "src/services/doc-fetch-sources.ts",
+    "src/services/doc-fetch.ts",
+    "src/services/fetcher.ts",
+    "src/services/github-url.ts",
+    "src/services/github.ts",
+    "src/services/http/body.ts",
+    "src/services/http/dispatcher.ts",
+    "src/services/http/jina.ts",
+    "src/services/http/markdown.ts",
+    "src/services/http/negative-cache.ts",
+    "src/services/http/request.ts",
+    "src/services/http/semaphore.ts",
+    "src/services/http/single-flight.ts",
+    "src/services/http/ssrf.ts",
+    "src/services/http/swr.ts",
+    "src/services/http/try-fetch.ts",
+    "src/services/links.ts",
+    "src/services/llms-index.ts",
+    "src/services/lru-cache.ts",
+    "src/services/packages.ts",
+    "src/services/resolve/llms-probe.ts",
+    "src/services/resolve/registries.ts",
+    "src/services/resolve/search.ts",
+    "src/services/resolve.ts",
+    "src/services/sitemap.ts",
+    "src/sources/best-practice-urls.ts",
+    "src/sources/doc-url-patterns.ts",
+    "src/sources/nav-patterns.ts",
+    "src/sources/registry.ts",
+    "src/sources/topic-synonyms.ts",
+    "src/utils/bm25.ts",
+    "src/utils/decode-entities.ts",
+    "src/utils/evidence/match.ts",
+    "src/utils/evidence/render.ts",
+    "src/utils/evidence.ts",
+    "src/utils/extract.ts",
+    "src/utils/guard.ts",
+    "src/utils/html/clean.ts",
+    "src/utils/html/links.ts",
+    "src/utils/html/table.ts",
+    "src/utils/html-to-md.ts",
+    "src/utils/injection-scan.ts",
+    "src/utils/logger.ts",
+    "src/utils/replace-stable.ts",
+    "src/utils/sanitize.ts",
+    "src/utils/sections.ts",
+    "src/utils/tokenize.ts",
+    "src/utils/url-host.ts",
+    "src/utils/url-join.ts",
+    "src/utils/version-band.ts",
+    "src/utils/version-check.ts",
+    "src/utils/watermark.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v26.13.1",
+    "v8": "14.6.202.34-node.40",
+    "icu": "78.3",
+    "unicode": "17.0",
+    "tz": "2026e",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/bp-rs",
+      "--messages",
+      "--count",
+      "4",
+      "--inputs",
+      "rust/bp-rs/inputs-real.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

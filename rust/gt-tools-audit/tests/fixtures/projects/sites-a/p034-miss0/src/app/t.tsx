@@ -1,0 +1,1 @@
+setTimeout(go, 10)

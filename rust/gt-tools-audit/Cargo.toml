@@ -1,0 +1,33 @@
+[package]
+name = "gt-tools-audit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "The gt_audit and gt_auto_scan tools of the GroundTruth Rust port (src/tools/audit*.ts, auto-scan*.ts)"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+gt-net = { path = "../gt-net" }
+gt-sources = { path = "../gt-sources" }
+gt-registry = { path = "../gt-registry" }
+gt-utils = { path = "../gt-utils" }
+gt-deps = { path = "../gt-deps" }
+gt-docs = { path = "../gt-docs" }
+futures = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[dev-dependencies]
+gt-core = { path = "../gt-core", features = ["test-support"] }
+tempfile = "3"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

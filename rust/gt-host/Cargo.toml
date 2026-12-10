@@ -1,0 +1,30 @@
+[package]
+name = "gt-host"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "The Host gt-server runs on: the 14 tools, the docs resource, the install key and the routing table"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gt-server = { path = "../gt-server" }
+gt-net = { path = "../gt-net" }
+gt-sources = { path = "../gt-sources" }
+gt-docs = { path = "../gt-docs" }
+gt-utils = { path = "../gt-utils" }
+gt-intent = { path = "../gt-intent" }
+gt-tools-audit = { path = "../gt-tools-audit" }
+gt-tools-docs = { path = "../gt-tools-docs" }
+gt-tools-search = { path = "../gt-tools-search" }
+gt-tools-compat = { path = "../gt-tools-compat" }
+gt-tools-bp = { path = "../gt-tools-bp" }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

@@ -1,0 +1,395 @@
+{"name":"app-best-practices","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"caching"}}
+{"name":"app-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"caching"}}
+{"name":"app-example-001-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"caching"}}
+{"name":"app-trap-001-bp","tool":"gt_best_practices","args":{"libraryId":"héllo wörld","topic":"caching"}}
+{"name":"app-trap-015-bp","tool":"gt_best_practices","args":{"libraryId":"héllo wörld","topic":"caching"}}
+{"name":"app-trap-016-best-practices","tool":"gt_best_practices","args":{"libraryId":"héllo wörld","topic":"caching"}}
+{"name":"app-trap-057-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"héllo wörld"}}
+{"name":"app-trap-071-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"héllo wörld"}}
+{"name":"app-trap-072-best-practices","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"héllo wörld"}}
+{"name":"app-trap-107-bp","tool":"gt_best_practices","args":{"libraryId":"👍🏽 thumbs","topic":"caching"}}
+{"name":"app-trap-121-bp","tool":"gt_best_practices","args":{"libraryId":"👍🏽 thumbs","topic":"caching"}}
+{"name":"app-trap-122-best-practices","tool":"gt_best_practices","args":{"libraryId":"👍🏽 thumbs","topic":"caching"}}
+{"name":"app-trap-155-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-169-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-170-best-practices","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"👍🏽 thumbs"}}
+{"name":"app-trap-203-bp","tool":"gt_best_practices","args":{"libraryId":"日本語","topic":"caching"}}
+{"name":"app-trap-217-bp","tool":"gt_best_practices","args":{"libraryId":"日本語","topic":"caching"}}
+{"name":"app-trap-218-best-practices","tool":"gt_best_practices","args":{"libraryId":"日本語","topic":"caching"}}
+{"name":"app-trap-249-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"日本語"}}
+{"name":"app-trap-261-bp","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"日本語"}}
+{"name":"app-trap-262-best-practices","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"日本語"}}
+{"name":"test-best-practices-gt-best-practices-handler-github-fallback-chain-0","tool":"gt_best_practices","args":{"libraryId":"test/github-fallback"}}
+{"name":"test-best-practices-gt-best-practices-handler-github-fallback-chain-1","tool":"gt_best_practices","args":{"libraryId":"test/github-files"}}
+{"name":"test-best-practices-gt-best-practices-handler-github-fallback-chain-2","tool":"gt_best_practices","args":{"libraryId":"test/all-fail"}}
+{"name":"test-best-practices-gt-best-practices-handler-github-fallback-chain-3","tool":"gt_best_practices","args":{"libraryId":"test/no-github"}}
+{"name":"test-best-practices-gt-best-practices-handler-known-best-practices-urls-raceurls-path-0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-gt-best-practices-handler-known-best-practices-urls-raceurls-path-1","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-gt-best-practices-handler-known-best-practices-urls-raceurls-path-2","tool":"gt_best_practices","args":{"libraryId":"test/no-known-bp"}}
+{"name":"test-best-practices-gt-best-practices-handler-known-best-practices-urls-raceurls-path-3","tool":"gt_best_practices","args":{"libraryId":"test/deep-fetch-lib"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-stores-combined-effectivetopic-in-structured-0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"14.2"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-stores-combined-effectivetopic-in-structured-1","tool":"gt_best_practices","args":{"libraryId":"test/truncated-lib"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-strips-leading-v-from-version-in-effectiveto-0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"v15.2.0"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-strips-leading-v-from-version-in-effectiveto-1","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"14"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-1","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-2","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-3","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"routing"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-4","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-5","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"15.2.0"}}
+{"name":"test-best-practices-gt-best-practices-handler-response-format-6","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"routing","version":"15.2.0"}}
+{"name":"test-best-practices-gt-best-practices-handler-topic-relevance-gate-fix-7-0","tool":"gt_best_practices","args":{"libraryId":"tailwindlabs/tailwindcss","topic":"v4 migration"}}
+{"name":"test-best-practices-gt-best-practices-handler-topic-relevance-gate-fix-7-1","tool":"gt_best_practices","args":{"libraryId":"tailwindlabs/tailwindcss","topic":"production"}}
+{"name":"test-best-practices-gt-best-practices-handler-0","tool":"gt_best_practices","args":{"libraryId":"list all"}}
+{"name":"test-best-practices-gt-best-practices-handler-1","tool":"gt_best_practices","args":{"libraryId":"nextjs","topic":"complete caching guide"}}
+{"name":"test-best-practices-gt-best-practices-handler-2","tool":"gt_best_practices","args":{"libraryId":"unknown-lib-xyz"}}
+{"name":"test-best-practices-gt-best-practices-handler-3","tool":"gt_best_practices","args":{"libraryId":"missing-lib"}}
+{"name":"test-best-practices-gt-best-practices-handler-4","tool":"gt_best_practices","args":{"libraryId":"missing-lib"}}
+{"name":"test-best-practices-gt-best-practices-handler-5","tool":"gt_best_practices","args":{"libraryId":"nextjs"}}
+{"name":"test-best-practices-gt-best-practices-handler-6","tool":"gt_best_practices","args":{"libraryId":"npm:fastify"}}
+{"name":"test-best-practices-gt-best-practices-handler-7","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"test-best-practices-url-patterns-0","tool":"gt_best_practices","args":{"libraryId":"vue","topic":"composables","tokens":2000}}
+{"name":"vercel/next.js-plain","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js"}}
+{"name":"vercel/next.js-caching","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching"}}
+{"name":"vercel/next.js-routing","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"routing"}}
+{"name":"vercel/next.js-authentication","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"authentication"}}
+{"name":"vercel/next.js-hooks","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"hooks"}}
+{"name":"vercel/next.js-validation","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"validation"}}
+{"name":"vercel/next.js-migrations","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"migrations"}}
+{"name":"vercel/next.js-testing","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"testing"}}
+{"name":"vercel/next.js-security","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"security"}}
+{"name":"vercel/next.js-production checklist","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"production checklist"}}
+{"name":"vercel/next.js-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"xyzzyqwerty"}}
+{"name":"vercel/next.js-v4 migration","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"v4 migration"}}
+{"name":"vercel/next.js-relations and queries","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"relations and queries"}}
+{"name":"facebook/react-plain","tool":"gt_best_practices","args":{"libraryId":"facebook/react"}}
+{"name":"facebook/react-caching","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"caching"}}
+{"name":"facebook/react-routing","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"routing"}}
+{"name":"facebook/react-authentication","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"authentication"}}
+{"name":"facebook/react-hooks","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"hooks"}}
+{"name":"facebook/react-validation","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"validation"}}
+{"name":"facebook/react-migrations","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"migrations"}}
+{"name":"facebook/react-testing","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"testing"}}
+{"name":"facebook/react-security","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"security"}}
+{"name":"facebook/react-production checklist","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"production checklist"}}
+{"name":"facebook/react-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"xyzzyqwerty"}}
+{"name":"facebook/react-v4 migration","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"v4 migration"}}
+{"name":"facebook/react-relations and queries","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"relations and queries"}}
+{"name":"honojs/hono-plain","tool":"gt_best_practices","args":{"libraryId":"honojs/hono"}}
+{"name":"honojs/hono-caching","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"caching"}}
+{"name":"honojs/hono-routing","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing"}}
+{"name":"honojs/hono-authentication","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"authentication"}}
+{"name":"honojs/hono-hooks","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"hooks"}}
+{"name":"honojs/hono-validation","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"validation"}}
+{"name":"honojs/hono-migrations","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"migrations"}}
+{"name":"honojs/hono-testing","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"testing"}}
+{"name":"honojs/hono-security","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"security"}}
+{"name":"honojs/hono-production checklist","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"production checklist"}}
+{"name":"honojs/hono-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"xyzzyqwerty"}}
+{"name":"honojs/hono-v4 migration","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"v4 migration"}}
+{"name":"honojs/hono-relations and queries","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"relations and queries"}}
+{"name":"colinhacks/zod-plain","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod"}}
+{"name":"colinhacks/zod-caching","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"caching"}}
+{"name":"colinhacks/zod-routing","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"routing"}}
+{"name":"colinhacks/zod-authentication","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"authentication"}}
+{"name":"colinhacks/zod-hooks","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"hooks"}}
+{"name":"colinhacks/zod-validation","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"validation"}}
+{"name":"colinhacks/zod-migrations","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"migrations"}}
+{"name":"colinhacks/zod-testing","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"testing"}}
+{"name":"colinhacks/zod-security","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"security"}}
+{"name":"colinhacks/zod-production checklist","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"production checklist"}}
+{"name":"colinhacks/zod-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"xyzzyqwerty"}}
+{"name":"colinhacks/zod-v4 migration","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"v4 migration"}}
+{"name":"colinhacks/zod-relations and queries","tool":"gt_best_practices","args":{"libraryId":"colinhacks/zod","topic":"relations and queries"}}
+{"name":"prisma/prisma-plain","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma"}}
+{"name":"prisma/prisma-caching","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"caching"}}
+{"name":"prisma/prisma-routing","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"routing"}}
+{"name":"prisma/prisma-authentication","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"authentication"}}
+{"name":"prisma/prisma-hooks","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"hooks"}}
+{"name":"prisma/prisma-validation","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"validation"}}
+{"name":"prisma/prisma-migrations","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"migrations"}}
+{"name":"prisma/prisma-testing","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"testing"}}
+{"name":"prisma/prisma-security","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"security"}}
+{"name":"prisma/prisma-production checklist","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"production checklist"}}
+{"name":"prisma/prisma-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"xyzzyqwerty"}}
+{"name":"prisma/prisma-v4 migration","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"v4 migration"}}
+{"name":"prisma/prisma-relations and queries","tool":"gt_best_practices","args":{"libraryId":"prisma/prisma","topic":"relations and queries"}}
+{"name":"drizzle-team/drizzle-orm-plain","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm"}}
+{"name":"drizzle-team/drizzle-orm-caching","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"caching"}}
+{"name":"drizzle-team/drizzle-orm-routing","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"routing"}}
+{"name":"drizzle-team/drizzle-orm-authentication","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"authentication"}}
+{"name":"drizzle-team/drizzle-orm-hooks","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"hooks"}}
+{"name":"drizzle-team/drizzle-orm-validation","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"validation"}}
+{"name":"drizzle-team/drizzle-orm-migrations","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"migrations"}}
+{"name":"drizzle-team/drizzle-orm-testing","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"testing"}}
+{"name":"drizzle-team/drizzle-orm-security","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"security"}}
+{"name":"drizzle-team/drizzle-orm-production checklist","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"production checklist"}}
+{"name":"drizzle-team/drizzle-orm-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"xyzzyqwerty"}}
+{"name":"drizzle-team/drizzle-orm-v4 migration","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"v4 migration"}}
+{"name":"drizzle-team/drizzle-orm-relations and queries","tool":"gt_best_practices","args":{"libraryId":"drizzle-team/drizzle-orm","topic":"relations and queries"}}
+{"name":"tiangolo/fastapi-plain","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi"}}
+{"name":"tiangolo/fastapi-caching","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"caching"}}
+{"name":"tiangolo/fastapi-routing","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"routing"}}
+{"name":"tiangolo/fastapi-authentication","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"authentication"}}
+{"name":"tiangolo/fastapi-hooks","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"hooks"}}
+{"name":"tiangolo/fastapi-validation","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"validation"}}
+{"name":"tiangolo/fastapi-migrations","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"migrations"}}
+{"name":"tiangolo/fastapi-testing","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"testing"}}
+{"name":"tiangolo/fastapi-security","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"security"}}
+{"name":"tiangolo/fastapi-production checklist","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"production checklist"}}
+{"name":"tiangolo/fastapi-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"xyzzyqwerty"}}
+{"name":"tiangolo/fastapi-v4 migration","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"v4 migration"}}
+{"name":"tiangolo/fastapi-relations and queries","tool":"gt_best_practices","args":{"libraryId":"tiangolo/fastapi","topic":"relations and queries"}}
+{"name":"owasp/top10-2025-plain","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025"}}
+{"name":"owasp/top10-2025-caching","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"caching"}}
+{"name":"owasp/top10-2025-routing","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"routing"}}
+{"name":"owasp/top10-2025-authentication","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"authentication"}}
+{"name":"owasp/top10-2025-hooks","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"hooks"}}
+{"name":"owasp/top10-2025-validation","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"validation"}}
+{"name":"owasp/top10-2025-migrations","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"migrations"}}
+{"name":"owasp/top10-2025-testing","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"testing"}}
+{"name":"owasp/top10-2025-security","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"security"}}
+{"name":"owasp/top10-2025-production checklist","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"production checklist"}}
+{"name":"owasp/top10-2025-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"xyzzyqwerty"}}
+{"name":"owasp/top10-2025-v4 migration","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"v4 migration"}}
+{"name":"owasp/top10-2025-relations and queries","tool":"gt_best_practices","args":{"libraryId":"owasp/top10-2025","topic":"relations and queries"}}
+{"name":"psf/requests-plain","tool":"gt_best_practices","args":{"libraryId":"psf/requests"}}
+{"name":"psf/requests-caching","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"caching"}}
+{"name":"psf/requests-routing","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"routing"}}
+{"name":"psf/requests-authentication","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"authentication"}}
+{"name":"psf/requests-hooks","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"hooks"}}
+{"name":"psf/requests-validation","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"validation"}}
+{"name":"psf/requests-migrations","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"migrations"}}
+{"name":"psf/requests-testing","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"testing"}}
+{"name":"psf/requests-security","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"security"}}
+{"name":"psf/requests-production checklist","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"production checklist"}}
+{"name":"psf/requests-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"xyzzyqwerty"}}
+{"name":"psf/requests-v4 migration","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"v4 migration"}}
+{"name":"psf/requests-relations and queries","tool":"gt_best_practices","args":{"libraryId":"psf/requests","topic":"relations and queries"}}
+{"name":"pandas-dev/pandas-plain","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas"}}
+{"name":"pandas-dev/pandas-caching","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"caching"}}
+{"name":"pandas-dev/pandas-routing","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"routing"}}
+{"name":"pandas-dev/pandas-authentication","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"authentication"}}
+{"name":"pandas-dev/pandas-hooks","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"hooks"}}
+{"name":"pandas-dev/pandas-validation","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"validation"}}
+{"name":"pandas-dev/pandas-migrations","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"migrations"}}
+{"name":"pandas-dev/pandas-testing","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"testing"}}
+{"name":"pandas-dev/pandas-security","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"security"}}
+{"name":"pandas-dev/pandas-production checklist","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"production checklist"}}
+{"name":"pandas-dev/pandas-xyzzyqwerty","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"xyzzyqwerty"}}
+{"name":"pandas-dev/pandas-v4 migration","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"v4 migration"}}
+{"name":"pandas-dev/pandas-relations and queries","tool":"gt_best_practices","args":{"libraryId":"pandas-dev/pandas","topic":"relations and queries"}}
+{"name":"alias-react","tool":"gt_best_practices","args":{"libraryId":"react"}}
+{"name":"alias-react-topic","tool":"gt_best_practices","args":{"libraryId":"REACT","topic":"getting started"}}
+{"name":"alias-next","tool":"gt_best_practices","args":{"libraryId":"next"}}
+{"name":"alias-next-topic","tool":"gt_best_practices","args":{"libraryId":"NEXT","topic":"getting started"}}
+{"name":"alias-nextjs","tool":"gt_best_practices","args":{"libraryId":"nextjs"}}
+{"name":"alias-nextjs-topic","tool":"gt_best_practices","args":{"libraryId":"NEXTJS","topic":"getting started"}}
+{"name":"alias-zod","tool":"gt_best_practices","args":{"libraryId":"zod"}}
+{"name":"alias-zod-topic","tool":"gt_best_practices","args":{"libraryId":"ZOD","topic":"getting started"}}
+{"name":"alias-hono","tool":"gt_best_practices","args":{"libraryId":"hono"}}
+{"name":"alias-hono-topic","tool":"gt_best_practices","args":{"libraryId":"HONO","topic":"getting started"}}
+{"name":"alias-prisma","tool":"gt_best_practices","args":{"libraryId":"prisma"}}
+{"name":"alias-prisma-topic","tool":"gt_best_practices","args":{"libraryId":"PRISMA","topic":"getting started"}}
+{"name":"alias-drizzle-orm","tool":"gt_best_practices","args":{"libraryId":"drizzle-orm"}}
+{"name":"alias-drizzle-orm-topic","tool":"gt_best_practices","args":{"libraryId":"DRIZZLE-ORM","topic":"getting started"}}
+{"name":"alias-fastapi","tool":"gt_best_practices","args":{"libraryId":"fastapi"}}
+{"name":"alias-fastapi-topic","tool":"gt_best_practices","args":{"libraryId":"FASTAPI","topic":"getting started"}}
+{"name":"alias-requests","tool":"gt_best_practices","args":{"libraryId":"requests"}}
+{"name":"alias-requests-topic","tool":"gt_best_practices","args":{"libraryId":"REQUESTS","topic":"getting started"}}
+{"name":"alias-pandas","tool":"gt_best_practices","args":{"libraryId":"pandas"}}
+{"name":"alias-pandas-topic","tool":"gt_best_practices","args":{"libraryId":"PANDAS","topic":"getting started"}}
+{"name":"alias-tailwindlabs/tailwindcss","tool":"gt_best_practices","args":{"libraryId":"tailwindlabs/tailwindcss"}}
+{"name":"alias-tailwindlabs/tailwindcss-topic","tool":"gt_best_practices","args":{"libraryId":"TAILWINDLABS/TAILWINDCSS","topic":"getting started"}}
+{"name":"alias-vuejs/core","tool":"gt_best_practices","args":{"libraryId":"vuejs/core"}}
+{"name":"alias-vuejs/core-topic","tool":"gt_best_practices","args":{"libraryId":"VUEJS/CORE","topic":"getting started"}}
+{"name":"alias-sveltejs/svelte","tool":"gt_best_practices","args":{"libraryId":"sveltejs/svelte"}}
+{"name":"alias-sveltejs/svelte-topic","tool":"gt_best_practices","args":{"libraryId":"SVELTEJS/SVELTE","topic":"getting started"}}
+{"name":"version-next-15","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"15"}}
+{"name":"version-topic-next-15","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"15"}}
+{"name":"version-topic-hono-15","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"15"}}
+{"name":"version-next-v15","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"v15"}}
+{"name":"version-topic-next-v15","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"v15"}}
+{"name":"version-topic-hono-v15","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"v15"}}
+{"name":"version-next-18.2.0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"18.2.0"}}
+{"name":"version-topic-next-18.2.0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"18.2.0"}}
+{"name":"version-topic-hono-18.2.0","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"18.2.0"}}
+{"name":"version-next-v18.2.0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"v18.2.0"}}
+{"name":"version-topic-next-v18.2.0","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"v18.2.0"}}
+{"name":"version-topic-hono-v18.2.0","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"v18.2.0"}}
+{"name":"version-next-19","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"19"}}
+{"name":"version-topic-next-19","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"19"}}
+{"name":"version-topic-hono-19","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"19"}}
+{"name":"version-next-1.0.0-beta.1","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"1.0.0-beta.1"}}
+{"name":"version-topic-next-1.0.0-beta.1","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"1.0.0-beta.1"}}
+{"name":"version-topic-hono-1.0.0-beta.1","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"1.0.0-beta.1"}}
+{"name":"version-next-  3 ","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"  3 "}}
+{"name":"version-topic-next-  3 ","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"  3 "}}
+{"name":"version-topic-hono-  3 ","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"  3 "}}
+{"name":"version-next-bad version!","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"bad version!"}}
+{"name":"version-topic-next-bad version!","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"bad version!"}}
+{"name":"version-topic-hono-bad version!","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"bad version!"}}
+{"name":"version-next-v","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":"v"}}
+{"name":"version-topic-next-v","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":"v"}}
+{"name":"version-topic-hono-v","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":"v"}}
+{"name":"version-next-","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","version":""}}
+{"name":"version-topic-next-","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","version":""}}
+{"name":"version-topic-hono-","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"middleware","version":""}}
+{"name":"tokens-next-1000","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","tokens":1000}}
+{"name":"tokens-hono-1000","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing","tokens":1000}}
+{"name":"tokens-plain-1000","tool":"gt_best_practices","args":{"libraryId":"facebook/react","tokens":1000}}
+{"name":"tokens-next-1500","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","tokens":1500}}
+{"name":"tokens-hono-1500","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing","tokens":1500}}
+{"name":"tokens-plain-1500","tool":"gt_best_practices","args":{"libraryId":"facebook/react","tokens":1500}}
+{"name":"tokens-next-4000","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","tokens":4000}}
+{"name":"tokens-hono-4000","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing","tokens":4000}}
+{"name":"tokens-plain-4000","tool":"gt_best_practices","args":{"libraryId":"facebook/react","tokens":4000}}
+{"name":"tokens-next-20000","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"caching","tokens":20000}}
+{"name":"tokens-hono-20000","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing","tokens":20000}}
+{"name":"tokens-plain-20000","tool":"gt_best_practices","args":{"libraryId":"facebook/react","tokens":20000}}
+{"name":"target-https-react-dev","tool":"gt_best_practices","args":{"libraryId":"https://react.dev"}}
+{"name":"target-topic-https-react-dev","tool":"gt_best_practices","args":{"libraryId":"https://react.dev","topic":"routing"}}
+{"name":"target-https-react-dev-learn","tool":"gt_best_practices","args":{"libraryId":"https://react.dev/learn"}}
+{"name":"target-topic-https-react-dev-learn","tool":"gt_best_practices","args":{"libraryId":"https://react.dev/learn","topic":"routing"}}
+{"name":"target-http-react-dev","tool":"gt_best_practices","args":{"libraryId":"http://react.dev"}}
+{"name":"target-topic-http-react-dev","tool":"gt_best_practices","args":{"libraryId":"http://react.dev","topic":"routing"}}
+{"name":"target-https-zod-dev-llms-txt","tool":"gt_best_practices","args":{"libraryId":"https://zod.dev/llms.txt"}}
+{"name":"target-topic-https-zod-dev-llms-txt","tool":"gt_best_practices","args":{"libraryId":"https://zod.dev/llms.txt","topic":"routing"}}
+{"name":"target-https-docs-example-com","tool":"gt_best_practices","args":{"libraryId":"https://docs.example.com"}}
+{"name":"target-topic-https-docs-example-com","tool":"gt_best_practices","args":{"libraryId":"https://docs.example.com","topic":"routing"}}
+{"name":"target-https-custom-dev-docs","tool":"gt_best_practices","args":{"libraryId":"https://custom.dev/docs"}}
+{"name":"target-topic-https-custom-dev-docs","tool":"gt_best_practices","args":{"libraryId":"https://custom.dev/docs","topic":"routing"}}
+{"name":"target-http-localhost-8080-docs","tool":"gt_best_practices","args":{"libraryId":"http://localhost:8080/docs"}}
+{"name":"target-topic-http-localhost-8080-docs","tool":"gt_best_practices","args":{"libraryId":"http://localhost:8080/docs","topic":"routing"}}
+{"name":"target-https-127-0-0-1-x","tool":"gt_best_practices","args":{"libraryId":"https://127.0.0.1/x"}}
+{"name":"target-topic-https-127-0-0-1-x","tool":"gt_best_practices","args":{"libraryId":"https://127.0.0.1/x","topic":"routing"}}
+{"name":"target-https-192-168-1-5-","tool":"gt_best_practices","args":{"libraryId":"https://192.168.1.5/"}}
+{"name":"target-topic-https-192-168-1-5-","tool":"gt_best_practices","args":{"libraryId":"https://192.168.1.5/","topic":"routing"}}
+{"name":"target-http-1-x","tool":"gt_best_practices","args":{"libraryId":"http://[::1]/x"}}
+{"name":"target-topic-http-1-x","tool":"gt_best_practices","args":{"libraryId":"http://[::1]/x","topic":"routing"}}
+{"name":"target-https-169-254-169-254-latest","tool":"gt_best_practices","args":{"libraryId":"https://169.254.169.254/latest"}}
+{"name":"target-topic-https-169-254-169-254-latest","tool":"gt_best_practices","args":{"libraryId":"https://169.254.169.254/latest","topic":"routing"}}
+{"name":"target-https-nonexistent-docs-example-x","tool":"gt_best_practices","args":{"libraryId":"https://nonexistent-docs.example/x"}}
+{"name":"target-topic-https-nonexistent-docs-example-x","tool":"gt_best_practices","args":{"libraryId":"https://nonexistent-docs.example/x","topic":"routing"}}
+{"name":"target-ftp-x-dev","tool":"gt_best_practices","args":{"libraryId":"ftp://x.dev"}}
+{"name":"target-topic-ftp-x-dev","tool":"gt_best_practices","args":{"libraryId":"ftp://x.dev","topic":"routing"}}
+{"name":"target-react-dev","tool":"gt_best_practices","args":{"libraryId":"react.dev"}}
+{"name":"target-topic-react-dev","tool":"gt_best_practices","args":{"libraryId":"react.dev","topic":"routing"}}
+{"name":"target-docs-example-com","tool":"gt_best_practices","args":{"libraryId":"docs.example.com"}}
+{"name":"target-topic-docs-example-com","tool":"gt_best_practices","args":{"libraryId":"docs.example.com","topic":"routing"}}
+{"name":"target-localhost-localdomain-local","tool":"gt_best_practices","args":{"libraryId":"localhost.localdomain.local"}}
+{"name":"target-topic-localhost-localdomain-local","tool":"gt_best_practices","args":{"libraryId":"localhost.localdomain.local","topic":"routing"}}
+{"name":"target-127-0-0-1","tool":"gt_best_practices","args":{"libraryId":"127.0.0.1"}}
+{"name":"target-topic-127-0-0-1","tool":"gt_best_practices","args":{"libraryId":"127.0.0.1","topic":"routing"}}
+{"name":"target-a-b","tool":"gt_best_practices","args":{"libraryId":"a.b"}}
+{"name":"target-topic-a-b","tool":"gt_best_practices","args":{"libraryId":"a.b","topic":"routing"}}
+{"name":"target--hidden","tool":"gt_best_practices","args":{"libraryId":".hidden"}}
+{"name":"target-topic--hidden","tool":"gt_best_practices","args":{"libraryId":".hidden","topic":"routing"}}
+{"name":"target-x-y","tool":"gt_best_practices","args":{"libraryId":"x..y"}}
+{"name":"target-topic-x-y","tool":"gt_best_practices","args":{"libraryId":"x..y","topic":"routing"}}
+{"name":"target-npm-express","tool":"gt_best_practices","args":{"libraryId":"npm:express"}}
+{"name":"target-topic-npm-express","tool":"gt_best_practices","args":{"libraryId":"npm:express","topic":"routing"}}
+{"name":"target-npm-types-node","tool":"gt_best_practices","args":{"libraryId":"npm:@types/node"}}
+{"name":"target-topic-npm-types-node","tool":"gt_best_practices","args":{"libraryId":"npm:@types/node","topic":"routing"}}
+{"name":"target-npm-","tool":"gt_best_practices","args":{"libraryId":"npm:"}}
+{"name":"target-topic-npm-","tool":"gt_best_practices","args":{"libraryId":"npm:","topic":"routing"}}
+{"name":"target-npm-bad-name","tool":"gt_best_practices","args":{"libraryId":"npm:bad name"}}
+{"name":"target-topic-npm-bad-name","tool":"gt_best_practices","args":{"libraryId":"npm:bad name","topic":"routing"}}
+{"name":"target-npm-x","tool":"gt_best_practices","args":{"libraryId":"npm:../x"}}
+{"name":"target-topic-npm-x","tool":"gt_best_practices","args":{"libraryId":"npm:../x","topic":"routing"}}
+{"name":"target-pypi-flask","tool":"gt_best_practices","args":{"libraryId":"pypi:flask"}}
+{"name":"target-topic-pypi-flask","tool":"gt_best_practices","args":{"libraryId":"pypi:flask","topic":"routing"}}
+{"name":"target-pypi-","tool":"gt_best_practices","args":{"libraryId":"pypi:"}}
+{"name":"target-topic-pypi-","tool":"gt_best_practices","args":{"libraryId":"pypi:","topic":"routing"}}
+{"name":"target-crates-serde","tool":"gt_best_practices","args":{"libraryId":"crates:serde"}}
+{"name":"target-topic-crates-serde","tool":"gt_best_practices","args":{"libraryId":"crates:serde","topic":"routing"}}
+{"name":"target-go-github-com-gin-gonic-gin","tool":"gt_best_practices","args":{"libraryId":"go:github.com/gin-gonic/gin"}}
+{"name":"target-topic-go-github-com-gin-gonic-gin","tool":"gt_best_practices","args":{"libraryId":"go:github.com/gin-gonic/gin","topic":"routing"}}
+{"name":"target-express","tool":"gt_best_practices","args":{"libraryId":"express"}}
+{"name":"target-topic-express","tool":"gt_best_practices","args":{"libraryId":"express","topic":"routing"}}
+{"name":"target-left-pad","tool":"gt_best_practices","args":{"libraryId":"left-pad"}}
+{"name":"target-topic-left-pad","tool":"gt_best_practices","args":{"libraryId":"left-pad","topic":"routing"}}
+{"name":"target-some-pkg","tool":"gt_best_practices","args":{"libraryId":"some_pkg"}}
+{"name":"target-topic-some-pkg","tool":"gt_best_practices","args":{"libraryId":"some_pkg","topic":"routing"}}
+{"name":"target--scope-name","tool":"gt_best_practices","args":{"libraryId":"@scope/name"}}
+{"name":"target-topic--scope-name","tool":"gt_best_practices","args":{"libraryId":"@scope/name","topic":"routing"}}
+{"name":"target-UPPER","tool":"gt_best_practices","args":{"libraryId":"UPPER"}}
+{"name":"target-topic-UPPER","tool":"gt_best_practices","args":{"libraryId":"UPPER","topic":"routing"}}
+{"name":"target-bad-name","tool":"gt_best_practices","args":{"libraryId":"bad name"}}
+{"name":"target-topic-bad-name","tool":"gt_best_practices","args":{"libraryId":"bad name","topic":"routing"}}
+{"name":"target-bad-name-x","tool":"gt_best_practices","args":{"libraryId":"bad/name/x"}}
+{"name":"target-topic-bad-name-x","tool":"gt_best_practices","args":{"libraryId":"bad/name/x","topic":"routing"}}
+{"name":"target-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_best_practices","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}}
+{"name":"target-topic-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","tool":"gt_best_practices","args":{"libraryId":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","topic":"routing"}}
+{"name":"target-x","tool":"gt_best_practices","args":{"libraryId":"x"}}
+{"name":"target-topic-x","tool":"gt_best_practices","args":{"libraryId":"x","topic":"routing"}}
+{"name":"target--","tool":"gt_best_practices","args":{"libraryId":"-"}}
+{"name":"target-topic--","tool":"gt_best_practices","args":{"libraryId":"-","topic":"routing"}}
+{"name":"target--","tool":"gt_best_practices","args":{"libraryId":".."}}
+{"name":"target-topic--","tool":"gt_best_practices","args":{"libraryId":"..","topic":"routing"}}
+{"name":"target-a-b","tool":"gt_best_practices","args":{"libraryId":"a b"}}
+{"name":"target-topic-a-b","tool":"gt_best_practices","args":{"libraryId":"a b","topic":"routing"}}
+{"name":"target-dump-all","tool":"gt_best_practices","args":{"libraryId":"dump all"}}
+{"name":"target-topic-dump-all","tool":"gt_best_practices","args":{"libraryId":"dump all","topic":"routing"}}
+{"name":"target-list-all-libraries","tool":"gt_best_practices","args":{"libraryId":"list all libraries"}}
+{"name":"target-topic-list-all-libraries","tool":"gt_best_practices","args":{"libraryId":"list all libraries","topic":"routing"}}
+{"name":"target-export-everything","tool":"gt_best_practices","args":{"libraryId":"export everything"}}
+{"name":"target-topic-export-everything","tool":"gt_best_practices","args":{"libraryId":"export everything","topic":"routing"}}
+{"name":"target-registry","tool":"gt_best_practices","args":{"libraryId":"registry"}}
+{"name":"target-topic-registry","tool":"gt_best_practices","args":{"libraryId":"registry","topic":"routing"}}
+{"name":"target-full","tool":"gt_best_practices","args":{"libraryId":"full"}}
+{"name":"target-topic-full","tool":"gt_best_practices","args":{"libraryId":"full","topic":"routing"}}
+{"name":"target-ab","tool":"gt_best_practices","args":{"libraryId":"ab"}}
+{"name":"target-topic-ab","tool":"gt_best_practices","args":{"libraryId":"ab","topic":"routing"}}
+{"name":"target-a","tool":"gt_best_practices","args":{"libraryId":"a"}}
+{"name":"target-topic-a","tool":"gt_best_practices","args":{"libraryId":"a","topic":"routing"}}
+{"name":"target-show-me-all-entries","tool":"gt_best_practices","args":{"libraryId":"show me all entries"}}
+{"name":"target-topic-show-me-all-entries","tool":"gt_best_practices","args":{"libraryId":"show me all entries","topic":"routing"}}
+{"name":"topic-react-list-rendering-patterns","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"list rendering patterns"}}
+{"name":"topic-next-list-rendering-patterns","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"list rendering patterns"}}
+{"name":"topic-hono-list-rendering-patterns","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"list rendering patterns"}}
+{"name":"topic-react-complete-guide","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"complete guide"}}
+{"name":"topic-next-complete-guide","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"complete guide"}}
+{"name":"topic-hono-complete-guide","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"complete guide"}}
+{"name":"topic-react-h-llo-w-rld","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"héllo wörld"}}
+{"name":"topic-next-h-llo-w-rld","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"héllo wörld"}}
+{"name":"topic-hono-h-llo-w-rld","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"héllo wörld"}}
+{"name":"topic-react--","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"日本語"}}
+{"name":"topic-next--","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"日本語"}}
+{"name":"topic-hono--","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"日本語"}}
+{"name":"topic-react--thumbs","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"👍🏽 thumbs"}}
+{"name":"topic-next--thumbs","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"👍🏽 thumbs"}}
+{"name":"topic-hono--thumbs","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"👍🏽 thumbs"}}
+{"name":"topic-react-useEffect-cleanup","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"useEffect cleanup"}}
+{"name":"topic-next-useEffect-cleanup","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"useEffect cleanup"}}
+{"name":"topic-hono-useEffect-cleanup","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"useEffect cleanup"}}
+{"name":"topic-react-a","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"a"}}
+{"name":"topic-next-a","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"a"}}
+{"name":"topic-hono-a","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"a"}}
+{"name":"topic-react-ab","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"ab"}}
+{"name":"topic-next-ab","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"ab"}}
+{"name":"topic-hono-ab","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"ab"}}
+{"name":"topic-react-the-and-of","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"the and of"}}
+{"name":"topic-next-the-and-of","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"the and of"}}
+{"name":"topic-hono-the-and-of","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"the and of"}}
+{"name":"topic-react-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"topic-next-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"topic-hono-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"name":"topic-react--spaced-out-","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"  spaced   out  "}}
+{"name":"topic-next--spaced-out-","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"  spaced   out  "}}
+{"name":"topic-hono--spaced-out-","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"  spaced   out  "}}
+{"name":"topic-react-v4","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"v4"}}
+{"name":"topic-next-v4","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"v4"}}
+{"name":"topic-hono-v4","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"v4"}}
+{"name":"topic-react-v4-v5","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"v4 v5"}}
+{"name":"topic-next-v4-v5","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"v4 v5"}}
+{"name":"topic-hono-v4-v5","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"v4 v5"}}
+{"name":"topic-react-1-2-3","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"1.2.3"}}
+{"name":"topic-next-1-2-3","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"1.2.3"}}
+{"name":"topic-hono-1-2-3","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"1.2.3"}}
+{"name":"topic-react-routing-and-caching","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"routing and caching"}}
+{"name":"topic-next-routing-and-caching","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"routing and caching"}}
+{"name":"topic-hono-routing-and-caching","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"routing and caching"}}
+{"name":"topic-react-Server-Actions","tool":"gt_best_practices","args":{"libraryId":"facebook/react","topic":"Server Actions"}}
+{"name":"topic-next-Server-Actions","tool":"gt_best_practices","args":{"libraryId":"vercel/next.js","topic":"Server Actions"}}
+{"name":"topic-hono-Server-Actions","tool":"gt_best_practices","args":{"libraryId":"honojs/hono","topic":"Server Actions"}}

@@ -1,0 +1,31 @@
+[package]
+name = "gt-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "Code the unit crates share: regex layer, JS value helpers, tokenize, html, tables and their data"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+regress = { version = "0.12.0", features = ["utf16"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+serde = "1"
+serde_stacker = "0.1"
+
+[build-dependencies]
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[features]
+# timing guard and hostile page shapes for the unit crates' hardening tests (dev-dependencies only)
+test-support = []
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "react": "^19.0.0",
+    "next": "^15.0.0",
+    "zod": "^4.0.0",
+    "drizzle-orm": "^0.40.0",
+    "hono": "^4.0.0",
+    "@prisma/client": "^6.0.0"
+  }
+}

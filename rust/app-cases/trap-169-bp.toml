@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["bp", "👍🏽 thumbs", "caching"]
+status.code = 0
+fs.sandbox = true

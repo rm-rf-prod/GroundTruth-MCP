@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["call", "gt_compare", "👍🏽 thumbs"]
+status.code = 2
+fs.sandbox = true

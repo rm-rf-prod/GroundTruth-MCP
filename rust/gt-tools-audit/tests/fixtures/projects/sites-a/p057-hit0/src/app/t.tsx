@@ -1,0 +1,1 @@
+const t = readFileSync("a");

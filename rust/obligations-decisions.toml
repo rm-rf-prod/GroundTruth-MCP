@@ -1,0 +1,131 @@
+[[waive]]
+adr = "ADR-019"
+date = "2026-12-10"
+reason = "dead export: grep of src/ and scripts/ finds only its declaration in src/constants.ts; nothing reads it, so no case can exercise it"
+items = ["export:src/constants.ts#GITHUB_API_URL", "export:src/constants.ts#GITHUB_RAW_URL", "export:src/constants.ts#PYPI_URL"]
+
+[[waive]]
+adr = "ADR-020"
+date = "2026-12-10"
+reason = "read only by src/services/server-instructions.test.ts (grep of src/ and scripts/); no runtime reader"
+items = ["export:src/services/server-instructions.ts#INSTRUCTIONS_BYTE_BUDGET"]
+
+[[waive]]
+adr = "ADR-021"
+date = "2026-12-10"
+reason = "no runtime reader in src/ (grep); scripts/lib/readme-stats.mjs only rewrites its value in constants.ts; Rust tests that name it:"
+items = ["export:src/constants.ts#REGISTRY_BADGE_SIZE"]
+
+[[waive]]
+adr = "ADR-022"
+date = "2026-12-10"
+reason = "constant read only by a code path no recorded case takes (cache-hit runs never reach it). Rust tests that name them (name match, not re-run here): gt-net/tests/http_negatives.rs, gt-sources/src/simple_tables.rs (inline tests), gt-sources/src/intent_hints.rs (inline tests), gt-svc/tests/migration_stub.rs, gt-sources/src/migration.rs (inline tests)"
+items = ["export:src/services/http/negative-cache.ts#RETRYABLE_STATUS", "export:src/sources/doc-url-patterns.ts#DEFAULT_URL_PATTERNS", "export:src/sources/intent-hints.ts#INTENT_WORDS", "export:src/sources/migration-paths.ts#MIGRATION_URL_SUFFIXES", "export:src/sources/routing-rationale.ts#ROUTING_FALLBACK"]
+
+[[waive]]
+adr = "ADR-023"
+date = "2026-12-10"
+reason = "unreachable by construction: runCli rejects unknown words before dispatch, all 14 tools are registered, and call/invoke rethrow only exceptions that are neither RpcError nor UsageError. No Rust test file or inline test names these (grep by name); ports found in: gt-server/src/cli/run.rs"
+items = ["error:src/cli/run.ts#call:throw e;", "error:src/cli/run.ts#dispatch:throw new Error(`tool ${cmd.tool} is not registered`);", "error:src/cli/run.ts#dispatch:throw new UsageError(`unknown command '${word}'; run 'gt-mcp", "error:src/cli/run.ts#invoke:throw e;"]
+
+[[waive]]
+adr = "ADR-024"
+date = "2026-12-10"
+reason = "guard or cache failure branch no CLI input reaches (non-ENOENT realpath error, protocol check after URL parse, malformed disk-cache entry, rethrown tool exception). No Rust test file or inline test names these (grep by name); ports found in: gt-net/src/guard.rs"
+items = ['error:src/services/disk-cache.ts#DiskCache.get:throw new Error("malformed cache entry");', "error:src/services/telemetry.ts#withTelemetry:throw err;", "error:src/utils/guard.ts#assertPublicUrl:throw new Error(`Unsupported URL protocol: ${parsed.protocol", "error:src/utils/guard.ts#safeguardPath:throw err;"]
+
+[[waive]]
+adr = "ADR-025"
+date = "2026-12-10"
+reason = "network error branch (redirect loop, HTTP error status, empty fetch) that needs a live peer; the recorded cases answer from the frozen cache. Rust tests that name them (name match, not re-run here): gt-net/tests/http_redirect.rs"
+items = ["error:src/services/http/request.ts#fetchWithTimeout:throw new Error(`Too many redirects for ${url}`);"]
+
+[[waive]]
+adr = "ADR-026"
+date = "2026-12-10"
+reason = "network error branch (redirect loop, HTTP error status, empty fetch) that needs a live peer; the recorded cases answer from the frozen cache. No Rust test file or inline test names these (grep by name); ports found in: gt-svc/src/search/fetch_topic.rs"
+items = ["error:src/services/http/request.ts#fetchWithTimeout:throw err;", "error:src/services/mdn-bcd.ts#fetchJson:throw new Error(`HTTP ${res.status} for ${url}`);", 'error:src/services/migration-sources.ts#fetchConventionalUpgradeDocs:throw new Error("no content");', 'error:src/services/search/fetch-topic.ts#addWebSearchSources:throw new Error("no content");', 'error:src/services/search/fetch-topic.ts#fetchAll:throw new Error("no content");']
+
+[[waive]]
+adr = "ADR-027"
+date = "2026-12-10"
+reason = "fatal-exit handlers of src/server/main.ts (unhandledRejection, main() rejection) need an internal failure; no input reaches them. No Rust test file or inline test names these (grep by name); ports found in: none found"
+items = ["error:src/server/main.ts#(module):process.exit(1)", "error:src/server/main.ts#(module):process.exit(1)~2"]
+
+[[waive]]
+adr = "ADR-028"
+date = "2026-12-10"
+reason = "stdin is never a terminal in a recorded case (cases pipe stdin), so the TTY refusal cannot be recorded. No Rust test file or inline test names these (grep by name); ports found in: none found"
+items = ["""error:src/cli/run.ts#readProcessStdin:throw new UsageError("'-' reads stdin, but stdin is a termin"""]
+
+[[waive]]
+adr = "ADR-029"
+date = "2026-12-10"
+reason = "HTTP server env var: the HTTP harness starts the server with GT_HTTP_PORT and GT_HTTP_HOST only, and no recorded case sets this one. Rust coverage by name (not re-run here): gt-server/src/http/guards.rs (inline test bearer_check), gt-server/tests/http_replay.rs (options(): allowed_hosts config), gt-server/tests/http_replay.rs (options(): stateful config)"
+items = ["env:GT_AUTH_TOKEN", "env:GT_HTTP_ALLOWED_HOSTS", "env:GT_HTTP_STATEFUL"]
+
+[[waive]]
+adr = "ADR-030"
+date = "2026-12-10"
+reason = "reached only by the HTTP harness cases in rust/http-harness (input-001-get-health, input-002-get-nope, input-013-get-metrics, replayed 26/26 per MAP.md); the ledger reads 0 http cases in this repo, so no cli case can be bound. Rust references by name: gt-core/src/s16_tests.rs, gt-core/src/html_noise_tests.rs, gt-core/src/tokenize_tests.rs, gt-docs/tests/fixture_cache.rs, gt-core/src/re_hardening_tests.rs, gt-docs/src/testkit.rs (+60 more)"
+items = ["export:src/server/http.ts#createHttpServer", "export:src/server/mcp-endpoint.ts#createMcpEndpoint", "export:src/services/circuit-breaker.ts#getCircuitSummary", "export:src/services/lru-cache.ts#LRUCache.size", "export:src/services/metrics.ts#formatPrometheus", "export:src/services/metrics.ts#getMetricsSummary", "export:src/services/metrics.ts#getUptimeSeconds", "export:src/services/telemetry-outcomes.ts#getInvocationSummary", "export:src/services/telemetry.ts#getInvocationSummary"]
+
+[[waive]]
+adr = "ADR-031"
+date = "2026-12-10"
+reason = "needs a live HTTP response: every fetch in the recorded cases is answered from rust/fixtures/gt-cache with the network off, so no case reaches it. Rust tests that name them (name match, not re-run here): gt-net/tests/http_flow.rs, gt-net/tests/http_deadline.rs, gt-net/tests/http_markdown.rs, gt-svc/tests/migration_stub.rs, gt-svc/tests/migration_search_stub.rs, gt-svc/tests/collect_stub.rs"
+items = ["export:src/services/fetcher.ts#fetchAsMarkdown", "export:src/services/http/body.ts#readBodyCapped", "export:src/services/http/markdown.ts#directToMarkdown", "export:src/services/http/markdown.ts#fetchAsMarkdown", "export:src/services/migration-sources.ts#fetchConventionalUpgradeDocs", "export:src/services/migration-sources.ts#searchForUpgradeGuide", "export:src/services/search/fetch-topic.ts#fetchAll"]
+
+[[waive]]
+adr = "ADR-032"
+date = "2026-12-10"
+reason = "needs a live HTTP response: every fetch in the recorded cases is answered from rust/fixtures/gt-cache with the network off, so no case reaches it. No Rust test file or inline test names these (grep by name); ports found in: gt-docs/src/doc_fetch/find.rs, gt-docs/src/doc_fetch_sources.rs, gt-docs/src/fetcher.rs, gt-docs/src/github.rs (+12 more)"
+items = ["export:src/services/doc-fetch-sources.ts#fetchLlmsDocs", "export:src/services/fetcher.ts#fetchGitHubExamples", "export:src/services/github.ts#fetchGitHubExamples", "export:src/services/http/body.ts#discardBody", "export:src/services/http/body.ts#responseHeader", "export:src/services/llms-index.ts#followNestedLlmsIndex"]
+
+[[waive]]
+adr = "ADR-033"
+date = "2026-12-10"
+reason = "reached only on a path no recorded case takes (weak-evidence note, pending-update notice, BCD table render, error-call telemetry). Rust tests that name them (name match, not re-run here): gt-docs/tests/mdn_bcd_failures.rs, gt-docs/tests/mdn_bcd_table.rs, gt-tools-docs/src/tests/evidence.rs, gt-tools-docs/tests/oracle/modules.rs, gt-utils/src/port/path_guard_tests.rs"
+items = ["export:src/services/mdn-bcd.ts#renderBcdTable", "export:src/utils/evidence/render.ts#weakEvidenceNote", "export:src/utils/guard.ts#generateRequestId"]
+
+[[waive]]
+adr = "ADR-034"
+date = "2026-12-10"
+reason = "reached only on a path no recorded case takes (weak-evidence note, pending-update notice, BCD table render, error-call telemetry). No Rust test file or inline test names these (grep by name); ports found in: gt-net/src/telemetry.rs, gt-server/src/entry.rs, gt-server/src/version_check.rs"
+items = ["export:src/services/telemetry.ts#endCallError", "export:src/utils/version-check.ts#setPendingUpdate"]
+
+[[waive]]
+adr = "ADR-035"
+date = "2026-12-10"
+reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): release/image tooling env var read by scripts/, not by the server; no recorded case runs scripts/. Rust tests that name them (name match, not re-run here): gt-images/tests/rasterize_find.rs, gt-scripts/tests/js_semantics.rs, gt-scripts/tests/original_diff/harness.rs, gt-scripts/tests/original_diff/tree.rs, gt-scripts/tests/original_diff/main.rs, gt-scripts/tests/cli.rs (+4 more)"
+items = ["env:CHROME_BIN", "env:PATH", "env:npm_new_version", "env:npm_old_version"]
+
+[[waive]]
+adr = "ADR-036"
+date = "2026-12-10"
+reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): scripts/ failure path of the release/image tooling; no app case runs scripts/. Rust tests that name them (name match, not re-run here): gt-scripts/src/safe_path_tests.rs, gt-images/tests/rasterize_find.rs, gt-images/tests/render_args.rs"
+items = ['error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Absolute paths not allowed");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Drive letters not allowed");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path contains NUL byte");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path contains disallowed characters");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path is not a regular file");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path must be a non-empty string");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("UNC paths not allowed");', "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Cannot resolve path: ${err.message}`);", "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Path escapes allowed root: ${resolvedReal}`", 'error:scripts/images/rasterize.mjs#findRenderer:throw new Error( "No PNG renderer found. Install Google Chro', "error:scripts/images/rasterize.mjs#findRenderer:throw new Error(`CHROME_BIN=${forced} does not exist`);", 'error:scripts/images/render.mjs#parseArgs:throw new Error("--bench needs a file path");', "error:scripts/images/render.mjs#parseArgs:throw new Error(`unknown argument: ${argv[i]}`);"]
+
+[[waive]]
+adr = "ADR-037"
+date = "2026-12-10"
+reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): scripts/ failure path of the release/image tooling; no app case runs scripts/. No Rust test file or inline test names these (grep by name); ports found in: gt-scripts/src/check_urls.rs, gt-images/src/bench.rs, gt-images/src/stats.rs"
+items = ["error:scripts/apply-enrichment.mjs#(module):process.exit(1)", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~2", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~3", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~4", "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Only ${allowedExt} files allowed`);", "error:scripts/check-urls.mjs#(module):process.exit(1)", "error:scripts/check-urls.mjs#main:process.exit(1)", 'error:scripts/check-urls.mjs#main:throw new Error(`No URLs found in ${URL_FILES.join(", ")}`);', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.${k} must be a positive number`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.better must be "lower" or "higher"', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.label must be a non-empty string`)", "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.unit must be a string`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: "metrics" must be a non-em', "error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: at most 8 metrics fit the ", "error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: cannot read JSON (${err in", "error:scripts/images/data.mjs#loadStats:throw new Error(`registry parse mismatch: ${libraries} ids v", "error:scripts/images/data.mjs#loadStats:throw new Error(`tool mismatch: register-tools.ts registers ", "error:scripts/images/rasterize.mjs#rasterize:throw new Error(`${renderer.bin} produced no PNG for ${outPn", "error:scripts/images/render.mjs#(module):process.exit(1)", "error:scripts/lib/project-stats.mjs#runTestCount:process.exit(1)", "error:scripts/update-version.mjs#(module):process.exit(1)"]
+
+[[waive]]
+adr = "ADR-038"
+date = "2026-12-10"
+reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): scripts/ export kept in the original (fs walk, file write, spawn, or tooling constant); no app case runs scripts/. Rust tests that name them (name match, not re-run here): gt-images/tests/golden.rs, gt-images/tests/data.rs, gt-images/tests/render_run.rs, gt-images/tests/rasterize_find.rs, gt-images/tests/common/run.rs, gt-images/tests/rasterize_run.rs (+41 more)"
+items = ["export:scripts/images/data.mjs#loadBench", "export:scripts/images/data.mjs#loadStats", "export:scripts/images/rasterize.mjs#findRenderer", "export:scripts/images/rasterize.mjs#rasterize", "export:scripts/lib/fs-scan.mjs#countMatches", "export:scripts/lib/fs-scan.mjs#findSourceFiles", "export:scripts/lib/fs-scan.mjs#findTestFiles", "export:scripts/lib/fs-scan.mjs#read", "export:scripts/lib/fs-scan.mjs#root", "export:scripts/lib/fs-scan.mjs#write", "export:scripts/lib/project-stats.mjs#computeLibraryCount", "export:scripts/lib/project-stats.mjs#computeStats", "export:scripts/lib/readme-stats.mjs#updateConstants", "export:scripts/lib/readme-stats.mjs#updateReadme", "export:scripts/lib/registry-doc-maps.mjs#BP_PATH_MAP", "export:scripts/lib/registry-doc-maps.mjs#URL_PATTERN_MAP", "export:scripts/lib/surface-stats.mjs#updatePublicSurfaces", "export:scripts/lib/version-sweep.mjs#sweepVersions"]
+
+[[waive]]
+adr = "ADR-039"
+date = "2026-12-10"
+reason = "internal state helper (circuit breaker, negative cache, metrics, telemetry, cache has/clear) that no CLI or stdio case calls: the frozen cache serves every recorded fetch with the network off, so these run only on live network outcomes. Rust tests that name them (name match, not re-run here): gt-net/src/circuit_tests.rs, gt-net/tests/http_flow.rs, gt-net/tests/http_jina.rs, gt-net/tests/http_try_fetch.rs, gt-docs/tests/fixture_cache.rs, gt-docs/tests/sitemap.rs (+49 more)"
+items = ["export:src/services/circuit-breaker.ts#recordSuccess", "export:src/services/circuit-breaker.ts#resetAllCircuits", "export:src/services/circuit-breaker.ts#resetCircuit", "export:src/services/disk-cache.ts#DiskCache.has", "export:src/services/fetcher.ts#clearNegativeCache", "export:src/services/http/negative-cache.ts#clearNegativeCache", "export:src/services/http/negative-cache.ts#rememberBrokenNegotiation", "export:src/services/http/negative-cache.ts#rememberMissing", "export:src/services/http/negative-cache.ts#rememberOversize", "export:src/services/lru-cache.ts#LRUCache.clear", "export:src/services/lru-cache.ts#LRUCache.has", "export:src/services/snippet-store.ts#SnippetStore.has", "export:src/services/telemetry-outcomes.ts#getRecentOutcomes", "export:src/services/telemetry.ts#getRecentOutcomes"]
+
+[[waive]]
+adr = "ADR-040"
+date = "2026-12-10"
+reason = "internal state helper (circuit breaker, negative cache, metrics, telemetry, cache has/clear) that no CLI or stdio case calls: the frozen cache serves every recorded fetch with the network off, so these run only on live network outcomes. No Rust test file or inline test names these (grep by name); ports found in: gt-net/src/circuit_breaker/global.rs, gt-docs/src/doc_fetch.rs, gt-docs/src/doc_fetch_cache.rs, gt-docs/src/github.rs (+11 more)"
+items = ["export:src/services/circuit-breaker.ts#getCircuitState", "export:src/services/doc-fetch-cache.ts#cacheDocs", "export:src/services/http/request.ts#cacheDoc", "export:src/services/metrics.ts#resetMetrics", "export:src/services/telemetry-outcomes.ts#resetTelemetry", "export:src/services/telemetry.ts#resetTelemetry"]

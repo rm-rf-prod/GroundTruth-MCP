@@ -1,0 +1,8 @@
+lockfileVersion: '9.0'
+packages:
+  react@19.1.0:
+    resolution: {}
+  /zod@4.0.5:
+    resolution: {}
+  'next@15.3.0':
+    resolution: {}

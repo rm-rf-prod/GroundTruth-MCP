@@ -1,0 +1,41 @@
+[package]
+name = "gt-svc"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "Search, library resolution, intent routing and snippet indexing of the GroundTruth Rust port (src/services/)"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gt-core = { path = "../gt-core" }
+gt-net = { path = "../gt-net" }
+gt-docs = { path = "../gt-docs" }
+gt-sources = { path = "../gt-sources" }
+gt-registry = { path = "../gt-registry" }
+gt-utils = { path = "../gt-utils" }
+gt-intent = { path = "../gt-intent" }
+gt-snippets = { path = "../gt-snippets" }
+futures = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+url = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+
+[features]
+# lets tests reach 127.0.0.1 stubs and point the fixed hosts at them; never enable it in the shipped binary
+test-support = ["gt-net/test-support", "gt-docs/test-support"]
+
+[dev-dependencies]
+gt-svc = { path = ".", features = ["test-support"] }
+gt-core = { path = "../gt-core", features = ["test-support"] }
+tempfile = "3"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"

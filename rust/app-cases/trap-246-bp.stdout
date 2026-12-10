@@ -1,0 +1,18 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# Next.js best practices — no topic-specific evidence found
+
+The fetched documentation does not cover "👍🏽 thumbs" with verifiable depth. Rather than return generic content, here is exactly what was checked:
+
+**Sources checked:**
+- https://nextjs.org/docs/llms.txt
+
+**What the fetched documentation DOES cover:**
+- Next.js Documentation
+- [Guides](https://nextjs.org/docs/app/guides)
+- [Community](https://nextjs.org/docs/community)
+
+**What to try next:**
+- Re-run with a broader or differently-worded topic
+- Try gt_search with "Next.js 👍🏽 thumbs" as a freeform query
+- Try gt_get_docs with the same topic for reference documentation

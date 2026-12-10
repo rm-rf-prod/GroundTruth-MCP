@@ -1,0 +1,69 @@
+{
+  "unit": "scripts/images/",
+  "files": 12,
+  "fingerprint": "731dd539287ca1fd",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 2235,
+  "cases_hash": "f6fab6a90084e92c",
+  "coverage": {
+    "lines": 674,
+    "reached": 592,
+    "files": [
+      {
+        "file": "scripts/images/architecture.mjs",
+        "lines": 127,
+        "reached": 127,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/cli.mjs",
+        "lines": 70,
+        "reached": 70,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/coverage.mjs",
+        "lines": 55,
+        "reached": 55,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/data.mjs",
+        "lines": 104,
+        "reached": 50,
+        "missed": "36-43, 45-50, 52-54, 56-60, 62-64, 67-75, 94-113"
+      },
+      {
+        "file": "scripts/images/hero.mjs",
+        "lines": 87,
+        "reached": 87,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/performance.mjs",
+        "lines": 95,
+        "reached": 95,
+        "missed": ""
+      },
+      {
+        "file": "scripts/images/theme.mjs",
+        "lines": 94,
+        "reached": 94,
+        "missed": ""
+      },
+      {
+        "file": "scripts/lib/fs-scan.mjs",
+        "lines": 42,
+        "reached": 14,
+        "missed": "8-9, 12-13, 16-17, 26-37, 40-49"
+      }
+    ]
+  },
+  "generated": 2235,
+  "dropped": 0,
+  "inapplicable": 0
+}

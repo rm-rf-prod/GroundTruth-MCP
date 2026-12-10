@@ -1,0 +1,23 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+# React — no topic-specific evidence found
+
+The fetched documentation does not cover "héllo wörld" with verifiable depth. Rather than return generic content, here is exactly what was checked:
+
+**Sources checked:**
+- https://react.dev/llms.txt
+
+**What the fetched documentation DOES cover:**
+- React Documentation
+- Learn React
+- GET STARTED
+- Quick Start
+- Installation
+- Setup
+- React Compiler
+- LEARN REACT
+
+**What to try next:**
+- Re-run with a broader or differently-worded topic
+- Try gt_search with a freeform query combining the library name and "héllo wörld"
+- Try gt_snippets for code-level examples

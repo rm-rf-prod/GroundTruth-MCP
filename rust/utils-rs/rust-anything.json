@@ -1,0 +1,978 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/utils/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "utils-rs",
+  "exports": [
+    {
+      "name": "decodeHtmlEntities",
+      "file": "src/utils/decode-entities.ts",
+      "line": 59,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "decodeCfEmail",
+      "file": "src/utils/decode-entities.ts",
+      "line": 94,
+      "params": [
+        {
+          "name": "hex",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "decodeCloudflareEmails",
+      "file": "src/utils/decode-entities.ts",
+      "line": 115,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stripCloudflareEmailMarkdown",
+      "file": "src/utils/decode-entities.ts",
+      "line": 138,
+      "params": [
+        {
+          "name": "md",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractRelevantContent",
+      "file": "src/utils/extract.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokenLimit",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "{ text: string; truncated: boolean }",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeQueryYear",
+      "file": "src/utils/extract.ts",
+      "line": 128,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isExtractionAttempt",
+      "file": "src/utils/guard.ts",
+      "line": 116,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "withNotice",
+      "file": "src/utils/guard.ts",
+      "line": 136,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "markupDensity",
+      "file": "src/utils/html-to-md.ts",
+      "line": 131,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "visibleTextLength",
+      "file": "src/utils/html-to-md.ts",
+      "line": 137,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "looksLikeHtml",
+      "file": "src/utils/html-to-md.ts",
+      "line": 159,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "contentType",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "convertHtmlToMarkdown",
+      "file": "src/utils/html-to-md.ts",
+      "line": 169,
+      "params": [
+        {
+          "name": "html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "redactInjections",
+      "file": "src/utils/injection-scan.ts",
+      "line": 77,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectVersionFromLockfile",
+      "file": "src/utils/lockfile.ts",
+      "line": 14,
+      "params": [
+        {
+          "name": "projectPath",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "packageName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<string | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectAllVersions",
+      "file": "src/utils/lockfile.ts",
+      "line": 84,
+      "params": [
+        {
+          "name": "projectPath",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "packageNames",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<Map<string, string>>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseNotebook",
+      "file": "src/utils/notebook.ts",
+      "line": 52,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[] | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "computeQualityScore",
+      "file": "src/utils/quality.ts",
+      "line": 43,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sourceType",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "targetVersions",
+          "ts_type": "string[]",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "QualityResult",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "filterReleasesByVersion",
+      "file": "src/utils/release-filter.ts",
+      "line": 9,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fromVersion",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "toVersion",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildFallbackResponse",
+      "file": "src/utils/result-guarantee.ts",
+      "line": 24,
+      "params": [
+        {
+          "name": "ctx",
+          "ts_type": "FallbackContext",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "guaranteeText",
+      "file": "src/utils/result-guarantee.ts",
+      "line": 65,
+      "params": [
+        {
+          "name": "candidate",
+          "ts_type": "string | undefined | null",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fallback",
+          "ts_type": "FallbackContext",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "minLength",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stripMdxResidue",
+      "file": "src/utils/sanitize.ts",
+      "line": 61,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sanitizeContent",
+      "file": "src/utils/sanitize.ts",
+      "line": 88,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sanitizeInline",
+      "file": "src/utils/sanitize.ts",
+      "line": 153,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "max",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseSections",
+      "file": "src/utils/sections.ts",
+      "line": 24,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Section[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "tokenize",
+      "file": "src/utils/tokenize.ts",
+      "line": 3,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "tokenVariants",
+      "file": "src/utils/tokenize.ts",
+      "line": 15,
+      "params": [
+        {
+          "name": "token",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "expandTopicTokens",
+      "file": "src/utils/tokenize.ts",
+      "line": 20,
+      "params": [
+        {
+          "name": "tokens",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "topicIdentifiers",
+      "file": "src/utils/tokenize.ts",
+      "line": 33,
+      "params": [
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "identifierStems",
+      "file": "src/utils/tokenize.ts",
+      "line": 50,
+      "params": [
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "substantiveTokens",
+      "file": "src/utils/tokenize.ts",
+      "line": 56,
+      "params": [
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isHostOrSubdomain",
+      "file": "src/utils/url-host.ts",
+      "line": 2,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "host",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "docsBaseSegment",
+      "file": "src/utils/url-join.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "joinDocPath",
+      "file": "src/utils/url-join.ts",
+      "line": 45,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "joinDocPaths",
+      "file": "src/utils/url-join.ts",
+      "line": 69,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "paths",
+          "ts_type": "readonly string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseMajor",
+      "file": "src/utils/version-band.ts",
+      "line": 7,
+      "params": [
+        {
+          "name": "version",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sliceVersionBand",
+      "file": "src/utils/version-band.ts",
+      "line": 44,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fromVersion",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "toVersion",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isNewerVersion",
+      "file": "src/utils/version-check.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "latest",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "current",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "checkForUpdate",
+      "file": "src/utils/version-check.ts",
+      "line": 42,
+      "params": [],
+      "returns": "Promise<string | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "getUpdateNoticeForResponse",
+      "file": "src/utils/version-check.ts",
+      "line": 57,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatUpdateNotice",
+      "file": "src/utils/version-check.ts",
+      "line": 62,
+      "params": [
+        {
+          "name": "latestVersion",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "getInstallId",
+      "file": "src/utils/watermark.ts",
+      "line": 46,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectWatermark",
+      "file": "src/utils/watermark.ts",
+      "line": 111,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{\n  found: boolean;\n  installId: string;\n  nonce: string;\n}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "responseIntegrityToken",
+      "file": "src/utils/watermark.ts",
+      "line": 145,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "bm25Score",
+      "file": "src/utils/bm25.ts",
+      "line": 15,
+      "reason": "takes a token cache keyed by object identity (a JS Map), which no bridged call can hit; proven through extractRelevantContent"
+    },
+    {
+      "name": "buildIDF",
+      "file": "src/utils/bm25.ts",
+      "line": 87,
+      "reason": "returns a JS Map, which the napi bridge cannot carry; proven through extractRelevantContent"
+    },
+    {
+      "name": "buildCommentMap",
+      "file": "src/utils/comment-map.ts",
+      "line": 29,
+      "reason": "uses `CommentMap`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "safeguardPath",
+      "file": "src/utils/guard.ts",
+      "line": 26,
+      "reason": "result holds the recorder's cwd (process id); proven by Rust tests and gt_audit app cases"
+    },
+    {
+      "name": "assertPublicUrl",
+      "file": "src/utils/guard.ts",
+      "line": 54,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "generateRequestId",
+      "file": "src/utils/guard.ts",
+      "line": 98,
+      "reason": "random; proven by a format test"
+    },
+    {
+      "name": "withToolTimeout",
+      "file": "src/utils/guard.ts",
+      "line": 145,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "runWithCallSignal",
+      "file": "src/utils/guard.ts",
+      "line": 164,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "currentCallSignal",
+      "file": "src/utils/guard.ts",
+      "line": 169,
+      "reason": "uses `AbortSignal`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "log",
+      "file": "src/utils/logger.ts",
+      "line": 26,
+      "reason": "prints (`console.error`): the recording only compares return values, not output"
+    },
+    {
+      "name": "flattenNotebook",
+      "file": "src/utils/notebook.ts",
+      "line": 79,
+      "reason": "uses `NotebookSource`, which mentions `Every`, a class or library type"
+    },
+    {
+      "name": "replaceUntilStable",
+      "file": "src/utils/replace-stable.ts",
+      "line": 5,
+      "reason": "takes or returns a RegExp"
+    },
+    {
+      "name": "buildTokenCache",
+      "file": "src/utils/sections.ts",
+      "line": 13,
+      "reason": "returns a JS Map, which the napi bridge cannot carry; proven through extractRelevantContent"
+    },
+    {
+      "name": "getLatestVersion",
+      "file": "src/utils/version-check.ts",
+      "line": 7,
+      "reason": "takes nothing and reads the clock or randomness (`Date.now`): one recorded case is one moment"
+    },
+    {
+      "name": "setPendingUpdate",
+      "file": "src/utils/version-check.ts",
+      "line": 53,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "embedWatermark",
+      "file": "src/utils/watermark.ts",
+      "line": 84,
+      "reason": "reads the environment (`process.env`): the recording would hold this machine's value"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

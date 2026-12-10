@@ -1,0 +1,13 @@
+{"method":"GET","path":"/health"}
+{"method":"GET","path":"/nope"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1"},"body":"{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"t\",\"version\":\"1\"}}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1"},"body":"{\"jsonrpc\":\"2.0\",\"id\":2,\"method\":\"tools/list\",\"params\":{}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1"},"body":"{\"jsonrpc\":\"2.0\",\"id\":3,\"method\":\"tools/call\",\"params\":{\"name\":\"gt_resolve_library\",\"arguments\":{\"libraryName\":\"drizzle\"}}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1"},"body":"{\"jsonrpc\":\"2.0\",\"id\":4,\"method\":\"tools/call\",\"params\":{\"name\":\"nope\",\"arguments\":{}}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1"},"body":"{not json"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"evil.example"},"body":"{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"t\",\"version\":\"1\"}}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","accept":"application/json, text/event-stream","host":"127.0.0.1","origin":"https://evil.example"},"body":"{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"t\",\"version\":\"1\"}}}"}
+{"method":"POST","path":"/mcp","headers":{"content-type":"application/json","host":"127.0.0.1"},"body":"{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{},\"clientInfo\":{\"name\":\"t\",\"version\":\"1\"}}}"}
+{"method":"GET","path":"/mcp","headers":{"accept":"text/event-stream","host":"127.0.0.1"}}
+{"method":"DELETE","path":"/mcp","headers":{"host":"127.0.0.1"}}
+{"method":"GET","path":"/metrics"}

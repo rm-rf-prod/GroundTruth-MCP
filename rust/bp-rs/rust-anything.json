@@ -1,0 +1,236 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/best-practices/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "bp-rs",
+  "exports": [
+    {
+      "name": "sitemapCandidates",
+      "file": "src/services/best-practices/discovery.ts",
+      "line": 17,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<string[]>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fetchDocsLlmsTxt",
+      "file": "src/services/best-practices/discovery.ts",
+      "line": 34,
+      "params": [
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "llmsTxtUrl",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "llmsFullTxtUrl",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokens",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<BestPracticesContent | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fetchFromGitHub",
+      "file": "src/services/best-practices/discovery.ts",
+      "line": 72,
+      "params": [
+        {
+          "name": "githubUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokens",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<BestPracticesContent | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "escalateWeakEvidence",
+      "file": "src/services/best-practices/escalate.ts",
+      "line": 36,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "EscalationInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<EscalationResult>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fetchBestPracticesContent",
+      "file": "src/services/best-practices/fetch.ts",
+      "line": 64,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "docsUrl",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "llmsTxtUrl",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "llmsFullTxtUrl",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "githubUrl",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tokens",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "bestPracticesPaths",
+          "ts_type": "string[]",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "urlPatterns",
+          "ts_type": "string[]",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<BestPracticesContent>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "raceUrls",
+      "file": "src/services/best-practices/race.ts",
+      "line": 9,
+      "params": [
+        {
+          "name": "urls",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "topic",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<{ content: string; url: string; extraUrls: string[] } | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveBestPracticesTarget",
+      "file": "src/services/best-practices/target.ts",
+      "line": 20,
+      "params": [
+        {
+          "name": "libraryId",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<BestPracticesTarget | null>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,3 @@
+[warn] tryFetch.exhausted [..]
+[warn] tryFetch.exhausted [..]
+[info] tool.end tool=gt_compat [..] cache=miss resolved=true

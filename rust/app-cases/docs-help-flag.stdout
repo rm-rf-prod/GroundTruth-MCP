@@ -1,0 +1,15 @@
+usage: gt-mcp docs <libraryId> [topic...] [flags]
+
+Get Documentation (gt_get_docs)
+Aliases: get-docs, gt_get_docs
+
+Flags:
+  --library-id <string>    Plain name ('nextjs'), GroundTruth ID, npm:/pypi: package, or docs URL (required)
+  --topic <string>         Specific subject, e.g. 'middleware'
+  --version <string>       e.g. '15'
+  --tokens <integer>       (default 8000, 1000-20000)
+  --project-path <string>  Project root, to read the installed version
+  --json                   Print the full CallToolResult as JSON
+  --help, -h               Show this help
+
+A '-' value reads stdin. Exit codes: 0 ok, 1 tool error, 2 usage error.

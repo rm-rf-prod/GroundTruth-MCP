@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["docs", "héllo wörld", "useEffect"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,10 @@
+[package]
+name="x"
+
+[dependencies]
+serde = "1"
+tokio = { version = "1" }
+regex-lite="0.1"
+
+[dev-dependencies]
+criterion = "0.5"

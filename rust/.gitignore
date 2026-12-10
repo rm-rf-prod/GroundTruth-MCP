@@ -1,0 +1,58 @@
+# build output
+target/
+*.node
+node_modules/
+*.rlib
+*.rmeta
+
+# local state of the port tooling
+.rust-anything/
+.app-record/
+app-record.lock
+
+# hermetic HOME of the fixtures (install key, cache, toolchain copies)
+**/fixtures/home/
+.gt-mcp-install.key
+.ws-mcp-install.key
+
+# copy of the built original, rebuilt from src/ on demand
+/original/
+
+# local notes, scratch work and working files
+/HANDOFF.md
+/MAP.md
+/WORKERS.md
+/owner-packet/
+/research/
+TASK.md
+audit.jsonl
+replay-report.md
+
+# logs, scratch output, editor and OS files
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+.DS_Store
+*:Zone.Identifier
+.vscode/
+.idea/
+
+# skip-directory fixtures of the audit scanner (the root ignore rules would drop them)
+!/gt-tools-audit/tests/fixtures/projects/skipdirs/node_modules/
+!/gt-tools-audit/tests/fixtures/projects/skipdirs/dist/
+!/gt-tools-audit/tests/fixtures/projects/skipdirs/coverage/
+
+# Unit recordings that hold absolute checkout paths of the machine they were recorded on
+/cli-rs/cases.jsonl
+/cli-rs/recorded-from.json
+/deps-rs/cases.jsonl
+/deps-rs/inputs.jsonl
+/server-rs/cases.jsonl
+/server-rs/recorded-from.json
+/utils-rs/cases.jsonl
+/utils-rs/extra-inputs.jsonl

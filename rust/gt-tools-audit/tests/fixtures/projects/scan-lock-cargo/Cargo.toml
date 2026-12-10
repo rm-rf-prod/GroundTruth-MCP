@@ -1,0 +1,11 @@
+[package]
+name = "x"
+version = "0.1.0"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = "1"
+axum = "0.8"
+
+[dev-dependencies]
+tempfile = "3"

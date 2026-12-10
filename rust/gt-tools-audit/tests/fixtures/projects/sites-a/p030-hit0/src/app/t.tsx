@@ -1,0 +1,1 @@
+execSync(join(`rm ${dir}`));

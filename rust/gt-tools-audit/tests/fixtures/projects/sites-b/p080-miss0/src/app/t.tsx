@@ -1,0 +1,1 @@
+<div [ngSwitch]="mode">

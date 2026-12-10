@@ -1,0 +1,261 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/http/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "http-rs",
+  "exports": [
+    {
+      "name": "docsifyToRaw",
+      "file": "src/services/http/markdown.ts",
+      "line": 23,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "fullDirect",
+      "file": "src/services/http/markdown.ts",
+      "line": 71,
+      "params": [
+        {
+          "name": "direct",
+          "ts_type": "({ md: string; thin: boolean } | null)",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hashContent",
+      "file": "src/services/http/request.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isBlockedIP",
+      "file": "src/services/http/ssrf.ts",
+      "line": 3,
+      "params": [
+        {
+          "name": "address",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "responseHeader",
+      "file": "src/services/http/body.ts",
+      "line": 4,
+      "reason": "uses `Response`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "readBodyCapped",
+      "file": "src/services/http/body.ts",
+      "line": 15,
+      "reason": "uses `Response`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "discardBody",
+      "file": "src/services/http/body.ts",
+      "line": 43,
+      "reason": "uses `Response`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "fetchViaJina",
+      "file": "src/services/http/jina.ts",
+      "line": 20,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "directToMarkdown",
+      "file": "src/services/http/markdown.ts",
+      "line": 51,
+      "reason": "uses `FetchedText`, which mentions `Declared`, a class or library type"
+    },
+    {
+      "name": "fetchDirect",
+      "file": "src/services/http/markdown.ts",
+      "line": 60,
+      "reason": "network: fetches a page, then converts it"
+    },
+    {
+      "name": "hedge",
+      "file": "src/services/http/markdown.ts",
+      "line": 80,
+      "reason": "takes a Promise and runs a timer: not a plain value"
+    },
+    {
+      "name": "fetchAsMarkdown",
+      "file": "src/services/http/markdown.ts",
+      "line": 105,
+      "reason": "network: direct fetch with a Jina fallback, cached under md:"
+    },
+    {
+      "name": "fetchAsMarkdownRace",
+      "file": "src/services/http/markdown.ts",
+      "line": 116,
+      "reason": "network: direct fetch racing a hedged Jina fetch, cached under md:"
+    },
+    {
+      "name": "backoffDelayMs",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 17,
+      "reason": "Math.random: the result differs on every call"
+    },
+    {
+      "name": "isKnownMissing",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 49,
+      "reason": "reads the module-level 404 negative cache"
+    },
+    {
+      "name": "rememberMissing",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 53,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "isOversize",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 65,
+      "reason": "reads the module-level oversize cache"
+    },
+    {
+      "name": "rememberOversize",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 69,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "breaksNegotiation",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 90,
+      "reason": "reads the module-level negotiation verdicts"
+    },
+    {
+      "name": "rememberBrokenNegotiation",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 94,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "clearNegativeCache",
+      "file": "src/services/http/negative-cache.ts",
+      "line": 100,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "pageAccept",
+      "file": "src/services/http/request.ts",
+      "line": 23,
+      "reason": "reads the module-level negotiation verdicts"
+    },
+    {
+      "name": "cacheDoc",
+      "file": "src/services/http/request.ts",
+      "line": 44,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "githubAuthHeaders",
+      "file": "src/services/http/request.ts",
+      "line": 51,
+      "reason": "reads the environment (`process.env`): the recording would hold this machine's value"
+    },
+    {
+      "name": "fetchWithTimeout",
+      "file": "src/services/http/request.ts",
+      "line": 73,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "hostSemaphore",
+      "file": "src/services/http/semaphore.ts",
+      "line": 73,
+      "reason": "uses `FetchSemaphore`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "detached",
+      "file": "src/services/http/single-flight.ts",
+      "line": 7,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "singleFlight",
+      "file": "src/services/http/single-flight.ts",
+      "line": 17,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "readCached",
+      "file": "src/services/http/swr.ts",
+      "line": 14,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "readThrough",
+      "file": "src/services/http/swr.ts",
+      "line": 36,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "tryFetch",
+      "file": "src/services/http/try-fetch.ts",
+      "line": 18,
+      "reason": "network: one URL with retries, circuit breaker and negative cache"
+    },
+    {
+      "name": "tryFetchPage",
+      "file": "src/services/http/try-fetch.ts",
+      "line": 23,
+      "reason": "uses `FetchedText`, which mentions `Declared`, a class or library type"
+    },
+    {
+      "name": "tryFetchText",
+      "file": "src/services/http/try-fetch.ts",
+      "line": 28,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

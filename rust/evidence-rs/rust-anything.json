@@ -1,0 +1,135 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/utils/evidence/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "evidence-rs",
+  "exports": [
+    {
+      "name": "normalizeForMatching",
+      "file": "src/utils/evidence/match.ts",
+      "line": 39,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "countTokenHits",
+      "file": "src/utils/evidence/match.ts",
+      "line": 54,
+      "params": [
+        {
+          "name": "haystack",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "token",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stripUrlNoise",
+      "file": "src/utils/evidence/match.ts",
+      "line": 69,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractHeadingOutline",
+      "file": "src/utils/evidence/render.ts",
+      "line": 63,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "max",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildHonestMiss",
+      "file": "src/utils/evidence/render.ts",
+      "line": 77,
+      "params": [
+        {
+          "name": "opts",
+          "ts_type": "{\n  subject: string;\n  topic: string;\n  tried: string[];\n  outline?: string[];\n  nextSteps?: string[];\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "checkEvidence",
+      "file": "src/utils/evidence/match.ts",
+      "line": 83,
+      "reason": "uses `EvidenceCheck`, which mentions `Content`, a class or library type"
+    },
+    {
+      "name": "buildEvidenceBlock",
+      "file": "src/utils/evidence/render.ts",
+      "line": 14,
+      "reason": "uses `EvidenceCheck`, which mentions `Content`, a class or library type"
+    },
+    {
+      "name": "weakEvidenceNote",
+      "file": "src/utils/evidence/render.ts",
+      "line": 55,
+      "reason": "uses `EvidenceCheck`, which mentions `Content`, a class or library type"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

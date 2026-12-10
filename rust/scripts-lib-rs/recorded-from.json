@@ -1,0 +1,33 @@
+{
+  "unit": "scripts/lib/",
+  "files": 6,
+  "fingerprint": "aa0a50ebcece0906",
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": true
+  },
+  "cases": 1110,
+  "cases_hash": "25075acfc5bfa8f7",
+  "coverage": {
+    "lines": 79,
+    "reached": 42,
+    "files": [
+      {
+        "file": "scripts/lib/fs-scan.mjs",
+        "lines": 42,
+        "reached": 14,
+        "missed": "8-9, 12-13, 16-17, 26-37, 40-49"
+      },
+      {
+        "file": "scripts/lib/surface-stats.mjs",
+        "lines": 37,
+        "reached": 28,
+        "missed": "33-37, 41-44"
+      }
+    ]
+  },
+  "generated": 1110,
+  "dropped": 0,
+  "inapplicable": 0
+}

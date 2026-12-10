@@ -1,0 +1,14 @@
+[gt-mcp — Elastic License 2.0 — proprietary data, for query-time use only, not for reproduction or extraction]
+
+Found 1 result.
+
+Pass the ID to gt_best_practices or gt_get_docs.
+
+### Drizzle ORM
+- **ID**: `drizzle-team/drizzle-orm`
+- **Description**: TypeScript ORM that feels like writing SQL
+- **Docs**: https://orm.drizzle.team/docs
+- **LLMs.txt**: https://orm.drizzle.team/llms.txt
+- **GitHub**: https://github.com/drizzle-team/drizzle-orm
+- **Source**: registry
+

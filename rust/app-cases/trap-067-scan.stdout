@@ -1,0 +1,5 @@
+No dependency files found in: [CWD]/héllo wörld
+
+Looked for: package.json, requirements.txt, pyproject.toml, Cargo.toml, go.mod, *.ipynb (project root)
+
+Try providing the correct projectPath or use gt_get_docs / gt_best_practices directly.

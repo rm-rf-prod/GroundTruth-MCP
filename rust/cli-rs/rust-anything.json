@@ -1,0 +1,135 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/cli/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "cli-rs",
+  "exports": [
+    {
+      "name": "flagName",
+      "file": "src/cli/args.ts",
+      "line": 20,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "route",
+      "file": "src/cli/commands.ts",
+      "line": 42,
+      "params": [
+        {
+          "name": "args",
+          "ts_type": "readonly string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stdinIsTTY",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "\"cli\" | \"server\"",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "UsageError",
+      "file": "src/cli/args.ts",
+      "line": 6,
+      "reason": "class: extends another class"
+    },
+    {
+      "name": "schemaProps",
+      "file": "src/cli/args.ts",
+      "line": 16,
+      "reason": "uses `Tool`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "buildInput",
+      "file": "src/cli/args.ts",
+      "line": 36,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "findCommand",
+      "file": "src/cli/commands.ts",
+      "line": 33,
+      "reason": "uses `Command`, which mentions `Input`, a class or library type"
+    },
+    {
+      "name": "pruneInBackground",
+      "file": "src/cli/flush.ts",
+      "line": 13,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "flushDiskWrites",
+      "file": "src/cli/flush.ts",
+      "line": 18,
+      "reason": "returns nothing: the recording only compares return values, so a port that does nothing would pass"
+    },
+    {
+      "name": "exitCode",
+      "file": "src/cli/render.ts",
+      "line": 15,
+      "reason": "uses `CallToolResult`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "renderResult",
+      "file": "src/cli/render.ts",
+      "line": 21,
+      "reason": "uses `CallToolResult`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "renderToolHelp",
+      "file": "src/cli/render.ts",
+      "line": 58,
+      "reason": "uses `Command`, which mentions `Input`, a class or library type"
+    },
+    {
+      "name": "renderTools",
+      "file": "src/cli/render.ts",
+      "line": 76,
+      "reason": "uses `Tool`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "runCli",
+      "file": "src/cli/run.ts",
+      "line": 88,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "RpcError",
+      "file": "src/cli/session.ts",
+      "line": 12,
+      "reason": "class: extends another class, public field `code`"
+    },
+    {
+      "name": "openSession",
+      "file": "src/cli/session.ts",
+      "line": 33,
+      "reason": "uses `Session`, which has function members"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

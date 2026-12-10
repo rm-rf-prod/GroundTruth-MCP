@@ -1,0 +1,93 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/server/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "server-rs",
+  "exports": [
+    {
+      "name": "helpText",
+      "file": "src/server/cli.ts",
+      "line": 55,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "handleCliFlags",
+      "file": "src/server/cli.ts",
+      "line": 86,
+      "params": [
+        {
+          "name": "args",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Promise<void>",
+      "is_async": true,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "prints": true
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "createServer",
+      "file": "src/server/factory.ts",
+      "line": 14,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "createHttpServer",
+      "file": "src/server/http.ts",
+      "line": 122,
+      "reason": "uses `McpEndpoint`, which has function members"
+    },
+    {
+      "name": "startHttpServer",
+      "file": "src/server/http.ts",
+      "line": 165,
+      "reason": "reads the environment (`process.env`): the recording would hold this machine's value"
+    },
+    {
+      "name": "createMcpEndpoint",
+      "file": "src/server/mcp-endpoint.ts",
+      "line": 34,
+      "reason": "uses `McpEndpoint`, which has function members"
+    },
+    {
+      "name": "registerPrompts",
+      "file": "src/server/prompts.ts",
+      "line": 5,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "guardToolHandler",
+      "file": "src/server/register-tools.ts",
+      "line": 47,
+      "reason": "takes or returns a function"
+    },
+    {
+      "name": "registerAllTools",
+      "file": "src/server/register-tools.ts",
+      "line": 77,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    },
+    {
+      "name": "registerResources",
+      "file": "src/server/resources.ts",
+      "line": 10,
+      "reason": "uses `McpServer`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

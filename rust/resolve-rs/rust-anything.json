@@ -1,0 +1,75 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/services/resolve/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "resolve-rs",
+  "exports": [
+    {
+      "name": "extractGithubUrl",
+      "file": "src/services/resolve/registries.ts",
+      "line": 22,
+      "params": [
+        {
+          "name": "repoField",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "probeLlmsTxt",
+      "file": "src/services/resolve/llms-probe.ts",
+      "line": 66,
+      "reason": "network: probes llms.txt files (ported in gt-docs, proven by its stub tests)"
+    },
+    {
+      "name": "resolveFromNpm",
+      "file": "src/services/resolve/registries.ts",
+      "line": 35,
+      "reason": "network: npm registry"
+    },
+    {
+      "name": "resolveFromPypi",
+      "file": "src/services/resolve/registries.ts",
+      "line": 70,
+      "reason": "network: PyPI"
+    },
+    {
+      "name": "resolveFromCrates",
+      "file": "src/services/resolve/registries.ts",
+      "line": 112,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "resolveFromGo",
+      "file": "src/services/resolve/registries.ts",
+      "line": 169,
+      "reason": "network: pkg.go.dev through the page fetcher"
+    },
+    {
+      "name": "searchNpm",
+      "file": "src/services/resolve/search.ts",
+      "line": 10,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "searchGitHub",
+      "file": "src/services/resolve/search.ts",
+      "line": 54,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    }
+  ],
+  "messages": true,
+  "end_state": "scaffold"
+}

@@ -1,0 +1,1 @@
+[error] Refusing to listen on 0.0.0.0 without GT_AUTH_TOKEN -- anyone who can reach this port could use the server as a fetch proxy and run gt_audit/gt_auto_scan on server paths. Set GT_AUTH_TOKEN or bind 127.0.0.1 behind a TLS proxy.

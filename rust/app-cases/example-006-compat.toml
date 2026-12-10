@@ -1,0 +1,4 @@
+bin.name = "gt-mcp"
+args = ["compat", "CSS container queries"]
+status.code = 0
+fs.sandbox = true
