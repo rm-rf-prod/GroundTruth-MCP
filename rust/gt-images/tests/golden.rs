@@ -2,7 +2,7 @@
 
 mod common;
 
-use common::{PINNED_MS, fixture, json, repo_root, text};
+use common::{fixture, json, repo_root, text};
 use gt_images::{architecture, bench, cli, coverage, hero, performance, stats};
 
 fn frozen() -> serde_json::Value {
@@ -43,16 +43,13 @@ fn coverage_matches_the_original() {
 }
 
 #[test]
-fn cli_matches_the_original_on_the_pinned_date() {
-    same(
-        "cli.svg",
-        cli::cli_svg(&frozen(), &cli::iso_date(PINNED_MS)).unwrap_or_default(),
-    );
+fn cli_matches_the_original() {
+    same("cli.svg", cli::cli_svg().unwrap_or_default());
 }
 
 #[test]
-fn performance_matches_the_original_for_the_sample_bench() {
-    let file = repo_root().join("scripts/images/bench.sample.json");
+fn performance_matches_the_original_for_the_committed_bench() {
+    let file = repo_root().join("scripts/images/bench.json");
     let metrics = bench::load_bench(&file.to_string_lossy()).unwrap_or_default();
     same(
         "performance.svg",

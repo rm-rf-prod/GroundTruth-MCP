@@ -1,20 +1,31 @@
 // What the fixtures are made of: source trees for loadStats, files for loadBench, number and string oracles.
 
-const registryEntry = (id, langs) => "  {\n    id: \"" + id + "\",\n    language: [" + langs.map((l) => JSON.stringify(l)).join(", ") + "],\n  },\n";
-const registry = (entries) => "export const REGISTRY = [\n" + entries.map(([id, langs]) => registryEntry(id, langs)).join("") + "];\n";
+const registryEntry = (id, langs, extra = "") => "  {\n    id: \"" + id + "\",\n    language: [" + langs.map((l) => JSON.stringify(l)).join(", ") + "],\n" + extra + "  },\n";
+const registry = (entries) => "export const REGISTRY = [\n" + entries.map(([id, langs, extra]) => registryEntry(id, langs, extra)).join("") + "];\n";
+const llms = "    llmsTxtUrl: \"https://example.com/llms.txt\",\n";
+const practices = "    bestPracticesPaths: [\"/docs/best-practices\"],\n";
+const rules = (rows) => "export const P = [\n" + rows.map(([c, s]) => "  {\n    category: \"" + c + "\",\n" + (s ? "    severity: \"" + s + "\",\n" : "") + "  },\n").join("") + "];\n";
+const topicMap = (rows) => "export const TOPIC_URL_MAP = [\n" + rows.map(([n, urls]) => "  {\n    name: \"" + n + "\",\n    urls: [" + urls.map((u) => JSON.stringify(u)).join(", ") + "],\n  },\n").join("") + "];\n";
+const types = (source) => "export interface LibraryMatch {\n  id: string;\n  source: " + source + ";\n}\n";
 const pkg = JSON.stringify({ name: "mini", version: "1.2.3" });
 
 const base = {
   "src/sources/registry.ts": registry([
-    ["react", ["TypeScript", "javascript"]],
-    ["numpy", ["python"]],
-    ["serde", ["rust", "c", "cpp"]],
+    ["react", ["TypeScript", "javascript"], llms + practices],
+    ["numpy", ["python"], practices],
+    ["serde", ["rust", "c", "cpp"], llms],
     ["nginx", ["agnostic"]],
     ["odd", ["zig", "Elixir", "c++"]],
     ["empty", []],
     ["tied", ["go"]],
   ]),
-  "src/sources/audit-patterns.ts": "export const P = [\n  {\n    category: \"security\",\n  },\n  {\n    category: \"security\",\n  },\n  {\n    category: \"perf\",\n  },\n  { category: \"a11y\" },\n];\n",
+  "src/sources/audit-patterns.ts": rules([["security", "critical"], ["security", "low"], ["perf", "high"], ["a11y", "medium"], ["Zeta", "high"], ["alpha", "medium"]]),
+  "src/tools/audit-scan.ts": "const SOURCE_EXT = new Set([\".ts\", \".py\", \".js\"]);\n",
+  "src/types.ts": types("\"registry\" | \"npm\" | \"pypi\" | \"crates\" | \"go\" | \"github\""),
+  "src/sources/topic-urls.ts": "const OTHER = [{\n    name: \"ignored\",\n}];\n" + topicMap([["Alpha", ["https://www.example.com/a", "http://docs.example.org/b"]], ["Beta", ["https://example.com/c"]]]),
+  "src/server/prompts.ts": "server.registerPrompt(\n  \"audit-one\",\n  {},\n);\nserver.registerPrompt(\"plan-two\", {});\n",
+  "src/server/resources.ts": "server.registerResource(\"registry-list\", {});\n",
+  "src/utils/deps/manifest.ts": "export const M = [{ file: \"package.json\" }, {\n  file: \"go.mod\" }];\n",
   "src/server/register-tools.ts":
     "import { registerDocsTool } from \"../tools/docs.js\";\nregisterDocsTool(server);\n  registerAuditTool (server);\nregisterBatchTool(\n  server,\n);\nserver.registerTool(\"gt_inline\", {});\n",
   "src/tools/docs.ts": "server.registerTool(\"gt_docs\", {});\nserver.registerTool(\"gt_docs\", {});\n",
@@ -31,6 +42,20 @@ export const TREES = [
   { name: "ok", files: base },
   { name: "no-registry", files: without("src/sources/registry.ts") },
   { name: "no-audit", files: without("src/sources/audit-patterns.ts") },
+  { name: "no-audit-scan", files: without("src/tools/audit-scan.ts") },
+  { name: "no-source-ext", files: over({ "src/tools/audit-scan.ts": "const SOURCE_EXT = [];\n" }) },
+  { name: "no-types", files: without("src/types.ts") },
+  { name: "no-library-match", files: over({ "src/types.ts": "export interface Other {}\n" }) },
+  { name: "no-fallbacks", files: over({ "src/types.ts": types("\"registry\"") }) },
+  { name: "raw-fallback", files: over({ "src/types.ts": types("\"registry\" | \"npm\" | \"mystery\"") }) },
+  { name: "no-topic-urls", files: without("src/sources/topic-urls.ts") },
+  { name: "empty-topic-map", files: over({ "src/sources/topic-urls.ts": "export const TOPIC_URL_MAP = [];\n" }) },
+  { name: "no-prompts", files: without("src/server/prompts.ts") },
+  { name: "empty-prompts", files: over({ "src/server/prompts.ts": "" }) },
+  { name: "no-resources", files: over({ "src/server/resources.ts": "nothing\n" }) },
+  { name: "no-manifests", files: over({ "src/utils/deps/manifest.ts": "export const M = [];\n" }) },
+  { name: "rule-without-severity", files: over({ "src/sources/audit-patterns.ts": rules([["security", "high"], ["perf", null]]) }) },
+  { name: "no-rules", files: over({ "src/sources/audit-patterns.ts": "export const P = [];\n" }) },
   { name: "no-register-tools", files: without("src/server/register-tools.ts") },
   { name: "no-tools-dir", files: without("src/tools/docs.ts", "src/tools/audit.ts", "src/tools/batch.ts", "src/tools/audit.test.ts", "src/tools/notes.md") },
   { name: "no-package", files: without("package.json") },
@@ -56,7 +81,8 @@ export const BENCHES = [
   { name: "no-metrics", text: "{}" },
   { name: "empty-metrics", text: "{\"metrics\":[]}" },
   { name: "metrics-object", text: "{\"metrics\":{}}" },
-  { name: "nine-metrics", text: JSON.stringify({ metrics: Array.from({ length: 9 }, () => ({ label: "x", before: 1, after: 2, unit: "ms" })) }) },
+  { name: "twelve-metrics", text: JSON.stringify({ metrics: Array.from({ length: 12 }, () => ({ label: "x", before: 1, after: 2, unit: "ms" })) }) },
+  { name: "thirteen-metrics", text: JSON.stringify({ metrics: Array.from({ length: 13 }, () => ({ label: "x", before: 1, after: 2, unit: "ms" })) }) },
   { name: "null-metric", text: "{\"metrics\":[null]}" },
   { name: "blank-label", text: metric({ label: "  " }) },
   { name: "numeric-label", text: metric({ label: 5 }) },

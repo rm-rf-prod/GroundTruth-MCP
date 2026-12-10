@@ -2,7 +2,8 @@
 
 mod common;
 
-use common::{call, error_text, json, text, with_refs};
+use common::{call, error_text, json, repo_root, text, with_refs};
+use gt_images::bench;
 use serde_json::{Map, Value};
 
 #[test]
@@ -16,6 +17,9 @@ fn every_generated_call_matches_the_original() {
         .cloned()
         .unwrap_or_default();
     refs.insert("tree".into(), ok["ok"].clone());
+    let file = repo_root().join("scripts/images/bench.json");
+    let metrics = bench::load_bench(&file.to_string_lossy()).unwrap_or_default();
+    refs.insert("bench".into(), metrics);
     let cases = json("cases.json");
     let list = cases.as_array().cloned().unwrap_or_default();
     assert!(list.len() > 700, "fixture too small: {}", list.len());

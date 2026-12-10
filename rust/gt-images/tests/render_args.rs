@@ -104,6 +104,8 @@ fn the_self_check_catches_each_defect() {
         "OpenAI",
         "chatgpt",
         "Copilot",
+        "AI",
+        "Agent",
     ] {
         assert_eq!(
             bad(&format!("{GOOD}{word}")),
@@ -118,5 +120,13 @@ fn the_self_check_catches_each_defect() {
             "{word}"
         );
     }
+    for trace in ["<!-- note -->", "TODO", "FIXME"] {
+        assert_eq!(
+            bad(&format!("{GOOD}{trace}")),
+            "x: contains an authoring trace",
+            "{trace}"
+        );
+    }
     assert_eq!(check("x", &format!("{GOOD}generated")), Ok(()));
+    assert_eq!(check("x", &format!("{GOOD}said main")), Ok(()));
 }

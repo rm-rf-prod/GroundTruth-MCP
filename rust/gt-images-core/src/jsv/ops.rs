@@ -1,7 +1,9 @@
 //! Operators over the dynamic values: addition, Math.min and max, spread, strict equality, slice.
 
-use super::{Kind, R, V, array_index, kind, method, num, st, to_n, to_s, type_error, undef};
-use gt_core::js;
+use super::{
+    Kind, R, V, array_index, kind, method, nullish, num, st, to_n, to_s, type_error, undef,
+};
+use crate::jsnum;
 
 /// The items of an iterable (array, string by code point, Set), None for anything else.
 pub fn iter(v: &V) -> Option<Vec<V>> {
@@ -18,7 +20,7 @@ pub fn pattern_err(v: &V) -> String {
         Kind::Undef => "undefined".into(),
         Kind::Null => "object null".into(),
         Kind::Bool(b) => format!("boolean {b}"),
-        Kind::Num(n) => format!("number {}", js::number_to_string(n)),
+        Kind::Num(n) => format!("number {}", jsnum::number_to_string(n)),
         _ => "object".into(),
     };
     type_error(&format!(
@@ -155,4 +157,27 @@ pub fn slice(v: &V, path: &str, start: f64, end: Option<f64>) -> R<V> {
         }
         _ => undef(), // INFALLIBLE: method() accepts only arrays and strings for slice
     })
+}
+
+/// v.join(sep) on an array: null and undefined elements print as nothing.
+pub fn join(v: &V, path: &str, sep: &str) -> R<String> {
+    method(v, path, "join")?;
+    let items = iter(v).unwrap_or_default();
+    let parts: Vec<String> = items
+        .iter()
+        .map(|x| if nullish(x) { String::new() } else { to_s(x) })
+        .collect();
+    Ok(parts.join(sep))
+}
+
+/// Object.entries(v): own enumerable string keys, integer keys first.
+pub fn entries(v: &V) -> R<Vec<(String, V)>> {
+    if nullish(v) {
+        return Err(type_error("Cannot convert undefined or null to object"));
+    }
+    let mut p = Props::default();
+    for (k, x) in own_entries(v) {
+        p.set(&k, x);
+    }
+    Ok(p.ordered())
 }

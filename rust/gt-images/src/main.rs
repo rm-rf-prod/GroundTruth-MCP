@@ -6,7 +6,6 @@ use gt_images::rasterize::find_renderer_env;
 use gt_images::render::{Options, Parsed, USAGE, parse_args, render, resolve};
 use std::path::PathBuf;
 use std::process::ExitCode;
-use std::time::{SystemTime, UNIX_EPOCH};
 
 fn run() -> Result<(), String> {
     let argv: Vec<String> = std::env::args_os()
@@ -29,9 +28,6 @@ fn run() -> Result<(), String> {
         Some(o) => (resolve(&cwd, o), o.trim_end_matches('/').to_owned()),
         None => (root.join("assets"), "assets".to_owned()),
     };
-    let now_ms = SystemTime::now()
-        .duration_since(UNIX_EPOCH)
-        .map_or(0.0, |d| d.as_millis() as f64);
     let bench: Option<PathBuf> = args
         .bench
         .filter(|b| !b.is_empty())
@@ -42,7 +38,6 @@ fn run() -> Result<(), String> {
             out,
             out_label,
             bench,
-            now_ms,
         },
         find_renderer_env,
         &mut std::io::stdout(),

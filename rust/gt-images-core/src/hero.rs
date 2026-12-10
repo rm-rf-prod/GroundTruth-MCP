@@ -1,168 +1,112 @@
-//! Hero and social preview, 1280x640: wordmark, claim, live stat chips, and a motif of several
-//! sources converging onto one point on a measured baseline (hero.mjs).
+//! Hero / social preview, 1280x640: wordmark, claim, install command, live counts, and sources
+//! converging on one verified answer that rests on a measured baseline (hero.mjs).
 
-use crate::jsv::{R, V, get, n, round, to_s};
+use crate::jsv::{R, V, get, num, round, to_s};
+use crate::metrics::{mono_width, width};
+use crate::parts::mark;
 use crate::shapes::{line_n, rect_n, t};
-use crate::theme::{self, CARD, LINE, LINE2, TEAL, TEXT, TEXT2};
+use crate::svg::{glow, svg_doc};
+use crate::theme::{CARD2, LINE2, LINE3, MUTED, TEAL, TEXT2, W};
 use serde_json::json;
 
-pub const W: f64 = 1280.0;
-pub const H: f64 = 640.0;
+use crate::hero_sources::sources_panel;
 
-/// Row B sits in the gaps of row A, so every strand runs clear of the other pills.
-const SOURCES: [&[&str]; 2] = [
-    &["llms.txt", "docs", "GitHub"],
-    &["npm", "PyPI", "MDN", "OWASP"],
-];
-const PILL_W: f64 = 84.0;
-const PITCH: f64 = 104.0;
+const H: f64 = 640.0;
+const LEFT: f64 = 80.0;
 
 pub fn hero_svg(stats: &V) -> R<String> {
-    let (mx, dy) = (88.0, 22.0);
-    let top = 76.0 + dy;
-    let ground_y = 412.0 + dy;
-    let (px, py) = (990.0, ground_y);
-    let mut parts: Vec<String> = Vec::new();
-
-    // Measured baseline: the "ground" every answer is checked against.
-    parts.push(line_n(mx, ground_y + 0.5, W - mx, ground_y + 0.5, LINE2));
-    let (mut x, mut i) = (mx, 0);
-    while x <= W - mx {
-        let major = i % 5 == 0;
-        parts.push(line_n(
-            x + 0.5,
-            ground_y + 1.0,
-            x + 0.5,
-            ground_y + if major { 11.0 } else { 5.0 },
-            if major { LINE2 } else { LINE },
-        ));
-        x += 16.0;
-        i += 1;
-    }
-
-    // Sources fan in from above and meet at P.
-    let (mut pills, mut strands) = (Vec::new(), Vec::new());
-    for (r, row) in SOURCES.iter().enumerate() {
-        let y = top + r as f64 * 58.0;
-        for (i, label) in row.iter().enumerate() {
-            let cx = px + (i as f64 - (row.len() as f64 - 1.0) / 2.0) * PITCH;
-            pills.push(rect_n(
-                cx - PILL_W / 2.0,
-                y,
-                PILL_W,
-                32.0,
-                json!({ "r": 16, "fill": CARD, "stroke": LINE2 }),
-            )?);
-            pills.push(t(
-                cx,
-                y + 21.0,
-                *label,
-                json!({ "size": 14, "mono": true, "fill": TEXT2, "anchor": "middle" }),
-            )?);
-            let y0 = y + 32.0;
-            strands.push(format!(
-                "<path d=\"M{},{} C{},{} {},{} {},{}\" fill=\"none\" stroke=\"url(#strand)\" stroke-width=\"1.25\"/>",
-                n(cx), n(y0), n(cx), n(y0 + (py - y0) * 0.55), n(px), n(py - (py - y0) * 0.5), n(px), n(py - 9.0)
-            ));
-        }
-    }
-    parts.extend(strands);
-    parts.extend(pills);
-
-    // The one glow: the verified answer on the baseline.
-    parts.push(format!("<circle cx=\"{}\" cy=\"{}\" r=\"15\" fill=\"none\" stroke=\"{TEAL}\" stroke-opacity=\"0.3\"/>", n(px), n(py)));
-    parts.push(format!(
-        "<circle cx=\"{}\" cy=\"{}\" r=\"6\" fill=\"{TEAL}\" filter=\"url(#glow)\"/>",
-        n(px),
-        n(py)
-    ));
-    parts.push(t(
-        px,
-        py + 40.0,
-        "verified answer",
-        json!({ "size": 15, "mono": true, "fill": TEAL, "anchor": "middle" }),
+    let mut p = vec![mark(&num(LEFT), &num(62.0), &num(40.0))?];
+    let o = json!({ "size": 14, "weight": 600, "mono": true, "fill": TEAL, "ls": 1.6 });
+    p.push(t(
+        LEFT + 56.0,
+        88.0,
+        "MCP SERVER  /  LIVE DOCUMENTATION  /  CODE AUDITS",
+        o,
     )?);
-
-    // Copy.
-    parts.push(format!(
-        "<circle cx=\"{}\" cy=\"{}\" r=\"4\" fill=\"{TEAL}\"/>",
-        n(mx + 4.0),
-        n(121.0 + dy)
-    ));
-    parts.push(t(
-        mx + 18.0,
-        127.0 + dy,
-        "MCP server  /  @groundtruth-mcp/gt-mcp",
-        json!({ "size": 16, "mono": true, "fill": TEXT2 }),
-    )?);
-    parts.push(t(
-        mx - 5.0,
-        236.0 + dy,
+    p.push(t(
+        LEFT - 4.0,
+        206.0,
         "GroundTruth",
-        json!({ "size": 108, "weight": 700, "ls": -3 }),
+        json!({ "size": 96, "weight": 700, "ls": -3 }),
     )?);
-    parts.push(t(
-        mx,
-        296.0 + dy,
-        "Live, official documentation and code audits",
-        json!({ "size": 30, "weight": 500, "fill": TEXT }),
+    p.push(t(
+        LEFT,
+        262.0,
+        "Live library documentation, best practices",
+        json!({ "size": 28, "weight": 500 }),
     )?);
-    parts.push(t(
-        mx,
-        336.0 + dy,
-        "for AI coding agents.",
-        json!({ "size": 30, "weight": 500, "fill": TEXT2 }),
+    p.push(t(
+        LEFT,
+        300.0,
+        "and code audits for every MCP client.",
+        json!({ "size": 28, "weight": 500, "fill": TEXT2 }),
     )?);
 
-    // Stat chips, every number read from source.
-    let (libraries, tool_count, audit) = (
-        to_s(&get(stats, "libraries")?),
-        to_s(&get(stats, "toolCount")?),
-        to_s(&get(stats, "auditPatterns")?),
-    );
-    let ecosystems = to_s(&get(&get(stats, "ecosystems")?, "length")?);
-    let chips = [
-        (libraries.clone(), "libraries"),
-        (tool_count.clone(), "MCP tools"),
-        (audit.clone(), "audit rules"),
-        (ecosystems.clone(), "ecosystems"),
+    let cmd = "npx -y @groundtruth-mcp/gt-mcp@latest";
+    let cw = round(mono_width(cmd, 18.0)) + 68.0;
+    p.push(rect_n(
+        LEFT,
+        340.0,
+        cw,
+        52.0,
+        json!({ "r": 12, "fill": CARD2, "stroke": LINE3 }),
+    )?);
+    p.push(t(
+        LEFT + 22.0,
+        373.0,
+        "$",
+        json!({ "size": 18, "mono": true, "fill": TEAL, "weight": 700 }),
+    )?);
+    p.push(t(
+        LEFT + 46.0,
+        373.0,
+        cmd,
+        json!({ "size": 18, "mono": true }),
+    )?);
+
+    let stats4 = [
+        (get(stats, "libraries")?, "libraries"),
+        (get(stats, "toolCount")?, "tools"),
+        (get(stats, "auditPatterns")?, "audit rules"),
+        (get(&get(stats, "ecosystems")?, "length")?, "ecosystems"),
     ];
-    let (mut cx, chip_y) = (mx, 468.0 + dy);
-    for (num, label) in &chips {
-        let cw =
-            round(theme::width(num, 21.0, 700.0)? + 8.0 + theme::width(label, 18.0, 400.0)? + 44.0);
-        parts.push(rect_n(
-            cx,
-            chip_y,
-            cw,
-            52.0,
-            json!({ "r": 12, "fill": CARD, "stroke": LINE2 }),
+    let mut sx = LEFT;
+    for (i, (v, label)) in stats4.iter().enumerate() {
+        let count = to_s(v);
+        let col_w = crate::jsv::max(width(&count, 40.0, 700.0), width(label, 16.0, 400.0)) + 32.0;
+        if i > 0 {
+            p.push(line_n(sx - 16.5, 440.0, sx - 16.5, 506.0, LINE2));
+        }
+        p.push(t(
+            sx,
+            480.0,
+            count,
+            json!({ "size": 40, "weight": 700, "cls": "t" }),
         )?);
-        let spans = json!([[num, { "weight": 700, "fill": TEXT, "size": 21 }], [format!("  {label}"), { "fill": TEXT2, "size": 18 }]]);
-        parts.push(t(
-            cx + cw / 2.0,
-            chip_y + 33.0,
-            spans,
-            json!({ "anchor": "middle" }),
-        )?);
-        cx += cw + 12.0;
+        p.push(t(sx, 506.0, *label, json!({ "size": 16, "fill": TEXT2 }))?);
+        sx += col_w;
     }
+    let o = json!({ "size": 15, "mono": true, "fill": MUTED });
+    p.push(t(
+        LEFT,
+        572.0,
+        "Native Rust binary  /  Node.js fallback  /  Linux, macOS, Windows",
+        o,
+    )?);
+    p.extend(sources_panel(712.0, 48.0, W - 712.0 - 48.0, H - 96.0)?);
 
     let defs = format!(
-        "{}\n<linearGradient id=\"strand\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" y1=\"{}\" x2=\"0\" y2=\"{}\">\n<stop offset=\"0\" stop-color=\"{LINE2}\"/><stop offset=\"0.6\" stop-color=\"{TEAL}\" stop-opacity=\"0.28\"/><stop offset=\"1\" stop-color=\"{TEAL}\" stop-opacity=\"0.85\"/>\n</linearGradient>\n<radialGradient id=\"halo\" cx=\"{}\" cy=\"{}\" r=\"320\" gradientUnits=\"userSpaceOnUse\">\n<stop offset=\"0\" stop-color=\"{TEAL}\" stop-opacity=\"0.07\"/><stop offset=\"1\" stop-color=\"{TEAL}\" stop-opacity=\"0\"/>\n</radialGradient>",
-        theme::glow("glow", 7.0, 0.9),
-        n(top + 30.0),
-        n(py),
-        n(px),
-        n(py)
+        "{}\n<linearGradient id=\"strand\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" y1=\"140\" x2=\"0\" y2=\"378\"><stop offset=\"0\" stop-color=\"{LINE3}\"/><stop offset=\"0.6\" stop-color=\"{TEAL}\" stop-opacity=\"0.35\"/><stop offset=\"1\" stop-color=\"{TEAL}\" stop-opacity=\"0.9\"/></linearGradient>",
+        glow("glow", 7.0, 0.9)
     );
+    let (libs, tools, rules) = (to_s(&stats4[0].0), to_s(&stats4[1].0), to_s(&stats4[2].0));
     let desc = format!(
-        "GroundTruth MCP server (@groundtruth-mcp/gt-mcp). {libraries} libraries, {tool_count} MCP tools, {audit} audit rules, {ecosystems} ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI and OWASP converge on one verified answer."
+        "GroundTruth MCP server (@groundtruth-mcp/gt-mcp), installed with npx. {libs} libraries, {tools} MCP tools, {rules} audit rules, {} ecosystems. Sources such as llms.txt, official docs, GitHub, npm, PyPI, MDN and OWASP converge on one verified answer with an evidence footer.",
+        to_s(&stats4[3].0)
     );
-    theme::svg_doc(&json!({
+    svg_doc(&json!({
         "w": W, "h": H, "id": "hero",
-        "title": "GroundTruth: live, official documentation and code audits for AI coding agents",
-        "desc": desc, "defs": defs,
-        "body": format!("<rect width=\"{}\" height=\"{}\" fill=\"url(#halo)\"/>\n{}", n(W), n(H), parts.join("\n")),
+        "title": "GroundTruth: MCP server for live library documentation, best practices and code audits",
+        "desc": desc, "defs": defs, "body": p.join("\n"),
     }))
 }

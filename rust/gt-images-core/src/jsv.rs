@@ -1,13 +1,17 @@
 //! JS value semantics over serde_json values. The drawing code is called with JSON-shaped
 //! arguments of any type; the original's coercions and TypeErrors are part of what it returns.
 
-use gt_core::{js, jsnum};
+use crate::jsnum;
 use serde_json::{Map, Value};
 
+mod markers;
 mod ops;
+mod props;
 pub use ops::{
-    Props, add, iter, max, min, own_entries, pattern_err, same_value_zero, slice, strict_eq,
+    Props, add, entries, iter, join, max, min, own_entries, pattern_err, same_value_zero, slice,
+    strict_eq,
 };
+pub use props::{array_index, at, destructure_err, get, method, read_err};
 
 pub type V = Value;
 pub type R<T> = Result<T, String>;
@@ -25,10 +29,10 @@ pub enum Kind<'a> {
 }
 
 pub fn kind(v: &V) -> Kind<'_> {
-    if js::is_undefined(v) {
+    if is_undef(v) {
         return Kind::Undef;
     }
-    if let Some(n) = js::as_number(v) {
+    if let Some(n) = markers::as_number(v) {
         return Kind::Num(n);
     }
     match v {
@@ -37,8 +41,8 @@ pub fn kind(v: &V) -> Kind<'_> {
         Value::String(s) => Kind::Str(s.clone()),
         Value::Array(a) => Kind::Arr(a),
         Value::Object(o) => {
-            if let Some(u) = js::string_units(v) {
-                return Kind::Str(String::from_utf16_lossy(&u));
+            if let Some(s) = markers::string_text(v) {
+                return Kind::Str(s);
             }
             if let (1, Some(Value::String(name))) = (o.len(), o.get("$fn")) {
                 return Kind::Fun(name.clone());
@@ -53,21 +57,21 @@ pub fn kind(v: &V) -> Kind<'_> {
 }
 
 /// A built-in method read off a value (Array fill, String anchor): it prints as native code.
-fn fun(name: &str) -> V {
+pub(crate) fn fun(name: &str) -> V {
     serde_json::json!({ "$fn": name })
 }
 
 pub fn undef() -> V {
-    js::undefined()
+    markers::undefined()
 }
 pub fn num(n: f64) -> V {
-    js::number(n)
+    markers::number(n)
 }
 pub fn st(s: impl Into<String>) -> V {
     Value::String(s.into())
 }
 pub fn is_undef(v: &V) -> bool {
-    js::is_undefined(v)
+    markers::is_undefined(v)
 }
 pub fn nullish(v: &V) -> bool {
     v.is_null() || is_undef(v)
@@ -90,7 +94,7 @@ pub fn to_s(v: &V) -> String {
         Kind::Undef => "undefined".into(),
         Kind::Null => "null".into(),
         Kind::Bool(b) => b.to_string(),
-        Kind::Num(n) => js::number_to_string(n),
+        Kind::Num(n) => jsnum::number_to_string(n),
         Kind::Str(s) => s,
         Kind::Arr(a) => {
             let parts: Vec<String> = a
@@ -99,8 +103,8 @@ pub fn to_s(v: &V) -> String {
                 .collect();
             parts.join(",")
         }
-        Kind::Set(_) => "[object Set]".into(),
-        Kind::Obj(_) => "[object Object]".into(),
+        Kind::Set(_) => "[object Set]".into(), // recorded-literal: the tag Object.prototype.toString gives a Set
+        Kind::Obj(_) => "[object Object]".into(), // recorded-literal: the tag Object.prototype.toString gives a plain object
         Kind::Fun(name) => format!("function {name}() {{ [native code] }}"),
     }
 }
@@ -131,69 +135,12 @@ pub fn is_str(v: &V, s: &str) -> bool {
     matches!(kind(v), Kind::Str(x) if x == s)
 }
 
-pub fn read_err(v: &V, key: &str) -> String {
-    let what = if v.is_null() { "null" } else { "undefined" };
-    type_error(&format!(
-        "Cannot read properties of {what} (reading '{key}')"
-    ))
-}
-
-/// A canonical array index: "0", "17", never "01" or "-1".
-pub fn array_index(key: &str) -> Option<usize> {
-    let n: u32 = key.parse().ok()?;
-    (n != u32::MAX && n.to_string() == key).then_some(n as usize)
-}
-
-/// v.key, with V8's TypeError for null and undefined.
-pub fn get(v: &V, key: &str) -> R<V> {
-    Ok(match kind(v) {
-        Kind::Undef | Kind::Null => return Err(read_err(v, key)),
-        Kind::Str(s) if key == "length" => num(len16(&s) as f64),
-        Kind::Str(_) if key == "anchor" => fun(key),
-        Kind::Str(s) => array_index(key)
-            .and_then(|i| s.encode_utf16().nth(i))
-            .map_or_else(undef, |u| st(String::from_utf16_lossy(&[u]))),
-        Kind::Arr(a) if key == "length" => num(a.len() as f64),
-        Kind::Arr(_) if key == "fill" => fun(key),
-        Kind::Arr(a) => array_index(key)
-            .and_then(|i| a.get(i))
-            .cloned()
-            .unwrap_or_else(undef),
-        Kind::Set(a) if key == "size" => num(a.len() as f64),
-        Kind::Obj(o) => o.get(key).cloned().unwrap_or_else(undef),
-        Kind::Set(_) | Kind::Bool(_) | Kind::Num(_) | Kind::Fun(_) => undef(),
-    })
-}
-
-/// v[i] for a number index: only whole non-negative numbers name an element.
-pub fn at(v: &V, i: f64) -> R<V> {
-    get(v, &js::number_to_string(i))
-}
-
-/// Whether the call v.name() finds a function: arrays and strings have the ones the originals use.
-pub fn method(v: &V, path: &str, name: &str) -> R<()> {
-    let found = match kind(v) {
-        Kind::Undef | Kind::Null => return Err(read_err(v, name)),
-        Kind::Arr(_) => matches!(
-            name,
-            "map" | "flatMap" | "filter" | "slice" | "some" | "forEach"
-        ),
-        Kind::Str(_) => matches!(name, "slice" | "split" | "replace" | "toLowerCase"),
-        _ => false,
-    };
-    if found {
-        Ok(())
-    } else {
-        Err(type_error(&format!("{path}.{name} is not a function")))
-    }
-}
-
 /// A number as the template literal prints it.
 pub fn n(x: f64) -> String {
-    js::number_to_string(x)
+    jsnum::number_to_string(x)
 }
 
 /// Math.round.
 pub fn round(x: f64) -> f64 {
-    js::math_round(x)
+    jsnum::math_round(x)
 }

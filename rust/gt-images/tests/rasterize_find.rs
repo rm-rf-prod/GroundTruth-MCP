@@ -87,22 +87,15 @@ fn candidates_are_tried_in_the_documented_order() {
 }
 
 #[test]
-fn chrome_beats_playwright_and_playwright_beats_nothing() {
+fn playwright_is_not_a_fallback() {
     let _g = serial();
     let dir = temp("playwright");
-    let other = temp("playwright-other");
-    script(&other, "playwright", "", 0o755);
-    let path = format!("{}:{}", dir.display(), other.display());
-    assert_eq!(
-        find_renderer(None, Some(&path)),
-        Ok(Renderer {
-            kind: Kind::Playwright,
-            bin: "playwright".into()
-        })
-    );
+    script(&dir, "playwright", "", 0o755);
+    let err = find_renderer(None, on(&dir).as_deref()).unwrap_err();
+    assert!(err.starts_with("No PNG renderer found."), "{err}");
     script(&dir, "google-chrome", "", 0o755);
     assert_eq!(
-        find_renderer(None, Some(&path)).map(|r| r.kind),
+        find_renderer(None, on(&dir).as_deref()).map(|r| r.kind),
         Ok(Kind::Chrome)
     );
 }
@@ -113,13 +106,14 @@ fn files_without_an_execute_bit_are_skipped() {
     let dir = temp("noexec");
     script(&dir, "chromium", "", 0o644);
     let err = find_renderer(None, on(&dir).as_deref()).unwrap_err();
-    assert!(err.starts_with("No PNG renderer found. Install Google Chrome or Chromium (google-chrome / chromium on PATH), set CHROME_BIN=/path/to/chrome, "), "{err}");
-    assert!(err.ends_with("or install the Playwright CLI (npm i -g playwright && playwright install chromium). SVG files were still written."), "{err}");
+    assert_eq!(
+        err,
+        "No PNG renderer found. Install Google Chrome or Chromium (google-chrome / chromium on PATH) or set CHROME_BIN=/path/to/chrome. SVG files were still written."
+    );
 }
 
 #[test]
 fn an_unset_path_looks_in_the_working_folder_only() {
     assert!(find_renderer(None, None).is_err());
     assert_eq!(Kind::Chrome.name(), "chrome");
-    assert_eq!(Kind::Playwright.name(), "playwright");
 }

@@ -1,6 +1,6 @@
 //! Number formatting and the honest word for a before and after pair (performance.mjs verdict).
 
-use crate::intl::{format_en_us, to_fixed1};
+use crate::intl::{format_en_us, to_fixed};
 use crate::jsv::{R, V, get, is_str, method, n, nullish, round, to_n, to_s, truthy};
 use serde_json::{Value, json};
 
@@ -46,7 +46,14 @@ pub fn verdict(m: &V) -> R<Verdict> {
     };
     let improved = ratio >= 1.0;
     let x = if improved { ratio } else { 1.0 / ratio };
-    let factor = format!("{}x", if x >= 10.0 { n(round(x)) } else { to_fixed1(x) });
+    let factor = format!(
+        "{}x",
+        if x >= 10.0 {
+            n(round(x))
+        } else {
+            to_fixed(x, 1)
+        }
+    );
     let unit = get(m, "unit")?;
     method(&unit, "m.unit", "toLowerCase")?;
     let timed = TIME_UNITS.contains(&to_s(&unit).to_lowercase().as_str());

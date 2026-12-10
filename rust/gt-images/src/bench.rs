@@ -31,9 +31,9 @@ pub fn load_bench(file: &str) -> R<V> {
     if items.is_empty() {
         return fail("\"metrics\" must be a non-empty array");
     }
-    if items.len() > 8 {
+    if items.len() > 12 {
         return fail(&format!(
-            "at most 8 metrics fit the 1600x900 layout, got {}",
+            "at most 12 metrics fit the layout, got {}",
             items.len()
         ));
     }

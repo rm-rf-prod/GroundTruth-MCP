@@ -69,7 +69,6 @@ fn an_output_folder_that_is_a_file_fails_with_the_mkdir_error() {
         out: dir.join("blocked/sub"),
         out_label: "o".into(),
         bench: None,
-        now_ms: 0.0,
     };
     let err = render(&o, || Err("unreachable".into()), &mut Vec::new()).unwrap_err();
     assert_eq!(

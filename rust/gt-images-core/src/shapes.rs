@@ -1,10 +1,11 @@
-//! The text, rect and line elements (theme.mjs); arguments of any JSON type behave as in JS.
+//! The text, rect, line and circle elements (svg.mjs); arguments of any JSON type behave as in JS.
 
 use crate::jsv::{
     self, Kind, Props, R, V, add, dflt, get, is_str, iter, kind, nullish, num, pattern_err, st,
     to_n, truthy, undef,
 };
-use crate::theme::{CARD, LINE, LINE2, TEXT, attrs, esc};
+use crate::svg::{attrs, esc};
+use crate::theme::{CARD, LINE, LINE2, TEXT};
 use serde_json::json;
 
 /// One tspan: [text, { fill, weight, size, mono }] with the style part optional.
@@ -80,7 +81,7 @@ pub fn rect(x: &V, y: &V, w: &V, h: &V, o: &V) -> R<String> {
     let fill = dflt(&get(&o, "fill")?, st(CARD));
     let stroke = dflt(&get(&o, "stroke")?, st(LINE));
     let sw = dflt(&get(&o, "sw")?, num(1.0));
-    let opacity = get(&o, "opacity")?;
+    let (opacity, filter) = (get(&o, "opacity")?, get(&o, "filter")?);
     // Half-pixel offset keeps 1px strokes crisp on integer coordinates.
     let off = if truthy(&stroke) && to_n(&sw) % 2.0 == 1.0 {
         0.5
@@ -104,6 +105,7 @@ pub fn rect(x: &V, y: &V, w: &V, h: &V, o: &V) -> R<String> {
     );
     p.set("stroke-width", if truthy(&stroke) { sw } else { undef() });
     p.set("opacity", opacity);
+    p.set("filter", filter);
     Ok(format!("<rect {}/>", attrs(p)))
 }
 
@@ -116,6 +118,19 @@ pub fn line(x1: &V, y1: &V, x2: &V, y2: &V, stroke: &V, sw: &V, extra: &V) -> St
     p.set("stroke-width", dflt(sw, num(1.0)));
     p.spread(&dflt(extra, json!({})));
     format!("<line {}/>", attrs(p))
+}
+
+pub fn circle(cx: &V, cy: &V, r: &V, o: &V) -> String {
+    let mut p = Props::default();
+    for (k, v) in [("cx", cx), ("cy", cy), ("r", r)] {
+        p.set(k, v.clone());
+    }
+    p.spread(&dflt(o, json!({})));
+    format!("<circle {}/>", attrs(p))
+}
+
+pub fn circle_n(cx: f64, cy: f64, r: f64, o: V) -> String {
+    circle(&num(cx), &num(cy), &num(r), &o)
 }
 
 /// text at a numeric position, the form the drawing code uses.

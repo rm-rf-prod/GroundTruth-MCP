@@ -1,7 +1,7 @@
 //! Intl.NumberFormat("en-US", { maximumFractionDigits }) and Number.prototype.toFixed(1): the two
 //! ICU and rounding details that decide bytes in the performance chart.
 
-use gt_core::js;
+use crate::jsnum;
 
 /// Shortest round-trip digits of a positive finite number, as (digits, point): 0.DIGITS * 10^point.
 fn shortest(x: f64) -> (String, i32) {
@@ -87,21 +87,32 @@ pub fn format_en_us(x: f64, max_frac: usize) -> String {
     format!("{sign}{}{dot}", group(&int))
 }
 
-/// x.toFixed(1): exact decimal value, and a tie takes the larger neighbor.
-pub fn to_fixed1(x: f64) -> String {
+/// x.toFixed(d) for d up to 20: the exact decimal value of x, and a tie takes the larger neighbor.
+pub fn to_fixed(x: f64, d: usize) -> String {
     if !x.is_finite() || x.abs() >= 1e21 {
-        return js::number_to_string(x);
+        return jsnum::number_to_string(x);
     }
-    if x == 0.0 {
-        return "0.0".into();
+    let exact = format!("{:.1100}", x.abs());
+    let (int, frac) = exact.split_once('.').unwrap_or((exact.as_str(), "")); // INFALLIBLE: a precision prints the point
+    let up = frac.as_bytes().get(d).is_some_and(|b| *b >= b'5');
+    let mut digits: Vec<u8> = int.bytes().chain(frac.bytes().take(d)).collect();
+    if up {
+        let mut i = digits.len();
+        while i > 0 && digits[i - 1] == b'9' {
+            digits[i - 1] = b'0';
+            i -= 1;
+        }
+        if i > 0 {
+            digits[i - 1] += 1;
+        } else {
+            digits.insert(0, b'1');
+        }
     }
-    if x < 0.0 {
-        return format!("-{}", to_fixed1(-x));
+    let cut = digits.len() - d;
+    let text = String::from_utf8_lossy(&digits).into_owned();
+    let sign = if x < 0.0 { "-" } else { "" };
+    if d == 0 {
+        return format!("{sign}{text}");
     }
-    let q = x * 4.0;
-    if q.fract() == 0.0 && q % 2.0 == 1.0 {
-        let n = (x * 10.0 + 0.5) as u64; // x is below 2^51 here, so n fits
-        return format!("{}.{}", n / 10, n % 10);
-    }
-    format!("{x:.1}")
+    format!("{sign}{}.{}", &text[..cut], &text[cut..])
 }

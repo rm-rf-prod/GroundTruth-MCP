@@ -1,154 +1,148 @@
-//! Coverage, 1600x900: libraries per language ecosystem as one ranked bar series (coverage.mjs).
-//! Every bar carries its value at the tip, so no value axis is drawn.
+//! Coverage, 1280 wide: everything the server covers, counted from src/ at render time (coverage.mjs).
 
-use crate::ecos::top_ecosystems;
-use crate::jsv::{self, Kind, R, V, get, kind, method, num, round, to_n, to_s, truthy, undef};
-use crate::shapes::{line_n, t, text};
-use crate::theme::{self, BAR, BAR_MUTED, MUTED, TEXT, TEXT2, esc, hbar_n};
-use serde_json::json;
+use crate::coverage_parts::{audit_panel, ecosystem_panel, surface_panel};
+use crate::coverage_text::describe;
+use crate::jsv::{
+    R, V, destructure_err, get, iter, nullish, num, round, st, to_n, to_s, type_error,
+};
+use crate::parts::{footer, header, kpi};
+use crate::svg::svg_doc;
+use crate::theme::{M, W};
+use serde_json::{Value, json};
 
-pub const W: f64 = 1600.0;
-pub const H: f64 = 900.0;
+const GAP: f64 = 16.0;
 
-fn label_count(m: &V) -> R<String> {
-    Ok(format!(
-        "{} {}",
-        to_s(&get(m, "label")?),
-        to_s(&get(m, "count")?)
-    ))
+/// v.key.length
+pub(crate) fn length(v: &V, key: &str) -> R<V> {
+    get(&get(v, key)?, "length")
 }
 
-fn members(r: &V) -> R<String> {
-    let list = get(r, "members")?;
-    method(&list, "r.members", "map")?;
-    let Kind::Arr(items) = kind(&list) else {
-        return Ok(String::new());
-    };
-    Ok(items
-        .iter()
-        .map(label_count)
-        .collect::<R<Vec<_>>>()?
-        .join(", "))
+/// [...list, ...extra]
+fn spread(list: &V, path: &str, extra: &[&str]) -> R<V> {
+    let mut items = iter(list).ok_or_else(|| type_error(&format!("{path} is not iterable")))?;
+    items.extend(extra.iter().map(|s| st(*s)));
+    Ok(Value::Array(items))
 }
 
 pub fn coverage_svg(stats: &V) -> R<String> {
-    let rows = top_ecosystems(stats, &undef())?;
-    let mut p: Vec<String> = Vec::new();
-    let eco_count =
-        |stats: &V| -> R<String> { Ok(to_s(&get(&get(stats, "ecosystems")?, "length")?)) };
+    if nullish(stats) {
+        return Err(destructure_err(stats, "audit", Some("stats")));
+    }
+    let (audit, surface) = (get(stats, "audit")?, get(stats, "surface")?);
+    let intro = json!({
+        "eyebrow": "Coverage",
+        "title": "What GroundTruth covers",
+        "subtitle": "Libraries, audit rules, search topics and the MCP surface, as counted in the repository.",
+    });
+    let (mut p, bottom) = header(&intro)?;
 
-    let heading = format!(
-        "{} libraries across {} ecosystems",
-        to_s(&get(stats, "libraries")?),
-        eco_count(stats)?
-    );
-    p.push(t(
-        72.0,
-        104.0,
-        heading,
-        json!({ "size": 36, "weight": 600 }),
-    )?);
-    let sub = "Registry entries per language ecosystem. A library that supports several ecosystems counts in each.";
-    p.push(t(72.0, 144.0, sub, json!({ "size": 21, "fill": TEXT2 }))?);
-
-    let (top, bottom) = (206.0, H - 72.0);
-    let len = to_n(&get(&rows, "length")?);
-    let pitch = jsv::min(44.0, (bottom - top) / len);
-    let bar_h = jsv::min(24.0, round(pitch * 0.58));
-    method(&rows, "rows", "map")?;
-    let Kind::Arr(items) = kind(&rows) else {
-        return Ok(String::new());
-    }; // INFALLIBLE: method() passed, rows is an array
-    let widths = items
-        .iter()
-        .map(|r| theme::text_width(&get(r, "label")?, &num(20.0), &undef()))
-        .collect::<R<Vec<_>>>()?;
-    let label_right = 72.0
-        + (widths
-            .iter()
-            .fold(f64::NEG_INFINITY, |a, b| jsv::max(a, *b))
-            + 8.0)
-            .ceil();
-    let x0 = label_right + 24.0;
-    let counts = items
-        .iter()
-        .map(|r| get(r, "count").map(|c| to_n(&c)))
-        .collect::<R<Vec<_>>>()?;
-    let max = counts
-        .iter()
-        .fold(f64::NEG_INFINITY, |a, b| jsv::max(a, *b));
-    let scale = (W - 72.0 - 80.0 - x0) / max;
-
-    for (i, r) in items.iter().enumerate() {
-        let cy = round(top + pitch * i as f64 + pitch / 2.0);
-        let count = get(r, "count")?;
-        let bar_len = jsv::max(2.0, round(to_n(&count) * scale));
-        let other = truthy(&get(r, "other")?);
-        let label = get(r, "label")?;
-        p.push(format!(
-            "<g><title>{}: {}</title>",
-            esc(&label),
-            to_s(&count)
-        ));
-        let fill = json!({ "size": 20, "fill": if other { TEXT2 } else { TEXT }, "anchor": "end" });
-        p.push(text(&num(label_right), &num(cy + 7.0), &label, &fill)?);
-        p.push(hbar_n(
-            x0,
-            cy - bar_h / 2.0,
-            bar_len,
-            bar_h,
-            if other { BAR_MUTED } else { BAR },
-        ));
-        p.push(t(
-            x0 + bar_len + 12.0,
-            cy + 7.0,
-            to_s(&count),
-            json!({ "size": 19, "weight": 600, "fill": TEXT }),
+    let tiles = [
+        (get(stats, "libraries")?, "Libraries", "registry".to_owned()),
+        (
+            length(stats, "ecosystems")?,
+            "Ecosystems",
+            "by language".to_owned(),
+        ),
+        (
+            get(&audit, "total")?,
+            "Audit rules",
+            format!("{} categories", to_s(&length(&audit, "categories")?)),
+        ),
+        (
+            get(&surface, "topics")?,
+            "Search topics",
+            format!("{} hosts", to_s(&get(&surface, "topicHosts")?)),
+        ),
+        (get(stats, "toolCount")?, "Tools", "MCP and CLI".to_owned()),
+        (
+            length(&surface, "prompts")?,
+            "Prompts",
+            "templates".to_owned(),
+        ),
+        (
+            length(&surface, "resources")?,
+            "Resources",
+            "gt:// URIs".to_owned(),
+        ),
+    ];
+    let count = tiles.len() as f64;
+    let tw = (W - 2.0 * M - GAP * (count - 1.0)) / count;
+    let mut y = bottom + 14.0;
+    for (i, (v, label, note)) in tiles.iter().enumerate() {
+        let x = round(M + i as f64 * (tw + GAP));
+        p.extend(kpi(
+            &num(x),
+            &num(y),
+            &num(round(tw)),
+            &num(108.0),
+            v,
+            &st(*label),
+            &st(note.as_str()),
         )?);
-        if other {
-            let detail = members(r)?;
-            let dx = x0 + bar_len + 12.0 + theme::width(&to_s(&count), 19.0, 600.0)? + 22.0;
-            p.push(t(
-                dx,
-                cy + 6.0,
-                detail,
-                json!({ "size": 16, "mono": true, "fill": MUTED }),
-            )?);
-        }
-        p.push("</g>".to_owned());
     }
+    y += 108.0 + 20.0;
 
-    // Baseline the bars grow from.
-    p.push(line_n(
-        x0 + 0.5,
-        top - 8.0,
-        x0 + 0.5,
-        top + pitch * len + 8.0,
-        theme::LINE2,
-    ));
+    let pw = (W - 2.0 * M - GAP) / 2.0;
+    let eco_pitch = 22.0;
+    let eco_len = to_n(&length(stats, "ecosystems")?);
+    let audit_pitch = round((eco_pitch * eco_len) / to_n(&length(&audit, "categories")?));
+    let ph = 74.0 + eco_pitch * eco_len + 62.0;
+    p.extend(ecosystem_panel(
+        &num(M),
+        &num(y),
+        &num(pw),
+        &num(ph),
+        stats,
+        &num(eco_pitch),
+    )?);
+    p.extend(audit_panel(
+        &num(M + pw + GAP),
+        &num(y),
+        &num(pw),
+        &num(ph),
+        stats,
+        &num(audit_pitch),
+    )?);
+    y += ph + GAP;
 
-    let listed = items
-        .iter()
-        .map(label_count)
-        .collect::<R<Vec<_>>>()?
-        .join(", ");
-    let mut other_row = None;
-    for r in items {
-        if truthy(&get(r, "other")?) {
-            other_row = Some(r);
-            break;
-        }
-    }
-    let other = match other_row {
-        Some(r) => format!(" Other combines {}.", members(r)?),
-        None => String::new(),
-    };
-    let desc = format!(
-        "Horizontal bar chart of registry libraries per language ecosystem; a library that supports several ecosystems counts in each. {listed}.{other}"
-    );
-    theme::svg_doc(&json!({
-        "w": W, "h": H, "id": "coverage",
-        "title": format!("GroundTruth coverage: {} libraries across {} ecosystems", to_s(&get(stats, "libraries")?), eco_count(stats)?),
-        "desc": desc, "body": p.join("\n"),
-    }))
+    let manifests = spread(
+        &get(&surface, "manifests")?,
+        "surface.manifests",
+        &["*.ipynb"],
+    )?;
+    let row =
+        |label: &str, note: &str, items: V| json!({ "label": label, "note": note, "items": items });
+    let rows = json!([
+        row("Dependency manifests", "read by gt_auto_scan", manifests),
+        row(
+            "Audited file types",
+            "scanned by gt_audit",
+            get(&audit, "extensions")?
+        ),
+        row(
+            "Prompts",
+            "MCP workflow templates",
+            get(&surface, "prompts")?
+        ),
+        row(
+            "Resources",
+            "browsable over MCP",
+            get(&surface, "resources")?
+        ),
+        row(
+            "Name resolution",
+            "when the registry has no match",
+            get(&surface, "fallbacks")?
+        ),
+    ]);
+    let (parts, height) = surface_panel(&num(M), &num(y), &num(W - 2.0 * M), &rows)?;
+    p.extend(parts);
+    y += height + 24.0;
+
+    let h = y + 56.0;
+    p.extend(footer(&num(h))?);
+    let (title, desc) = describe(stats, &audit, &surface)?;
+    svg_doc(
+        &json!({ "w": W, "h": num(h), "id": "coverage", "title": title, "desc": desc, "body": p.join("\n") }),
+    )
 }

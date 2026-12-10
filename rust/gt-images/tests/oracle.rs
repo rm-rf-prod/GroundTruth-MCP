@@ -1,11 +1,11 @@
-//! Intl.NumberFormat, toFixed(1) and localeCompare: the three runtime details behind the drawn bytes.
+//! Intl.NumberFormat, toFixed and localeCompare: the three runtime details behind the drawn bytes.
 
 mod common;
 
 use common::json;
 use gt_core::js;
 use gt_images::collate::locale_compare;
-use gt_images::intl::{format_en_us, to_fixed1};
+use gt_images::intl::{format_en_us, to_fixed};
 use std::cmp::Ordering;
 
 #[test]
@@ -15,11 +15,13 @@ fn numbers_format_like_intl_and_to_fixed() {
     assert!(rows.len() > 30);
     for row in &rows {
         let x = js::as_number(&row["x"]).unwrap_or(f64::NAN);
-        assert_eq!(
-            to_fixed1(x),
-            row["fixed1"].as_str().unwrap_or_default(),
-            "toFixed(1) of {x}"
-        );
+        for (digits, key) in [(1, "fixed1"), (2, "fixed2")] {
+            assert_eq!(
+                to_fixed(x, digits),
+                row[key].as_str().unwrap_or_default(),
+                "toFixed({digits}) of {x}"
+            );
+        }
         for (digits, want) in row["fmt"]
             .as_array()
             .cloned()

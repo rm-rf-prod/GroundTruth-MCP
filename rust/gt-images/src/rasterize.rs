@@ -1,4 +1,4 @@
-//! SVG to PNG through a local headless Chrome, falling back to the Playwright CLI (rasterize.mjs).
+//! SVG to PNG through a local headless Chrome or Chromium, 2x, transparent outside the rounded frame (rasterize.mjs).
 
 use crate::fsscan::io_text;
 use crate::jsv::R;
@@ -21,14 +21,12 @@ pub const TIMEOUT: Duration = Duration::from_secs(60);
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Kind {
     Chrome,
-    Playwright,
 }
 
 impl Kind {
     pub fn name(self) -> &'static str {
         match self {
             Kind::Chrome => "chrome",
-            Kind::Playwright => "playwright",
         }
     }
 }
@@ -72,15 +70,8 @@ pub fn find_renderer(chrome_bin: Option<&str>, path_var: Option<&str>) -> R<Rend
             bin: (*chrome).to_owned(),
         });
     }
-    if on_path("playwright", path_var) {
-        return Ok(Renderer {
-            kind: Kind::Playwright,
-            bin: "playwright".to_owned(),
-        });
-    }
-    Err("No PNG renderer found. Install Google Chrome or Chromium (google-chrome / chromium on PATH), \
-set CHROME_BIN=/path/to/chrome, or install the Playwright CLI (npm i -g playwright && playwright install chromium). \
-SVG files were still written."
+    Err("No PNG renderer found. Install Google Chrome or Chromium (google-chrome / chromium on PATH) \
+or set CHROME_BIN=/path/to/chrome. SVG files were still written."
         .to_owned())
 }
 
@@ -119,32 +110,23 @@ fn shoot(
 ) -> R<()> {
     let html = dir.join("page.html");
     let page = format!(
-        "<!doctype html><html><head><meta charset=\"utf-8\"><style>html,body{{margin:0;padding:0;overflow:hidden;background:#0a0d0c}}svg{{display:block}}</style></head><body>{svg}</body></html>"
+        "<!doctype html><html><head><meta charset=\"utf-8\"><style>html,body{{margin:0;padding:0;overflow:hidden;background:transparent}}svg{{display:block}}</style></head><body>{svg}</body></html>"
     );
     std::fs::write(&html, page).map_err(|e| io_text(&e, "open", &html))?;
     let url = file_url(&html);
-    let args: Vec<String> = match renderer.kind {
-        Kind::Chrome => [
-            "--headless=new".to_owned(),
-            "--disable-gpu".to_owned(),
-            "--no-sandbox".to_owned(),
-            "--hide-scrollbars".to_owned(),
-            "--force-device-scale-factor=1".to_owned(),
-            "--default-background-color=0a0d0cff".to_owned(),
-            "--font-render-hinting=none".to_owned(),
-            format!("--user-data-dir={}", dir.join("profile").display()),
-            format!("--window-size={w},{h}"),
-            format!("--screenshot={out_png}"),
-            url,
-        ]
-        .to_vec(),
-        Kind::Playwright => vec![
-            "screenshot".to_owned(),
-            format!("--viewport-size={w},{h}"),
-            url,
-            out_png.to_owned(),
-        ],
-    };
+    let args = [
+        "--headless=new".to_owned(),
+        "--disable-gpu".to_owned(),
+        "--no-sandbox".to_owned(),
+        "--hide-scrollbars".to_owned(),
+        "--force-device-scale-factor=2".to_owned(),
+        "--default-background-color=00000000".to_owned(),
+        "--font-render-hinting=none".to_owned(),
+        format!("--user-data-dir={}", dir.join("profile").display()),
+        format!("--window-size={w},{h}"),
+        format!("--screenshot={out_png}"),
+        url,
+    ];
     run(&renderer.bin, &args, timeout)?;
     if std::fs::metadata(out_png).map_or(true, |m| m.len() == 0) {
         return Err(format!("{} produced no PNG for {out_png}", renderer.bin));

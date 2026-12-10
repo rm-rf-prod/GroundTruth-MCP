@@ -1,6 +1,7 @@
 //! Every number drawn in an image is read here, from source, at render time (data.mjs loadStats).
 
 use crate::collate::locale_compare;
+use crate::data_surface::{load_audit, load_surface};
 use crate::fsscan::{count_matches, io_text, read, read_path};
 use crate::jsv::{self, R, V};
 use gt_core::{json_js, rx, s16};
@@ -126,16 +127,12 @@ pub fn load_stats(root: &Path) -> R<V> {
         per_library.push(set);
     }
     counts.sort_by(|a, b| b.1.cmp(&a.1).then_with(|| locale_compare(&a.0, &b.0)));
-    let audit = read(root, "src/sources/audit-patterns.ts")?;
-    let audit_patterns = count_matches(&audit, &rx::fixed("^\\s+category:\\s+\"", "gm"));
-    let audit16 = s16::u(&audit);
-    let category = rx::fixed("category:\\s+\"([^\"]+)\"", "g");
-    let categories: std::collections::HashSet<String> = category
-        .all(&audit16)
-        .iter()
-        .filter_map(|m| m.get(&audit16, 1))
-        .map(s16::string)
-        .collect();
+    let audit = load_audit(root)?;
+    let surface = load_surface(root)?;
+    let facts = json!({
+        "llmsTxt": count_matches(&registry, &rx::fixed("^\\s+llmsTxtUrl:\\s+\"", "gm")),
+        "bestPractices": count_matches(&registry, &rx::fixed("^\\s+bestPracticesPaths:\\s*\\[\\s*\"", "gm")),
+    });
     let tools_src = read(root, "src/server/register-tools.ts")?;
     let tool_count = count_matches(&tools_src, &rx::fixed("register\\w+Tool\\s*\\(", "g"));
     let names = tool_names(root)?;
@@ -148,14 +145,19 @@ pub fn load_stats(root: &Path) -> R<V> {
     let pkg = read(root, "package.json")?;
     let parsed = json_js::parse(&pkg).ok_or("SyntaxError: package.json is not valid JSON")?;
     let version = jsv::get(&parsed, "version")?;
+    let total = jsv::get(&audit, "total")?;
+    let categories = jsv::get(&jsv::get(&audit, "categories")?, "length")?;
     Ok(json!({
         "libraries": libraries,
         "ecosystems": counts.iter().map(|(label, count)| json!({ "label": label, "count": count })).collect::<Vec<_>>(),
         "perLibrary": per_library.iter().map(|s| json!({ "$set": s })).collect::<Vec<_>>(),
-        "auditPatterns": audit_patterns,
-        "auditCategories": categories.len(),
+        "registryFacts": facts,
+        "audit": audit,
+        "surface": surface,
         "toolCount": tool_count,
         "toolNames": names,
         "version": version,
+        "auditPatterns": total,
+        "auditCategories": categories,
     }))
 }

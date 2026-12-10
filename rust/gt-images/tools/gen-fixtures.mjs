@@ -9,17 +9,6 @@ import { decode, encode } from "./codec.mjs";
 import { BENCHES, DIGITS, NUMBERS, TREES, WORDS } from "./defs.mjs";
 import { cases } from "./cases.mjs";
 
-const PIN = 1700000000000;
-const RealDate = Date;
-globalThis.Date = class extends RealDate {
-  constructor(...a) {
-    super(...(a.length ? a : [PIN]));
-  }
-  static now() {
-    return PIN;
-  }
-};
-
 const crate = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const repo = resolve(crate, "../..");
 const fx = join(crate, "tests", "fixtures");
@@ -37,21 +26,17 @@ const attempt = (f) => {
 };
 
 const data = await original("data.mjs");
-const hero = await original("hero.mjs");
-const arch = await original("architecture.mjs");
-const cov = await original("coverage.mjs");
-const cli = await original("cli.mjs");
-const perf = await original("performance.mjs");
-const theme = await original("theme.mjs");
-const fns = { ...theme, ...hero, ...arch, ...cov, ...cli, ...perf, topEcosystems: data.topEcosystems };
+const mods = await Promise.all(["svg", "parts", "coverage-parts", "hero", "architecture", "coverage", "cli", "performance"].map((n) => original(n + ".mjs")));
+const fns = Object.assign({}, ...mods);
+const benchFile = join(repo, "scripts/images/bench.json");
 
 const stats = data.loadStats();
 put("stats.json", encode(stats));
-put("hero.svg", hero.heroSvg(stats));
-put("architecture.svg", arch.architectureSvg(stats));
-put("coverage.svg", cov.coverageSvg(stats));
-put("cli.svg", cli.cliSvg(stats));
-put("performance.svg", perf.performanceSvg(data.loadBench(join(repo, "scripts/images/bench.sample.json"))));
+put("hero.svg", fns.heroSvg(stats));
+put("architecture.svg", fns.architectureSvg(stats));
+put("coverage.svg", fns.coverageSvg(stats));
+put("cli.svg", fns.cliSvg());
+put("performance.svg", fns.performanceSvg(data.loadBench(benchFile)));
 
 // Source trees: the originals read their root from their own location, so run copies placed inside each tree.
 const scratch = mkdtempSync(join(tmpdir(), "gt-images-fx-"));
@@ -86,12 +71,12 @@ for (const b of BENCHES) {
 }
 put("benches.json", benches);
 
-const refs = { real: stats, tree: treeStats };
+const refs = { real: stats, tree: treeStats, bench: data.loadBench(benchFile) };
 put("cases.json", cases().map((c) => ({ ...c, ...attempt(() => fns[c.fn](...c.args.map((a) => decode(a, refs)))) })));
 
 const oracle = { numbers: [], collate: [] };
 for (const x of NUMBERS) {
-  oracle.numbers.push({ x: encode(x), fixed1: x.toFixed(1), fmt: DIGITS.map((d) => new Intl.NumberFormat("en-US", { maximumFractionDigits: d }).format(x)) });
+  oracle.numbers.push({ x: encode(x), fixed1: x.toFixed(1), fixed2: x.toFixed(2), fmt: DIGITS.map((d) => new Intl.NumberFormat("en-US", { maximumFractionDigits: d }).format(x)) });
 }
 for (const a of WORDS) for (const b of WORDS) oracle.collate.push([a, b, Math.sign(a.localeCompare(b))]);
 put("oracle.json", oracle);

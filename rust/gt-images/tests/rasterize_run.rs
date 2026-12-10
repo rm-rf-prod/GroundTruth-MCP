@@ -41,8 +41,8 @@ fn rasterize_runs_chrome_with_the_documented_flags_and_page() {
             "--disable-gpu",
             "--no-sandbox",
             "--hide-scrollbars",
-            "--force-device-scale-factor=1",
-            "--default-background-color=0a0d0cff",
+            "--force-device-scale-factor=2",
+            "--default-background-color=00000000",
             "--font-render-hinting=none"
         ]
     );
@@ -61,38 +61,10 @@ fn rasterize_runs_chrome_with_the_documented_flags_and_page() {
     assert_eq!(lines.len(), 11);
     assert_eq!(
         recorded(&dir, "fake-chrome", "page"),
-        "<!doctype html><html><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;overflow:hidden;background:#0a0d0c}svg{display:block}</style></head><body><svg id=\"x\"/></body></html>"
+        "<!doctype html><html><head><meta charset=\"utf-8\"><style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}svg{display:block}</style></head><body><svg id=\"x\"/></body></html>"
     );
     let page = lines[10].trim_start_matches("file://");
     assert!(!Path::new(page).exists(), "the page folder is removed");
-}
-
-#[test]
-fn rasterize_runs_playwright_with_a_viewport() {
-    let _g = serial();
-    let dir = temp("pw");
-    let body = format!(
-        "printf '%s\\n' \"$@\" > '{}'\nprintf X > \"$4\"",
-        dir.join("args").display()
-    );
-    let fake = script(&dir, "pw", &body, 0o755);
-    let r = Renderer {
-        kind: Kind::Playwright,
-        bin: fake.to_string_lossy().into_owned(),
-    };
-    let png = dir.join("pw.png");
-    assert_eq!(
-        rasterize(&r, "<svg/>", 1280, 640, &png.to_string_lossy()),
-        Ok(())
-    );
-    let args = std::fs::read_to_string(dir.join("args")).unwrap_or_default();
-    let lines: Vec<&str> = args.lines().collect();
-    assert_eq!(
-        (lines[0], lines[1]),
-        ("screenshot", "--viewport-size=1280,640")
-    );
-    assert!(lines[2].starts_with("file:///") && lines[2].ends_with("/page.html"));
-    assert_eq!(lines[3], png.to_string_lossy());
 }
 
 #[test]
@@ -100,27 +72,23 @@ fn a_failing_browser_reports_its_command_and_stderr() {
     let _g = serial();
     let dir = temp("fail");
     let fake = script(&dir, "bad", "echo boom >&2\nexit 3", 0o755);
-    let r = Renderer {
-        kind: Kind::Playwright,
-        bin: fake.to_string_lossy().into_owned(),
-    };
-    let err = rasterize(&r, "<svg/>", 10, 20, "/nowhere/x.png").unwrap_err();
+    let err = rasterize(&chrome_at(&fake), "<svg/>", 10, 20, "/nowhere/x.png").unwrap_err();
     assert!(
         err.starts_with(&format!(
-            "Command failed: {} screenshot --viewport-size=10,20 file:///",
+            "Command failed: {} --headless=new --disable-gpu ",
             fake.display()
         )),
         "{err}"
     );
-    assert!(err.ends_with("/page.html /nowhere/x.png\nboom\n"), "{err}");
-    let silent = script(&dir, "silent", "exit 1", 0o755);
-    let r = Renderer {
-        kind: Kind::Playwright,
-        bin: silent.to_string_lossy().into_owned(),
-    };
-    let err = rasterize(&r, "<svg/>", 1, 2, "o.png").unwrap_err();
     assert!(
-        err.starts_with("Command failed: ") && err.ends_with(" o.png"),
+        err.contains(" --window-size=10,20 --screenshot=/nowhere/x.png file:///"),
+        "{err}"
+    );
+    assert!(err.ends_with("/page.html\nboom\n"), "{err}");
+    let silent = script(&dir, "silent", "exit 1", 0o755);
+    let err = rasterize(&chrome_at(&silent), "<svg/>", 1, 2, "o.png").unwrap_err();
+    assert!(
+        err.starts_with("Command failed: ") && err.ends_with("/page.html"),
         "{err}"
     );
 }

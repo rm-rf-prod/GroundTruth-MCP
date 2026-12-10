@@ -6,11 +6,11 @@ pub mod fake;
 pub mod run;
 
 use gt_images::jsv::{num, st, undef};
-use gt_images::{architecture, cli, coverage, ecos, hero, performance, shapes, theme};
-use serde_json::{Map, Value};
+use gt_images::{
+    architecture, cli, coverage, coverage_parts, hero, metrics, parts, performance, shapes, svg,
+};
+use serde_json::{Map, Value, json};
 use std::path::{Path, PathBuf};
-
-pub const PINNED_MS: f64 = 1_700_000_000_000.0;
 
 pub fn crate_dir() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
@@ -59,11 +59,15 @@ pub fn error_text(class: &str, message: &str) -> String {
     }
 }
 
+fn strs(v: Vec<String>) -> Value {
+    Value::Array(v.into_iter().map(Value::String).collect())
+}
+
 /// The drawing function a case names, called with its arguments.
 pub fn call(name: &str, args: &[Value]) -> Result<Value, String> {
     let g = |i: usize| args.get(i).cloned().unwrap_or_else(undef);
     match name {
-        "esc" => Ok(st(theme::esc(&g(0)))),
+        "esc" => Ok(st(svg::esc(&g(0)))),
         "text" => shapes::text(&g(0), &g(1), &g(2), &g(3)).map(st),
         "rect" => shapes::rect(&g(0), &g(1), &g(2), &g(3), &g(4)).map(st),
         "line" => Ok(st(shapes::line(
@@ -75,17 +79,36 @@ pub fn call(name: &str, args: &[Value]) -> Result<Value, String> {
             &g(5),
             &g(6),
         ))),
-        "hbar" => Ok(st(theme::hbar(&g(0), &g(1), &g(2), &g(3), &g(4), &g(5)))),
-        "textWidth" => theme::text_width(&g(0), &g(1), &g(2)).map(num),
-        "svgDoc" => theme::svg_doc(&g(0)).map(st),
-        "glowFilter" => Ok(st(theme::glow_filter(&g(0), &g(1), &g(2)))),
+        "circle" => Ok(st(shapes::circle(&g(0), &g(1), &g(2), &g(3)))),
+        "hbar" => Ok(st(svg::hbar(&g(0), &g(1), &g(2), &g(3), &g(4), &g(5)))),
+        "textWidth" => metrics::text_width(&g(0), &g(1), &g(2)).map(num),
+        "svgDoc" => svg::svg_doc(&g(0)).map(st),
+        "glowFilter" => Ok(st(svg::glow_filter(&g(0), &g(1), &g(2)))),
+        "mark" => parts::mark(&g(0), &g(1), &g(2)).map(st),
+        "panel" => parts::panel(&g(0), &g(1), &g(2), &g(3), &g(4)).map(strs),
+        "kpi" => parts::kpi(&g(0), &g(1), &g(2), &g(3), &g(4), &g(5), &g(6)).map(strs),
+        "header" => {
+            parts::header(&g(0)).map(|(p, b)| json!({ "parts": strs(p), "bottom": num(b) }))
+        }
+        "assertFits" => parts::assert_fits(&g(0), &g(1), &g(2), &g(3)),
+        "lockup" => parts::lockup(&g(0), &g(1), &g(2)).map(strs),
+        "footer" => parts::footer(&g(0)).map(strs),
+        "ecosystemPanel" => {
+            coverage_parts::ecosystem_panel(&g(0), &g(1), &g(2), &g(3), &g(4), &g(5)).map(strs)
+        }
+        "auditPanel" => {
+            coverage_parts::audit_panel(&g(0), &g(1), &g(2), &g(3), &g(4), &g(5)).map(strs)
+        }
+        "chips" => coverage_parts::chips(&g(0), &g(1), &g(2), &g(3), &g(4))
+            .map(|(out, height)| json!({ "out": strs(out), "height": num(height) })),
+        "surfacePanel" => coverage_parts::surface_panel(&g(0), &g(1), &g(2), &g(3))
+            .map(|(p, height)| json!({ "parts": strs(p), "height": num(height) })),
         "verdict" => performance::verdict_value(&g(0)),
         "performanceSvg" => performance::performance_svg(&g(0)).map(st),
-        "topEcosystems" => ecos::top_ecosystems(&g(0), &g(1)),
         "heroSvg" => hero::hero_svg(&g(0)).map(st),
         "architectureSvg" => architecture::architecture_svg(&g(0)).map(st),
         "coverageSvg" => coverage::coverage_svg(&g(0)).map(st),
-        "cliSvg" => cli::cli_svg(&g(0), &cli::iso_date(PINNED_MS)).map(st),
+        "cliSvg" => cli::cli_svg().map(st),
         other => panic!("no function named {other}"),
     }
 }

@@ -69,7 +69,6 @@ dependencies = [
 name = "gt-images-core"
 version = "0.1.0"
 dependencies = [
- "gt-core",
  "serde_json",
 ]
 

@@ -7,7 +7,6 @@ publish = false
 description = "Pure SVG builders of the scripts/images port: no spawned programs"
 
 [dependencies]
-gt-core = { path = "../gt-core" }
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
 
 [lints.clippy]

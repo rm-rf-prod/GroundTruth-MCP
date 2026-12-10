@@ -1,97 +1,414 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="coverage-title coverage-desc">
-<title id="coverage-title">GroundTruth coverage: 795 libraries across 21 ecosystems</title>
-<desc id="coverage-desc">Horizontal bar chart of registry libraries per language ecosystem; a library that supports several ecosystems counts in each. JavaScript / TypeScript 528, Python 162, Go 50, Rust 34, Java 30, C / C++ 26, Language-agnostic 24, C# 15, Kotlin 12, CSS 10, PHP 9, YAML 9, SQL 7, Elixir 6, Ruby 6, Other (6) 13. Other combines Swift 4, Dart 3, HTML 2, Scala 2, JSON 1, Shell 1.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1456" viewBox="0 0 1280 1456" role="img" aria-labelledby="coverage-title coverage-desc">
+<title id="coverage-title">GroundTruth coverage: 795 libraries, 107 audit rules, 14 tools</title>
+<desc id="coverage-desc">795 registry libraries across 21 language ecosystems (JavaScript / TypeScript 528, Python 162, Go 50, Rust 34, Java 30, C / C++ 26, Language-agnostic 24, C# 15, Kotlin 12, CSS 10, PHP 9, YAML 9, SQL 7, Elixir 6, Ruby 6, Swift 4, Dart 3, HTML 2, Scala 2, JSON 1, Shell 1); a library for several languages counts in each. 107 audit rules in 18 categories (python 11, security 11, accessibility 10, mobile 9, layout 7, nextjs 7, performance 7, react 7, typescript 7, node 6, css 4, angular 3, api 3, i18n 3, seo 3, svelte 3, testing 3, vue 3); severity: 13 critical, 38 high, 41 medium, 15 low. 146 curated search topics from 44 hosts, 14 tools, 8 prompts (audit-my-project, upgrade-check, best-practices-scan, compare-libraries, security-check, migration-guide, find-examples, dependency-audit), 2 resources (library-registry, library-docs). Dependency manifests: package.json, requirements.txt, pyproject.toml, Cargo.toml, go.mod, pom.xml, composer.json, build.gradle, build.gradle.kts, Gemfile, deno.json, deno.jsonc, pubspec.yaml and notebooks. Audited file types: .ts, .tsx, .js, .jsx, .css, .scss, .html, .mjs, .py, .vue, .svelte, .ipynb. Name resolution falls back to npm, PyPI, GitHub, crates.io, Go modules.</desc>
 <defs>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
 .m { font-family: 'JetBrains Mono', 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Ubuntu Sans Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace; }
 .t { font-variant-numeric: tabular-nums; }
 </style>
+<linearGradient id="bgfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1513"/><stop offset="1" stop-color="#070b0a"/></linearGradient>
+<linearGradient id="aura" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00d9ae" stop-opacity="0.11"/><stop offset="0.35" stop-color="#00d9ae" stop-opacity="0.035"/><stop offset="0.7" stop-color="#00d9ae" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.055"/></pattern>
+<linearGradient id="panelfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16211e"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<linearGradient id="markfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b2d28"/><stop offset="1" stop-color="#101816"/></linearGradient>
+<filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.38"/></filter>
+<clipPath id="frame"><rect width="1280" height="1456" rx="20"/></clipPath>
 
 </defs>
-<rect width="1600" height="900" fill="#0a0d0c"/>
-<text x="72" y="104" font-size="36" font-weight="600" fill="#f1f5f3">795 libraries across 21 ecosystems</text>
-<text x="72" y="144" font-size="21" fill="#a9b5b0">Registry entries per language ecosystem. A library that supports several ecosystems counts in each.</text>
+<g clip-path="url(#frame)">
+<rect width="1280" height="1456" fill="url(#bgfill)"/>
+<rect width="1280" height="1456" fill="url(#dots)"/>
+<rect width="1280" height="1456" fill="url(#aura)"/>
+<text x="64" y="82" font-size="14" font-weight="600" fill="#00d9ae" letter-spacing="2.2" class="m">COVERAGE</text>
+<text x="64" y="130" font-size="40" font-weight="700" fill="#f3f7f5" letter-spacing="-0.8">What GroundTruth covers</text>
+<text x="64" y="166" font-size="20" fill="#b0bdb8">Libraries, audit rules, search topics and the MCP surface, as counted in the repository.</text>
+<rect x="1066.5" y="60.5" width="29" height="29" rx="7.800000000000001" fill="url(#markfill)" stroke="#3d514a" stroke-width="1"/>
+<path d="M1072.6,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1081,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<path d="M1089.4,66 L1081,77.4" stroke="#00d9ae" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<line x1="1072" y1="82.8" x2="1090" y2="82.8" stroke="#b0bdb8" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="1081" cy="77.4" r="2.7" fill="#00d9ae"/>
+<text x="1106" y="82" font-size="18" font-weight="700" fill="#f3f7f5" letter-spacing="-0.2">GroundTruth</text>
+<rect x="64.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="205.5" x2="199" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="86" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">795</text>
+<text x="86" y="286" font-size="17" fill="#b0bdb8">Libraries</text>
+<text x="86" y="308" font-size="14" fill="#8a9892" class="m">registry</text>
+<rect x="231.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="247" y1="205.5" x2="366" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="253" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">21</text>
+<text x="253" y="286" font-size="17" fill="#b0bdb8">Ecosystems</text>
+<text x="253" y="308" font-size="14" fill="#8a9892" class="m">by language</text>
+<rect x="398.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="414" y1="205.5" x2="533" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="420" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">107</text>
+<text x="420" y="286" font-size="17" fill="#b0bdb8">Audit rules</text>
+<text x="420" y="308" font-size="14" fill="#8a9892" class="m">18 categories</text>
+<rect x="565.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="581" y1="205.5" x2="700" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="587" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">146</text>
+<text x="587" y="286" font-size="17" fill="#b0bdb8">Search topics</text>
+<text x="587" y="308" font-size="14" fill="#8a9892" class="m">44 hosts</text>
+<rect x="731.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="747" y1="205.5" x2="866" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="753" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">14</text>
+<text x="753" y="286" font-size="17" fill="#b0bdb8">Tools</text>
+<text x="753" y="308" font-size="14" fill="#8a9892" class="m">MCP and CLI</text>
+<rect x="898.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="914" y1="205.5" x2="1033" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="920" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">8</text>
+<text x="920" y="286" font-size="17" fill="#b0bdb8">Prompts</text>
+<text x="920" y="308" font-size="14" fill="#8a9892" class="m">templates</text>
+<rect x="1065.5" y="204.5" width="150" height="107" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="1081" y1="205.5" x2="1200" y2="205.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="1087" y="256" font-size="42" font-weight="700" fill="#f3f7f5" class="t">2</text>
+<text x="1087" y="286" font-size="17" fill="#b0bdb8">Resources</text>
+<text x="1087" y="308" font-size="14" fill="#8a9892" class="m">gt:// URIs</text>
+<rect x="64.5" y="332.5" width="567" height="597" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="333.5" x2="616" y2="333.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="88" y="370" font-size="20" font-weight="600" fill="#f3f7f5">Libraries by language ecosystem</text>
+<line x1="65" y1="390.5" x2="631" y2="390.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="608" y="369" font-size="14" fill="#8a9892" text-anchor="end" class="m">795 entries</text>
 <g><title>JavaScript / TypeScript: 528</title>
-<text x="314" y="232" font-size="20" fill="#f1f5f3" text-anchor="end">JavaScript / TypeScript</text>
-<path d="M338,213.5H1444Q1448,213.5 1448,217.5V232.5Q1448,236.5 1444,236.5H338Z" fill="#00ae8b"/>
-<text x="1460" y="232" font-size="19" font-weight="600" fill="#f1f5f3">528</text>
+<text x="88" y="422.5" font-size="16" fill="#f3f7f5">JavaScript / TypeScript</text>
+<path d="M267,411H561Q564,411 564,414V420Q564,423 561,423H267Z" fill="#00b894"/>
+<text x="574" y="422.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">528</text>
 </g>
 <g><title>Python: 162</title>
-<text x="314" y="271" font-size="20" fill="#f1f5f3" text-anchor="end">Python</text>
-<path d="M338,252.5H675Q679,252.5 679,256.5V271.5Q679,275.5 675,275.5H338Z" fill="#00ae8b"/>
-<text x="691" y="271" font-size="19" font-weight="600" fill="#f1f5f3">162</text>
+<text x="88" y="444.5" font-size="16" fill="#f3f7f5">Python</text>
+<path d="M267,433H355Q358,433 358,436V442Q358,445 355,445H267Z" fill="#00b894"/>
+<text x="368" y="444.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">162</text>
 </g>
 <g><title>Go: 50</title>
-<text x="314" y="310" font-size="20" fill="#f1f5f3" text-anchor="end">Go</text>
-<path d="M338,291.5H439Q443,291.5 443,295.5V310.5Q443,314.5 439,314.5H338Z" fill="#00ae8b"/>
-<text x="455" y="310" font-size="19" font-weight="600" fill="#f1f5f3">50</text>
+<text x="88" y="466.5" font-size="16" fill="#f3f7f5">Go</text>
+<path d="M267,455H292Q295,455 295,458V464Q295,467 292,467H267Z" fill="#00b894"/>
+<text x="305" y="466.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">50</text>
 </g>
 <g><title>Rust: 34</title>
-<text x="314" y="349" font-size="20" fill="#f1f5f3" text-anchor="end">Rust</text>
-<path d="M338,330.5H405Q409,330.5 409,334.5V349.5Q409,353.5 405,353.5H338Z" fill="#00ae8b"/>
-<text x="421" y="349" font-size="19" font-weight="600" fill="#f1f5f3">34</text>
+<text x="88" y="488.5" font-size="16" fill="#f3f7f5">Rust</text>
+<path d="M267,477H283Q286,477 286,480V486Q286,489 283,489H267Z" fill="#00b894"/>
+<text x="296" y="488.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">34</text>
 </g>
 <g><title>Java: 30</title>
-<text x="314" y="388" font-size="20" fill="#f1f5f3" text-anchor="end">Java</text>
-<path d="M338,369.5H397Q401,369.5 401,373.5V388.5Q401,392.5 397,392.5H338Z" fill="#00ae8b"/>
-<text x="413" y="388" font-size="19" font-weight="600" fill="#f1f5f3">30</text>
+<text x="88" y="510.5" font-size="16" fill="#f3f7f5">Java</text>
+<path d="M267,499H281Q284,499 284,502V508Q284,511 281,511H267Z" fill="#00b894"/>
+<text x="294" y="510.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">30</text>
 </g>
 <g><title>C / C++: 26</title>
-<text x="314" y="427" font-size="20" fill="#f1f5f3" text-anchor="end">C / C++</text>
-<path d="M338,408.5H389Q393,408.5 393,412.5V427.5Q393,431.5 389,431.5H338Z" fill="#00ae8b"/>
-<text x="405" y="427" font-size="19" font-weight="600" fill="#f1f5f3">26</text>
+<text x="88" y="532.5" font-size="16" fill="#f3f7f5">C / C++</text>
+<path d="M267,521H279Q282,521 282,524V530Q282,533 279,533H267Z" fill="#00b894"/>
+<text x="292" y="532.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">26</text>
 </g>
 <g><title>Language-agnostic: 24</title>
-<text x="314" y="466" font-size="20" fill="#f1f5f3" text-anchor="end">Language-agnostic</text>
-<path d="M338,447.5H384Q388,447.5 388,451.5V466.5Q388,470.5 384,470.5H338Z" fill="#00ae8b"/>
-<text x="400" y="466" font-size="19" font-weight="600" fill="#f1f5f3">24</text>
+<text x="88" y="554.5" font-size="16" fill="#b0bdb8">Language-agnostic</text>
+<path d="M267,543H278Q281,543 281,546V552Q281,555 278,555H267Z" fill="#62716b"/>
+<text x="291" y="554.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">24</text>
 </g>
 <g><title>C#: 15</title>
-<text x="314" y="505" font-size="20" fill="#f1f5f3" text-anchor="end">C#</text>
-<path d="M338,486.5H366Q370,486.5 370,490.5V505.5Q370,509.5 366,509.5H338Z" fill="#00ae8b"/>
-<text x="382" y="505" font-size="19" font-weight="600" fill="#f1f5f3">15</text>
+<text x="88" y="576.5" font-size="16" fill="#f3f7f5">C#</text>
+<path d="M267,565H272Q275,565 275,568V574Q275,577 272,577H267Z" fill="#00b894"/>
+<text x="285" y="576.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">15</text>
 </g>
 <g><title>Kotlin: 12</title>
-<text x="314" y="543" font-size="20" fill="#f1f5f3" text-anchor="end">Kotlin</text>
-<path d="M338,524.5H359Q363,524.5 363,528.5V543.5Q363,547.5 359,547.5H338Z" fill="#00ae8b"/>
-<text x="375" y="543" font-size="19" font-weight="600" fill="#f1f5f3">12</text>
+<text x="88" y="598.5" font-size="16" fill="#f3f7f5">Kotlin</text>
+<path d="M267,587H271Q274,587 274,590V596Q274,599 271,599H267Z" fill="#00b894"/>
+<text x="284" y="598.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">12</text>
 </g>
 <g><title>CSS: 10</title>
-<text x="314" y="582" font-size="20" fill="#f1f5f3" text-anchor="end">CSS</text>
-<path d="M338,563.5H355Q359,563.5 359,567.5V582.5Q359,586.5 355,586.5H338Z" fill="#00ae8b"/>
-<text x="371" y="582" font-size="19" font-weight="600" fill="#f1f5f3">10</text>
+<text x="88" y="620.5" font-size="16" fill="#f3f7f5">CSS</text>
+<path d="M267,609H270Q273,609 273,612V618Q273,621 270,621H267Z" fill="#00b894"/>
+<text x="283" y="620.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">10</text>
 </g>
 <g><title>PHP: 9</title>
-<text x="314" y="621" font-size="20" fill="#f1f5f3" text-anchor="end">PHP</text>
-<path d="M338,602.5H353Q357,602.5 357,606.5V621.5Q357,625.5 353,625.5H338Z" fill="#00ae8b"/>
-<text x="369" y="621" font-size="19" font-weight="600" fill="#f1f5f3">9</text>
+<text x="88" y="642.5" font-size="16" fill="#f3f7f5">PHP</text>
+<path d="M267,631H269.5Q272,631 272,633.5V640.5Q272,643 269.5,643H267Z" fill="#00b894"/>
+<text x="282" y="642.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">9</text>
 </g>
 <g><title>YAML: 9</title>
-<text x="314" y="660" font-size="20" fill="#f1f5f3" text-anchor="end">YAML</text>
-<path d="M338,641.5H353Q357,641.5 357,645.5V660.5Q357,664.5 353,664.5H338Z" fill="#00ae8b"/>
-<text x="369" y="660" font-size="19" font-weight="600" fill="#f1f5f3">9</text>
+<text x="88" y="664.5" font-size="16" fill="#f3f7f5">YAML</text>
+<path d="M267,653H269.5Q272,653 272,655.5V662.5Q272,665 269.5,665H267Z" fill="#00b894"/>
+<text x="282" y="664.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">9</text>
 </g>
 <g><title>SQL: 7</title>
-<text x="314" y="699" font-size="20" fill="#f1f5f3" text-anchor="end">SQL</text>
-<path d="M338,680.5H349Q353,680.5 353,684.5V699.5Q353,703.5 349,703.5H338Z" fill="#00ae8b"/>
-<text x="365" y="699" font-size="19" font-weight="600" fill="#f1f5f3">7</text>
+<text x="88" y="686.5" font-size="16" fill="#f3f7f5">SQL</text>
+<path d="M267,675H269Q271,675 271,677V685Q271,687 269,687H267Z" fill="#00b894"/>
+<text x="281" y="686.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
 </g>
 <g><title>Elixir: 6</title>
-<text x="314" y="738" font-size="20" fill="#f1f5f3" text-anchor="end">Elixir</text>
-<path d="M338,719.5H347Q351,719.5 351,723.5V738.5Q351,742.5 347,742.5H338Z" fill="#00ae8b"/>
-<text x="363" y="738" font-size="19" font-weight="600" fill="#f1f5f3">6</text>
+<text x="88" y="708.5" font-size="16" fill="#f3f7f5">Elixir</text>
+<path d="M267,697H268.5Q270,697 270,698.5V707.5Q270,709 268.5,709H267Z" fill="#00b894"/>
+<text x="280" y="708.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">6</text>
 </g>
 <g><title>Ruby: 6</title>
-<text x="314" y="777" font-size="20" fill="#f1f5f3" text-anchor="end">Ruby</text>
-<path d="M338,758.5H347Q351,758.5 351,762.5V777.5Q351,781.5 347,781.5H338Z" fill="#00ae8b"/>
-<text x="363" y="777" font-size="19" font-weight="600" fill="#f1f5f3">6</text>
+<text x="88" y="730.5" font-size="16" fill="#f3f7f5">Ruby</text>
+<path d="M267,719H268.5Q270,719 270,720.5V729.5Q270,731 268.5,731H267Z" fill="#00b894"/>
+<text x="280" y="730.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">6</text>
 </g>
-<g><title>Other (6): 13</title>
-<text x="314" y="816" font-size="20" fill="#a9b5b0" text-anchor="end">Other (6)</text>
-<path d="M338,797.5H361Q365,797.5 365,801.5V816.5Q365,820.5 361,820.5H338Z" fill="#5d6b66"/>
-<text x="377" y="816" font-size="19" font-weight="600" fill="#f1f5f3">13</text>
-<text x="421.743" y="815" font-size="16" fill="#808d88" class="m">Swift 4, Dart 3, HTML 2, Scala 2, JSON 1, Shell 1</text>
+<g><title>Swift: 4</title>
+<text x="88" y="752.5" font-size="16" fill="#f3f7f5">Swift</text>
+<path d="M267,741H268Q269,741 269,742V752Q269,753 268,753H267Z" fill="#00b894"/>
+<text x="279" y="752.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">4</text>
 </g>
-<line x1="338.5" y1="198" x2="338.5" y2="836" stroke="#2b3833" stroke-width="1"/>
+<g><title>Dart: 3</title>
+<text x="88" y="774.5" font-size="16" fill="#f3f7f5">Dart</text>
+<path d="M267,763H268Q269,763 269,764V774Q269,775 268,775H267Z" fill="#00b894"/>
+<text x="279" y="774.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>HTML: 2</title>
+<text x="88" y="796.5" font-size="16" fill="#f3f7f5">HTML</text>
+<path d="M267,785H268Q269,785 269,786V796Q269,797 268,797H267Z" fill="#00b894"/>
+<text x="279" y="796.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">2</text>
+</g>
+<g><title>Scala: 2</title>
+<text x="88" y="818.5" font-size="16" fill="#f3f7f5">Scala</text>
+<path d="M267,807H268Q269,807 269,808V818Q269,819 268,819H267Z" fill="#00b894"/>
+<text x="279" y="818.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">2</text>
+</g>
+<g><title>JSON: 1</title>
+<text x="88" y="840.5" font-size="16" fill="#f3f7f5">JSON</text>
+<path d="M267,829H268Q269,829 269,830V840Q269,841 268,841H267Z" fill="#00b894"/>
+<text x="279" y="840.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">1</text>
+</g>
+<g><title>Shell: 1</title>
+<text x="88" y="862.5" font-size="16" fill="#f3f7f5">Shell</text>
+<path d="M267,851H268Q269,851 269,852V862Q269,863 268,863H267Z" fill="#00b894"/>
+<text x="279" y="862.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">1</text>
+</g>
+<text x="88" y="896" font-size="14" fill="#8a9892">318 entries publish an llms.txt, 760 list curated best-practice pages.</text>
+<text x="88" y="916" font-size="14" fill="#8a9892">An entry for several languages counts in each.</text>
+<rect x="648.5" y="332.5" width="567" height="597" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="664" y1="333.5" x2="1200" y2="333.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="672" y="370" font-size="20" font-weight="600" fill="#f3f7f5">Audit rules by category</text>
+<line x1="649" y1="390.5" x2="1215" y2="390.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="1192" y="369" font-size="14" fill="#8a9892" text-anchor="end" class="m">107 rules</text>
+<g><title>python: 11 rules (4 critical, 5 high, 2 medium, 0 low)</title>
+<text x="672" y="424.5" font-size="16" fill="#f3f7f5">python</text>
+<rect x="784" y="413" width="133.27272727272728" height="12" rx="2.5" fill="#d6fff5"/>
+<rect x="919.2727272727273" y="413" width="167.0909090909091" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="1088.3636363636363" y="413" width="65.63636363636364" height="12" rx="2.5" fill="#00a884"/>
+<text x="1164" y="424.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">11</text>
+</g>
+<g><title>security: 11 rules (4 critical, 5 high, 2 medium, 0 low)</title>
+<text x="672" y="450.5" font-size="16" fill="#f3f7f5">security</text>
+<rect x="784" y="439" width="133.27272727272728" height="12" rx="2.5" fill="#d6fff5"/>
+<rect x="919.2727272727273" y="439" width="167.0909090909091" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="1088.3636363636363" y="439" width="65.63636363636364" height="12" rx="2.5" fill="#00a884"/>
+<text x="1164" y="450.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">11</text>
+</g>
+<g><title>accessibility: 10 rules (2 critical, 3 high, 4 medium, 1 low)</title>
+<text x="672" y="476.5" font-size="16" fill="#f3f7f5">accessibility</text>
+<rect x="784" y="465" width="65.63636363636364" height="12" rx="2.5" fill="#d6fff5"/>
+<rect x="851.6363636363636" y="465" width="99.45454545454547" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="953.0909090909091" y="465" width="133.27272727272728" height="12" rx="2.5" fill="#00a884"/>
+<rect x="1088.3636363636365" y="465" width="31.81818181818182" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="1130.1818181818182" y="476.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">10</text>
+</g>
+<g><title>mobile: 9 rules (0 critical, 3 high, 4 medium, 2 low)</title>
+<text x="672" y="502.5" font-size="16" fill="#f3f7f5">mobile</text>
+<rect x="784" y="491" width="99.45454545454547" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="885.4545454545455" y="491" width="133.27272727272728" height="12" rx="2.5" fill="#00a884"/>
+<rect x="1020.7272727272727" y="491" width="65.63636363636364" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="1096.3636363636365" y="502.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">9</text>
+</g>
+<g><title>layout: 7 rules (0 critical, 2 high, 3 medium, 2 low)</title>
+<text x="672" y="528.5" font-size="16" fill="#f3f7f5">layout</text>
+<rect x="784" y="517" width="65.63636363636364" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="851.6363636363636" y="517" width="99.45454545454547" height="12" rx="2.5" fill="#00a884"/>
+<rect x="953.0909090909091" y="517" width="65.63636363636364" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="1028.7272727272727" y="528.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
+</g>
+<g><title>nextjs: 7 rules (2 critical, 2 high, 3 medium, 0 low)</title>
+<text x="672" y="554.5" font-size="16" fill="#f3f7f5">nextjs</text>
+<rect x="784" y="543" width="65.63636363636364" height="12" rx="2.5" fill="#d6fff5"/>
+<rect x="851.6363636363636" y="543" width="65.63636363636364" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="919.2727272727273" y="543" width="99.45454545454547" height="12" rx="2.5" fill="#00a884"/>
+<text x="1028.7272727272727" y="554.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
+</g>
+<g><title>performance: 7 rules (0 critical, 3 high, 4 medium, 0 low)</title>
+<text x="672" y="580.5" font-size="16" fill="#f3f7f5">performance</text>
+<rect x="784" y="569" width="99.45454545454547" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="885.4545454545455" y="569" width="133.27272727272728" height="12" rx="2.5" fill="#00a884"/>
+<text x="1028.7272727272727" y="580.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
+</g>
+<g><title>react: 7 rules (0 critical, 3 high, 4 medium, 0 low)</title>
+<text x="672" y="606.5" font-size="16" fill="#f3f7f5">react</text>
+<rect x="784" y="595" width="99.45454545454547" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="885.4545454545455" y="595" width="133.27272727272728" height="12" rx="2.5" fill="#00a884"/>
+<text x="1028.7272727272727" y="606.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
+</g>
+<g><title>typescript: 7 rules (0 critical, 3 high, 3 medium, 1 low)</title>
+<text x="672" y="632.5" font-size="16" fill="#f3f7f5">typescript</text>
+<rect x="784" y="621" width="99.45454545454547" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="885.4545454545455" y="621" width="99.45454545454547" height="12" rx="2.5" fill="#00a884"/>
+<rect x="986.909090909091" y="621" width="31.81818181818182" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="1028.727272727273" y="632.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">7</text>
+</g>
+<g><title>node: 6 rules (0 critical, 2 high, 3 medium, 1 low)</title>
+<text x="672" y="658.5" font-size="16" fill="#f3f7f5">node</text>
+<rect x="784" y="647" width="65.63636363636364" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="851.6363636363636" y="647" width="99.45454545454547" height="12" rx="2.5" fill="#00a884"/>
+<rect x="953.0909090909091" y="647" width="31.81818181818182" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="994.909090909091" y="658.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">6</text>
+</g>
+<g><title>css: 4 rules (0 critical, 0 high, 2 medium, 2 low)</title>
+<text x="672" y="684.5" font-size="16" fill="#f3f7f5">css</text>
+<rect x="784" y="673" width="65.63636363636364" height="12" rx="2.5" fill="#00a884"/>
+<rect x="851.6363636363636" y="673" width="65.63636363636364" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="927.2727272727273" y="684.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">4</text>
+</g>
+<g><title>angular: 3 rules (0 critical, 1 high, 1 medium, 1 low)</title>
+<text x="672" y="710.5" font-size="16" fill="#f3f7f5">angular</text>
+<rect x="784" y="699" width="31.81818181818182" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="817.8181818181819" y="699" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<rect x="851.6363636363637" y="699" width="31.81818181818182" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="893.4545454545456" y="710.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>api: 3 rules (0 critical, 2 high, 1 medium, 0 low)</title>
+<text x="672" y="736.5" font-size="16" fill="#f3f7f5">api</text>
+<rect x="784" y="725" width="65.63636363636364" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="851.6363636363636" y="725" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<text x="893.4545454545455" y="736.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>i18n: 3 rules (0 critical, 0 high, 1 medium, 2 low)</title>
+<text x="672" y="762.5" font-size="16" fill="#f3f7f5">i18n</text>
+<rect x="784" y="751" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<rect x="817.8181818181819" y="751" width="65.63636363636364" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="893.4545454545455" y="762.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>seo: 3 rules (0 critical, 2 high, 1 medium, 0 low)</title>
+<text x="672" y="788.5" font-size="16" fill="#f3f7f5">seo</text>
+<rect x="784" y="777" width="65.63636363636364" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="851.6363636363636" y="777" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<text x="893.4545454545455" y="788.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>svelte: 3 rules (0 critical, 0 high, 1 medium, 2 low)</title>
+<text x="672" y="814.5" font-size="16" fill="#f3f7f5">svelte</text>
+<rect x="784" y="803" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<rect x="817.8181818181819" y="803" width="65.63636363636364" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="893.4545454545455" y="814.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>testing: 3 rules (1 critical, 1 high, 1 medium, 0 low)</title>
+<text x="672" y="840.5" font-size="16" fill="#f3f7f5">testing</text>
+<rect x="784" y="829" width="31.81818181818182" height="12" rx="2.5" fill="#d6fff5"/>
+<rect x="817.8181818181819" y="829" width="31.81818181818182" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="851.6363636363637" y="829" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<text x="893.4545454545456" y="840.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<g><title>vue: 3 rules (0 critical, 1 high, 1 medium, 1 low)</title>
+<text x="672" y="866.5" font-size="16" fill="#f3f7f5">vue</text>
+<rect x="784" y="855" width="31.81818181818182" height="12" rx="2.5" fill="#00e0b4"/>
+<rect x="817.8181818181819" y="855" width="31.81818181818182" height="12" rx="2.5" fill="#00a884"/>
+<rect x="851.6363636363637" y="855" width="31.81818181818182" height="12" rx="2.5" fill="#3d7a6c"/>
+<text x="893.4545454545456" y="866.5" font-size="15" font-weight="600" fill="#f3f7f5" class="t">3</text>
+</g>
+<rect x="672" y="891" width="14" height="14" rx="3" fill="#d6fff5"/>
+<text x="694" y="903" font-size="15" fill="#b0bdb8" class="t">critical 13</text>
+<rect x="784.815" y="891" width="14" height="14" rx="3" fill="#00e0b4"/>
+<text x="806.815" y="903" font-size="15" fill="#b0bdb8" class="t">high 38</text>
+<rect x="882.57" y="891" width="14" height="14" rx="3" fill="#00a884"/>
+<text x="904.57" y="903" font-size="15" fill="#b0bdb8" class="t">medium 41</text>
+<rect x="1006.08" y="891" width="14" height="14" rx="3" fill="#3d7a6c"/>
+<text x="1028.08" y="903" font-size="15" fill="#b0bdb8" class="t">low 15</text>
+<rect x="64.5" y="946.5" width="1151" height="429" rx="16" fill="url(#panelfill)" stroke="#2b3b36" stroke-width="1" filter="url(#lift)"/>
+<line x1="80" y1="947.5" x2="1200" y2="947.5" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07"/>
+<text x="88" y="984" font-size="20" font-weight="600" fill="#f3f7f5">Inputs and surfaces</text>
+<line x1="65" y1="1004.5" x2="1215" y2="1004.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="88" y="1044" font-size="16" font-weight="600" fill="#f3f7f5">Dependency manifests</text>
+<text x="88" y="1064" font-size="14" fill="#8a9892">read by gt_auto_scan</text>
+<rect x="324.5" y="1026.5" width="116" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1045" font-size="14" fill="#b0bdb8" class="m">package.json</text>
+<rect x="449.5" y="1026.5" width="147" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="460" y="1045" font-size="14" fill="#b0bdb8" class="m">requirements.txt</text>
+<rect x="605.5" y="1026.5" width="131" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="616" y="1045" font-size="14" fill="#b0bdb8" class="m">pyproject.toml</text>
+<rect x="745.5" y="1026.5" width="100" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="756" y="1045" font-size="14" fill="#b0bdb8" class="m">Cargo.toml</text>
+<rect x="854.5" y="1026.5" width="69" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="865" y="1045" font-size="14" fill="#b0bdb8" class="m">go.mod</text>
+<rect x="932.5" y="1026.5" width="76" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="943" y="1045" font-size="14" fill="#b0bdb8" class="m">pom.xml</text>
+<rect x="1017.5" y="1026.5" width="123" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="1028" y="1045" font-size="14" fill="#b0bdb8" class="m">composer.json</text>
+<rect x="324.5" y="1062.5" width="116" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1081" font-size="14" fill="#b0bdb8" class="m">build.gradle</text>
+<rect x="449.5" y="1062.5" width="147" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="460" y="1081" font-size="14" fill="#b0bdb8" class="m">build.gradle.kts</text>
+<rect x="605.5" y="1062.5" width="76" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="616" y="1081" font-size="14" fill="#b0bdb8" class="m">Gemfile</text>
+<rect x="690.5" y="1062.5" width="92" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="701" y="1081" font-size="14" fill="#b0bdb8" class="m">deno.json</text>
+<rect x="791.5" y="1062.5" width="100" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="802" y="1081" font-size="14" fill="#b0bdb8" class="m">deno.jsonc</text>
+<rect x="900.5" y="1062.5" width="116" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="911" y="1081" font-size="14" fill="#b0bdb8" class="m">pubspec.yaml</text>
+<rect x="1025.5" y="1062.5" width="76" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="1036" y="1081" font-size="14" fill="#b0bdb8" class="m">*.ipynb</text>
+<text x="88" y="1126" font-size="16" font-weight="600" fill="#f3f7f5">Audited file types</text>
+<text x="88" y="1146" font-size="14" fill="#8a9892">scanned by gt_audit</text>
+<rect x="324.5" y="1108.5" width="45" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1127" font-size="14" fill="#b0bdb8" class="m">.ts</text>
+<rect x="378.5" y="1108.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="389" y="1127" font-size="14" fill="#b0bdb8" class="m">.tsx</text>
+<rect x="440.5" y="1108.5" width="45" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="451" y="1127" font-size="14" fill="#b0bdb8" class="m">.js</text>
+<rect x="494.5" y="1108.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="505" y="1127" font-size="14" fill="#b0bdb8" class="m">.jsx</text>
+<rect x="556.5" y="1108.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="567" y="1127" font-size="14" fill="#b0bdb8" class="m">.css</text>
+<rect x="618.5" y="1108.5" width="61" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="629" y="1127" font-size="14" fill="#b0bdb8" class="m">.scss</text>
+<rect x="688.5" y="1108.5" width="61" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="699" y="1127" font-size="14" fill="#b0bdb8" class="m">.html</text>
+<rect x="758.5" y="1108.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="769" y="1127" font-size="14" fill="#b0bdb8" class="m">.mjs</text>
+<rect x="820.5" y="1108.5" width="45" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="831" y="1127" font-size="14" fill="#b0bdb8" class="m">.py</text>
+<rect x="874.5" y="1108.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="885" y="1127" font-size="14" fill="#b0bdb8" class="m">.vue</text>
+<rect x="936.5" y="1108.5" width="76" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="947" y="1127" font-size="14" fill="#b0bdb8" class="m">.svelte</text>
+<rect x="1021.5" y="1108.5" width="69" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="1032" y="1127" font-size="14" fill="#b0bdb8" class="m">.ipynb</text>
+<text x="88" y="1188" font-size="16" font-weight="600" fill="#f3f7f5">Prompts</text>
+<text x="88" y="1208" font-size="14" fill="#8a9892">MCP workflow templates</text>
+<rect x="324.5" y="1170.5" width="147" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1189" font-size="14" fill="#b0bdb8" class="m">audit-my-project</text>
+<rect x="480.5" y="1170.5" width="123" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="491" y="1189" font-size="14" fill="#b0bdb8" class="m">upgrade-check</text>
+<rect x="612.5" y="1170.5" width="170" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="623" y="1189" font-size="14" fill="#b0bdb8" class="m">best-practices-scan</text>
+<rect x="791.5" y="1170.5" width="155" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="802" y="1189" font-size="14" fill="#b0bdb8" class="m">compare-libraries</text>
+<rect x="955.5" y="1170.5" width="131" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="966" y="1189" font-size="14" fill="#b0bdb8" class="m">security-check</text>
+<rect x="324.5" y="1206.5" width="139" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1225" font-size="14" fill="#b0bdb8" class="m">migration-guide</text>
+<rect x="472.5" y="1206.5" width="123" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="483" y="1225" font-size="14" fill="#b0bdb8" class="m">find-examples</text>
+<rect x="604.5" y="1206.5" width="147" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="615" y="1225" font-size="14" fill="#b0bdb8" class="m">dependency-audit</text>
+<text x="88" y="1270" font-size="16" font-weight="600" fill="#f3f7f5">Resources</text>
+<text x="88" y="1290" font-size="14" fill="#8a9892">browsable over MCP</text>
+<rect x="324.5" y="1252.5" width="147" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1271" font-size="14" fill="#b0bdb8" class="m">library-registry</text>
+<rect x="480.5" y="1252.5" width="116" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="491" y="1271" font-size="14" fill="#b0bdb8" class="m">library-docs</text>
+<text x="88" y="1332" font-size="16" font-weight="600" fill="#f3f7f5">Name resolution</text>
+<text x="88" y="1352" font-size="14" fill="#8a9892">when the registry has no match</text>
+<rect x="324.5" y="1314.5" width="45" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="335" y="1333" font-size="14" fill="#b0bdb8" class="m">npm</text>
+<rect x="378.5" y="1314.5" width="53" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="389" y="1333" font-size="14" fill="#b0bdb8" class="m">PyPI</text>
+<rect x="440.5" y="1314.5" width="69" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="451" y="1333" font-size="14" fill="#b0bdb8" class="m">GitHub</text>
+<rect x="518.5" y="1314.5" width="92" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="529" y="1333" font-size="14" fill="#b0bdb8" class="m">crates.io</text>
+<rect x="619.5" y="1314.5" width="100" height="27" rx="8" fill="#101816" stroke="#2b3b36" stroke-width="1"/>
+<text x="630" y="1333" font-size="14" fill="#b0bdb8" class="m">Go modules</text>
+<line x1="64" y1="1399.5" x2="1216" y2="1399.5" stroke="#1e2b27" stroke-width="1"/>
+<text x="64" y="1430" font-size="14" fill="#8a9892" class="m">@groundtruth-mcp/gt-mcp</text>
+<text x="1216" y="1430" font-size="14" fill="#8a9892" text-anchor="end" class="m">github.com/rm-rf-prod/GroundTruth-MCP</text>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="1455" rx="19.5" fill="none" stroke="#3d514a"/>
 </svg>

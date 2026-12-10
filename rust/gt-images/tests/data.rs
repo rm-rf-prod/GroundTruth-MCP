@@ -20,7 +20,7 @@ fn expected_error(case: &Value, from: &str, to: &str) -> String {
 #[test]
 fn every_tree_loads_like_the_original() {
     let trees = items("trees.json");
-    assert!(trees.len() >= 14);
+    assert!(trees.len() >= 27);
     for case in &trees {
         let name = case["name"].as_str().unwrap_or_default();
         let dir = temp(&format!("tree-{name}"));
@@ -44,7 +44,7 @@ fn every_tree_loads_like_the_original() {
 #[test]
 fn every_bench_file_loads_like_the_original() {
     let benches = items("benches.json");
-    assert!(benches.len() >= 19);
+    assert!(benches.len() >= 20);
     let dir = temp("bench");
     for case in &benches {
         let name = case["name"].as_str().unwrap_or_default();

@@ -1,185 +1,108 @@
-//! CLI, 1600x700: a terminal window showing one docs lookup end to end (cli.mjs).
-//! Columns are placed by x, not by padding spaces, so they align in any monospace font.
+//! CLI, 1280 wide: a terminal window showing one docs lookup, excerpted from real output (cli.mjs).
+//! Columns sit at fixed x, so they align in any monospace font.
 
-use crate::jsv::{R, V, get, n, to_s};
-use crate::shapes::{rect_n, t};
-use crate::theme::{self, CARD2, LINE, LINE2, MUTED, TEAL, TEXT, TEXT2};
-use serde_json::{Value, json};
+use crate::jsv::R;
+use crate::jsv::num;
+use crate::parts::fits;
+use crate::shapes::{circle_n, line_n, rect_n, t, text};
+use crate::svg::svg_doc;
+use crate::theme::{CARD2, LINE2, LINE3, MUTED, TEAL, TEAL_DEEP, TEAL_SOFT, W};
+use serde_json::json;
 
-pub use crate::isodate::iso_date;
+use crate::cli_rows::{Row, rows, spans};
 
-pub const W: f64 = 1600.0;
-pub const H: f64 = 700.0;
+const SIZE: f64 = 18.0;
+const LH: f64 = 28.0;
 
-const SIZE: f64 = 22.0;
-const LH: f64 = 33.0;
+pub fn cli_svg() -> R<String> {
+    let (wx, wy, ww) = (48.0, 44.0, W - 96.0);
+    let left = wx + 40.0;
+    let bar_h = 52.0;
+    let mut y = wy + bar_h + 44.0;
+    let placed: Vec<(Row, f64)> = rows()
+        .into_iter()
+        .map(|r| {
+            let at = y;
+            y += LH + r.gap;
+            (r, at)
+        })
+        .collect();
+    let win_h = y - wy + 8.0;
 
-pub fn cli_svg(stats: &V, date: &str) -> R<String> {
-    let win = (72.0, 36.0, W - 144.0, H - 72.0);
-    let left = win.0 + 40.0;
-    let mut p: Vec<String> = Vec::new();
-
-    p.push(rect_n(
-        win.0,
-        win.1,
-        win.2,
-        win.3,
-        json!({ "r": 14, "fill": "#0d1210", "stroke": LINE2 }),
-    )?);
-    p.push(format!(
-        "<line x1=\"{}\" y1=\"{}\" x2=\"{}\" y2=\"{}\" stroke=\"{LINE}\"/>",
-        n(win.0 + 1.0),
-        n(win.1 + 48.5),
-        n(win.0 + win.2 - 1.0),
-        n(win.1 + 48.5)
-    ));
+    let mut p = vec![
+        rect_n(
+            wx,
+            wy,
+            ww,
+            win_h,
+            json!({ "r": 16, "fill": "#0a100e", "stroke": LINE3, "filter": "url(#lift)" }),
+        )?,
+        rect_n(
+            wx + 1.0,
+            wy + 1.0,
+            ww - 2.0,
+            bar_h - 1.0,
+            json!({ "r": 15, "fill": CARD2, "stroke": null }),
+        )?,
+        rect_n(
+            wx + 1.0,
+            wy + 30.0,
+            ww - 2.0,
+            bar_h - 30.0,
+            json!({ "r": 0, "fill": CARD2, "stroke": null }),
+        )?,
+        line_n(
+            wx + 1.0,
+            wy + bar_h + 0.5,
+            wx + ww - 1.0,
+            wy + bar_h + 0.5,
+            LINE2,
+        ),
+    ];
     for i in 0..3 {
-        p.push(format!(
-            "<circle cx=\"{}\" cy=\"{}\" r=\"6\" fill=\"{LINE2}\"/>",
-            n(win.0 + 26.0 + f64::from(i) * 22.0),
-            n(win.1 + 24.0)
+        p.push(circle_n(
+            wx + 28.0 + f64::from(i) * 22.0,
+            wy + bar_h / 2.0,
+            6.5,
+            json!({ "fill": LINE3 }),
         ));
     }
-    p.push(t(
-        win.0 + win.2 / 2.0,
-        win.1 + 30.0,
-        "~/my-app",
-        json!({ "size": 15, "mono": true, "fill": MUTED, "anchor": "middle" }),
-    )?);
+    let o = json!({ "size": 14, "mono": true, "fill": MUTED, "anchor": "middle" });
+    p.push(t(wx + ww / 2.0, wy + bar_h / 2.0 + 5.0, "~/my-app", o)?);
 
-    let mut y = win.1 + 48.0 + 46.0;
-    // One mono text at column x; extra keys override the defaults, as the spread does.
-    let put = |p: &mut Vec<String>, y: f64, x: f64, s: &str, extra: Value| -> R<()> {
-        let mut o = json!({ "size": SIZE, "mono": true, "fill": TEXT2 });
-        if let (Some(base), Value::Object(more)) = (o.as_object_mut(), extra) {
-            base.extend(more);
+    for (r, ry) in &placed {
+        if r.band {
+            let o = json!({ "r": 8, "fill": CARD2, "stroke": null });
+            p.push(rect_n(wx + 18.0, ry - 21.0, ww - 36.0, 32.0, o)?);
         }
-        p.push(t(left + x, y, s, o)?);
-        Ok(())
-    };
-
-    put(&mut p, y, 0.0, "$", json!({ "fill": TEAL }))?;
-    put(
-        &mut p,
-        y,
-        28.0,
-        "gt-mcp docs react useEffect",
-        json!({ "fill": TEXT }),
-    )?;
-    y += LH + 10.0;
-
-    let libraries = to_s(&get(stats, "libraries")?);
-    let steps = [
-        (
-            "resolve",
-            "facebook/react",
-            format!("registry of {libraries}"),
-            "2 ms",
-            TEXT2,
-        ),
-        (
-            "fetch",
-            "react.dev/llms.txt",
-            "llms-txt".to_owned(),
-            "412 ms",
-            TEXT2,
-        ),
-        (
-            "rank",
-            "6 of 48 sections",
-            "bm25".to_owned(),
-            "2,140 tokens",
-            TEXT2,
-        ),
-        (
-            "gate",
-            "topic \"useEffect\"",
-            "evidence".to_owned(),
-            "pass",
-            TEAL,
-        ),
-    ];
-    for (verb, subject, kind, value, value_fill) in &steps {
-        put(&mut p, y, 28.0, verb, json!({ "fill": MUTED }))?;
-        put(&mut p, y, 180.0, subject, json!({ "fill": TEXT2 }))?;
-        put(&mut p, y, 580.0, kind, json!({ "fill": MUTED }))?;
-        put(
-            &mut p,
-            y,
-            1000.0,
-            value,
-            json!({ "fill": value_fill, "anchor": "end" }),
-        )?;
-        y += LH;
+        let plain: String = r.spans.iter().map(|s| s.0.as_str()).collect();
+        fits(&plain, SIZE, ww - 80.0 - 200.0, true)?;
+        let o = json!({ "size": SIZE, "mono": true });
+        p.push(text(&num(left), &num(*ry), &spans(r), &o)?);
+        if r.cursor {
+            let o = json!({ "r": 1, "fill": TEAL, "stroke": null, "opacity": 0.85 });
+            p.push(rect_n(left + 2.0 * SIZE * 0.56, ry - 16.0, 10.0, 21.0, o)?);
+        }
+        if let Some(tag) = r.tag {
+            let tw = (tag.chars().count() as f64 * 13.0 * 0.56).ceil() + 24.0;
+            let tx = wx + ww - 36.0 - tw;
+            let o = json!({ "r": 13, "fill": TEAL_DEEP, "stroke": TEAL, "opacity": 0.9 });
+            p.push(rect_n(tx, ry - 19.0, tw, 26.0, o)?);
+            let o = json!({ "size": 13, "mono": true, "fill": TEAL_SOFT, "anchor": "middle" });
+            p.push(t(tx + tw / 2.0, ry - 1.5, tag, o)?);
+        }
     }
-    y += LH + 2.0;
 
-    put(&mut p, y, 0.0, "##", json!({ "fill": MUTED }))?;
-    put(
-        &mut p,
-        y,
-        40.0,
-        "useEffect",
-        json!({ "fill": TEXT, "weight": 700 }),
-    )?;
-    y += LH;
-    put(
-        &mut p,
-        y,
-        0.0,
-        "useEffect is a React Hook that lets you synchronize a component with an external system.",
-        json!({}),
-    )?;
-    y += LH + 8.0;
-    p.push(rect_n(
-        left - 14.0,
-        y - 27.0,
-        560.0,
-        42.0,
-        json!({ "r": 8, "fill": CARD2, "stroke": null }),
-    )?);
-    let sig =
-        json!([["useEffect", { "fill": TEXT }], ["(setup, dependencies?)", { "fill": TEXT2 }]]);
-    p.push(t(
-        left + 4.0,
-        y,
-        sig,
-        json!({ "size": SIZE, "mono": true, "fill": TEXT2 }),
-    )?);
-    y += LH + 12.0;
-
-    put(&mut p, y, 0.0, "##", json!({ "fill": MUTED }))?;
-    put(
-        &mut p,
-        y,
-        40.0,
-        "Evidence",
-        json!({ "fill": TEXT, "weight": 700 }),
-    )?;
-    y += LH;
-    let evidence = [
-        format!(
-            "- Fetched live {date} from official sources \u{2014} not from model training data"
-        ),
-        "- Source: https://react.dev/reference/react/useEffect (llms-txt)".to_owned(),
-        "- Topic coverage: 1/1 terms, 23 occurrences, present in headings + code blocks".to_owned(),
-    ];
-    for l in &evidence {
-        put(&mut p, y, 0.0, l, json!({}))?;
-        y += LH;
-    }
-    y += LH + 4.0;
-    put(&mut p, y, 0.0, "$", json!({ "fill": TEAL }))?;
-    p.push(format!(
-        "<rect x=\"{}\" y=\"{}\" width=\"13\" height=\"26\" fill=\"{TEAL}\" opacity=\"0.85\"/>",
-        n(left + 28.0),
-        n(y - 20.0)
-    ));
-
-    theme::svg_doc(&json!({
-        "w": W, "h": H, "id": "cli",
+    let h = wy + win_h + 44.0;
+    let desc = [
+        "Terminal output, shortened, of gt-mcp docs react useEffect: the Markdown header with its source and topic, ",
+        "the start of the useEffect reference, and an Evidence block listing the fetch date, the source URL and topic coverage.",
+    ]
+    .concat();
+    svg_doc(&json!({
+        "w": W, "h": h, "id": "cli",
         "title": "gt-mcp docs react useEffect in a terminal",
-        "desc": format!("Terminal output of gt-mcp docs react useEffect: resolves facebook/react in the registry of {libraries} libraries, fetches react.dev/llms.txt, ranks 6 of 48 sections with BM25, passes the evidence gate, prints the useEffect reference, and ends with an Evidence block listing the fetch date, the source URL and topic coverage."),
+        "desc": desc,
         "body": p.join("\n"),
     }))
 }
