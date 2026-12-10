@@ -37,7 +37,9 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-afterAll(() => {
+afterAll(async () => {
+  // cache writes still in flight would make rmSync fail with ENOTEMPTY
+  await diskDocCache.flush();
   rmSync(process.env.GT_CACHE_DIR ?? "", { recursive: true, force: true });
 });
 

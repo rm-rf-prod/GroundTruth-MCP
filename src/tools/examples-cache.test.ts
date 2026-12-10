@@ -42,7 +42,9 @@ afterEach(() => {
   delete process.env.GT_GITHUB_TOKEN;
 });
 
-afterAll(() => {
+afterAll(async () => {
+  // cache writes still in flight would make rmSync fail with ENOTEMPTY
+  await diskDocCache.flush();
   rmSync(process.env.GT_CACHE_DIR ?? "", { recursive: true, force: true });
 });
 

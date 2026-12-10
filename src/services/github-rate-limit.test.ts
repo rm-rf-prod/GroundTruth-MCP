@@ -9,7 +9,7 @@ await vi.hoisted(async () => {
 });
 
 import { fetchGitHubContent, fetchGitHubReleases } from "./github.js";
-import { docCache } from "./cache.js";
+import { docCache, diskDocCache } from "./cache.js";
 import { clearNegativeCache } from "./http/negative-cache.js";
 import { resetAllCircuits } from "./circuit-breaker.js";
 
@@ -30,7 +30,9 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-afterAll(() => {
+afterAll(async () => {
+  // cache writes still in flight would make rmSync fail with ENOTEMPTY
+  await diskDocCache.flush();
   rmSync(process.env.GT_CACHE_DIR ?? "", { recursive: true, force: true });
 });
 
