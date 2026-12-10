@@ -219,3 +219,23 @@ state = "partial"
 obligations = 85
 unlisted = 1
 fingerprint = "7e711e0f6b66a91e"
+
+[[attest]]
+adr = "ADR-051"
+date = "2026-12-10"
+family = "export"
+reason = "Same single site as ADR-044: the ledger cannot enumerate bin/gt-mcp.js:17, the npm launcher importing ../dist/index.js, which is src/ compiled and already read by the ledger; the launcher exports nothing and throws nothing of its own. The families grew only by the redrawn image scripts (exports 536 to 549, error paths 85 to 91), each new item bound or waived under ADR-049 and ADR-050."
+state = "partial"
+obligations = 549
+unlisted = 1
+fingerprint = "d931860ec308d981"
+
+[[attest]]
+adr = "ADR-051"
+date = "2026-12-10"
+family = "error-path"
+reason = "Same single site as ADR-044: the ledger cannot enumerate bin/gt-mcp.js:17, the npm launcher importing ../dist/index.js, which is src/ compiled and already read by the ledger; the launcher exports nothing and throws nothing of its own. The families grew only by the redrawn image scripts (exports 536 to 549, error paths 85 to 91), each new item bound or waived under ADR-049 and ADR-050."
+state = "partial"
+obligations = 91
+unlisted = 1
+fingerprint = "ed2e50d763658b49"

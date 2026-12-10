@@ -310,3 +310,9 @@ Status: accepted (2026-12-10)
 Context: no recorded case exercises 1 obligation: `error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: at most 12 metrics fit the`
 Decision: waived, because loadBench reads the --bench JSON file named on the image script command line; the guard fires only for a bench file with more than 12 metrics, which no committed bench has. Replaces the ADR-037 waiver, which named the old limit of 8 metrics.
 Consequences: `app lift` no longer stops on it, and nothing proves the lifted program reproduces it; delete the entry from the decisions file to make it block again
+
+## ADR-051: Attest 2 families: export, error-path
+Status: accepted (2026-12-10)
+Context: the ledger cannot prove these families complete (`export`: partial, 549 listed, 1 not listed; `error-path`: partial, 91 listed, 1 not listed)
+Decision: attested by a person, because Same single site as ADR-044: the ledger cannot enumerate bin/gt-mcp.js:17, the npm launcher importing ../dist/index.js, which is src/ compiled and already read by the ledger; the launcher exports nothing and throws nothing of its own. The families grew only by the redrawn image scripts (exports 536 to 549, error paths 85 to 91), each new item bound or waived under ADR-049 and ADR-050.
+Consequences: `app lift` accepts the families as they are listed today; the attestation stops holding as soon as the ledger of any of them changes, and a new one is then needed
