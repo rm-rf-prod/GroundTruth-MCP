@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="architecture-title architecture-desc">
 <title id="architecture-title">GroundTruth request flow</title>
-<desc id="architecture-desc">01 Client (any MCP agent over stdio or HTTP, or the gt-mcp CLI) calls one of 14 tools. 03 Resolve maps the name through the registry of 793 libraries, npm, PyPI, crates.io or Go modules. 04 Fetch chain tries llms.txt, Markdown negotiation, HTML to Markdown, GitHub docs, Reader fallback; the first good hit wins, with a memory LRU and disk cache beside it. 05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. 07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage.</desc>
+<desc id="architecture-desc">01 Client (any MCP agent over stdio or HTTP, or the gt-mcp CLI) calls one of 14 tools. 03 Resolve maps the name through the registry of 795 libraries, npm, PyPI, crates.io or Go modules. 04 Fetch chain tries llms.txt, Markdown negotiation, HTML to Markdown, GitHub docs, Reader fallback; the first good hit wins, with a memory LRU and disk cache beside it. 05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. 07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. The server runs as a native Rust binary; platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation with the same flow and output.</desc>
 <defs>
 <style>
 text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubuntu Sans', 'Helvetica Neue', Ubuntu, Arial, sans-serif; }
@@ -47,7 +47,7 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubunt
 <text x="732" y="244" font-size="16" fill="#808d88" class="m">03</text>
 <text x="732" y="274" font-size="25" font-weight="600" fill="#f1f5f3">Resolve</text>
 <text x="732" y="318" font-size="21" fill="#f1f5f3">Registry</text>
-<text x="916" y="318" font-size="18" fill="#00d4aa" text-anchor="end" class="m">793</text>
+<text x="916" y="318" font-size="18" fill="#00d4aa" text-anchor="end" class="m">795</text>
 <text x="732" y="353" font-size="21" fill="#a9b5b0">npm</text>
 <text x="732" y="388" font-size="21" fill="#a9b5b0">PyPI</text>
 <text x="732" y="423" font-size="21" fill="#a9b5b0">crates.io</text>
@@ -114,4 +114,5 @@ text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Ubunt
 <path d="M112,604 L112,422" stroke="#00d4aa" stroke-width="1.5" fill="none" marker-end="url(#aht)"/>
 <text x="130" y="508" font-size="17" fill="#00d4aa" class="m">returned</text>
 <text x="130" y="532" font-size="17" fill="#00d4aa" class="m">with sources</text>
+<text x="72" y="862" font-size="19" fill="#a9b5b0">Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation: same flow, same output.</text>
 </svg>

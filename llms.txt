@@ -2,9 +2,9 @@
 
 > Self-hosted MCP server for live documentation, best practices, and code audits. Routes plain-text queries ("use gt mcp") to the right tool. Runs locally, no rate limits. Works with Claude Code, Cursor, VS Code, and Claude Desktop.
 
-GroundTruth is a Model Context Protocol (MCP) server that fetches documentation from official sources at query time. It tries llms.txt first, then Jina Reader for JS-rendered pages, then GitHub. It covers 795+ curated libraries and falls back to npm, PyPI, crates.io, and pkg.go.dev for any public package. Every topic-targeted answer is verified against the request before it is returned: when no fetched source actually covers the topic, GroundTruth says so and lists what it checked rather than substituting generic content. Unlike cloud-hosted documentation tools, GroundTruth runs on your machine. No rate limits. No API keys.
+GroundTruth is a Model Context Protocol (MCP) server that fetches documentation from official sources at query time. It tries llms.txt first, then the docs page as markdown, then the HTML page converted to markdown, then GitHub, with Jina Reader as a fallback. It covers 795+ curated libraries and falls back to npm, PyPI, crates.io, and pkg.go.dev for any public package. Every topic-targeted answer is verified against the request before it is returned: when no fetched source actually covers the topic, GroundTruth says so and lists what it checked rather than substituting generic content. Unlike cloud-hosted documentation tools, GroundTruth runs on your machine. No rate limits. No API keys.
 
-v8.1.1 expands the registry to 598 libraries, repairs documentation URL joining (first-path reachability 71% to 99%), anchors evidence matching at word starts, and adds a 404 negative cache, per-host bulkheads, and full-jitter retry backoff. Earlier releases added the dispatch tool for plain-text intent routing, per-tool telemetry, an SSRF-hardened multi-source fetcher, atomic disk cache writes, and Unicode-homoglyph injection defenses.
+Release 9.0.0 runs the server as a native Rust binary, started by a small Node.js launcher. The same npx command, MCP config, 14 tools, CLI and GT_* variables work as before, and the Node.js implementation stays in the package as a fallback for other platforms or GT_RUNTIME=node. Earlier releases added the dispatch tool for plain-text intent routing, per-tool telemetry, an SSRF-hardened multi-source fetcher, atomic disk cache writes, Unicode-homoglyph injection defenses, a CLI, and Jupyter notebook support.
 
 ## Install
 
@@ -59,13 +59,15 @@ For Cursor, VS Code, or Claude Desktop, add to your MCP config:
 
 - Package: @groundtruth-mcp/gt-mcp on npm.
 - License: Elastic License 2.0.
-- Node.js 24 or later.
+- Runtime: a native Rust binary for linux-x64, linux-arm64, darwin-arm64, darwin-x64 and win32-x64, started by a Node.js launcher. Other platforms and GT_RUNTIME=node run the Node.js implementation, with the same tools and output.
+- Node.js 26 (engines 26.x); CI also tests Node 24.
+- Process start for one CLI call: 4-7 ms for the binary, about 35 ms through the launcher, 155-200 ms for the Node.js implementation (offline cache, median of runs).
 - 795+ curated libraries, plus unlimited ecosystem fallbacks.
 - 107 code audit patterns across 18 categories.
 - 2139 tests across 283 files.
 - Evidence gate on every topic-targeted response: token coverage, occurrence depth, heading and code presence. An unverifiable answer is reported as a miss, never substituted.
 - Self-hosted. No cloud dependency. No rate limits.
-- Fetches from llms.txt, Jina Reader, GitHub, npm, PyPI, crates.io, pkg.go.dev.
+- Fetches from llms.txt, docs pages as markdown or HTML, GitHub, npm, PyPI, crates.io, pkg.go.dev, with Jina Reader as a fallback.
 - Content integrity hashing (SHA-256) on every fetched document.
 - Lockfile version detection for targeted retrieval.
 - SSRF guard blocks RFC1918, loopback, link-local, ULA, and full-form IPv6 bypass attempts.

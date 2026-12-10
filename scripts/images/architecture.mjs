@@ -124,6 +124,13 @@ export function architectureSvg(stats) {
   p.push(text(ax + 18, midY - 4, "returned", { size: 17, mono: true, fill: C.teal }));
   p.push(text(ax + 18, midY + 20, "with sources", { size: 17, mono: true, fill: C.teal }));
 
+  p.push(
+    text(72, 862, "Runs as a native Rust binary. Platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation: same flow, same output.", {
+      size: 19,
+      fill: C.text2,
+    }),
+  );
+
   const mk = (id, color, start = false) =>
     `<marker id="${id}" viewBox="0 0 10 10" refX="${start ? 1 : 9}" refY="5" markerWidth="9" markerHeight="9" orient="auto${start ? "-start-reverse" : ""}"><path d="M0,1 L9,5 L0,9 Z" fill="${color}"/></marker>`;
   const defs = [mk("ah", C.gray), mk("ahs", C.gray, true), mk("aht", C.teal), glowFilter("glow", 6, 0.9)].join("\n");
@@ -138,7 +145,8 @@ export function architectureSvg(stats) {
       `03 Resolve maps the name through the registry of ${stats.libraries} libraries, npm, PyPI, crates.io or Go modules. ` +
       `04 Fetch chain tries ${steps.join(", ")}; the first good hit wins, with a memory LRU and disk cache beside it. ` +
       "05 Sanitize filters prompt injection, blocks SSRF and strips boilerplate. 06 BM25 ranks sections against the topic within a token budget. " +
-      "07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage.",
+      "07 Evidence gate requires the topic terms in the source text or reports an honest miss. 08 The answer returns to the client with ranked excerpts, sources, fetch date and topic coverage. " +
+      "The server runs as a native Rust binary; platforms without a prebuilt binary, or GT_RUNTIME=node, use the Node.js implementation with the same flow and output.",
     defs,
     body: p.join("\n"),
   });

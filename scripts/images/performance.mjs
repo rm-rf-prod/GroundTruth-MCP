@@ -1,4 +1,4 @@
-// Performance, 1600x900: before/after pairs per metric, drawn as small multiples.
+// Performance, 1600x900: Node.js and native binary timings per command, drawn as small multiples.
 // Metrics carry different units, so every row has its own scale (never one shared axis).
 import { C, svgDoc, text, rect, hbar, textWidth, esc } from "./theme.mjs";
 
@@ -38,11 +38,11 @@ export function performanceSvg(metrics) {
   const { w, h } = PERF;
   const p = [];
 
-  p.push(text(72, 104, "Before and after", { size: 36, weight: 600 }));
-  p.push(text(72, 144, "Bars are scaled per row. Lower is better unless a row says otherwise.", { size: 21, fill: C.text2 }));
+  p.push(text(72, 104, "Node.js and native binary", { size: 36, weight: 600 }));
+  p.push(text(72, 144, "One CLI call per row, offline cache, median of runs, same machine. Bars are scaled per row; shorter is faster.", { size: 21, fill: C.text2 }));
 
   // Legend: two series, so it is always present.
-  const lg = [["Before", C.barMuted], ["After", C.bar]];
+  const lg = [["Node.js", C.barMuted], ["Native binary", C.bar]];
   let lx = w - 72;
   for (const [label, color] of [...lg].reverse()) {
     lx -= textWidth(label, 19) + 8;
@@ -71,8 +71,8 @@ export function performanceSvg(metrics) {
 
     const max = Math.max(m.before, m.after);
     const bars = [
-      [m.before, C.barMuted, C.text2, "before"],
-      [m.after, C.bar, C.text, "after"],
+      [m.before, C.barMuted, C.text2, "Node.js"],
+      [m.after, C.bar, C.text, "native"],
     ];
     bars.forEach(([v, fill, ink, name], j) => {
       const by = Math.round(mid - barH - pairGap / 2 + j * (barH + pairGap));
@@ -96,15 +96,15 @@ export function performanceSvg(metrics) {
   const desc = metrics
     .map((m) => {
       const v = verdict(m);
-      return `${m.label}: before ${withUnit(m.before, m.unit)}, after ${withUnit(m.after, m.unit)}, ${v.factor} ${v.word}`;
+      return `${m.label}: Node.js ${withUnit(m.before, m.unit)}, native ${withUnit(m.after, m.unit)}, ${v.factor} ${v.word}`;
     })
     .join(". ");
   return svgDoc({
     w,
     h,
     id: "performance",
-    title: "GroundTruth performance, before and after",
-    desc: `Paired horizontal bars per metric, each row on its own scale. ${desc}.`,
+    title: "GroundTruth performance, Node.js and native binary",
+    desc: `Paired horizontal bars per command, Node.js implementation and native binary, each row on its own scale. ${desc}.`,
     body: p.join("\n"),
   });
 }

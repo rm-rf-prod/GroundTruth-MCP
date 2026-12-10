@@ -1,0 +1,12 @@
+{
+  "metrics": [
+    { "label": "tools", "before": 199.7, "after": 7.4, "unit": "ms" },
+    { "label": "search", "before": 188.8, "after": 6.9, "unit": "ms" },
+    { "label": "resolve", "before": 182.6, "after": 14.7, "unit": "ms" },
+    { "label": "scan, TypeScript project", "before": 185.1, "after": 30.6, "unit": "ms" },
+    { "label": "audit", "before": 254.5, "after": 50, "unit": "ms" },
+    { "label": "docs", "before": 201.2, "after": 46.8, "unit": "ms" },
+    { "label": "migrate", "before": 727.7, "after": 467.1, "unit": "ms" },
+    { "label": "compat", "before": 2264, "after": 2013, "unit": "ms" }
+  ]
+}

@@ -20,7 +20,27 @@ body:
     id: version
     attributes:
       label: GroundTruth version
-      placeholder: "3.0.3"
+      description: The first line of `gt-mcp --version`
+      placeholder: "9.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime
+      description: Native binary is the default. The Node.js implementation runs on other platforms, when the binary cannot start, or with GT_RUNTIME=node.
+      options:
+        - Native binary
+        - Node.js implementation
+        - Docker image
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and CPU
+      placeholder: "linux-x64, darwin-arm64, win32-x64"
     validations:
       required: true
   - type: dropdown
@@ -32,6 +52,8 @@ body:
         - Cursor
         - VS Code
         - Claude Desktop
+        - Windsurf
+        - gt-mcp command line
         - Other
     validations:
       required: true
@@ -39,4 +61,5 @@ body:
     id: node
     attributes:
       label: Node.js version
-      placeholder: "24.x"
+      description: Needed for the launcher and the Node.js implementation
+      placeholder: "26.x"

@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { writeFileSync, mkdtempSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
+import { fileURLToPath } from "url";
 import { verdict } from "./performance.mjs";
 import { loadStats, loadBench, topEcosystems } from "./data.mjs";
 
@@ -23,7 +24,7 @@ test("loadBench rejects malformed files", () => {
   assert.throws(() => loadBench(file({})), /non-empty array/);
   assert.throws(() => loadBench(file({ metrics: [{ label: "x", before: 0, after: 1, unit: "ms" }] })), /before/);
   assert.throws(() => loadBench(file({ metrics: [{ label: "x", before: 1, after: 1, unit: "ms", better: "up" }] })), /better/);
-  assert.equal(loadBench(new URL("./bench.sample.json", import.meta.url).pathname).length, 5);
+  assert.equal(loadBench(fileURLToPath(new URL("./bench.json", import.meta.url))).length, 8);
 });
 
 test("ecosystem rows come from the registry and keep ties together", () => {

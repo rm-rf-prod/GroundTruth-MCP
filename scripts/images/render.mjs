@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Renders the README images into assets/ as SVG + PNG.
 //   node scripts/images/render.mjs [--bench <file.json>]
-// Numbers come from src/ at render time. The performance chart is drawn only when --bench is given.
+// Library, tool and audit counts come from src/ at render time. The performance chart reads scripts/images/bench.json unless --bench names another file.
 import { mkdirSync, writeFileSync } from "fs";
 import { join, resolve } from "path";
+import { fileURLToPath } from "url";
 import assert from "assert/strict";
 import { root } from "../lib/fs-scan.mjs";
 import { loadStats, loadBench } from "./data.mjs";
@@ -46,16 +47,15 @@ function check(name, svg) {
 function main() {
   const args = parseArgs(process.argv.slice(2));
   const stats = loadStats();
-  const bench = args.bench ? loadBench(resolve(process.cwd(), args.bench)) : null;
+  const bench = loadBench(args.bench ? resolve(process.cwd(), args.bench) : fileURLToPath(new URL("./bench.json", import.meta.url)));
 
   const jobs = [
     ["hero", HERO, heroSvg(stats)],
     ["architecture", ARCH, architectureSvg(stats)],
     ["coverage", COVERAGE, coverageSvg(stats)],
-    ["cli", CLI, cliSvg(stats)],
+    ["cli", CLI, cliSvg()],
+    ["performance", PERF, performanceSvg(bench)],
   ];
-  if (bench) jobs.push(["performance", PERF, performanceSvg(bench)]);
-  else console.log("skip  performance (pass --bench <file> to draw it)");
 
   const outDir = join(root, "assets");
   mkdirSync(outDir, { recursive: true });

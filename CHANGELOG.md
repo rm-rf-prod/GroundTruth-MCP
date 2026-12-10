@@ -1,5 +1,43 @@
 # Changelog
 
+## [9.0.0] — 2026-12-10
+
+GroundTruth now runs as a native Rust binary. The package name, the `npx` command, the MCP config, the 14 tools, the CLI and the `GT_*` variables stay the same, and the Node.js implementation stays in the package as a fallback.
+
+### Native runtime
+
+- **feat: the server is a native binary.** `bin/gt-mcp.js`, a small Node.js launcher, starts the binary for your platform from the package's `native/` folder and passes arguments, stdio, signals and the exit code through. Prebuilt binaries: linux-x64 and linux-arm64 (glibc 2.17 or newer; Alpine and other musl-based systems run the Node.js implementation), darwin-arm64, darwin-x64 and win32-x64.
+- **feat: Node.js fallback.** Any other platform, a binary that cannot start and `GT_RUNTIME=node` run the Node.js implementation in `dist/`, with the same tools and output. `GT_RUNTIME` is read by the launcher only. An MCP client can also run the binary directly and skip the launcher.
+- **feat: same output.** 406 recorded CLI and stdio cases and 26 HTTP cases give byte-identical output against the Node.js implementation, and every ported module matches its recorded calls.
+- **change: `engines` is `26.x`** (it was `>=24`), so npm prints an engine warning on other Node versions. CI also runs the test suite on Node 24.
+- **chore: the Docker image runs the native binary.** It is built from `rust/` in a Rust image and copied into a plain Alpine image, without Node.js. The port, the user, the healthcheck and the `GT_AUTH_TOKEN` rule are unchanged.
+
+### Speed
+
+Offline cache, median of runs, same machine. Live calls are still bound by network fetch time.
+
+- **Process start for one CLI call:** 155-200 ms (Node.js) to 4-7 ms (binary), and about 35 ms through the launcher, of which Node.js itself is about 29 ms.
+- **One-shot commands, Node.js to binary:** `tools` 199.7 to 7.4 ms (27x), `search` 188.8 to 6.9 ms (27x), `batch` 191.1 to 13.8 ms, `resolve` 182.6 to 14.7 ms, `changelog` 182.0 to 17.2 ms, `ask` 188.2 to 19.4 ms, `snippets` 226.4 to 23.7 ms, `compare` 225.3 to 24.7 ms, `scan` of a TypeScript project 185.1 to 30.6 ms, `bp` 222.2 to 40.0 ms, `audit` 254.5 to 50.0 ms, `docs` 201.2 to 46.8 ms, `examples` 271.1 to 100.8 ms, `migrate` 727.7 to 467.1 ms, `compat` 2,264 to 2,013 ms (both wait on the network layer).
+- **Warm calls inside one MCP session (40 calls):** `gt_best_practices` 4.07 to 1.92 ms, `gt_audit` 11.34 to 5.30 ms, `gt_get_docs` 6.33 to 3.40 ms, `gt_search` 0.72 to 0.47 ms, `gt_resolve_library` 0.46 to 0.34 ms.
+
+### Intentional differences
+
+`rust/BREAKS.md` lists every one. The ones you can notice:
+
+- HTTP mode closes a connection whose request headers (or idle keep-alive wait) take longer than 60 s, and answers 408 when a POST body takes longer than 300 s.
+- A JSON-RPC message nested deeper than 128 levels is refused as invalid JSON.
+- When several candidate docs pages load at once, an earlier-ranked page that answers up to 50 ms after the first hit wins over it.
+- `gt_migration` takes the highest-priority source that answers instead of whichever answers first, so its result no longer varies between runs.
+- `GT_GITHUB_TOKEN` is sent for `gt_best_practices` only to repositories found in the registry; repositories named by package metadata or by a URL are read without it.
+- An invalid setting such as a bad `GT_LOG_FORMAT` prints `Error: <message>` and exits 1 instead of printing a Node.js stack trace.
+- The binary trusts its bundled root certificates, creates the cache directory with mode 0700, and caps decompressed response size, regex backtracking and manifest and lockfile sizes.
+
+### Docs
+
+- README: how the package runs, performance numbers, building the binary and upgrade notes. SECURITY.md supports 9.x. The issue and pull request templates ask for platform and runtime and name the Rust checks.
+
+---
+
 ## [8.1.1] — 2026-11-16
 
 - **fix: stricter host and markup checks (25 code scanning alerts).** Hosts such as `github.com` and `mozilla.org` are now compared on the parsed hostname, so `evil-github.com` or a URL that merely mentions the host no longer passes. Script, style and comment stripping also catches `</script >`, `</SCRIPT foo>`, `--!>` and tags rebuilt by nesting, and backslashes are escaped in table cells and generated commands. Repository fields without a scheme (`github.com/o/r`, `git@github.com:o/r.git`) still count as GitHub.

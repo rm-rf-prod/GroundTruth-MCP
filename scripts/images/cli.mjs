@@ -1,4 +1,4 @@
-// CLI, 1600x700: a terminal window showing one docs lookup end to end.
+// CLI, 1600x700: a terminal window showing one docs lookup, excerpted from the real output.
 // Columns are placed by x, not by padding spaces, so they align in any monospace font.
 import { C, svgDoc, text, rect } from "./theme.mjs";
 
@@ -7,7 +7,7 @@ export const CLI = { w: 1600, h: 700 };
 const SIZE = 22;
 const LH = 33;
 
-export function cliSvg(stats) {
+export function cliSvg() {
   const { w, h } = CLI;
   const win = { x: 72, y: 36, w: w - 144, h: h - 72 };
   const left = win.x + 40;
@@ -25,39 +25,37 @@ export function cliSvg(stats) {
 
   t(0, "$", { fill: C.teal });
   t(28, "gt-mcp docs react useEffect", { fill: C.text });
-  next(10);
+  next();
+  t(0, "[info] tool.end tool=gt_get_docs req=ea92f5ea 529ms cache=miss resolved=true", { fill: C.muted });
+  next();
 
-  const steps = [
-    ["resolve", "facebook/react", `registry of ${stats.libraries}`, "2 ms", C.text2],
-    ["fetch", "react.dev/llms.txt", "llms-txt", "412 ms", C.text2],
-    ["rank", "6 of 48 sections", "bm25", "2,140 tokens", C.text2],
-    ["gate", 'topic "useEffect"', "evidence", "pass", C.teal],
-  ];
-  for (const [verb, subject, kind, value, valueFill] of steps) {
-    t(28, verb, { fill: C.muted });
-    t(180, subject, { fill: C.text2 });
-    t(580, kind, { fill: C.muted });
-    t(1000, value, { fill: valueFill, anchor: "end" });
-    next();
-  }
-  next(2);
+  t(0, "# React Documentation", { fill: C.text, weight: 700 });
+  next();
+  t(0, "> Source: deep-fetch \u2014 https://react.dev/reference/react/useEffect.md");
+  next();
+  t(0, "> Topic: useEffect");
+  next(14);
 
   t(0, "##", { fill: C.muted });
-  t(40, "useEffect", { fill: C.text, weight: 700 });
+  t(40, "Source: https://react.dev/reference/react/useEffect.md", { fill: C.text, weight: 700 });
   next();
-  t(0, "useEffect is a React Hook that lets you synchronize a component with an external system.");
+  t(0, "...", { fill: C.muted });
   next(8);
   p.push(rect(left - 14, y - 27, 560, 42, { r: 8, fill: C.card2, stroke: null }));
-  t(4, [["useEffect", { fill: C.text }], ["(setup, dependencies?)", { fill: C.text2 }]]);
+  t(0, [["## ", { fill: C.muted }], ["`useEffect(setup, dependencies?)`", { fill: C.text }]]);
+  next();
+  t(0, "Call `useEffect` at the top level of your component to declare an Effect:");
+  next();
+  t(0, "...", { fill: C.muted });
   next(12);
 
   t(0, "##", { fill: C.muted });
   t(40, "Evidence", { fill: C.text, weight: 700 });
   next();
   for (const l of [
-    `- Fetched live ${date} from official sources — not from model training data`,
-    "- Source: https://react.dev/reference/react/useEffect (llms-txt)",
-    "- Topic coverage: 1/1 terms, 23 occurrences, present in headings + code blocks",
+    `- Fetched live ${date}`,
+    "- Source: https://react.dev/reference/react/useEffect.md (deep-fetch)",
+    "- Topic coverage: 1/1 terms, 50 occurrences, present in headings + code blocks",
   ]) {
     t(0, l);
     next();
@@ -72,9 +70,9 @@ export function cliSvg(stats) {
     id: "cli",
     title: "gt-mcp docs react useEffect in a terminal",
     desc:
-      `Terminal output of gt-mcp docs react useEffect: resolves facebook/react in the registry of ${stats.libraries} libraries, ` +
-      "fetches react.dev/llms.txt, ranks 6 of 48 sections with BM25, passes the evidence gate, prints the useEffect reference, " +
-      "and ends with an Evidence block listing the fetch date, the source URL and topic coverage.",
+      "Terminal output, shortened, of gt-mcp docs react useEffect: a log line with the tool name, duration and cache status, " +
+      "the Markdown header with its source and topic, the start of the useEffect reference, " +
+      "and an Evidence block listing the fetch date, the source URL and topic coverage.",
     body: p.join("\n"),
   });
 }
