@@ -11,6 +11,6 @@ pub use help::help_text;
 /// `SERVER_NAME` of `src/constants.ts`.
 pub const SERVER_NAME: &str = "GroundTruth";
 /// `SERVER_VERSION` of `src/constants.ts`; `npm version` writes the package.json version here.
-pub const SERVER_VERSION: &str = "9.0.0";
+pub const SERVER_VERSION: &str = "9.0.1";
 /// The tools the server registers.
 pub const TOOL_COUNT: u32 = 14;
