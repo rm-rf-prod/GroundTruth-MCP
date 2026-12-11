@@ -1,5 +1,16 @@
 # Changelog
 
+## [9.0.1] — 2026-12-11
+
+A maintenance release. The 14 tools, the CLI and their output are the same as in 9.0.0.
+
+- **ci: the darwin-arm64 binary runs on Apple Silicon in CI.** It is still cross-built on an Intel macOS runner. A CI job now starts it on an arm64 Mac and runs `--version` and `tools`.
+- **chore: removed dead scripts.** `swap-private`, `revert-private`, `enrich-registry` and `apply-enrichment` worked on a private registry copy that no longer exists; the registry is public in `src/sources/registry.ts`. The `release` scripts that ran `npm publish` by hand are gone as well, since releases publish from CI with npm provenance.
+- **refactor: removed unused result types** from `src/types.ts` and the Rust fetch layer.
+- **test: fixed an ENOTEMPTY flake on Node 24.** Tests that write to the disk cache now wait for pending writes before they delete their temp directory.
+
+---
+
 ## [9.0.0] — 2026-12-10
 
 GroundTruth now runs as a native Rust binary. The package name, the `npx` command, the MCP config, the 14 tools, the CLI and the `GT_*` variables stay the same, and the Node.js implementation stays in the package as a fallback.
