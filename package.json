@@ -27,7 +27,7 @@
     "test:coverage": "vitest run --coverage",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src",
-    "version": "node scripts/update-version.mjs && node -e \"const fs=require('fs'),f='rust/gt-meta/src/lib.rs',v=require('./package.json').version,s=fs.readFileSync(f,'utf8'),t=s.replace(/SERVER_VERSION: &str = \\x22[^\\x22]*/,'SERVER_VERSION: &str = \\x22'+v);if(t===s&&s.indexOf(v)<0)process.exit(1);fs.writeFileSync(f,t)\" && node scripts/update-changelog.mjs && npm run update-stats && git add src/constants.ts CHANGELOG.md README.md server.json package.json llms.txt rust/gt-meta/src/lib.rs",
+    "version": "node scripts/update-version.mjs && node -e \"const fs=require('fs'),f='rust/gt-meta/src/lib.rs',v=require('./package.json').version,s=fs.readFileSync(f,'utf8'),t=s.replace(/SERVER_VERSION: &str = \\x22[^\\x22]*/,'SERVER_VERSION: &str = \\x22'+v);if(t===s&&s.indexOf(v)<0)process.exit(1);fs.writeFileSync(f,t)\" && node scripts/update-changelog.mjs && npm run update-stats && git add src/constants.ts CHANGELOG.md README.md server.json package.json llms.txt rust/gt-meta/src/lib.rs rust/gt-images/tests/fixtures/stats.json",
     "postversion": "git push && git push origin \"v$(node -p 'require(\"./package.json\").version')\" && node scripts/create-release.mjs"
   },
   "engines": {
