@@ -1,9 +1,9 @@
 //! The JS semantics the scripts lean on, against Node on seeded random input: node:path (join,
-//! normalize, resolve, extname), decodeURIComponent and the fixed-point decode, and the
-//! String.replace substitution patterns, with a string pattern and with a regex.
+//! normalize, resolve, extname) and the String.replace substitution patterns, with a string
+//! pattern and with a regex.
 
 use gt_core::s16::{string, u};
-use gt_scripts::{jsjson, jspath, jsrepl, safe_path};
+use gt_scripts::{jsjson, jspath, jsrepl};
 
 struct Rng(u64);
 
@@ -27,28 +27,6 @@ impl Rng {
 const PATH_TOKENS: [&str; 16] = [
     "a", "b", ".", "..", "/", "/", "x.y", ".hidden", "a.b.c", "", "//", "...", "~", " ", "\\",
     "\u{e9}",
-];
-const PERCENT: [&str; 20] = [
-    "%",
-    "2",
-    "5",
-    "e",
-    "E",
-    "F",
-    "C",
-    "3",
-    "A",
-    "0",
-    "8",
-    "%25",
-    "%2e",
-    "%2F",
-    "%C3%A9",
-    "%E2%82%AC",
-    "%F0%9F%98%80",
-    "%80",
-    "a",
-    "/",
 ];
 const TEXT: [&str; 10] = ["a", "b", "ab", "aab", "$", "x", " ", "1", "\n", "\u{e9}"];
 const REPL: [&str; 18] = [
@@ -75,7 +53,7 @@ fn list(items: &[String]) -> String {
 }
 
 #[test]
-fn path_decode_and_replace_agree_with_node() {
+fn path_and_replace_agree_with_node() {
     let mut rng = Rng(0x1234_5678_9abc_def1);
     let mut cases: Vec<(String, String)> = Vec::new(); // (kind, js array of arguments)
     for _ in 0..4000 {
@@ -91,9 +69,6 @@ fn path_decode_and_replace_agree_with_node() {
         cases.push(("extname".into(), list(&[q(&s)])));
         let rel = rng.build(&PATH_TOKENS, 8);
         cases.push(("resolve".into(), list(&[q("/base/dir"), q(&rel)])));
-        let d = rng.build(&PERCENT, 8);
-        cases.push(("decode".into(), list(&[q(&d)])));
-        cases.push(("fully".into(), list(&[q(&d)])));
         let (text, pat, repl) = (
             rng.build(&TEXT, 6),
             rng.build(&TEXT, 2),
@@ -115,9 +90,8 @@ fn path_decode_and_replace_agree_with_node() {
     let file = dir.path().join("cases.json");
     std::fs::write(&file, body).expect("write");
     let script = "const path = require('path'); const fs = require('fs'); const cases = JSON.parse(fs.readFileSync(process.argv[1], 'utf8')); \
-        const fully = (input) => { let r = String(input); for (let i = 0; i < 10; i++) { try { const d = decodeURIComponent(r); if (d === r) break; r = d; } catch { break; } } return r; }; \
         const run = { join: (a) => path.join(...a), normalize: (a) => path.normalize(a[0]), extname: (a) => path.extname(a[0]), resolve: (a) => path.resolve(a[0], a[1]), \
-        decode: (a) => { try { return decodeURIComponent(a[0]); } catch { return null; } }, fully: (a) => fully(a[0]), replace_str: (a) => a[0].replace(a[1], a[2]), \
+        replace_str: (a) => a[0].replace(a[1], a[2]), \
         rep: (a) => a[0].replace(new RegExp(a[1], a[2]), a[3]) }; \
         process.stdout.write(JSON.stringify(cases.map(([k, ...a]) => run[k](a.flat() ))));";
     let out = std::process::Command::new("/usr/bin/node")
@@ -142,9 +116,6 @@ fn path_decode_and_replace_agree_with_node() {
             "normalize" => serde_json::json!(jspath::normalize(&a[0])),
             "extname" => serde_json::json!(jspath::extname(&a[0])),
             "resolve" => serde_json::json!(jspath::resolve(&a[0], &a[1])),
-            "decode" => safe_path::decode_uri_component(&a[0])
-                .map_or(serde_json::Value::Null, |s| serde_json::json!(s)),
-            "fully" => serde_json::json!(safe_path::fully_decode(&a[0])),
             "replace_str" => serde_json::json!(string(&jsrepl::replace_str(
                 &u(&a[0]),
                 &u(&a[1]),

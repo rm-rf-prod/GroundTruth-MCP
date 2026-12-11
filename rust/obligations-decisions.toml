@@ -104,13 +104,13 @@ items = ["env:CHROME_BIN", "env:PATH", "env:npm_new_version", "env:npm_old_versi
 adr = "ADR-036"
 date = "2026-12-10"
 reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): scripts/ failure path of the release/image tooling; no app case runs scripts/. Rust tests that name them (name match, not re-run here): gt-scripts/src/safe_path_tests.rs, gt-images/tests/rasterize_find.rs, gt-images/tests/render_args.rs"
-items = ['error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Absolute paths not allowed");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Drive letters not allowed");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path contains NUL byte");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path contains disallowed characters");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path is not a regular file");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("Path must be a non-empty string");', 'error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error("UNC paths not allowed");', "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Cannot resolve path: ${err.message}`);", "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Path escapes allowed root: ${resolvedReal}`", 'error:scripts/images/rasterize.mjs#findRenderer:throw new Error( "No PNG renderer found. Install Google Chro', "error:scripts/images/rasterize.mjs#findRenderer:throw new Error(`CHROME_BIN=${forced} does not exist`);", 'error:scripts/images/render.mjs#parseArgs:throw new Error("--bench needs a file path");', "error:scripts/images/render.mjs#parseArgs:throw new Error(`unknown argument: ${argv[i]}`);"]
+items = ['error:scripts/images/rasterize.mjs#findRenderer:throw new Error( "No PNG renderer found. Install Google Chro', "error:scripts/images/rasterize.mjs#findRenderer:throw new Error(`CHROME_BIN=${forced} does not exist`);", 'error:scripts/images/render.mjs#parseArgs:throw new Error("--bench needs a file path");', "error:scripts/images/render.mjs#parseArgs:throw new Error(`unknown argument: ${argv[i]}`);"]
 
 [[waive]]
 adr = "ADR-037"
 date = "2026-12-10"
 reason = "Maintainer decision, an exception to ADR-001 (scripts/ is never waived for being tooling): scripts/ failure path of the release/image tooling; no app case runs scripts/. No Rust test file or inline test names these (grep by name); ports found in: gt-scripts/src/check_urls.rs, gt-images/src/bench.rs, gt-images/src/stats.rs"
-items = ["error:scripts/apply-enrichment.mjs#(module):process.exit(1)", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~2", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~3", "error:scripts/apply-enrichment.mjs#(module):process.exit(1)~4", "error:scripts/apply-enrichment.mjs#safeResolveInput:throw new Error(`Only ${allowedExt} files allowed`);", "error:scripts/check-urls.mjs#(module):process.exit(1)", "error:scripts/check-urls.mjs#main:process.exit(1)", 'error:scripts/check-urls.mjs#main:throw new Error(`No URLs found in ${URL_FILES.join(", ")}`);', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.${k} must be a positive number`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.better must be "lower" or "higher"', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.label must be a non-empty string`)", "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.unit must be a string`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: "metrics" must be a non-em', "error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: cannot read JSON (${err in", "error:scripts/images/data.mjs#loadStats:throw new Error(`registry parse mismatch: ${libraries} ids v", "error:scripts/images/data.mjs#loadStats:throw new Error(`tool mismatch: register-tools.ts registers ", "error:scripts/images/rasterize.mjs#rasterize:throw new Error(`${renderer.bin} produced no PNG for ${outPn", "error:scripts/images/render.mjs#(module):process.exit(1)", "error:scripts/lib/project-stats.mjs#runTestCount:process.exit(1)", "error:scripts/update-version.mjs#(module):process.exit(1)"]
+items = ["error:scripts/check-urls.mjs#(module):process.exit(1)", "error:scripts/check-urls.mjs#main:process.exit(1)", 'error:scripts/check-urls.mjs#main:throw new Error(`No URLs found in ${URL_FILES.join(", ")}`);', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.${k} must be a positive number`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.better must be "lower" or "higher"', "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.label must be a non-empty string`)", "error:scripts/images/data.mjs#loadBench:throw new Error(`${where}.unit must be a string`);", 'error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: "metrics" must be a non-em', "error:scripts/images/data.mjs#loadBench:throw new Error(`--bench ${file}: cannot read JSON (${err in", "error:scripts/images/data.mjs#loadStats:throw new Error(`registry parse mismatch: ${libraries} ids v", "error:scripts/images/data.mjs#loadStats:throw new Error(`tool mismatch: register-tools.ts registers ", "error:scripts/images/rasterize.mjs#rasterize:throw new Error(`${renderer.bin} produced no PNG for ${outPn", "error:scripts/images/render.mjs#(module):process.exit(1)", "error:scripts/lib/project-stats.mjs#runTestCount:process.exit(1)", "error:scripts/update-version.mjs#(module):process.exit(1)"]
 
 [[waive]]
 adr = "ADR-038"
@@ -239,3 +239,33 @@ state = "partial"
 obligations = 91
 unlisted = 1
 fingerprint = "ed2e50d763658b49"
+
+[[attest]]
+adr = "ADR-052"
+date = "2026-12-11"
+family = "command"
+reason = "Same inventory as ADR-044 and ADR-051, less four dead scripts. scripts/apply-enrichment.mjs, scripts/enrich-registry.mjs, scripts/swap-private.mjs and scripts/revert-private.mjs read or wrote docs/private/registry.ts, which no longer exists (the registry is public in src/sources/registry.ts); they, their two data files and their gt-scripts ports were removed. COMMAND and FLAG each lost the one not-listed site of apply-enrichment.mjs (its process.argv read of one positional data file, named in ADR-044). ERROR-PATH lost the 14 listed throw and exit sites of apply-enrichment.mjs, whose ADR-036 and ADR-037 waiver items were removed with it. No site was added; every remaining site keeps the binding, waiver or hand check that ADR-044 and ADR-051 record."
+state = "unknown"
+obligations = 0
+unlisted = 10
+fingerprint = "19f4807ecb60faaf"
+
+[[attest]]
+adr = "ADR-052"
+date = "2026-12-11"
+family = "flag"
+reason = "Same inventory as ADR-044 and ADR-051, less four dead scripts. scripts/apply-enrichment.mjs, scripts/enrich-registry.mjs, scripts/swap-private.mjs and scripts/revert-private.mjs read or wrote docs/private/registry.ts, which no longer exists (the registry is public in src/sources/registry.ts); they, their two data files and their gt-scripts ports were removed. COMMAND and FLAG each lost the one not-listed site of apply-enrichment.mjs (its process.argv read of one positional data file, named in ADR-044). ERROR-PATH lost the 14 listed throw and exit sites of apply-enrichment.mjs, whose ADR-036 and ADR-037 waiver items were removed with it. No site was added; every remaining site keeps the binding, waiver or hand check that ADR-044 and ADR-051 record."
+state = "partial"
+obligations = 2
+unlisted = 9
+fingerprint = "4e0975a346be5529"
+
+[[attest]]
+adr = "ADR-052"
+date = "2026-12-11"
+family = "error-path"
+reason = "Same inventory as ADR-044 and ADR-051, less four dead scripts. scripts/apply-enrichment.mjs, scripts/enrich-registry.mjs, scripts/swap-private.mjs and scripts/revert-private.mjs read or wrote docs/private/registry.ts, which no longer exists (the registry is public in src/sources/registry.ts); they, their two data files and their gt-scripts ports were removed. COMMAND and FLAG each lost the one not-listed site of apply-enrichment.mjs (its process.argv read of one positional data file, named in ADR-044). ERROR-PATH lost the 14 listed throw and exit sites of apply-enrichment.mjs, whose ADR-036 and ADR-037 waiver items were removed with it. No site was added; every remaining site keeps the binding, waiver or hand check that ADR-044 and ADR-051 record."
+state = "partial"
+obligations = 77
+unlisted = 1
+fingerprint = "bc9ba6ec6982169a"

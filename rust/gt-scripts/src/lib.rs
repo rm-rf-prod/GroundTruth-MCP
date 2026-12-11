@@ -4,13 +4,10 @@
 
 #![forbid(unsafe_code)]
 
-pub mod apply_enrichment;
 #[cfg(feature = "check-urls")]
 pub mod check_urls;
 pub mod cli;
 pub mod create_release;
-pub mod doc_maps;
-pub mod enrich_registry;
 pub mod env;
 pub use gt_scripts_core::error;
 pub use gt_scripts_core::fs_scan;
@@ -25,10 +22,8 @@ pub mod postinstall;
 pub mod proc;
 pub mod project_stats;
 pub mod readme_stats;
-pub mod safe_path;
 pub use gt_scripts_core::stat_source;
 pub use gt_scripts_core::surface_stats;
-pub mod swap_private;
 #[cfg(any(test, feature = "test-support"))]
 pub mod testkit;
 pub mod update_changelog;

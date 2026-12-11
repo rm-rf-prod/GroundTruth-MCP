@@ -1,5 +1,5 @@
 //! The scripts on temp copies of the real repository files (README, CHANGELOG, the 800-entry
-//! registry, the enrichment data, every source file for the version sweep). The real files are
+//! registry, every source file for the version sweep). The real files are
 //! only read; both sides edit their own copies.
 
 use crate::harness::{Files, Pair};
@@ -88,15 +88,18 @@ fn update_stats_on_the_real_files() {
 #[test]
 fn update_stats_with_a_version_sweep_over_every_file() {
     let p = pair(&[]);
+    // the sweep only reports when the real files still carry the old version
+    let pkg: serde_json::Value = serde_json::from_str(&real("package.json")).expect("package.json");
+    let old = pkg["version"].as_str().expect("version").to_owned();
     let env = [
         ("FAKE_REPORT", "{\"numTotalTests\": 1}"),
-        ("npm_old_version", "8.1.1"),
-        ("npm_new_version", "8.1.2"),
+        ("npm_old_version", old.as_str()),
+        ("npm_new_version", "99.0.0"),
     ];
     let (a, _) = p.run("update-stats", &[], &env);
     assert!(
         a.stdout
-            .starts_with("version sweep: 8.1.1 \u{2192} 8.1.2 ("),
+            .starts_with(&format!("version sweep: {old} \u{2192} 99.0.0 (")),
         "{}",
         a.stdout
     );
@@ -119,41 +122,6 @@ fn update_version_changelog_and_release_on_the_real_files() {
     assert_eq!(p.orig.log(), p.port.log());
     assert_eq!(p.orig.notes(), p.port.notes());
     p.run("update-changelog", &[], &[("npm_new_version", "8.1.1")]);
-}
-
-#[test]
-fn enrich_registry_on_the_real_registry() {
-    let p = pair(&[("docs/private/registry.ts", real("src/sources/registry.ts"))]);
-    let (a, _) = p.run("enrich-registry", &[], &[]);
-    assert!(
-        a.stdout.starts_with("Added bestPracticesPaths to "),
-        "{}",
-        a.stdout
-    );
-}
-
-#[test]
-fn apply_enrichment_with_the_real_data() {
-    let p = pair(&[
-        ("docs/private/registry.ts", real("src/sources/registry.ts")),
-        ("data-1.json", real("scripts/enrichment-data.json")),
-        ("data-2.json", real("scripts/enrichment-data-2.json")),
-    ]);
-    for data in ["data-1.json", "data-2.json", "data-1.json"] {
-        let (a, _) = p.run("apply-enrichment", &[data], &[]);
-        assert!(a.stdout.starts_with("Applied: "), "{}", a.stdout);
-    }
-}
-
-#[test]
-fn swap_with_the_real_registry() {
-    let p = pair(&[
-        ("docs/private/registry.ts", real("src/sources/registry.ts")),
-        ("docs/private/search.ts", "x".to_owned()),
-        ("src/tools/search.ts", "y".to_owned()),
-    ]);
-    p.run("swap-private", &[], &[]);
-    p.run("revert-private", &[], &[]);
 }
 
 #[test]

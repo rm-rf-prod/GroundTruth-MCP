@@ -87,13 +87,3 @@ fn an_uncaught_error_prints_class_and_message_and_exits_1() {
     );
     assert!(err.ends_with("package.json'\n"), "{err}");
 }
-
-#[test]
-fn apply_enrichment_without_its_argument_prints_the_usage_line() {
-    let dir = tempfile::tempdir().expect("dir");
-    let out = run(&["apply-enrichment"], dir.path());
-    assert_eq!(
-        (out.status.code(), text(&out.stderr).as_str()),
-        (Some(1), "Usage: gt-scripts apply-enrichment <data.json>\n")
-    );
-}

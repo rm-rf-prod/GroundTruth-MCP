@@ -6,16 +6,12 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 
 const NODE: &str = "/usr/bin/node";
-const ORIGINAL_SCRIPTS: [&str; 10] = [
+const ORIGINAL_SCRIPTS: [&str; 6] = [
     "update-changelog",
-    "enrich-registry",
-    "swap-private",
-    "revert-private",
     "update-version",
     "update-stats",
     "create-release",
     "check-urls",
-    "apply-enrichment",
     "postinstall",
 ];
 
