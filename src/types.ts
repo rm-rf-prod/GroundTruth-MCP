@@ -69,26 +69,6 @@ export interface PypiPackageInfo {
   };
 }
 
-export interface ChangelogResult {
-  libraryId: string;
-  libraryName: string;
-  version: string | null;
-  releases: Array<{ tag: string; date: string; body: string }>;
-  sourceUrl: string;
-  truncated: boolean;
-}
-
-export interface CompatResult {
-  feature: string;
-  environments: Array<{
-    name: string;
-    supported: boolean | "partial";
-    since?: string;
-    notes?: string;
-  }>;
-  sourceUrl: string;
-}
-
 export interface Snippet {
   id: string;
   library: string;
@@ -109,13 +89,3 @@ export interface SnippetIndex {
   builtAt: string;
 }
 
-export interface CompareResult {
-  libraries: Array<{
-    id: string;
-    name: string;
-    description: string;
-    docsUrl: string;
-    content: string;
-  }>;
-  criteria: string;
-}

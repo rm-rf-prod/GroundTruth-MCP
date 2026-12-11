@@ -50,56 +50,6 @@ pub struct PypiPackageInfo {
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct Release {
-    pub tag: String,
-    pub date: String,
-    pub body: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct ChangelogResult {
-    pub library_id: String,
-    pub library_name: String,
-    pub version: Option<String>,
-    pub releases: Vec<Release>,
-    pub source_url: String,
-    pub truncated: bool,
-}
-
-/// `supported: boolean | "partial"`.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(untagged)]
-pub enum Support {
-    Flag(bool),
-    Partial(PartialMarker),
-}
-
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(rename_all = "lowercase")]
-pub enum PartialMarker {
-    Partial,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct CompatEnvironment {
-    pub name: String,
-    pub supported: Support,
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub since: Option<String>,
-    #[serde(default, skip_serializing_if = "Option::is_none")]
-    pub notes: Option<String>,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct CompatResult {
-    pub feature: String,
-    pub environments: Vec<CompatEnvironment>,
-    pub source_url: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Snippet {
     pub id: String,
     pub library: String,
@@ -122,20 +72,4 @@ pub struct SnippetIndex {
     pub source_url: String,
     pub snippets: Vec<Snippet>,
     pub built_at: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct CompareLibrary {
-    pub id: String,
-    pub name: String,
-    pub description: String,
-    pub docs_url: String,
-    pub content: String,
-}
-
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
-pub struct CompareResult {
-    pub libraries: Vec<CompareLibrary>,
-    pub criteria: String,
 }
