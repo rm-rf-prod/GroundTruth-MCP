@@ -85,7 +85,7 @@
     "javascript-obfuscator": "catalog:",
     "tsx": "catalog:",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.28.0"
