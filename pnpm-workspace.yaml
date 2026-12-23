@@ -8,6 +8,7 @@ allowBuilds:
   'electron': true
   'electron-winstaller': true
   'esbuild': true
+  'lightningcss': true
   'protobufjs': true
   'puppeteer': true
   'sharp': true
@@ -60,10 +61,20 @@ overrides:
   'vitest@>=2.1.0 <4.1.11': '^4.1.11'
   'ws@>=8.0.0 <8.21.0': '^8.21.0'
 catalog:
-  '@typescript-eslint/eslint-plugin': '^8.75.0'
-  '@typescript-eslint/parser': '^8.75.0'
-  'javascript-obfuscator': '^5.12.0'
+  '@modelcontextprotocol/server': '^2.6.0'
+  '@types/node': '^26.6.12'
+  '@typescript-eslint/eslint-plugin': '^8.77.0'
+  '@typescript-eslint/parser': '^8.77.0'
+  '@typescript/native': 'npm:typescript@^7.1.2'
+  '@vitest/coverage-v8': '^5.1.2'
+  'eslint': '^10.17.0'
+  'javascript-obfuscator': '^5.12.2'
   'tsx': '^4.23.16'
   'undici': '^8.14.1'
+  'vite': '^8.4.5'
+  'vitest': '^5.1.2'
   'zod': '^4.6.7'
+catalogs:
+  ts6:
+    'typescript': 'npm:@typescript/typescript6@^6.0.2'
 # <<< shared stack
